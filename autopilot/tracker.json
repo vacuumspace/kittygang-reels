@@ -16619,6 +16619,183 @@
       "yt_id": "ILZZtMmN6oM",
       "yt_url": "https://youtube.com/shorts/ILZZtMmN6oM",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-11-29-a",
+      "created": "2026-11-29",
+      "title": "Kitty mein bachche nahi!",
+      "format": "Door arrivals: Tanya blocks her own door with one rule (no kids at kitty, winter chutti), one guest per ring with a real excuse, a BACHCHE count chip that climbs, and a phone-screen twist where the host's own son is hiding in his room",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Tanya",
+        "Shruti",
+        "Myra"
+      ],
+      "caption": "Kitty mein bachche allowed nahi, phir bhi har baar 4 aa jaate hain. Aur host ke apne ka toh count hi nahi hota! Tag your Tanya!",
+      "status": "queued",
+      "idea": "Winter chutti has started and Tanya says no kids at kitty; Ruhi (pre-boards), Shruti (nani ke ghar kal) and Myra (bas kone mein phone dekhenge, twins) each get theirs in, then Tanya's phone shows her own son texting from his room asking how long he has to hide, and she says ghar ka count nahi hota.",
+      "beats": "hook: Tanya blocks the door, no kids at kitty / setup: Ruhi's pre-boards excuse, just one / esc: Ruhi's kid in; Shruti's nani ke ghar kal, two samose only; Myra's bas kone mein phone, twins / turn: Tanya says not one more, phone pings, her own son texts from his room asking how long to hide / button: ghar ka count nahi hota, the gang throws the rule back, Tanya calls him out with Ruhi's namaste line",
+      "experiment": {
+        "type": "door-arrivals",
+        "hook": "Doorbell, Tanya blocking her own door with a palm up: \"Ruko ruko! Chutti shuru ho gayi, par kitty mein bachche nahi!\", chip BACHCHE: 0, Ruhi in the doorway with a school bag look",
+        "variable": "the winning door shape written in the new conversational style (natural lines with reactions, about 32 s) with a rule every group fights over in December (no kids during winter holidays) and a see-it phone-screen twist",
+        "hypothesis": "a rule every mother in the group has argued about plus the proven door shape should keep skip under 30% and watched above 40% at about 32 s; the 'host ka count nahi hota' caption should bring 2+ shares from mothers tagging their host"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ruko ruko! Chutti shuru ho gayi, par kitty mein bachche nahi!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Arre, uske pre-boards hain yaar.",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Toh?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Akela chhodun toh poora din phone chalega.",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Achha theek hai. Bas ek.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Chal beta, andar. Aunty ko namaste bolo.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Shruti, tu bhi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Kal nani ke ghar jaa raha hai. Aaj bas ek din.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aur samose sirf do khaayega. Maine bol diya hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haan, bahut meherbaani.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Tanya di, woh bas kone mein baith ke phone dekhenge. Promise!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dekhenge? Kitne hain?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Twins hain na.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Bas! Ab ek bhi bachcha aur nahi aayega!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Chhupa rahun?! Tanya, Aarav andar hai?",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Woh toh ghar ka hai. Ghar ka count nahi hota!",
+          "beat": "turn"
+        },
+        {
+          "shot": 11,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Achha ji. Kitty mein bachche nahi?",
+          "beat": "button"
+        },
+        {
+          "shot": 12,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Aarav, aaja beta. Aunty ko namaste bolo.",
+          "beat": "button"
+        }
+      ],
+      "duration": 59.38,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type door-arrivals: the last 4 gang reels were meme-format (28-b), types-of (28-a), map-journey (27-b, 27-a), so door is allowed and it is the clear winner by LEARNINGS (used at most every 2nd reel; the last one, 26-b, was cancelled). Bank idea 'winter chutti, kitty mein bachche nahi' (score 9) fits the door shape and uses a rule real groups argue about, the thing LEARNINGS says door reels need. Lead Tanya (last two reels led by Ruhi and Shruti); 4 characters, max 3 a shot. Game: every guest's child is the exception, played ordinary (pre-boards), ordinary (nani ke ghar kal, plus Shruti counting samosas), absurd (Myra's 'bas kone mein' kid is twins, chip jumps 2 to 4). Every line reacts to the one before (pre-boards / Toh? / akela chhodun... / Achha, bas ek; Shruti, tu bhi?; Woh? Kitne hain? / Twins hain na). Kids stay off screen (implied behind the mothers), so the chip carries the count. Twist is see-it: Tanya's phone with her son's text from his room. Endings tried: Tanya admits and the kids play Housie (soft, no laugh), the guests block Tanya at her own door (needs a fourth character in shot), the gang throws the rule back and Tanya calls Aarav out with Ruhi's 'aunty ko namaste bolo' line (kept: mirrors shot 3, loops to the door). Three punchlines. About 105 words, about 32 s, one silent phone shot of 2 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-11-29-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-11-29-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-11-29-a-board.jpg",
+      "queue_id": "74d14711-4cbe-4c8d-90dd-6f5a4a826b1c",
+      "scheduled_ist": "2026-11-29 13:30",
+      "yt_id": "3A0qXRtihg4",
+      "yt_url": "https://youtube.com/shorts/3A0qXRtihg4",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
