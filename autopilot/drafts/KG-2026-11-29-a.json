@@ -1,0 +1,318 @@
+{
+  "id": "KG-2026-11-29-a",
+  "title": "Kitty mein bachche nahi!",
+  "format": "Door arrivals: Tanya blocks her own door with one rule (no kids at kitty, winter chutti), one guest per ring with a real excuse, a BACHCHE count chip that climbs, and a phone-screen twist where the host's own son is hiding in his room",
+  "idea": "Winter chutti has started and Tanya says no kids at kitty; Ruhi (pre-boards), Shruti (nani ke ghar kal) and Myra (bas kone mein phone dekhenge, twins) each get theirs in, then Tanya's phone shows her own son texting from his room asking how long he has to hide, and she says ghar ka count nahi hota.",
+  "logline": "Tanya bans kids from her winter kitty but lets every friend's child in one excuse at a time, until her own son texts from his room asking how long he has to hide.",
+  "game": "every guest has a reason why her child is the exception, and the chip climbs",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "Doorbell, Tanya blocking her own door with a palm up: \"Ruko ruko! Chutti shuru ho gayi, par kitty mein bachche nahi!\", chip BACHCHE: 0, Ruhi in the doorway with a school bag look",
+    "variable": "the winning door shape written in the new conversational style (natural lines with reactions, about 32 s) with a rule every group fights over in December (no kids during winter holidays) and a see-it phone-screen twist",
+    "hypothesis": "a rule every mother in the group has argued about plus the proven door shape should keep skip under 30% and watched above 40% at about 32 s; the 'host ka count nahi hota' caption should bring 2+ shares from mothers tagging their host"
+  },
+  "mute": [
+    "chip BACHCHE: 0: Tanya blocks her front door with her palm up, kids are not allowed at kitty, Ruhi says her kid has pre-boards",
+    "chip BACHCHE: 0: Ruhi says alone he will be on the phone all day, Tanya gives in, just one",
+    "chip BACHCHE: 1: Ruhi calls her kid in from behind her and tells him to say namaste",
+    "chip BACHCHE: 1: doorbell, Shruti at the door, her kid goes to nani's tomorrow, just today",
+    "chip BACHCHE: 2: Shruti adds he will eat only two samosas, Tanya sighs",
+    "chip BACHCHE: 2: doorbell, Myra at the door with her phone, promises the kid will sit in a corner",
+    "chip BACHCHE: 4: Myra says they are twins, Tanya's mouth falls open",
+    "chip BACHCHE: 4 · BAS!: Tanya says not one more child, her phone pings",
+    "phone screen: her son Aarav texts 'Mummy, aunty log aa gayi? Main kab tak room mein chhupa rahun?'",
+    "chip BACHCHE: 5: Ruhi reads it, Tanya says her own kid does not count",
+    "chip BACHCHE: 5: the three guests throw her rule back at her",
+    "chip BACHCHE: 5 · RULE: GAYA: Tanya calls her son out with Ruhi's own namaste line, everyone laughs"
+  ],
+  "beats": "hook: Tanya blocks the door, no kids at kitty / setup: Ruhi's pre-boards excuse, just one / esc: Ruhi's kid in; Shruti's nani ke ghar kal, two samose only; Myra's bas kone mein phone, twins / turn: Tanya says not one more, phone pings, her own son texts from his room asking how long to hide / button: ghar ka count nahi hota, the gang throws the rule back, Tanya calls him out with Ruhi's namaste line",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type door-arrivals: the last 4 gang reels were meme-format (28-b), types-of (28-a), map-journey (27-b, 27-a), so door is allowed and it is the clear winner by LEARNINGS (used at most every 2nd reel; the last one, 26-b, was cancelled). Bank idea 'winter chutti, kitty mein bachche nahi' (score 9) fits the door shape and uses a rule real groups argue about, the thing LEARNINGS says door reels need. Lead Tanya (last two reels led by Ruhi and Shruti); 4 characters, max 3 a shot. Game: every guest's child is the exception, played ordinary (pre-boards), ordinary (nani ke ghar kal, plus Shruti counting samosas), absurd (Myra's 'bas kone mein' kid is twins, chip jumps 2 to 4). Every line reacts to the one before (pre-boards / Toh? / akela chhodun... / Achha, bas ek; Shruti, tu bhi?; Woh? Kitne hain? / Twins hain na). Kids stay off screen (implied behind the mothers), so the chip carries the count. Twist is see-it: Tanya's phone with her son's text from his room. Endings tried: Tanya admits and the kids play Housie (soft, no laugh), the guests block Tanya at her own door (needs a fourth character in shot), the gang throws the rule back and Tanya calls Aarav out with Ruhi's 'aunty ko namaste bolo' line (kept: mirrors shot 3, loops to the door). Three punchlines. About 105 words, about 32 s, one silent phone shot of 2 s."
+  },
+  "cover": {
+    "shot": 9,
+    "at": 1.2,
+    "title": [
+      "Kitty mein bachche NAHI!",
+      "Par host ka beta andar"
+    ]
+  },
+  "caption": "Kitty mein bachche allowed nahi, phir bhi har baar 4 aa jaate hain. Aur host ke apne ka toh count hi nahi hota! Tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#winterchutti",
+    "#mummylife",
+    "#decemberkitty"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "BACHCHE: 0",
+      "chipY": 600,
+      "camera": "push",
+      "clock": { "h": 4, "m": 5 },
+      "chars": [
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "smile" },
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "wave", "turn": 0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 790, "y": 1490, "s": 1 }
+      ],
+      "stickers": [
+        { "kind": "exclaim", "x": 200, "y": 900, "at": 0.3, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0, "name": "doorbell", "vol": 0.5 },
+        { "at": 0.15, "name": "creak", "vol": 0.3 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Ruko ruko! Chutti shuru ho gayi, par kitty mein bachche nahi!", "say": "रुको रुको! छुट्टी शुरू हो गई, पर किटी में बच्चे नहीं!", "beat": "hook" },
+        { "who": "Ruhi", "text": "Arre, uske pre-boards hain yaar.", "say": "अरे, उसके प्री-बोर्ड्स हैं यार।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "BACHCHE: 0",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Toh?", "say": "तो?", "beat": "setup", "gap": 0.3 },
+        { "who": "Ruhi", "text": "Akela chhodun toh poora din phone chalega.", "say": "अकेला छोड़ूँ तो पूरा दिन फ़ोन चलेगा।", "beat": "setup", "gap": 0.35 },
+        { "who": "Tanya", "text": "Achha theek hai. Bas ek.", "say": "अच्छा ठीक है। बस एक।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "BACHCHE: 1",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "wave", "turn": 0.8, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "relaxed", "turn": 0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "stickers": [
+        { "kind": "heart", "x": 880, "y": 900, "at": 0.4, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Chal beta, andar. Aunty ko namaste bolo.", "say": "चल बेटा, अंदर। आंटी को नमस्ते बोलो।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "BACHCHE: 1",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "smile" },
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 790, "y": 1490, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Shruti, tu bhi?", "say": "श्रुति, तू भी?", "beat": "escalation", "gap": 0.2 },
+        { "who": "Shruti", "text": "Kal nani ke ghar jaa raha hai. Aaj bas ek din.", "say": "कल नानी के घर जा रहा है। आज बस एक दिन।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "BACHCHE: 2",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "half", "mouth": "flat" },
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "relaxed", "turn": 0.6, "eyes": "side", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Samosa plate", "x": 480, "y": 1830, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Aur samose sirf do khaayega. Maine bol diya hai.", "say": "और समोसे सिर्फ़ दो खाएगा। मैंने बोल दिया है।", "beat": "escalation", "gap": 0.3 },
+        { "who": "Tanya", "text": "Haan, bahut meherbaani.", "say": "हाँ, बहुत मेहरबानी।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "BACHCHE: 2",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "phone2", "turn": -0.5, "eyes": "open", "mouth": "smile", "hop": true },
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 790, "y": 1490, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Tanya di, woh bas kone mein baith ke phone dekhenge. Promise!", "say": "तान्या दी, वो बस कोने में बैठ के फ़ोन देखेंगे। प्रॉमिस!", "beat": "escalation", "gap": 0.3 },
+        { "who": "Tanya", "text": "Dekhenge? Kitne hain?", "say": "देखेंगे? कितने हैं?", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "BACHCHE: 4",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "wave", "turn": -0.5, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "relaxed", "turn": 0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 200, "y": 900, "at": 0.5, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.9, "name": "haww", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Twins hain na.", "say": "ट्विन्स हैं ना।", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "BACHCHE: 4 · BAS!",
+      "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Phone + notification", "x": 420, "y": 1250, "s": 1, "at": 1.6 }
+      ],
+      "sfx": [
+        { "at": 1.6, "name": "ping", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Bas! Ab ek bhi bachcha aur nahi aayega!", "say": "बस! अब एक भी बच्चा और नहीं आएगा!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Aarav (beta)",
+      "camera": "still",
+      "chip": "4:10 PM",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        ["Aarav", "Mummy, aunty log aa gayi?", 0, "4:10 PM", 0.1],
+        ["Aarav", "Main kab tak room mein chhupa rahun?", 0, "4:10 PM", 0.8]
+      ],
+      "hold": 0.3,
+      "dur": 2.2,
+      "sfx": [
+        { "at": 0.1, "name": "ping", "vol": 0.5 },
+        { "at": 0.8, "name": "ping", "vol": 0.5 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "BACHCHE: 5",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "talkR", "turn": 0.5, "eyes": "side", "mouth": "o" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1830, "s": 1.1 },
+        { "name": "Samosa plate", "x": 960, "y": 1830, "s": 1 }
+      ],
+      "stickers": [
+        { "kind": "question", "x": 380, "y": 900, "at": 0.3, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Chhupa rahun?! Tanya, Aarav andar hai?", "say": "छुपा रहूँ?! तान्या, आरव अंदर है?", "beat": "turn", "gap": 0.35 },
+        { "who": "Tanya", "text": "Woh toh ghar ka hai. Ghar ka count nahi hota!", "say": "वो तो घर का है। घर का काउंट नहीं होता!", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "BACHCHE: 5",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 240, "y": 1730, "s": 1.95, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 1.95, "pose": "wave", "turn": 0.3, "eyes": "side", "mouth": "smirk" },
+        { "name": "Myra", "x": 840, "y": 1730, "s": 1.95, "pose": "hips", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 540, "y": 1830, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Achha ji. Kitty mein bachche nahi?", "say": "अच्छा जी। किटी में बच्चे नहीं?", "beat": "button", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "BACHCHE: 5 · RULE: GAYA",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1730, "s": 2.05, "pose": "wave", "turn": 0.8, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "laughs", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1830, "s": 1.1 },
+        { "name": "Samosa plate", "x": 960, "y": 1830, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 1.8, "name": "laughv", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Aarav, aaja beta. Aunty ko namaste bolo.", "say": "आरव, आजा बेटा। आंटी को नमस्ते बोलो।", "beat": "button" }
+      ]
+    }
+  ]
+}
