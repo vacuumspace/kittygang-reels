@@ -1,0 +1,152 @@
+{
+ "title": "Shaadi ki plate ki recipe!",
+ "format": "Kitty Gang cooking show on the Shaadi Ka Khana game: Tina hosts a TV recipe show for the perfect shaadi plate, each step is one of the theme's prize groups, and the quiet one wins the Gulab Jamun group",
+ "experiment": {
+  "format": "cooking-show",
+  "hook": "Tina waving as a TV recipe host on the Shaadi Ka Khana home art, heartbeat and tabla at 0 s, mascot ball spinning above, chip 'AAJ KI RECIPE: SHAADI KI PLATE' pinned from the first frame, she says 'Namaste! Aaj ki recipe: shaadi ki plate!'",
+  "variable": "replication of the only clear winner (cooking-show 11-23: 47.6% skip, 26% watched) with a new host (Tina, not Tanya) and with the recipe steps named after the theme's real prize groups (Chaat, Paneer Tikka, Gol Gappe, then the Gulab Jamun claim), so the story and the game screen are the same list",
+  "hypothesis": "if the win came from 'TV recipe voice plus food plus a 15 s cut' and not from Tanya or haldi day, a shaadi buffet in peak wedding season repeats it: skip under 50% (best 45.2), watched % above 24 (best 26), at least 1 share or tag from 'jo shaadi mein pehle dessert pe jaati hai'"
+ },
+ "idea": "Tina hosts a TV recipe show for the perfect shaadi plate while the gang plays: Megha takes a cheat day at the chaat, Shruti counts paneer tikka per plate, Myra asks where the gol gappe paani goes, then the last number is called and Aditi, who went straight to dessert, wins the Gulab Jamun group.",
+ "beats": "hook: namaste, aaj ki recipe shaadi ki plate / step 1/3: Megha's chaat cheat day / step 2/3: Shruti counts paneer tikka / step 3/3: Myra and the gol gappe paani / the call on the game / reveal: Gulab Jamun group is Aditi's / turn: Tina, plate toh maine sajayi / button: Aditi, tumne sajayi, maine khayi",
+ "logline": "Tina hosts a shaadi plate recipe show during the Shaadi Ka Khana Housie, and the friend who skipped to dessert wins the Gulab Jamun group.",
+ "game": "every counter of the shaadi buffet gets a typical kitty friend's reaction, and the one who never touched the plate takes the sweet prize",
+ "caption": "Plate sab ne sajayi, jeeta kisne? Dessert wali saheli ko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#shaadikakhana", "#shaadiseason", "#gulabjamun", "#golgappe"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 24,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "AAJ KI RECIPE: SHAADI KI PLATE",
+   "chipY": 1560,
+   "camera": "punch",
+   "ball": { "n": 21, "x": 540, "y": 700, "size": 380, "revealAt": 99 },
+   "chars": [
+    { "name": "Tina", "x": 540, "y": 1780, "s": 2.2, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Namaste! Aaj ki recipe: shaadi ki plate!", "say": "नमस्ते! आज की रेसिपी: शादी की प्लेट!", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.1, "name": "tabla", "vol": 0.4 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "STEP 1/3: CHAAT",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 540, "y": 1780, "s": 2.2, "pose": "hold", "prop": "bottle", "eyes": "side", "mouth": "smirk", "hop": true }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Bas ek plate. Cheat day hai.", "say": "बस एक प्लेट। चीट डे है।", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.6, "name": "slurp", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "STEP 2/3: PANEER TIKKA",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Shruti", "x": 540, "y": 1780, "s": 2.2, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Ek plate mein sirf do tikke?", "say": "एक प्लेट में सिर्फ़ दो टिक्के?", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.4, "name": "calc", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "STEP 3/3: GOL GAPPE",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.2, "pose": "hold", "prop": "bottle", "eyes": "open", "mouth": "o" }
+   ],
+   "stickers": [
+    { "kind": "question", "x": 780, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Paani andar daalein ya upar?", "say": "पानी अंदर डालें या ऊपर?", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.5, "name": "boing", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 21,
+   "dab": true,
+   "dur": 1.4,
+   "music": false,
+   "chip": "GULAB JAMUN: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 3,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "GULAB JAMUN: ADITI! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "PLATE: TINA | GULAB JAMUN: ADITI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tina", "x": 540, "y": 1780, "s": 2.3, "pose": "hips", "eyes": "open", "mouth": "o" }
+   ],
+   "stickers": [
+    { "kind": "exclaim", "x": 760, "y": 980, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Darling, plate toh maine sajayi!", "say": "डार्लिंग, प्लेट तो मैंने सजाई!", "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "scratch", "vol": 0.5 },
+    { "at": 0.6, "name": "haww", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "GULAB JAMUN: ADITI",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tina", "x": 360, "y": 1780, "s": 2.0, "pose": "hips", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.2, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Hmm. Tumne sajayi. Maine khayi.", "say": "हम्म। तुमने सजाई। मैंने खाई।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ]
+  }
+ ]
+}
