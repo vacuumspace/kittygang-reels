@@ -1,0 +1,1795 @@
+{
+  "id": "KGI-040",
+  "n": 40,
+  "slug": "gathbandhan-race-dupatta-jodi-kitty-party-game",
+  "game": "Gathbandhan Race",
+  "tagline": "Gaanth bandhi, kaam shuru!",
+  "candidates": [
+    {
+      "game": "Gathbandhan Race (from the bank: dupatta-tied jodi race)",
+      "scores": {
+        "payoff": 5,
+        "laugh": 5,
+        "easy": 4,
+        "fresh": 5,
+        "fits": 5
+      },
+      "total": 24,
+      "note": "pairs game like Jodi Pehchano (our best reel stats: 11 saves, 9 shares); the \"Jodi badlo\" restart is the visible fail; jug, glass, ticket, napkin only"
+    },
+    {
+      "game": "Razai, Malai, Dawai",
+      "scores": {
+        "payoff": 4,
+        "laugh": 4,
+        "easy": 5,
+        "fresh": 3,
+        "fits": 4
+      },
+      "total": 20,
+      "note": "word-call action game is close to Ghanti Pakdo (hear a word, act); keep for later in winter"
+    },
+    {
+      "game": "Diwali se Christmas, 60 second",
+      "scores": {
+        "payoff": 5,
+        "laugh": 4,
+        "easy": 3,
+        "fresh": 4,
+        "fits": 4
+      },
+      "total": 20,
+      "note": "great makeover payoff but many props; better nearer Christmas"
+    },
+    {
+      "game": "Kitty ki Subah",
+      "scores": {
+        "payoff": 3,
+        "laugh": 4,
+        "easy": 5,
+        "fresh": 3,
+        "fits": 4
+      },
+      "total": 19,
+      "note": "memory chain is a talking game, weak to watch"
+    },
+    {
+      "game": "Jingle Ticket Housie",
+      "scores": {
+        "payoff": 3,
+        "laugh": 3,
+        "easy": 5,
+        "fresh": 2,
+        "fits": 4
+      },
+      "total": 17,
+      "note": "dropped: near-copy of Shaadi Hai Housie (KGI-038) ticket swap"
+    }
+  ],
+  "cover_art": [
+    {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+    },
+    {
+      "k": "text",
+      "x": 1080,
+      "y": 360,
+      "text": " ",
+      "size": 20
+    },
+    {
+      "k": "svg",
+      "markup": "<path d=\"M40 352 L1040 352\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "k": "person",
+      "x": 300,
+      "y": 222,
+      "s": 1.6,
+      "color": "white"
+    },
+    {
+      "k": "person",
+      "x": 560,
+      "y": 222,
+      "s": 1.6,
+      "color": "yel"
+    },
+    {
+      "k": "svg",
+      "markup": "<g transform=\"translate(250 250) scale(0.75)\"><path d=\"M0 22 Q120 96 222 74\" fill=\"none\" stroke=\"#E85D8A\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M480 22 Q360 96 258 74\" fill=\"none\" stroke=\"#F7C948\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M0 22 Q120 96 222 74\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-dasharray=\"2 14\" opacity=\"0.5\"/><circle cx=\"240\" cy=\"76\" r=\"22\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M226 72 Q240 60 254 76 Q240 92 228 82\" fill=\"none\" stroke=\"#F7C948\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M232 96 L216 118 M246 96 L262 118\" stroke=\"#E85D8A\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M216 118 L214 126 M222 118 L222 127 M256 118 L256 127 M262 118 L264 126\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+    },
+    {
+      "k": "svg",
+      "markup": "<g transform=\"translate(860 352) scale(1)\"><rect x=\"-130\" y=\"-100\" width=\"260\" height=\"24\" rx=\"10\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-105 -76 L-112 0 M105 -76 L112 0\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-90 -40 L90 -40\" stroke=\"#A8703F\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+      "k": "svg",
+      "markup": "<g transform=\"translate(810 250) scale(0.7)\"><path d=\"M-38 0 L-44 -110 Q-44 -128 -30 -132 L-22 -150 L34 -150 L30 -132 Q44 -128 44 -110 L38 0 Z\" fill=\"#C9D2DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M42 -112 Q78 -104 70 -64 Q64 -40 40 -36\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-22 -150 L-40 -162\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M-30 -96 L-30 -30\" stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+    },
+    {
+      "k": "svg",
+      "markup": "<g transform=\"translate(900 250) scale(0.75)\"><path d=\"M-30 -100 L30 -100 L24 0 L-24 0 Z\" fill=\"#C9D2DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-27 -62 L27 -62 L24 -3 L-24 -3 Z\" fill=\"#7EC8E3\" opacity=\"0.85\"/><path d=\"M-31 -100 L31 -100\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M-14 -88 L-12 -14\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+    },
+    {
+      "k": "text",
+      "x": 430,
+      "y": 60,
+      "text": "Ek gaanth, teen kaam!",
+      "size": 48,
+      "color": "white"
+    }
+  ],
+  "need": {
+    "kicker": "Kya chahiye",
+    "title": "Ghar ki 6 cheezein",
+    "body": "Har jodi ka apna set. Paani sirf aadha glass.",
+    "items": [
+      {
+        "label": "Dupatta",
+        "sub": "har lady ka apna",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 480,
+            "y": 130,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(0 0) scale(1)\"><path d=\"M0 22 Q120 70 222 74\" fill=\"none\" stroke=\"#E85D8A\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M480 22 Q360 70 258 74\" fill=\"none\" stroke=\"#F7C948\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M0 22 Q120 70 222 74\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-dasharray=\"2 14\" opacity=\"0.5\"/><circle cx=\"240\" cy=\"76\" r=\"22\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M226 72 Q240 60 254 76 Q240 92 228 82\" fill=\"none\" stroke=\"#F7C948\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M232 96 L216 118 M246 96 L262 118\" stroke=\"#E85D8A\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M216 118 L214 126 M222 118 L222 127 M256 118 L256 127 M262 118 L264 126\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+          }
+        ]
+      },
+      {
+        "label": "Steel jug",
+        "sub": "thoda paani",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 205) scale(1)\"><path d=\"M-38 0 L-44 -110 Q-44 -128 -30 -132 L-22 -150 L34 -150 L30 -132 Q44 -128 44 -110 L38 0 Z\" fill=\"#C9D2DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M42 -112 Q78 -104 70 -64 Q64 -40 40 -36\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-22 -150 L-40 -162\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M-30 -96 L-30 -30\" stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+          }
+        ]
+      },
+      {
+        "label": "Steel glass",
+        "sub": "har jodi ka ek",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 205) scale(1.1)\"><path d=\"M-30 -100 L30 -100 L24 0 L-24 0 Z\" fill=\"#C9D2DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-31 -100 L31 -100\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M-14 -88 L-12 -14\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+          }
+        ]
+      },
+      {
+        "label": "Housie ticket + pen",
+        "sub": "har jodi ka ek",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 190) scale(1.1)\"><rect x=\"-108\" y=\"-83\" width=\"216\" height=\"91\" rx=\"6\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-100\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-87.5\" y=\"-56\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">4</text><rect x=\"-75\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-50\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-37.5\" y=\"-56\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">23</text><rect x=\"-25\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"0\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"12.5\" y=\"-56\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">51</text><rect x=\"25\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"50\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"62.5\" y=\"-56\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">77</text><rect x=\"75\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-100\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-75\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-62.5\" y=\"-31\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">17</text><rect x=\"-50\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-25\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-12.5\" y=\"-31\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">38</text><rect x=\"0\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"25\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"37.5\" y=\"-31\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">64</text><rect x=\"50\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"75\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"87.5\" y=\"-31\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">89</text><rect x=\"-100\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-87.5\" y=\"-6\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">9</text><rect x=\"-75\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-50\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-37.5\" y=\"-6\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">29</text><rect x=\"-25\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"0\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"12.5\" y=\"-6\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">56</text><rect x=\"25\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"50\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"62.5\" y=\"-6\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">82</text><rect x=\"75\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><path d=\"M-82 -70 L-68 -55 M-82 -55 L-68 -70 M-45 -70 L-31 -55 M-45 -55 L-31 -70 M5 -20 L19 -5 M5 -5 L19 -20\" stroke=\"#E85D8A\" stroke-width=\"4\" stroke-linecap=\"round\"/><g transform=\"translate(70 -20) rotate(-35)\"><rect x=\"-8\" y=\"-70\" width=\"16\" height=\"70\" rx=\"3\" fill=\"#4A7BD0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-8 0 L0 16 L8 0 Z\" fill=\"#F4E1C1\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g>"
+          }
+        ]
+      },
+      {
+        "label": "Paper napkin",
+        "sub": "har jodi ka ek",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 205) scale(1.6)\"><path d=\"M-60 0 L60 0 L50 -34 L-50 -34 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M-40 -17 L40 -17\" stroke=\"#E6D3DC\" stroke-width=\"4\"/><path d=\"M-54 -8 L54 -8\" stroke=\"#F3A7C0\" stroke-width=\"4\"/></g>"
+          }
+        ]
+      },
+      {
+        "label": "Chhoti table",
+        "sub": "kaam yahin hoga",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 212) scale(1)\"><rect x=\"-130\" y=\"-100\" width=\"260\" height=\"24\" rx=\"10\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-105 -76 L-112 0 M105 -76 L112 0\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-90 -40 L90 -40\" stroke=\"#A8703F\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Jodi banao, gaanth baandho",
+      "body": "Do do ladies. Host dupatte ke kone dheele baandhe.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 650 L920 650\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 300,
+          "y": 474,
+          "s": 2.2,
+          "color": "blue"
+        },
+        {
+          "k": "person",
+          "x": 660,
+          "y": 474,
+          "s": 2.2,
+          "color": "green"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(240 520) scale(1)\"><path d=\"M0 22 Q120 96 222 74\" fill=\"none\" stroke=\"#E85D8A\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M480 22 Q360 96 258 74\" fill=\"none\" stroke=\"#F7C948\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M0 22 Q120 96 222 74\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-dasharray=\"2 14\" opacity=\"0.5\"/><circle cx=\"240\" cy=\"76\" r=\"22\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M226 72 Q240 60 254 76 Q240 92 228 82\" fill=\"none\" stroke=\"#F7C948\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M232 96 L216 118 M246 96 L262 118\" stroke=\"#E85D8A\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M216 118 L214 126 M222 118 L222 127 M256 118 L256 127 M262 118 L264 126\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 730,
+          "text": "dheeli gaanth",
+          "size": 44,
+          "color": "pink"
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 200,
+          "text": "Ek jodi",
+          "size": 56,
+          "color": "ink"
+        }
+      ]
+    },
+    {
+      "title": "Sirf ek haath chalega",
+      "body": "Gaanth wala haath peeche. Har lady ka ek haath free.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 650 L920 650\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 300,
+          "y": 474,
+          "s": 2.2,
+          "color": "blue"
+        },
+        {
+          "k": "person",
+          "x": 660,
+          "y": 474,
+          "s": 2.2,
+          "color": "green"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(240 520) scale(1)\"><path d=\"M0 22 Q120 96 222 74\" fill=\"none\" stroke=\"#E85D8A\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M480 22 Q360 96 258 74\" fill=\"none\" stroke=\"#F7C948\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M0 22 Q120 96 222 74\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-dasharray=\"2 14\" opacity=\"0.5\"/><circle cx=\"240\" cy=\"76\" r=\"22\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M226 72 Q240 60 254 76 Q240 92 228 82\" fill=\"none\" stroke=\"#F7C948\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M232 96 L216 118 M246 96 L262 118\" stroke=\"#E85D8A\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M216 118 L214 126 M222 118 L222 127 M256 118 L256 127 M262 118 L264 126\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+        },
+        {
+          "k": "hand",
+          "x": 150,
+          "y": 470,
+          "rot": -30,
+          "s": 1.3
+        },
+        {
+          "k": "hand",
+          "x": 810,
+          "y": 470,
+          "rot": 30,
+          "s": 1.3
+        },
+        {
+          "k": "tick",
+          "x": 120,
+          "y": 340,
+          "s": 0.9
+        },
+        {
+          "k": "tick",
+          "x": 840,
+          "y": 340,
+          "s": 0.9
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 150,
+          "text": "1 + 1 haath",
+          "size": 56,
+          "color": "pink"
+        }
+      ]
+    },
+    {
+      "title": "Kaam 1: glass bharo",
+      "body": "Ek jug pakde, doosri glass. Line tak paani bharo.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 650 L920 650\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(480 650) scale(1.5)\"><rect x=\"-130\" y=\"-100\" width=\"260\" height=\"24\" rx=\"10\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-105 -76 L-112 0 M105 -76 L112 0\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-90 -40 L90 -40\" stroke=\"#A8703F\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>"
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M566 384 Q574 420 578 470\" stroke=\"#7EC8E3\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(430 446) rotate(50) scale(-0.9 0.9)\"><g transform=\"translate(0 0) scale(1)\"><path d=\"M-38 0 L-44 -110 Q-44 -128 -30 -132 L-22 -150 L34 -150 L30 -132 Q44 -128 44 -110 L38 0 Z\" fill=\"#C9D2DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M42 -112 Q78 -104 70 -64 Q64 -40 40 -36\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-22 -150 L-40 -162\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M-30 -96 L-30 -30\" stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.8\"/></g></g>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(580 500) scale(1)\"><path d=\"M-30 -100 L30 -100 L24 0 L-24 0 Z\" fill=\"#C9D2DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-27 -62 L27 -62 L24 -3 L-24 -3 Z\" fill=\"#7EC8E3\" opacity=\"0.85\"/><path d=\"M-31 -100 L31 -100\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M-14 -88 L-12 -14\" stroke=\"#FFFFFF\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+        },
+        {
+          "k": "hand",
+          "x": 405,
+          "y": 345,
+          "rot": -60,
+          "s": 1.2
+        },
+        {
+          "k": "hand",
+          "x": 650,
+          "y": 450,
+          "rot": 40,
+          "s": 1.2
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 160,
+          "text": "Aadha glass",
+          "size": 52,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "title": "Kaam 2 aur 3",
+      "body": "Ticket pe 3 number kaato, phir napkin ka pankha.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 650 L920 650\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(250 650) scale(1.1)\"><rect x=\"-130\" y=\"-100\" width=\"260\" height=\"24\" rx=\"10\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-105 -76 L-112 0 M105 -76 L112 0\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-90 -40 L90 -40\" stroke=\"#A8703F\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(250 520) scale(1.3)\"><rect x=\"-108\" y=\"-83\" width=\"216\" height=\"91\" rx=\"6\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-100\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-87.5\" y=\"-56\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">4</text><rect x=\"-75\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-50\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-37.5\" y=\"-56\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">23</text><rect x=\"-25\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"0\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"12.5\" y=\"-56\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">51</text><rect x=\"25\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"50\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"62.5\" y=\"-56\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">77</text><rect x=\"75\" y=\"-75\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-100\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-75\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-62.5\" y=\"-31\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">17</text><rect x=\"-50\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-25\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-12.5\" y=\"-31\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">38</text><rect x=\"0\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"25\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"37.5\" y=\"-31\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">64</text><rect x=\"50\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"75\" y=\"-50\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"87.5\" y=\"-31\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">89</text><rect x=\"-100\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-87.5\" y=\"-6\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">9</text><rect x=\"-75\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"-50\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"-37.5\" y=\"-6\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">29</text><rect x=\"-25\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"0\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"12.5\" y=\"-6\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">56</text><rect x=\"25\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><rect x=\"50\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><text x=\"62.5\" y=\"-6\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2B1B2E\" font-family=\"sans-serif\">82</text><rect x=\"75\" y=\"-25\" width=\"25\" height=\"25\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"2\"/><path d=\"M-82 -70 L-68 -55 M-82 -55 L-68 -70 M-45 -70 L-31 -55 M-45 -55 L-31 -70 M5 -20 L19 -5 M5 -5 L19 -20\" stroke=\"#E85D8A\" stroke-width=\"4\" stroke-linecap=\"round\"/><g transform=\"translate(70 -20) rotate(-35)\"><rect x=\"-8\" y=\"-70\" width=\"16\" height=\"70\" rx=\"3\" fill=\"#4A7BD0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-8 0 L0 16 L8 0 Z\" fill=\"#F4E1C1\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/></g></g>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(710 650) scale(1.1)\"><rect x=\"-130\" y=\"-100\" width=\"260\" height=\"24\" rx=\"10\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-105 -76 L-112 0 M105 -76 L112 0\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-90 -40 L90 -40\" stroke=\"#A8703F\" stroke-width=\"7\" stroke-linecap=\"round\"/></g>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(710 540) scale(1.6)\"><path d=\"M0 0 L-70 -90 Q0 -130 70 -90 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M0 0 L-46 -106 M0 0 L-18 -116 M0 0 L18 -116 M0 0 L46 -106\" stroke=\"#E6D3DC\" stroke-width=\"4\"/><rect x=\"-10\" y=\"-14\" width=\"20\" height=\"18\" rx=\"4\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+        },
+        {
+          "k": "text",
+          "x": 250,
+          "y": 200,
+          "text": "3 number",
+          "size": 50,
+          "color": "pink"
+        },
+        {
+          "k": "text",
+          "x": 710,
+          "y": 200,
+          "text": "Pankha",
+          "size": 50,
+          "color": "green"
+        },
+        {
+          "k": "arrow",
+          "x1": 390,
+          "y1": 430,
+          "x2": 570,
+          "y2": 430,
+          "color": "ink",
+          "w": 8
+        }
+      ]
+    },
+    {
+      "title": "Host bole \"Jodi badlo!\"",
+      "body": "Gaanth kholo, naya partner pakdo, kaam shuru se.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 650 L920 650\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 150,
+          "y": 474,
+          "s": 2.2,
+          "color": "pink"
+        },
+        {
+          "k": "person",
+          "x": 370,
+          "y": 474,
+          "s": 2.2,
+          "color": "yel"
+        },
+        {
+          "k": "person",
+          "x": 590,
+          "y": 474,
+          "s": 2.2,
+          "color": "green"
+        },
+        {
+          "k": "person",
+          "x": 810,
+          "y": 474,
+          "s": 2.2,
+          "color": "blue"
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M370 250 Q480 150 578 240\" fill=\"none\" stroke=\"#E85D8A\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M560 222 L582 246 L590 214\" fill=\"none\" stroke=\"#E85D8A\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M590 290 Q480 370 382 290\" fill=\"none\" stroke=\"#2FA37A\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M398 310 L378 286 L372 318\" fill=\"none\" stroke=\"#2FA37A\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 90,
+          "text": "Jodi badlo!",
+          "size": 64,
+          "color": "pink"
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 730,
+          "text": "Naya partner, kaam 1 se",
+          "size": 44,
+          "color": "ink"
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "title": "Teeno kaam pehle, jodi jeeti",
+    "items": [
+      {
+        "ok": false,
+        "text": [
+          "Gaanth khuli ya do haath lagaye?",
+          "Woh kaam dobara karo"
+        ]
+      },
+      {
+        "ok": false,
+        "text": [
+          "Paani gira ya line se upar?",
+          "Glass khaali karke phir se"
+        ]
+      },
+      {
+        "ok": false,
+        "text": [
+          "\"Jodi badlo\" pe purana partner?",
+          "Nahi chalega, naya pakdo"
+        ]
+      },
+      {
+        "ok": true,
+        "text": [
+          "Teeno kaam karke bolo",
+          "\"Saat janam ka saath!\""
+        ]
+      }
+    ]
+  },
+  "levels": {
+    "title": "Aur mazedaar banao",
+    "items": [
+      [
+        "Saas ki jodi: ek lady aankh band,",
+        "doosri sirf bolkar batayegi"
+      ],
+      [
+        "Kaam 4 jodo: ek dupatta",
+        "dono milke ek haath se tah karo"
+      ],
+      [
+        "Final round mein host",
+        "do baar \"Jodi badlo\" bolegi"
+      ]
+    ],
+    "tip": "gaanth dheeli, chalo dheere, glass ke neeche tray rakho"
+  },
+  "comment_hint": "fastest jodi?",
+  "caption": "Dupatte ki gaanth, ek ek haath aur teen kaam... par host boli \"Jodi badlo!\" toh sab shuru se! Aapki kitty ki sabse fast jodi kaun hai?",
+  "hashtags": [
+    "#kittyparty",
+    "#kittypartygames",
+    "#kittypartyideas",
+    "#ladieskitty",
+    "#partygames",
+    "#gathbandhanrace",
+    "#couplegames",
+    "#vivahpanchami"
+  ],
+  "web": {
+    "title": "Gathbandhan Race: Dupatta Jodi Kitty Party Game Rules and Twists",
+    "description": "Gathbandhan Race is a kitty party pair game: two ladies tied by their dupattas finish 3 one-hand tasks. Rules, the Jodi Badlo twist, tips and FAQ.",
+    "intro": "Gathbandhan Race is a kitty party pair game where two ladies have the ends of their dupattas loosely tied together, like a wedding gathbandhan, and must finish three small tasks using only one hand each. The first jodi to fill a glass of water, cut three numbers on a Housie ticket and fold a paper napkin into a fan wins. The twist: whenever the host shouts \"Jodi badlo!\", every pair unties, grabs a new partner and starts again from task one. It needs only dupattas, a steel jug and glass, Housie tickets, pens and paper napkins, and it is perfect for a shaadi season or Vivah Panchami kitty.",
+    "players": "8 to 20 (in pairs)",
+    "time": "10 to 15 minutes",
+    "materials": [
+      "One dupatta per lady (or a stole or long scarf)",
+      "A steel jug with a little water",
+      "One steel glass per pair, with a line marked halfway",
+      "One Housie ticket and a pen per pair",
+      "One paper napkin per pair",
+      "A small table or tray for each pair to work on"
+    ],
+    "steps": [
+      "Split the ladies into pairs. The host loosely ties one end of each lady's dupatta to her partner's, like a gathbandhan, so the two stand side by side.",
+      "Each lady may use only her free hand. The hand on the side of the knot stays behind her back for the whole game.",
+      "Task 1: one partner holds the steel jug and the other holds the glass, and together they pour water up to the halfway line.",
+      "Task 2: one partner holds the Housie ticket and the other cuts three numbers on it with the pen.",
+      "Task 3: together, with one hand each, they fold a paper napkin into a fan.",
+      "At any moment the host shouts \"Jodi badlo!\". Every pair unties, quickly finds a new partner, the host reties them and all pairs start again from task 1.",
+      "The first pair to finish all three tasks shouts \"Saat janam ka saath!\" and wins."
+    ],
+    "rules": [
+      "Only one hand per lady. If someone uses both hands, the pair repeats that task.",
+      "If the knot comes open, retie it and repeat the task you were on.",
+      "If water spills or goes above the line, empty the glass and pour again.",
+      "After \"Jodi badlo!\" you cannot pair with your old partner.",
+      "The host calls \"Jodi badlo!\" at least once and at most twice in a round."
+    ],
+    "variations": [
+      "Saas ki jodi: one partner keeps her eyes closed and the other guides her only with words.",
+      "Add a fourth task: fold a dupatta neatly together, one hand each.",
+      "Final round: the last two pairs play with two \"Jodi badlo!\" calls.",
+      "Vivah Panchami special: the winning jodi gets a small shagun or a mithai box."
+    ],
+    "tips": [
+      "Keep the knot loose and walk slowly; nobody should pull or run while tied.",
+      "Put a tray or towel under the glass so spills do not reach the carpet.",
+      "Use only a little water and steel glasses, never glass tumblers.",
+      "Shout \"Jodi badlo!\" when the leading pair is on task 3 for the biggest laugh.",
+      "Pair ladies who do not usually sit together to mix the group."
+    ],
+    "faq": [
+      {
+        "q": "How many players do you need for Gathbandhan Race?",
+        "a": "Any even number from 8 to 20 works, played in pairs. With an odd number, the extra lady can be the host who ties the knots and calls \"Jodi badlo!\"."
+      },
+      {
+        "q": "What do you need to play Gathbandhan Race?",
+        "a": "Dupattas or stoles, a steel jug with a little water, a steel glass, a Housie ticket with a pen and a paper napkin for each pair. Everything is already in the house."
+      },
+      {
+        "q": "How long does Gathbandhan Race take?",
+        "a": "One round takes about 3 to 5 minutes, so with a final round the whole game fits in 10 to 15 minutes."
+      },
+      {
+        "q": "Is Gathbandhan Race safe for older ladies?",
+        "a": "Yes. The knot is loose, nobody runs, the water is only half a steel glass and every task is done standing or sitting at a table."
+      },
+      {
+        "q": "Is Gathbandhan Race good for a wedding season or Vivah Panchami kitty?",
+        "a": "Yes. The dupatta knot is a fun copy of the wedding gathbandhan, so it suits shaadi season, Vivah Panchami and couple theme kitty parties."
+      }
+    ]
+  },
+  "reel": {
+    "title": "Gathbandhan Race",
+    "gameSay": "गठबंधन रेस",
+    "logline": "Tanya explains Gathbandhan Race step by step while the gang plays it: two ladies tied by their dupattas do 3 one-hand tasks, and \"Jodi badlo!\" sends everyone back to the start.",
+    "experiment": {
+      "hook": "series card, then a simple step-by-step explanation played out by the gang",
+      "variable": "game type: a pairs race (like Jodi Pehchano, our best saves and shares) with a partner-swap action beat where one player walks out and a new one walks in",
+      "hypothesis": "a pairs game makes ladies tag their kitty partner, so shares and comments go up"
+    },
+    "shots": [
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "chars": [
+          {
+            "name": "Avika",
+            "x": 290,
+            "y": 1760,
+            "s": 2.1,
+            "turn": 0.5,
+            "pose": "relaxed"
+          },
+          {
+            "name": "Tanya",
+            "x": 790,
+            "y": 1760,
+            "s": 2.1,
+            "turn": -0.5,
+            "pose": "talkL"
+          }
+        ],
+        "lines": [
+          {
+            "who": "Avika",
+            "text": "Tanya, kitty ke liye koi naya game batao na.",
+            "say": "तान्या, किटी के लिए कोई नया गेम बताओ ना।"
+          },
+          {
+            "who": "Tanya",
+            "text": "Gathbandhan Race. Main step by step batati hun.",
+            "say": "गठबंधन रेस। में स्टेप बाय स्टेप बताती हूँ।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "KYA CHAHIYE",
+          "text": "Dupatta, jug, glass, ticket"
+        },
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 170,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "present"
+          }
+        ],
+        "game": [
+          {
+            "need": 5,
+            "box": [
+              290,
+              1330,
+              500,
+              367
+            ],
+            "at": 0.4
+          },
+          {
+            "need": 1,
+            "box": [
+              320,
+              1378,
+              200,
+              147
+            ],
+            "at": 0.9
+          },
+          {
+            "need": 2,
+            "box": [
+              420,
+              1378,
+              200,
+              147
+            ],
+            "at": 1.3
+          },
+          {
+            "need": 3,
+            "box": [
+              500,
+              1378,
+              200,
+              147
+            ],
+            "at": 1.7
+          },
+          {
+            "need": 4,
+            "box": [
+              590,
+              1378,
+              200,
+              147
+            ],
+            "at": 2.1
+          },
+          {
+            "need": 0,
+            "box": [
+              300,
+              1400,
+              480,
+              120
+            ],
+            "at": 2.6,
+            "ring": {
+              "at": 3
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.65,
+            "name": "thud",
+            "vol": 0.4
+          },
+          {
+            "at": 1.15,
+            "name": "pop",
+            "vol": 0.35
+          },
+          {
+            "at": 1.55,
+            "name": "pop",
+            "vol": 0.35
+          },
+          {
+            "at": 1.95,
+            "name": "pop",
+            "vol": 0.35
+          },
+          {
+            "at": 2.35,
+            "name": "pop",
+            "vol": 0.35
+          },
+          {
+            "at": 3,
+            "name": "chimes",
+            "vol": 0.5
+          }
+        ],
+        "hold": 0.6,
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Dupatte, ek jug, glass, Housie ticket aur napkin chahiye.",
+            "say": "दुपट्टे, एक जग, ग्लास, हाउज़ी टिकट और नैपकिन चाहिए।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 1",
+          "text": "Jodi banao, gaanth baandho"
+        },
+        "game": [
+          {
+            "need": 5,
+            "box": [
+              290,
+              1330,
+              500,
+              367
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              320,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              420,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              500,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 4,
+            "box": [
+              590,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              300,
+              1400,
+              480,
+              120
+            ],
+            "at": 1.6,
+            "ring": {
+              "at": 2
+            }
+          }
+        ],
+        "chars": [
+          {
+            "name": "Zoya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "from": [
+              -220,
+              1760
+            ],
+            "moveDur": 1
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "hips",
+            "mouth": "smirk",
+            "from": [
+              1300,
+              1760
+            ],
+            "moveDur": 1,
+            "moveAt": 0.2
+          }
+        ],
+        "sfx": [
+          {
+            "at": 2,
+            "name": "chimes",
+            "vol": 0.4
+          }
+        ],
+        "hold": 0.5,
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Jodi banao, host dono ke dupatte ki dheeli gaanth baandh degi.",
+            "say": "जोड़ी बनाओ, होस्ट दोनों के दुपट्टे की ढीली गाँठ बाँध देगी।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 2",
+          "text": "Sirf ek haath chalega"
+        },
+        "game": [
+          {
+            "need": 5,
+            "box": [
+              290,
+              1330,
+              500,
+              367
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              320,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              420,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              500,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 4,
+            "box": [
+              590,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              300,
+              1400,
+              480,
+              120
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Zoya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "pointUp"
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "thinking"
+          }
+        ],
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Har lady sirf ek haath use karegi, doosra haath peeche.",
+            "say": "हर लेडी सिर्फ़ एक हाथ यूज़ करेगी, दूसरा हाथ पीछे।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 3",
+          "text": "Paani, ticket, napkin ka pankha"
+        },
+        "game": [
+          {
+            "need": 5,
+            "box": [
+              290,
+              1330,
+              500,
+              367
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              320,
+              1378,
+              200,
+              147
+            ],
+            "ring": {
+              "at": 0.6
+            }
+          },
+          {
+            "need": 2,
+            "box": [
+              420,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              500,
+              1378,
+              200,
+              147
+            ],
+            "ring": {
+              "at": 1.8
+            }
+          },
+          {
+            "need": 4,
+            "box": [
+              590,
+              1378,
+              200,
+              147
+            ],
+            "ring": {
+              "at": 3
+            }
+          },
+          {
+            "need": 0,
+            "box": [
+              300,
+              1400,
+              480,
+              120
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Zoya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "reach"
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "reach"
+          }
+        ],
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Glass mein paani bharo, ticket pe teen number kaato, napkin ka pankha banao.",
+            "say": "ग्लास में पानी भरो, टिकट पे तीन नंबर काटो, नैपकिन का पंखा बनाओ।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "dur": 2.6,
+        "game": [
+          {
+            "need": 5,
+            "box": [
+              290,
+              1330,
+              500,
+              367
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              320,
+              1378,
+              200,
+              147
+            ],
+            "grab": {
+              "who": "Megha",
+              "at": 0.45
+            }
+          },
+          {
+            "need": 2,
+            "box": [
+              420,
+              1378,
+              200,
+              147
+            ],
+            "grab": {
+              "who": "Ishita",
+              "at": 0.75
+            }
+          },
+          {
+            "need": 3,
+            "box": [
+              500,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 4,
+            "box": [
+              590,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              300,
+              1400,
+              480,
+              120
+            ]
+          }
+        ],
+        "focus": {
+          "x": 540,
+          "y": 1300,
+          "z": 1.2,
+          "at": 0.2
+        },
+        "chars": [
+          {
+            "name": "Zoya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "poseAt": {
+              "at": 0.4,
+              "pose": "wave",
+              "mouth": "laugh",
+              "eyes": "laugh"
+            }
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "relaxed",
+            "poseAt": {
+              "at": 0.7,
+              "pose": "wave",
+              "mouth": "laugh"
+            }
+          }
+        ],
+        "pops": [
+          {
+            "text": "+1 KAAM",
+            "x": 540,
+            "y": 1000,
+            "at": 1.2,
+            "color": "green"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.4,
+            "name": "whoosh",
+            "vol": 0.4
+          },
+          {
+            "at": 0.75,
+            "name": "whoosh",
+            "vol": 0.35
+          },
+          {
+            "at": 1.2,
+            "name": "chimes",
+            "vol": 0.5
+          },
+          {
+            "at": 1.5,
+            "name": "clap",
+            "vol": 0.35
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "TWIST",
+          "text": "\"Jodi badlo!\" Kaam shuru se"
+        },
+        "game": [
+          {
+            "need": 5,
+            "box": [
+              290,
+              1330,
+              500,
+              367
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              320,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              420,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              500,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 4,
+            "box": [
+              590,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              300,
+              1400,
+              480,
+              120
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Zoya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "pointUp",
+            "prop": "phone",
+            "eyes": "open",
+            "mouth": "smirk"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "poseAt": {
+              "at": 1.2,
+              "mouth": "o",
+              "eyes": "open"
+            }
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "hips",
+            "poseAt": {
+              "at": 1.4,
+              "mouth": "o",
+              "eyes": "open"
+            }
+          }
+        ],
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Host bole Jodi badlo, toh naya partner pakdo aur shuru se karo.",
+            "say": "होस्ट बोले जोड़ी बदलो, तो नया पार्टनर पकड़ो और शुरू से करो।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "dur": 2.8,
+        "game": [
+          {
+            "need": 5,
+            "box": [
+              290,
+              1330,
+              500,
+              367
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              320,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              420,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              500,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 4,
+            "box": [
+              590,
+              1378,
+              200,
+              147
+            ]
+          }
+        ],
+        "focus": {
+          "x": 540,
+          "y": 1300,
+          "z": 1.15,
+          "at": 0.2
+        },
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "mouth": "o",
+            "poseAt": {
+              "at": 1.3,
+              "pose": "facepalm",
+              "mouth": "o",
+              "eyes": "half"
+            }
+          },
+          {
+            "name": "Ishita",
+            "x": 1320,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "twirl",
+            "mouth": "laugh",
+            "from": [
+              800,
+              1760
+            ],
+            "moveAt": 0.1,
+            "moveDur": 0.8
+          },
+          {
+            "name": "Aditi",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "hips",
+            "mouth": "smirk",
+            "from": [
+              1320,
+              1760
+            ],
+            "moveAt": 0.7,
+            "moveDur": 0.9
+          }
+        ],
+        "pops": [
+          {
+            "text": "SHURU SE!",
+            "x": 540,
+            "y": 1000,
+            "at": 1.3,
+            "color": "red"
+          }
+        ],
+        "stickers": [
+          {
+            "kind": "sweat",
+            "x": 150,
+            "y": 1080,
+            "at": 1.4
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.1,
+            "name": "whoosh",
+            "vol": 0.4
+          },
+          {
+            "at": 0.8,
+            "name": "whoosh",
+            "vol": 0.35
+          },
+          {
+            "at": 1.3,
+            "name": "boing",
+            "vol": 0.45
+          },
+          {
+            "at": 1.6,
+            "name": "haww",
+            "vol": 0.4
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "JEET",
+          "text": "Teeno kaam pehle = jeet!"
+        },
+        "confetti": 0.3,
+        "chip": "MEGHA + ADITI: JEET!",
+        "chipY": 640,
+        "game": [
+          {
+            "need": 5,
+            "box": [
+              290,
+              1330,
+              500,
+              367
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              320,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              420,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              500,
+              1378,
+              200,
+              147
+            ]
+          },
+          {
+            "need": 4,
+            "box": [
+              590,
+              1378,
+              200,
+              147
+            ],
+            "grab": {
+              "who": "Megha",
+              "at": 0,
+              "dur": 0.01,
+              "pose": "cheer"
+            }
+          },
+          {
+            "need": 0,
+            "box": [
+              300,
+              1400,
+              480,
+              120
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Zoya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "cheer",
+            "mouth": "laugh",
+            "eyes": "laugh"
+          },
+          {
+            "name": "Aditi",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "clapR",
+            "mouth": "smile"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.3,
+            "name": "clap",
+            "vol": 0.4
+          }
+        ],
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Jo jodi teeno kaam pehle kare, woh jeet gayi.",
+            "say": "जो जोड़ी तीनों काम पहले करे, वो जीत गई।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "chars": [
+          {
+            "name": "Avika",
+            "x": 290,
+            "y": 1760,
+            "s": 2.1,
+            "turn": 0.5,
+            "pose": "cheer",
+            "mouth": "laugh"
+          },
+          {
+            "name": "Tanya",
+            "x": 790,
+            "y": 1760,
+            "s": 2.1,
+            "turn": -0.5,
+            "pose": "laughs",
+            "mouth": "laugh"
+          }
+        ],
+        "hold": 1,
+        "lines": [
+          {
+            "who": "Avika",
+            "text": "Bahut mazedaar! Is Sunday ki kitty mein yahi khelenge.",
+            "say": "बहुत मज़ेदार! इस संडे की किटी में यही खेलेंगे।",
+            "beat": "button"
+          }
+        ]
+      }
+    ]
+  }
+}
