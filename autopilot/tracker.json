@@ -17025,6 +17025,155 @@
       "yt_id": "Pxr0S7uvyg8",
       "yt_url": "https://youtube.com/shorts/Pxr0S7uvyg8",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-11-30-a",
+      "created": "2026-11-30",
+      "title": "Breaking: galti reporter ki!",
+      "format": "News-bulletin: Ruhi reports Myra's first kitty live with a dabber mic, a LIVE GALTIYAN chip that stays at 0 while friends quietly fix every slip, and a phone-screen hisaab twist",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Myra",
+        "Shruti",
+        "Tanya"
+      ],
+      "caption": "Sabki galti live dikhane wali ka hi hissa baaki nikla! Har kitty mein ek Ruhi hoti hai jo 'GPay kiya tha' bolti hai. Tag her!",
+      "status": "queued",
+      "idea": "Myra hosts her first kitty and Ruhi reports every slip live like a news anchor; Shruti covers the missing tickets, Tanya drinks the sugarless chai, and when the pot is Rs 1,000 short Shruti's group hisaab shows the missing share is Ruhi's own.",
+      "beats": "hook: Ruhi goes live from Myra's first kitty, Myra promises zero galti / esc: tickets missing, Shruti covers; sugarless chai, Tanya drinks it; pot Rs 1,000 short, Ruhi thrilled / turn: Shruti's group hisaab, baaki RUHI, 'kiya tha ya socha tha?' / button: Myra takes the dabber mic, 'Breaking news!' flipped onto the reporter",
+      "experiment": {
+        "type": "news-bulletin",
+        "hook": "Ruhi holds a dabber like a mic and says 'Breaking news! Myra ki pehli kitty' while Myra hops behind her, chip LIVE · GALTIYAN: 0",
+        "variable": "the first gang news-bulletin reel to be posted, cut to about 40 s (the first cut ran 61 s and failed QA), warm story of a new host's first kitty with a reporter caught by her own story",
+        "hypothesis": "the 'Breaking news' hook should keep skip under 35% (TH 'Breaking: Aangan mein shaadi!' got 45.6-49% with a weaker story) and watched above 40% at about 40 s; the GPay caption should bring 2+ shares from friends tagging the one who still has not paid"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Breaking news! Myra ki pehli kitty, live!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Aur ek bhi galti nahi hogi!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Arre, Housie ke tickets kahan gaye?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Pehli galti!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Le, mere bag mein extra hain.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Thank you di!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Chai kaisi bani, di?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ekdum perfect.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Cheeni nahi thi, aur Tanya pee gayi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Nau hazaar? Das hone the!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Badi khabar! Ek hissa gayab!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Main? Arre, GPay kiya tha!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Kiya tha, ya socha tha?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Breaking news! Galti reporter ki!",
+          "beat": "button"
+        }
+      ],
+      "duration": 36.51,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Fix of KG-2026-11-29-b, which failed QA at 61.15 s (106 words, 12 shots). Kept the story, the cast, the chip game and the see-it twist; type stays news-bulletin because the fix replaces a reel that never posted. Cut the separate setup shot (Myra's promise now sits in the hook), the Shruti 'group pe hisaab bhejti hoon' shot (the phone screen shows it), and the lone 'Socha tha' silence shot (Shruti's 'Kiya tha, ya socha tha?' already lands it). Now 9 shots, 68 words (was 106), no silenceBefore; recent renders run about 0.45 s a word plus 1 s a shot, so about 40 s, well inside the 60 s limit. Every line still answers the one before: promise, slip, cover, thanks; question, polite lie, Ruhi spills it; count, Ruhi thrilled; the hisaab, the excuse, the comeback. Three punchlines. Forgetting to GPay is a friend's slip, not money trouble."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-11-30-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-11-30-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-11-30-a-board.jpg",
+      "queue_id": "3e0241e5-ad36-4fb2-9e32-7ce8bb91c614",
+      "scheduled_ist": "2026-11-30 13:33",
+      "yt_id": "gpyXVyw-q94",
+      "yt_url": "https://youtube.com/shorts/gpyXVyw-q94",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
