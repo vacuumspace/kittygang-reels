@@ -1,5 +1,15 @@
 # Learnings (newest first). Only real learnings from team feedback or post data.
 
+## 2026-11-30 · Monday review (stats as of 2026-11-29)
+- NEW BEST SHARES: types-of "Pre-boards ki kitty, 4 type!" (KG-2026-11-28-a, 47.6 s): 2332 views, skip 34.5%, watched 34%, 11 shares (the old best was 5). Exam season every mother feels that week, 4 mum types, a caption asking which type you are. types-of now owns both the saves record (winter) and the shares record (pre-boards): tie it to what the viewer is living this week.
+- Door-arrivals still holds the hook: "Kitty mein bachche nahi!" (KG-2026-11-29-a) 2861 views, skip 26.1%, watched 43% even at 59 s, but 0 shares. "Cash nahi, entry nahi!" grew to 2501 views. "Order kiya toh entry nahi!" (419 views, skip 62.9%) flopped: ordering food is not a rule groups fight over.
+- map-journey works with a real pain: "Google band, Tanya ka rasta!" (KG-2026-11-27-b) 2557 views, skip 30.8%, watched 36%. "Host khud late!" (1010, skip 47.1%) did not.
+- meme-format is steady but flat: "Housie ke 5 stages!" 1848 views, skip 36.1%, watched 28%, 0 shares.
+- Theme reels (TH) still 190-950 views, skip 47-78%, 0 shares. Only "news" and "recipe" hooks get under 50% skip.
+- Length: three of the last five gang drafts ran 59-61 s (two failed QA). Renders run about 0.45 s a word plus 1 s a shot: keep drafts to 60-70 words and 9-10 shots for 35-40 s.
+- Do more: types-of tied to this week's season (shaadi, December, year end) every 2nd or 3rd reel with a "kaunsi type ho?" caption; door-arrivals only with a rule groups really argue about; news-bulletin once (KG-2026-11-30-a, first gang one) to test the "Breaking" hook.
+- Do less: rules nobody has (order food, hot food), reels over 45 s, expectation-reality, musical, pov.
+
 ## 2026-11-23 · Monday review (stats as of 2026-11-21)
 - NEW BEST SAVES: types-of "Sardi ki kitty, 4 type!" (KG-2026-11-13-a, 28.4 s): 2401 views, skip 30.9%, watched 36%, 2 shares, 5 saves, the most saves on any gang reel. A season every viewer feels that day (winter), 4 types, the host as the 4th type, "Aap kaunsi type ho?" in the caption.
 - Countdown works now: "Phone band, Housie chalu!" (KG-2026-11-12-b) 2141 views, skip 45.2%, watched 19% (36 s). Good hook (a call from home mid-Housie), weak middle at 36 s.
@@ -30,24 +40,6 @@
 - Do more: door-arrivals every 2nd reel with a new rule (shaadi season, winter, Children's Day); types-of and pov as the next tests; Tanya as host-who-breaks-her-rule.
 - Do less: photo-attempts, story-time, quiz openings, 35 s+ reels.
 - Pipeline: 5 of the last 9 drafts failed QA on a shot over 5 s, a length over 45 s or pace under 2.3 w/s, and KG-2026-11-08-b failed the same 5.3 s shot twice because the fix split the wrong shot. Rule now: every two-line shot has 8 words or fewer with hold 0.1; split anything longer.
-
-## 2026-11-02 · Monday review (stats as of 2026-11-01)
-- WINNER BY TYPE: door-arrivals "Pink nahi toh entry nahi!" (KG-2026-10-27-c): 4938 views, reach 2745, skip 25.6%, watched 72% (19.8 s), 2 saves, 0 shares. Best hook and middle we have ever had, 4x the Diwali Housie views.
-- Why it held: a doorbell every 4 s, one new guest per ring, a host blocking her own door with one loud rule in the first line, a score chip that changes every shot, a see-it twist (her own group message) and the guests throwing her opening line back at her.
-- Other types: group-chat 287 views, skip 69.9%; quiz 225, skip 69.2%; sitcoms 244-1297, skip 55-84%. Theme reels (TH) 217-317 views, skip 64-80%. None beat 55% skip except door-arrivals.
-- Rule: door-arrivals is the winner; use it at most every 2nd reel and keep testing the rest. Next test (KG-2026-11-02-c, no phone kitty): same door shape with a new rule and cast, to see if the shape or the colour gag did it.
-- Weak spot: shares are still near 0 on every reel; the winner got saves but no shares. Try a caption that names a type of friend and a rule every group has.
-- Pipeline: 8 of the last 14 drafts failed QA, mostly on a shot over 5 s, length or pace under 2.3 w/s. Keep 2 lines a shot (one if it is 7 words), use pace 26-28, and split any 3-line shot.
-- Expectation-reality, photo-attempts, story-time and pov reels are queued; compare them next Monday.
-
-## 2026-10-26 · Monday review (stats as of 2026-10-25)
-- Types so far: every reel with data is a sitcom; group-chat (KG-2026-10-26-a) and door-arrivals (KG-2026-10-26-b) are queued, compare them next Monday.
-- Winner by far: Diwali safai wali Housie (KG-2026-10-22-c): 1161 views, 5 shares, 5 saves, skip 55.5%, watched 26%. A Housie game with a festival twist the audience lives right now.
-- Weak: Bollywood theme (278 views, skip 78%), Diwali gift exchange (284, skip 59%), Sirf ek piece (97, skip 71%). No shares or saves on any of them.
-- Hook: the one reel under 56% skip opened on a game in progress (cage, ball, "Mera!"). Openings with a guest at the door or a costume reveal lost 6-7 in 10 in 3 s. Start on the game or the conflict, not an entrance pose.
-- Middle: watched % is 9-26%; even the winner loses most viewers by 9 s. Keep a new beat every 3 s and a visible stake chip.
-- Do more: Housie and festival-chore games, timely festivals, organiser-vs-gang conflict. Do less: costume-only theme parades and Tina show-off reels (two in a row, both flat).
-- Our older app-promo Housie posts still pull 5k-110k views; the gang reels have not yet matched them, so the hook is the main problem to solve.
 
 ## 2026-10-22 · team feedback on the first reels
 - Scripts must flow like a real conversation: reactions, overlapping replies, claim-before-reveal, room tone. A list of call-and-punchline beats feels choppy. Reel length is not a constraint.

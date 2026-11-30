@@ -1,0 +1,695 @@
+{
+  "id": "KG-2026-11-30-a",
+  "title": "Breaking: galti reporter ki!",
+  "format": "News-bulletin: Ruhi reports Myra's first kitty live with a dabber mic, a LIVE GALTIYAN chip that stays at 0 while friends quietly fix every slip, and a phone-screen hisaab twist",
+  "idea": "Myra hosts her first kitty and Ruhi reports every slip live like a news anchor; Shruti covers the missing tickets, Tanya drinks the sugarless chai, and when the pot is Rs 1,000 short Shruti's group hisaab shows the missing share is Ruhi's own.",
+  "logline": "Ruhi reports Myra's first kitty live like a news anchor, the friends quietly fix every slip, and the only real mistake turns out to be Ruhi's own unpaid share.",
+  "game": "every slip Ruhi reports live gets quietly fixed by a friend, so the GALTIYAN chip never moves",
+  "fix_of": "KG-2026-11-29-b",
+  "experiment": {
+    "type": "news-bulletin",
+    "hook": "Ruhi holds a dabber like a mic and says 'Breaking news! Myra ki pehli kitty' while Myra hops behind her, chip LIVE · GALTIYAN: 0",
+    "variable": "the first gang news-bulletin reel to be posted, cut to about 40 s (the first cut ran 61 s and failed QA), warm story of a new host's first kitty with a reporter caught by her own story",
+    "hypothesis": "the 'Breaking news' hook should keep skip under 35% (TH 'Breaking: Aangan mein shaadi!' got 45.6-49% with a weaker story) and watched above 40% at about 40 s; the GPay caption should bring 2+ shares from friends tagging the one who still has not paid"
+  },
+  "mute": [
+    "banner MYRA KI PEHLI KITTY, chip LIVE · GALTIYAN: 0: Ruhi talks into a dabber like a mic, Myra hops and promises no mistakes",
+    "chip GALTIYAN: 0: Myra at the Housie cage cannot find the tickets, Ruhi calls it the first mistake",
+    "chip GALTIYAN: 0: Shruti hands tickets from her bag, Myra claps, so the chip stays at 0",
+    "chip GALTIYAN: 0: Myra asks how the chai is, Tanya with a flat face says perfect",
+    "chip GALTIYAN: 0: Ruhi tells the lens there was no sugar and Tanya drank it anyway",
+    "chip GALTIYAN: 0: Myra counts the kitty pot, 9,000 not 10,000, Ruhi excited: a share is missing",
+    "phone screen: Shruti in the group: 9 ne de diye, Baaki: RUHI, Rs 1,000",
+    "chip BAAKI: RUHI: Ruhi shocked, says she paid by GPay, Shruti asks paid or only thought of it",
+    "chip GALTIYAN: 1 (RUHI): Myra takes the mic, Breaking news, the mistake was the reporter's, all laugh"
+  ],
+  "beats": "hook: Ruhi goes live from Myra's first kitty, Myra promises zero galti / esc: tickets missing, Shruti covers; sugarless chai, Tanya drinks it; pot Rs 1,000 short, Ruhi thrilled / turn: Shruti's group hisaab, baaki RUHI, 'kiya tha ya socha tha?' / button: Myra takes the dabber mic, 'Breaking news!' flipped onto the reporter",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Fix of KG-2026-11-29-b, which failed QA at 61.15 s (106 words, 12 shots). Kept the story, the cast, the chip game and the see-it twist; type stays news-bulletin because the fix replaces a reel that never posted. Cut the separate setup shot (Myra's promise now sits in the hook), the Shruti 'group pe hisaab bhejti hoon' shot (the phone screen shows it), and the lone 'Socha tha' silence shot (Shruti's 'Kiya tha, ya socha tha?' already lands it). Now 9 shots, 68 words (was 106), no silenceBefore; recent renders run about 0.45 s a word plus 1 s a shot, so about 40 s, well inside the 60 s limit. Every line still answers the one before: promise, slip, cover, thanks; question, polite lie, Ruhi spills it; count, Ruhi thrilled; the hisaab, the excuse, the comeback. Three punchlines. Forgetting to GPay is a friend's slip, not money trouble."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.5,
+    "title": [
+      "Myra ki pehli kitty",
+      "Galti kisne ki?"
+    ]
+  },
+  "caption": "Sabki galti live dikhane wali ka hi hissa baaki nikla! Har kitty mein ek Ruhi hoti hai jo 'GPay kiya tha' bolti hai. Tag her!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#breakingnews",
+    "#housie",
+    "#decemberkitty"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "MYRA KI PEHLI KITTY",
+      "front": true,
+      "chip": "LIVE · GALTIYAN: 0",
+      "chipY": 600,
+      "camera": "punch",
+      "clock": {
+        "h": 4,
+        "m": 30
+      },
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.4,
+          "eyes": "open",
+          "mouth": "o",
+          "hop": true
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "wave",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "hop": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 360,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Breaking news! Myra ki pehli kitty, live!",
+          "say": "ब्रेकिंग न्यूज़! मायरा की पहली किटी, लाइव!",
+          "beat": "hook",
+          "gap": 0.05
+        },
+        {
+          "who": "Myra",
+          "text": "Aur ek bhi galti nahi hogi!",
+          "say": "और एक भी गलती नहीं होगी!",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "LIVE · GALTIYAN: 0",
+      "chipY": 600,
+      "camera": "push",
+      "clock": {
+        "h": 4,
+        "m": 35
+      },
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": -0.3,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 850,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 300,
+          "y": 900,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Arre, Housie ke tickets kahan gaye?",
+          "say": "अरे, हाउज़ी के टिकट्स कहाँ गए?",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Ruhi",
+          "text": "Pehli galti!",
+          "say": "पहली गलती!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "LIVE · GALTIYAN: 0",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 35
+      },
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.5,
+          "eyes": "half",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "clapL",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie ticket",
+          "x": 520,
+          "y": 1560,
+          "s": 1.2,
+          "at": 0.3
+        },
+        {
+          "name": "Handbag",
+          "x": 180,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "heart",
+          "x": 820,
+          "y": 900,
+          "at": 0.8,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Le, mere bag mein extra hain.",
+          "say": "ले, मेरे बैग में एक्स्ट्रा हैं।",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Myra",
+          "text": "Thank you di!",
+          "say": "थैंक यू दी!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "LIVE · GALTIYAN: 0",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 45
+      },
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "talkR",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "hop": true
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "cup",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Chai kettle",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        },
+        {
+          "name": "Samosa plate",
+          "x": 960,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Chai kaisi bani, di?",
+          "say": "चाय कैसी बनी, दी?",
+          "beat": "escalation",
+          "gap": 0.35
+        },
+        {
+          "who": "Tanya",
+          "text": "Ekdum perfect.",
+          "say": "एकदम परफ़ेक्ट।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "LIVE · GALTIYAN: 0",
+      "chipY": 600,
+      "camera": "push",
+      "clock": {
+        "h": 4,
+        "m": 45
+      },
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.3,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "cup",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 360,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Cutting chai",
+          "x": 960,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 820,
+          "y": 900,
+          "at": 0.6,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Cheeni nahi thi, aur Tanya pee gayi.",
+          "say": "चीनी नहीं थी, और तान्या पी गई।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "LIVE · GALTIYAN: 0",
+      "chipY": 600,
+      "camera": "push",
+      "clock": {
+        "h": 5,
+        "m": 10
+      },
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": -0.3,
+          "eyes": "open",
+          "mouth": "o",
+          "hop": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 540,
+          "y": 1830,
+          "s": 1.1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 850,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 300,
+          "y": 900,
+          "at": 0.3,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "calc",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Nau hazaar? Das hone the!",
+          "say": "नौ हज़ार? दस होने थे!",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Ruhi",
+          "text": "Badi khabar! Ek hissa gayab!",
+          "say": "बड़ी ख़बर! एक हिस्सा गायब!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Kitty Gang",
+      "camera": "still",
+      "chip": "5:12 PM",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        [
+          "Shruti",
+          "Kitty hisaab: 9 ne de diye",
+          0,
+          "5:12 PM",
+          0.1
+        ],
+        [
+          "Shruti",
+          "Baaki: RUHI, Rs 1,000",
+          0,
+          "5:12 PM",
+          0.8
+        ]
+      ],
+      "hold": 0.3,
+      "dur": 2.2,
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "ping",
+          "vol": 0.5
+        },
+        {
+          "at": 0.8,
+          "name": "ping",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "LIVE · BAAKI: RUHI",
+      "chipY": 600,
+      "camera": "punch",
+      "clock": {
+        "h": 5,
+        "m": 12
+      },
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 360,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Kitty pot",
+          "x": 540,
+          "y": 1830,
+          "s": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "haww",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Main? Arre, GPay kiya tha!",
+          "say": "मैं? अरे, जीपे किया था!",
+          "beat": "turn",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "Kiya tha, ya socha tha?",
+          "say": "किया था, या सोचा था?",
+          "beat": "turn",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "MYRA KI PEHLI KITTY",
+      "front": true,
+      "chip": "LIVE · GALTIYAN: 1 (RUHI)",
+      "chipY": 600,
+      "camera": "punch",
+      "clock": {
+        "h": 5,
+        "m": 13
+      },
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.4,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        },
+        {
+          "name": "Tanya",
+          "x": 560,
+          "y": 1700,
+          "s": 1.8,
+          "pose": "clapL",
+          "turn": 0.4,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Ruhi",
+          "x": 820,
+          "y": 1700,
+          "s": 1.8,
+          "pose": "laughs",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 360,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "sting",
+          "vol": 0.4
+        },
+        {
+          "at": 1.8,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Breaking news! Galti reporter ki!",
+          "say": "ब्रेकिंग न्यूज़! गलती रिपोर्टर की!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    }
+  ]
+}
