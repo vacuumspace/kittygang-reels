@@ -1,0 +1,172 @@
+{
+ "title": "Didi, ladoo kaise banate hain?",
+ "format": "Kitty Gang help-call on the Ladoo Making Day game: Myra is stuck making the kitty's ladoos and calls Tanya for every step, each step is one of the theme's prize groups, she fails all of them and then wins the Gond Ladoo group on the game",
+ "experiment": {
+  "format": "help-call",
+  "hook": "Myra in a panic with her phone to her ear on a split screen with Tanya, heartbeat and ring at 0 s, chip 'MYRA KE LADOO: 0/4' pinned from the first frame, she says 'Didi! Kal ke ladoo mujhe banane hain!'",
+  "variable": "the familiar real-life voice is the panicked phone call to the friend who knows the recipe (two faces talking on a split screen), instead of one TV host talking to camera, on a food day with a 0/4 step counter built from the theme's real prize groups",
+  "hypothesis": "the cooking-show win (47.6% skip, 26% watched) came from food plus a household task plus a step counter, not the TV voice itself; a help-call keeps all three and adds a second face, so skip under 52% and watched % above 22, with at least 1 share or tag from 'jo har recipe phone pe poochti hai'"
+ },
+ "idea": "Myra got stuck with the kitty's ladoos and calls Tanya for every step: the besan burns, the til flies off under the fan, the pinni comes out flat, Megha eats the evidence, then the last number is called and Myra wins the Gond Ladoo group on the game.",
+ "beats": "hook: Myra panics on a call, ladoo 0/4 / setup: Tanya says recipe is on the group / step 1/4: besan burnt / step 2/4: til under the pankha / step 3/4: pinni comes out flat, Megha eats it / the call on the game / reveal: Gond Ladoo group is Myra's / turn: Tanya, ek ladoo nahi bana aur jeet gayi / button: Aditi ate the black ladoo too",
+ "logline": "The new girl calls the group admin for every step of the kitty ladoos, ruins all of them, and still wins the Gond Ladoo group in Ladoo Making Day Housie.",
+ "game": "every ladoo step goes wrong in a new way, and the girl who made none wins the ladoo prize",
+ "caption": "Ek ladoo nahi bana, phir bhi jeet gayi! Us saheli ko tag karo jo har recipe phone pe poochti hai. Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#ladoo", "#besanladoo", "#pinni", "#gondladoo"],
+ "ambience": { "name": "crowd", "vol": 0.06 },
+ "pace": 22,
+ "shots": [
+  {
+   "kit": "duo",
+   "chip": "MYRA KE LADOO: 0/4",
+   "chipY": 600,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o", "hop": true },
+    { "name": "Tanya", "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "smile" }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Didi! Kal ke ladoo mujhe banane hain!", "say": "दीदी! कल के लड्डू मुझे बनाने हैं!", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.1, "name": "ping", "vol": 0.4 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "duo",
+   "chip": "MYRA KE LADOO: 0/4",
+   "chipY": 600,
+   "camera": "still",
+   "chars": [
+    { "name": "Myra", "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o" },
+    { "name": "Tanya", "pose": "hold", "prop": "phone", "eyes": "laugh", "mouth": "laugh" }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Group pe dekho, sab likha hai.", "say": "ग्रुप पे देखो, सब लिखा है।", "beat": "setup" }
+   ],
+   "sfx": [
+    { "at": 0.2, "name": "tabla", "vol": 0.35 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "1/4 BESAN LADOO: JAL GAYA",
+   "chipY": 1560,
+   "camera": "punch",
+   "ball": { "n": 9, "x": 540, "y": 700, "size": 380, "revealAt": 99 },
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.2, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 760, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Besan kaala ho gaya. Chalega?", "say": "बेसन काला हो गया। चलेगा?", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.5, "name": "sting", "vol": 0.35 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "2/4 TIL LADOO: UD GAYE",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.2, "pose": "hold", "prop": "phone", "eyes": "side", "mouth": "o" }
+   ],
+   "stickers": [
+    { "kind": "question", "x": 780, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Til ud gaye, pankha chal raha tha!", "say": "तिल उड़ गए, पंखा चल रहा था!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.6, "name": "swish", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "3/4 PINNI: CHAPTI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 380, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Megha", "x": 760, "y": 1780, "s": 2.1, "pose": "laughs", "eyes": "laugh", "mouth": "laugh", "turn": -0.5, "hop": true }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Pinni chapti ban gayi, didi.", "say": "पिन्नी चपटी बन गई, दीदी।", "beat": "escalation", "gap": 0.2 },
+    { "who": "Megha", "text": "Koi nahi, main kha rahi hoon!", "say": "कोई नहीं, मैं खा रही हूँ!", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 1.9, "name": "slurp", "vol": 0.45 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 9,
+   "dab": true,
+   "dur": 1.4,
+   "music": false,
+   "chip": "GOND LADOO: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "GOND LADOO: MYRA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "duo",
+   "chip": "MYRA KE LADOO: 0/4 | GOND LADOO: JEETA",
+   "chipY": 600,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "pose": "wave", "eyes": "laugh", "mouth": "laugh", "hop": true },
+    { "name": "Tanya", "pose": "hips", "eyes": "open", "mouth": "o" }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Ek ladoo nahi bana, jeet gayi?", "say": "एक लड्डू नहीं बना, जीत गई?", "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "scratch", "vol": 0.5 },
+    { "at": 0.6, "name": "haww", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "GOND LADOO: MYRA",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Myra", "x": 360, "y": 1780, "s": 2.0, "pose": "wave", "eyes": "laugh", "mouth": "smile", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.2, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Hmm. Kaala ladoo bhi kha liya.", "say": "हम्म। काला लड्डू भी खा लिया।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ]
+  }
+ ]
+}
