@@ -21298,6 +21298,107 @@
       "yt_id": "bo-Y6z85w9M",
       "yt_url": "https://youtube.com/shorts/bo-Y6z85w9M",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-041",
+      "n": 41,
+      "created": "2026-11-30",
+      "game": "Bindi Housie",
+      "tagline": "Sabse aage? Nazar lagi!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "bindi-housie-nazar-tambola-kitty-party-game",
+      "caption": "Housie mein pen nahi, bindi! Aur jo sabse aage, \"Nazar lagi!\" bolte hi uski bindi ticket se seedha maathe pe. Aapki kitty mein sabse zyada nazar kisko lagti hai?",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-041/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/bindi-housie-nazar-tambola-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/shaadikakhana/v2/music.m4a",
+      "experiment": {
+        "hook": "first line is a curiosity question about the funny end result (\"sabke maathe pe itni bindiyan kyun?\") instead of \"kuch naya batao\"",
+        "variable": "hook type: open on the visible payoff as a question",
+        "hypothesis": "our last two reels lost 65% of viewers in the first seconds; a strange real-life detail in line 1 makes them stay to hear the answer, so skip % drops"
+      },
+      "hook": "",
+      "duration": 56.99,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 41: Bindi Housie!"
+        },
+        {
+          "shot": 2,
+          "who": "Zoya",
+          "line": "Ruhi, kal kitty mein sabke maathe pe bindiyan kyun thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Ruhi",
+          "line": "Bindi Housie khela tha! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Ruhi",
+          "line": "Har lady ko ticket aur bindi ka patta do, pen nahi."
+        },
+        {
+          "shot": 4,
+          "who": "Ruhi",
+          "line": "Host number bole, toh ticket pe us number pe bindi chipkao."
+        },
+        {
+          "shot": 6,
+          "who": "Ruhi",
+          "line": "Phir host bolegi, nazar lagi! Sabse zyada bindi wali pakdi gayi."
+        },
+        {
+          "shot": 6,
+          "who": "Ruhi",
+          "line": "Padosan uski ek bindi ticket se uthaake maathe pe lagayegi."
+        },
+        {
+          "shot": 8,
+          "who": "Zoya",
+          "line": "Toh woh number hamesha ke liye gaya?"
+        },
+        {
+          "shot": 8,
+          "who": "Ruhi",
+          "line": "Nahi, chit wapas katori mein. Woh phir aa sakta hai."
+        },
+        {
+          "shot": 9,
+          "who": "Ruhi",
+          "line": "Jiska ticket pehle bindi se bhar gaya, wahi jeet gayi."
+        },
+        {
+          "shot": 10,
+          "who": "Zoya",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-041-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-041-reel-r1-cover.jpg",
+      "queue_id": "aa12a1a4-78ac-4354-9e36-762ab3e0d8b1",
+      "scheduled_ist": "2026-12-02 10:40",
+      "yt_id": "eKmn1R7DlEI",
+      "yt_url": "https://youtube.com/shorts/eKmn1R7DlEI",
+      "yt_privacy": "private"
     }
   ],
   "research": [
