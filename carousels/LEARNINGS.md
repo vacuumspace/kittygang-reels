@@ -3,6 +3,18 @@
 Read this every run before picking a game. Update it every Monday (IST) from `autopilot/tracker.json` -> `carousels`
 (stats: views, reach, saves, shares, comments, skip %, watched %) and `autopilot/data/trends.json`. Newest first, under 60 lines.
 
+## 2026-11-30 (Monday review, KGI-026..040, stats as of 29 Nov)
+- Winner by far: Jodi Pehchano (KGI-035, carousel): 983 views, 11 saves, 9 shares, score 12.5. Pairs + acting +
+  "tag your partner" works. Katori Housie (10.1) still second. Varmala Ki Unchai got 486 views but few saves.
+- First game reels: Vrat Mein Chalega? (036) 430 views, Shaadi Hai Housie (038) 417 views. Reach is 2-3x a carousel
+  (364-387), but skip is 65% and watched is only 14-18% (8-11 s of ~55 s). Zero comments on both.
+- So the hook is the problem, not the game: the "kuch naya batao" opening after the series card does not stop the scroll.
+- Flops: Katori Minar (0), Matar Chhilo (1.1), Peela Dhoondo (2.1): solo races with no social moment.
+- Do more: open the reel on a strange, visible result as a question (test from KGI-041); pair/partner games;
+  a moment where the one who is winning gets punished; a question in the caption people can answer with a name.
+- Do less: ticket-pass Housie repeats (038 scored 0.5), solo speed races, generic "naya game batao" opening lines.
+- Watch next: 039 (deadpan face-off) and 040 (pairs race) once posted; 041 tests the question hook on skip %.
+
 ## 2026-11-26 (seed, from 34 carousels KGI-001..034 and hashtag research)
 Our carousels were weak: 150-750 views, almost no comments. Moving to reels where the gang PLAYS the game.
 - Best scores: Katori Housie (KGI-026, score 10.1, 5 saves, 2 shares), Pencil Bottle Drop (7.1), Kuch Nahi Chahiye (7.0),
