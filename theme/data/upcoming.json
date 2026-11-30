@@ -1,80 +1,6 @@
 {
- "updated": "2026-11-29T18:02:27.421Z",
+ "updated": "2026-11-30T00:37:10.573Z",
  "days": [
-  {
-   "date": "2026-11-29",
-   "day": "Sun, 29 Nov",
-   "times": [
-    "12:30 AM",
-    "12 PM",
-    "3 PM",
-    "4 PM",
-    "7 PM",
-    "9 PM",
-    "11 PM"
-   ],
-   "theme": {
-    "id": "ninetiesyaadein",
-    "name": "90s Ki Yaadein",
-    "pack": "themes/ninetiesyaadein/v1",
-    "sounds": "sounds/ninetiesyaadein/v2",
-    "colors": {
-     "accent": "#1E8C8C",
-     "accentDeep": "#0F5E62",
-     "gameInk": "#FFFFFF"
-    },
-    "reactions": [
-     "fire",
-     "crazy",
-     "ghost",
-     "crying",
-     "love"
-    ],
-    "ticketGroups": [
-     {
-      "name": "Cassette",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Chitrahaar",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Rasna",
-      "points": 50,
-      "numbers": 3
-     },
-     {
-      "name": "Pager",
-      "points": 50,
-      "numbers": 4
-     }
-    ],
-    "art": {
-     "home": [
-      "gh_1",
-      "gh_2",
-      "gh_0"
-     ],
-     "housie": [
-      "gs_0",
-      "gs_1"
-     ],
-     "mascotBall": [
-      "sc_1",
-      "sc_0"
-     ],
-     "particles": [
-      "gh_3",
-      "gh_4",
-      "gh_5",
-      "gh_6"
-     ]
-    }
-   }
-  },
   {
    "date": "2026-11-30",
    "day": "Mon, 30 Nov",
@@ -217,6 +143,78 @@
      "mascotBall": [
       "sc_1",
       "sc_2",
+      "sc_0"
+     ],
+     "particles": []
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "day": "Wed, 2 Dec",
+   "times": [
+    "12:30 AM",
+    "12 PM",
+    "3 PM",
+    "4 PM",
+    "7 PM",
+    "9 PM",
+    "11 PM"
+   ],
+   "theme": {
+    "id": "gajarkahalwa",
+    "name": "Gajar Ka Halwa",
+    "pack": "themes/gajarkahalwa/v1",
+    "sounds": "sounds/gajarkahalwa/v1",
+    "colors": {
+     "accent": "#E0501C",
+     "accentDeep": "#9E2E08",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Gajar",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Kadhai",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Khoya",
+      "points": 50,
+      "numbers": 3
+     },
+     {
+      "name": "Badaam",
+      "points": 50,
+      "numbers": 4
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_3",
+      "gh_4",
+      "gh_0",
+      "gh_1",
+      "gh_2"
+     ],
+     "housie": [
+      "gs_1",
+      "gs_2",
+      "gs_0"
+     ],
+     "mascotBall": [
+      "sc_1",
       "sc_0"
      ],
      "particles": []
