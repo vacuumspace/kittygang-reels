@@ -1,0 +1,187 @@
+{
+ "title": "Gajar kaun kaddukas karegi?",
+ "format": "Kitty Gang folk-tale pattern on the Gajar Ka Halwa game: Tanya asks who will help grate the gajar, three friends refuse with their own excuses, the halwa gets ready and all three arrive with spoons, then Tanya wins the Kadhai group on the game",
+ "experiment": {
+  "format": "little-red-hen",
+  "hook": "Tanya holding up a gajar-red home scene with the mascot ball spinning, heartbeat at 0 s, chip 'MADAD: 0/3' pinned from the first frame, she says 'Gajar kaun kaddukas karegi?'",
+  "variable": "the pattern viewers know by heart is a story shape, not a voice: the childhood folk tale 'kaam kaun karega? koi nahi. khaayega kaun? sab!' (no help, then everyone at the plate), with a 'MADAD 0/3' counter that never moves, instead of a TV or real-life voice (cooking-show, dhaba-order, help-call)",
+  "hypothesis": "known voices won the hook (45.2 to 47.6% skip) but only food plus a counter held the middle (26%); a story everyone can predict makes the viewer stay for the ending they already expect (all three show up to eat): skip under 52%, watched % above 24 (best 26), at least 1 share or tag from 'jo kaam ke time gayab, halwe ke time haazir'"
+ },
+ "idea": "Tanya is making gajar ka halwa for the kitty and asks for help grating: Tina just did her nails, Megha asks the calories, Avika is 5 minutes away. Halwa is ready and all three appear at once. Tanya wins the Kadhai group, and Aditi reveals she grated the gajar.",
+ "beats": "hook: Tanya asks who will grate, madad 0/3 / esc 1: Tina nails / esc 2: Megha calories / esc 3: Avika 5 min / turn: halwa ready, all three arrive / game: Kadhai group call / win: Tanya / button: Aditi grated the gajar",
+ "logline": "Nobody helps Tanya make the kitty's gajar ka halwa, everybody turns up to eat it, and quiet Aditi was the one who grated the gajar.",
+ "game": "every friend has an excuse to skip the work and none to skip the halwa",
+ "mute": [
+  "Tanya needs help, counter MADAD 0/3",
+  "Tina says no, counter still 0/3",
+  "Megha says no, counter still 0/3",
+  "Avika says no on the phone, counter still 0/3",
+  "Halwa ready, all three appear at once",
+  "Game: one number left for Kadhai, Tanya wins it",
+  "Aditi sips chai: she grated the gajar"
+ ],
+ "caption": "Kaam ke time koi nahi, halwe ke time sab! Us saheli ko tag karo. Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#gajarkahalwa", "#halwa", "#winterspecial"],
+ "ambience": { "name": "crowd", "vol": 0.06 },
+ "pace": 22,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "MADAD: 0/3",
+   "chipY": 1560,
+   "camera": "punch",
+   "ball": { "n": 44, "x": 540, "y": 720, "size": 380, "revealAt": 99 },
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.2, "pose": "talkR", "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Gajar kaun kaddukas karegi?", "say": "गाजर कौन कद्दूकस करेगी?", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.7, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MADAD: 0/3 | TINA: NA",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Tina", "x": 540, "y": 1780, "s": 2.2, "pose": "hips", "eyes": "half", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Darling, nails abhi kiye hain.", "say": "डार्लिंग, नेल्स अभी किए हैं।", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MADAD: 0/3 | MEGHA: NA",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Megha", "x": 540, "y": 1780, "s": 2.2, "pose": "hold", "prop": "bottle", "eyes": "side", "mouth": "o" }
+   ],
+   "stickers": [
+    { "kind": "question", "x": 780, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Halwa? Isme kitni calories hain?", "say": "हलवा? इसमें कितनी कैलोरीज़ हैं?", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.2, "name": "calc", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MADAD: 0/3 | AVIKA: NA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Avika", "x": 540, "y": 1780, "s": 2.2, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "car", "x": 800, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Avika", "text": "5 minute mein pahunch rahi hoon!", "say": "पाँच मिनट में पहुँच रही हूँ!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "ping", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MADAD: 0/3",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.2, "pose": "hips", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Theek hai. Main khud banaungi.", "say": "ठीक है। मैं खुद बनाऊँगी।", "beat": "setup" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "tick", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.4,
+   "chip": "HALWA TAYYAR! KHAANE WAALE: 3/3",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tina", "x": 260, "y": 1780, "s": 1.9, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "hop": true },
+    { "name": "Megha", "x": 540, "y": 1780, "s": 2.0, "pose": "laughs", "eyes": "laugh", "mouth": "laugh", "hop": true },
+    { "name": "Avika", "x": 820, "y": 1780, "s": 1.9, "pose": "wave", "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "lines": [
+    { "who": "ALL", "text": "Halwa tayyar? Hum aa gaye!", "say": "हलवा तैयार? हम आ गए!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "doorbell", "vol": 0.5 },
+    { "at": 0.4, "name": "footsteps", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 44,
+   "dab": true,
+   "dur": 1.4,
+   "music": false,
+   "chip": "KADHAI: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "KADHAI: TANYA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "KADHAI: TANYA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.3, "pose": "laughs", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Kadhai bhi meri, halwa bhi mera!", "say": "कढ़ाई भी मेरी, हलवा भी मेरा!", "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "clap", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "MADAD: 1/3",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tanya", "x": 360, "y": 1780, "s": 2.0, "pose": "hips", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.2, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Hmm. Gajar toh maine kaddukas ki.", "say": "हम्म। गाजर तो मैंने कद्दूकस की।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ]
+  }
+ ]
+}
