@@ -1,0 +1,1754 @@
+{
+  "id": "KGI-042",
+  "n": 42,
+  "slug": "purani-vs-nayi-acting-kitty-party-game",
+  "game": "Purani vs Nayi",
+  "tagline": "Badi kare selfie, chhoti trunk call!",
+  "candidates": [
+    {
+      "game": "Purani vs Nayi (bank 2026-12-01)",
+      "scores": {
+        "payoff": 5,
+        "laugh": 5,
+        "easy": 5,
+        "fresh": 4,
+        "fits": 5
+      },
+      "total": 24,
+      "note": "pair game like Jodi Pehchano (our best saves and shares): a senior acts a new-age word (selfie, reel) and a young lady acts an old one (trunk call, Chitrahaar); own twist instead of the bank's tied wrists (too close to Gathbandhan Race): the leading pair acts with hands behind the back, so the winner gets punished"
+    },
+    {
+      "game": "Baarah Baje Ka Lota (bank 2026-11-30)",
+      "scores": {
+        "payoff": 4,
+        "laugh": 4,
+        "easy": 5,
+        "fresh": 4,
+        "fits": 4
+      },
+      "total": 21,
+      "note": "strong, but a New Year countdown game is better nearer 31 December"
+    },
+    {
+      "game": "Do Resolution, Ek Jhooth (bank 2026-11-29)",
+      "scores": {
+        "payoff": 3,
+        "laugh": 4,
+        "easy": 5,
+        "fresh": 4,
+        "fits": 4
+      },
+      "total": 20,
+      "note": "talking game, the fun is in what is said, weak to watch; keep for the last kitty of December"
+    },
+    {
+      "game": "Pehli Baar Ya Kabhi Nahi (bank 2026-11-27)",
+      "scores": {
+        "payoff": 3,
+        "laugh": 4,
+        "easy": 5,
+        "fresh": 2,
+        "fits": 4
+      },
+      "total": 18,
+      "note": "close to the well known never-have-I-ever finger game"
+    },
+    {
+      "game": "Papad Shape (bank 2026-12-01)",
+      "scores": {
+        "payoff": 4,
+        "laugh": 3,
+        "easy": 4,
+        "fresh": 4,
+        "fits": 2
+      },
+      "total": 17,
+      "note": "dropped: broken papads on video read as food wastage"
+    }
+  ],
+  "cover_art": [
+    {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+    },
+    {
+      "k": "text",
+      "x": 1080,
+      "y": 360,
+      "text": " ",
+      "size": 20
+    },
+    {
+      "k": "svg",
+      "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "k": "person",
+      "x": 230,
+      "y": 230,
+      "s": 1,
+      "color": "yel",
+      "label": "Senior"
+    },
+    {
+      "k": "svg",
+      "markup": "<g transform=\"translate(230 70) rotate(-6) scale(0.8)\"><rect x=\"-90\" y=\"-46\" width=\"180\" height=\"92\" rx=\"8\" fill=\"#FFC7DD\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-90 -30 L90 -30\" stroke=\"#E8458B\" stroke-width=\"6\"/></g>"
+    },
+    {
+      "k": "text",
+      "x": 230,
+      "y": 81.2,
+      "text": "Selfie",
+      "size": 27.200000000000003,
+      "color": "ink",
+      "a": "middle",
+      "rot": -6
+    },
+    {
+      "k": "text",
+      "x": 540,
+      "y": 220,
+      "text": "vs",
+      "size": 130,
+      "color": "white",
+      "a": "middle"
+    },
+    {
+      "k": "person",
+      "x": 850,
+      "y": 230,
+      "s": 1,
+      "color": "blue",
+      "label": "Young"
+    },
+    {
+      "k": "svg",
+      "markup": "<g transform=\"translate(850 70) rotate(6) scale(0.8)\"><rect x=\"-90\" y=\"-46\" width=\"180\" height=\"92\" rx=\"8\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-90 -30 L90 -30\" stroke=\"#D99A16\" stroke-width=\"6\"/></g>"
+    },
+    {
+      "k": "text",
+      "x": 850,
+      "y": 81.2,
+      "text": "Trunk call",
+      "size": 24,
+      "color": "ink",
+      "a": "middle",
+      "rot": 6
+    }
+  ],
+  "need": {
+    "title": "Bas yeh 5 cheezein",
+    "body": "Sab ghar mein hai, kuch khareedna nahi.",
+    "items": [
+      {
+        "label": "Nayi chits",
+        "sub": "selfie, reel, voice note",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 110) rotate(-5) scale(1.3)\"><rect x=\"-90\" y=\"-46\" width=\"180\" height=\"92\" rx=\"8\" fill=\"#FFC7DD\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-90 -30 L90 -30\" stroke=\"#E8458B\" stroke-width=\"6\"/></g>"
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 128.2,
+            "text": "Selfie",
+            "size": 44.2,
+            "color": "ink",
+            "a": "middle",
+            "rot": -5
+          }
+        ]
+      },
+      {
+        "label": "Purani chits",
+        "sub": "trunk call, Chitrahaar",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 110) rotate(5) scale(1.3)\"><rect x=\"-90\" y=\"-46\" width=\"180\" height=\"92\" rx=\"8\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-90 -30 L90 -30\" stroke=\"#D99A16\" stroke-width=\"6\"/></g>"
+          },
+          {
+            "k": "text",
+            "x": 150,
+            "y": 128.2,
+            "text": "Trunk call",
+            "size": 36.4,
+            "color": "ink",
+            "a": "middle",
+            "rot": 5
+          }
+        ]
+      },
+      {
+        "label": "Do katori",
+        "sub": "nayi aur purani alag",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 160) scale(1.25)\"><path d=\"M-46 -40 L-30 -66 L-10 -44 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-6 -46 L14 -76 L28 -46 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M24 -42 L48 -64 L56 -40 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+          }
+        ]
+      },
+      {
+        "label": "Phone timer",
+        "sub": "45 second",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "timer",
+            "x": 150,
+            "y": 110,
+            "s": 0.75,
+            "text": "0:45"
+          }
+        ]
+      },
+      {
+        "label": "Chhoti table",
+        "sub": "beech mein",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 200) scale(1)\"><rect x=\"-90\" y=\"-150\" width=\"180\" height=\"26\" rx=\"10\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-66 -124 L-76 0 M66 -124 L76 0\" stroke=\"#2B1B2E\" stroke-width=\"9\" stroke-linecap=\"round\"/></g>"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Senior aur young ki jodi",
+      "body": "Har jodi mein ek badi aur ek chhoti lady, saath baithein.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 300,
+          "y": 440,
+          "s": 1.4,
+          "color": "yel",
+          "label": "Senior"
+        },
+        {
+          "k": "person",
+          "x": 640,
+          "y": 440,
+          "s": 1.4,
+          "color": "blue",
+          "label": "Young"
+        },
+        {
+          "k": "string",
+          "x1": 380,
+          "y1": 330,
+          "x2": 560,
+          "y2": 330,
+          "bend": -40,
+          "color": "pink"
+        },
+        {
+          "k": "text",
+          "x": 470,
+          "y": 230,
+          "text": "Ek jodi",
+          "size": 54,
+          "color": "pink",
+          "a": "middle"
+        }
+      ]
+    },
+    {
+      "title": "Senior kare nayi cheez",
+      "body": "Senior nayi chit uthaye, bina bole act kare. Jodi-daar guess kare.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(140 600) scale(0.9)\"><path d=\"M-46 -40 L-30 -66 L-10 -44 Z\" fill=\"#FFC7DD\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-6 -46 L14 -76 L28 -46 Z\" fill=\"#FFC7DD\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M24 -42 L48 -64 L56 -40 Z\" fill=\"#FFC7DD\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+        },
+        {
+          "k": "arrow",
+          "x1": 170,
+          "y1": 520,
+          "x2": 250,
+          "y2": 330,
+          "color": "pink",
+          "w": 7
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(160 230) rotate(-6) scale(1)\"><rect x=\"-90\" y=\"-46\" width=\"180\" height=\"92\" rx=\"8\" fill=\"#FFC7DD\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-90 -30 L90 -30\" stroke=\"#E8458B\" stroke-width=\"6\"/></g>"
+        },
+        {
+          "k": "text",
+          "x": 160,
+          "y": 244,
+          "text": "Selfie",
+          "size": 34,
+          "color": "ink",
+          "a": "middle",
+          "rot": -6
+        },
+        {
+          "k": "person",
+          "x": 380,
+          "y": 440,
+          "s": 1.3,
+          "color": "yel",
+          "label": "Senior"
+        },
+        {
+          "k": "cross",
+          "x": 380,
+          "y": 200,
+          "s": 0.5
+        },
+        {
+          "k": "text",
+          "x": 450,
+          "y": 205,
+          "text": "bolna nahi",
+          "size": 32,
+          "color": "mute",
+          "a": "start"
+        },
+        {
+          "k": "person",
+          "x": 700,
+          "y": 440,
+          "s": 1.3,
+          "color": "blue"
+        },
+        {
+          "k": "text",
+          "x": 700,
+          "y": 200,
+          "text": "Selfie?",
+          "size": 48,
+          "color": "pink",
+          "a": "middle"
+        },
+        {
+          "k": "timer",
+          "x": 880,
+          "y": 500,
+          "s": 0.6,
+          "text": "0:45"
+        }
+      ]
+    },
+    {
+      "title": "Phir young kare purani cheez",
+      "body": "Phir young lady purani chit uthaye: trunk call, Chitrahaar, ration card.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(140 600) scale(0.9)\"><path d=\"M-46 -40 L-30 -66 L-10 -44 Z\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-6 -46 L14 -76 L28 -46 Z\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M24 -42 L48 -64 L56 -40 Z\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+        },
+        {
+          "k": "arrow",
+          "x1": 170,
+          "y1": 520,
+          "x2": 250,
+          "y2": 330,
+          "color": "yel",
+          "w": 7
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(160 230) rotate(6) scale(1)\"><rect x=\"-90\" y=\"-46\" width=\"180\" height=\"92\" rx=\"8\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-90 -30 L90 -30\" stroke=\"#D99A16\" stroke-width=\"6\"/></g>"
+        },
+        {
+          "k": "text",
+          "x": 160,
+          "y": 244,
+          "text": "Trunk call",
+          "size": 30,
+          "color": "ink",
+          "a": "middle",
+          "rot": 6
+        },
+        {
+          "k": "person",
+          "x": 380,
+          "y": 440,
+          "s": 1.3,
+          "color": "blue",
+          "label": "Young"
+        },
+        {
+          "k": "person",
+          "x": 700,
+          "y": 440,
+          "s": 1.3,
+          "color": "yel"
+        },
+        {
+          "k": "text",
+          "x": 700,
+          "y": 200,
+          "text": "Trunk call!",
+          "size": 48,
+          "color": "pink",
+          "a": "middle"
+        },
+        {
+          "k": "tick",
+          "x": 860,
+          "y": 200,
+          "s": 0.6
+        }
+      ]
+    },
+    {
+      "title": "Aage wali jodi: haath peeche!",
+      "body": "Har round ke baad leader jodi haath peeche rakhke act kare.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 300,
+          "y": 440,
+          "s": 1.4,
+          "color": "yel",
+          "label": "Leader"
+        },
+        {
+          "k": "text",
+          "x": 300,
+          "y": 200,
+          "text": "Sirf chehra!",
+          "size": 46,
+          "color": "pink",
+          "a": "middle"
+        },
+        {
+          "k": "cross",
+          "x": 470,
+          "y": 470,
+          "s": 0.6
+        },
+        {
+          "k": "hand",
+          "x": 560,
+          "y": 470,
+          "s": 0.8,
+          "rot": 0
+        },
+        {
+          "k": "person",
+          "x": 760,
+          "y": 440,
+          "s": 1.2,
+          "color": "blue"
+        },
+        {
+          "k": "text",
+          "x": 760,
+          "y": 220,
+          "text": "???",
+          "size": 56,
+          "color": "mute",
+          "a": "middle"
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "title": "Sabse zyada sahi guess jeeta",
+    "items": [
+      {
+        "ok": false,
+        "text": [
+          "Bol diya ya likh diya?",
+          "Woh word cancel, 0 point."
+        ]
+      },
+      {
+        "ok": false,
+        "text": [
+          "Leader jodi ne haath hilaye?",
+          "Ek point kat."
+        ]
+      },
+      {
+        "ok": false,
+        "text": [
+          "45 second khatam?",
+          "Agli jodi ki baari."
+        ]
+      },
+      {
+        "ok": true,
+        "text": [
+          "3 round ke baad sabse zyada",
+          "sahi guess wali jodi jeeti!"
+        ]
+      }
+    ]
+  },
+  "levels": {
+    "title": "Aur mazedaar banao",
+    "items": [
+      [
+        "Saas-bahu ki jodi banao,",
+        "phir dekho kaun aage!"
+      ],
+      [
+        "Last round mein dono ek saath",
+        "ek hi word act karein."
+      ],
+      [
+        "Room bhi guess kare toh",
+        "room ko bhi ek toffee."
+      ]
+    ],
+    "tip": "Chits pehle se likh lo: 10 nayi aur 10 purani cheezein."
+  },
+  "comment_hint": "kiski jodi?",
+  "caption": "Badi lady act kare selfie, chhoti lady act kare trunk call! Aur jo jodi aage, uske haath peeche. Aapki kitty mein sabse mazedaar jodi kaun si banegi? Naam likho!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittypartygames",
+    "#kittypartyideas",
+    "#ladieskitty",
+    "#partygames",
+    "#puranivsnayi",
+    "#dumbcharades"
+  ],
+  "web": {
+    "title": "Purani vs Nayi: Kitty Party Acting Game for Two Generations",
+    "description": "Purani vs Nayi is a kitty party acting game where seniors mime new words like selfie and young ladies mime old ones like trunk call. Rules, twists and FAQ.",
+    "intro": "Purani vs Nayi is a pairs acting game for kitty parties: a senior lady silently acts out a new-age word like \"selfie\" or \"voice note\" for her younger partner, and the younger lady acts out an old word like \"trunk call\" or \"Chitrahaar\" for the senior. The pair with the most correct guesses after three rounds wins. The twist: after every round, the leading pair must act with their hands behind their back, using only their face and body.",
+    "players": "8 to 20",
+    "time": "15 to 20 minutes",
+    "materials": [
+      "10 pink paper chits with new-age words (selfie, reel, voice note, ghosting, online delivery, selfie stick, video call, GPS, WiFi password, dark mode)",
+      "10 yellow paper chits with old words (trunk call, Chitrahaar, ration card, tape recorder, inland letter, Rasna, black and white TV, VCR, pager, antenna on the roof)",
+      "Two steel katoris or bowls, one for each colour of chits",
+      "A phone with a 45 second timer",
+      "A small table in the middle and a paper to keep the score"
+    ],
+    "steps": [
+      "Make pairs so that every pair has one senior lady and one younger lady, and let each pair sit together.",
+      "The first pair comes to the middle. The senior lady picks a pink \"nayi\" chit and acts it out without speaking, while her younger partner tries to guess it within 45 seconds.",
+      "Then the younger lady picks a yellow \"purani\" chit and acts it out without speaking, while the senior lady guesses.",
+      "Every correct guess is one point for the pair. Then the next pair plays, until every pair has had a turn; that is one round.",
+      "After each round, the pair in the lead must play the next round with their hands behind their back and act only with their face and body.",
+      "After three rounds, the pair with the most points wins."
+    ],
+    "rules": [
+      "No speaking, mouthing words or writing while acting; that word is cancelled with zero points.",
+      "If the leading pair moves their hands while acting with hands behind the back, they lose one point.",
+      "Each lady gets 45 seconds per word; when the timer rings, it is the next pair's turn.",
+      "Only the partner may guess; the rest of the room stays quiet.",
+      "The pair with the most correct guesses after three rounds wins."
+    ],
+    "variations": [
+      "Saas-bahu version: pair every mother-in-law age lady with a daughter-in-law age lady for a lot of laughs.",
+      "Final round together: both partners act the same word at the same time and the whole room guesses.",
+      "Room round: let the whole room guess and give a toffee to the lady who guesses first.",
+      "Festival chits: use only wedding, Diwali or Christmas words for a theme kitty."
+    ],
+    "tips": [
+      "Write the chits before the kitty and keep the two colours in separate katoris so nobody mixes them up.",
+      "Choose words that are easy to act: things people do or hold, like selfie, trunk call or tape recorder.",
+      "If your group is all the same age, split by who has a smartphone habit and who loves the 90s, or let the host decide.",
+      "Keep the hands-behind-the-back rule light; it makes the leaders struggle and keeps the game close.",
+      "Record the final round on a phone; the hands-behind-the-back acting is the funniest clip of the kitty."
+    ],
+    "faq": [
+      {
+        "q": "How many players do you need for Purani vs Nayi?",
+        "a": "It works for 8 to 20 ladies in pairs of two, so 4 to 10 pairs. With an odd number, one lady can be the host and timekeeper."
+      },
+      {
+        "q": "What do you need to play Purani vs Nayi?",
+        "a": "Twenty paper chits in two colours (new words and old words), two bowls, a phone timer and a paper for the score. Nothing needs to be bought."
+      },
+      {
+        "q": "How is Purani vs Nayi different from dumb charades?",
+        "a": "It is played in fixed pairs, and each lady acts words from the other generation: seniors act new-age words and younger ladies act old ones. The leading pair must act with hands behind the back."
+      },
+      {
+        "q": "Is Purani vs Nayi good for ladies of all ages?",
+        "a": "Yes, it is made for mixed ages. Seniors and younger ladies play on the same team, so everyone helps each other and nobody is left out."
+      },
+      {
+        "q": "How long does a game of Purani vs Nayi take?",
+        "a": "About 15 to 20 minutes for three rounds with 6 to 8 pairs, since each turn is only 45 seconds per lady."
+      }
+    ]
+  },
+  "reel": {
+    "rev": 1,
+    "title": "Purani vs Nayi",
+    "gameSay": "पुरानी वर्सेस नई",
+    "logline": "Aditi explains Purani vs Nayi step by step while Shruti and Zoya play it: the senior acts a new-age word, the young one acts an old word, and the leading pair has to act with hands behind the back.",
+    "experiment": {
+      "hook": "first line is a curiosity question about a strange sight from yesterday's kitty (\"Shruti bina bole selfie ki acting kyun kar rahi thi?\"), same hook type as KGI-041",
+      "variable": "cast and game type: a two-generation pair (grey-haired Shruti with young Zoya) explained by senior Aditi to young Myra, in a pairs acting game",
+      "hypothesis": "an age-gap pair game makes viewers tag their saas, mummy or daughter, so shares and comments go up compared with solo and Housie reels"
+    },
+    "shots": [
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "chars": [
+          {
+            "name": "Myra",
+            "x": 290,
+            "y": 1760,
+            "s": 2.1,
+            "turn": 0.5,
+            "pose": "thinking",
+            "mouth": "o"
+          },
+          {
+            "name": "Aditi",
+            "x": 790,
+            "y": 1760,
+            "s": 2.1,
+            "turn": -0.5,
+            "pose": "cup",
+            "mouth": "flat",
+            "eyes": "half",
+            "poseAt": {
+              "at": 2.4,
+              "pose": "laughs",
+              "mouth": "laugh",
+              "eyes": "laugh"
+            }
+          }
+        ],
+        "stickers": [
+          {
+            "kind": "question",
+            "x": 300,
+            "y": 1000,
+            "at": 0.4
+          }
+        ],
+        "lines": [
+          {
+            "who": "Myra",
+            "text": "Aditi, kal Shruti bina bole selfie ki acting kyun kar rahi thi?",
+            "say": "अदिति, कल श्रुति बिना बोले सेल्फी की एक्टिंग क्यों कर रही थी?"
+          },
+          {
+            "who": "Aditi",
+            "text": "Purani vs Nayi khela tha! Main step by step batati hun.",
+            "say": "पुरानी वर्सेस नई खेला था! में स्टेप बाय स्टेप बताती हूँ।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "KYA CHAHIYE",
+          "text": "Do katori, chits aur timer"
+        },
+        "chars": [
+          {
+            "name": "Aditi",
+            "x": 200,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "present",
+            "mouth": "flat"
+          }
+        ],
+        "game": [
+          {
+            "need": 4,
+            "box": [
+              365,
+              1360,
+              350,
+              260
+            ],
+            "at": 0.3
+          },
+          {
+            "need": 2,
+            "box": [
+              375,
+              1225,
+              160,
+              140
+            ],
+            "at": 0.7
+          },
+          {
+            "need": 2,
+            "box": [
+              545,
+              1225,
+              160,
+              140
+            ],
+            "at": 0.9
+          },
+          {
+            "need": 0,
+            "box": [
+              395,
+              1170,
+              120,
+              90
+            ],
+            "at": 1.3,
+            "ring": {
+              "at": 1.5
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              565,
+              1170,
+              120,
+              90
+            ],
+            "at": 1.7,
+            "ring": {
+              "at": 1.9
+            }
+          },
+          {
+            "need": 3,
+            "box": [
+              760,
+              1150,
+              110,
+              170
+            ],
+            "at": 2.2
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.55,
+            "name": "thud",
+            "vol": 0.4
+          },
+          {
+            "at": 0.95,
+            "name": "pop",
+            "vol": 0.4
+          },
+          {
+            "at": 1.5,
+            "name": "chimes",
+            "vol": 0.4
+          },
+          {
+            "at": 1.9,
+            "name": "chimes",
+            "vol": 0.4
+          },
+          {
+            "at": 2.4,
+            "name": "pop",
+            "vol": 0.4
+          }
+        ],
+        "hold": 0.6,
+        "lines": [
+          {
+            "who": "Aditi",
+            "text": "Do katori: ek mein nayi cheezon ki chit, ek mein purani.",
+            "say": "दो कटोरी: एक में नई चीज़ों की चिट, एक में पुरानी।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 1",
+          "text": "Ek senior, ek young: jodi"
+        },
+        "game": [
+          {
+            "need": 4,
+            "box": [
+              365,
+              1360,
+              350,
+              260
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              375,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              545,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              395,
+              1170,
+              120,
+              90
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              565,
+              1170,
+              120,
+              90
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Aditi",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat"
+          },
+          {
+            "name": "Shruti",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "from": [
+              -220,
+              1760
+            ],
+            "moveDur": 1,
+            "mouth": "smile"
+          },
+          {
+            "name": "Zoya",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "hips",
+            "mouth": "smirk",
+            "from": [
+              1300,
+              1760
+            ],
+            "moveDur": 1,
+            "moveAt": 0.2
+          }
+        ],
+        "hold": 0.4,
+        "lines": [
+          {
+            "who": "Aditi",
+            "text": "Ek senior aur ek young lady ki jodi banao.",
+            "say": "एक सीनियर और एक यंग लेडी की जोड़ी बनाओ।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 2",
+          "text": "Senior kare nayi cheez"
+        },
+        "game": [
+          {
+            "need": 4,
+            "box": [
+              365,
+              1360,
+              350,
+              260
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              375,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              545,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              395,
+              1170,
+              120,
+              90
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              565,
+              1170,
+              120,
+              90
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Aditi",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat"
+          },
+          {
+            "name": "Shruti",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed"
+          },
+          {
+            "name": "Zoya",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "thinking",
+            "mouth": "smirk"
+          }
+        ],
+        "lines": [
+          {
+            "who": "Aditi",
+            "text": "Senior nayi chit bina bole act karegi, jodi-daar guess karegi.",
+            "say": "सीनियर नई चिट बिना बोले एक्ट करेगी, जोड़ीदार गेस करेगी।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "dur": 2.8,
+        "game": [
+          {
+            "need": 4,
+            "box": [
+              365,
+              1360,
+              350,
+              260
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              375,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              545,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              395,
+              1170,
+              120,
+              90
+            ],
+            "grab": {
+              "who": "Shruti",
+              "at": 0.4
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              565,
+              1170,
+              120,
+              90
+            ]
+          }
+        ],
+        "focus": {
+          "x": 420,
+          "y": 1300,
+          "z": 1.25,
+          "at": 0.2
+        },
+        "chars": [
+          {
+            "name": "Aditi",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat"
+          },
+          {
+            "name": "Shruti",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "poseAt": [
+              {
+                "at": 0.35,
+                "pose": "wave",
+                "mouth": "o"
+              },
+              {
+                "at": 1.1,
+                "pose": "phone2",
+                "mouth": "smile",
+                "eyes": "laugh"
+              }
+            ]
+          },
+          {
+            "name": "Zoya",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "thinking",
+            "mouth": "smirk",
+            "poseAt": {
+              "at": 1.6,
+              "pose": "pointUp",
+              "mouth": "laugh",
+              "eyes": "laugh"
+            }
+          }
+        ],
+        "pops": [
+          {
+            "text": "Selfie!",
+            "x": 800,
+            "y": 1000,
+            "at": 1.7,
+            "color": "green"
+          },
+          {
+            "text": "+1",
+            "x": 800,
+            "y": 1100,
+            "at": 1.9,
+            "color": "green"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.4,
+            "name": "whoosh",
+            "vol": 0.4
+          },
+          {
+            "at": 1.7,
+            "name": "chimes",
+            "vol": 0.5
+          },
+          {
+            "at": 2,
+            "name": "clap",
+            "vol": 0.4
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 3",
+          "text": "Young kare purani cheez"
+        },
+        "game": [
+          {
+            "need": 4,
+            "box": [
+              365,
+              1360,
+              350,
+              260
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              375,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              545,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              395,
+              1170,
+              120,
+              90
+            ],
+            "grab": {
+              "who": "Shruti",
+              "at": 0,
+              "dur": 0.01
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              565,
+              1170,
+              120,
+              90
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Aditi",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat"
+          },
+          {
+            "name": "Shruti",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "wave",
+            "mouth": "smile"
+          },
+          {
+            "name": "Zoya",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "relaxed",
+            "mouth": "o"
+          }
+        ],
+        "lines": [
+          {
+            "who": "Aditi",
+            "text": "Phir young lady purani cheez karegi, jaise trunk call.",
+            "say": "फिर यंग लेडी पुरानी चीज़ करेगी, जेसे ट्रंक कॉल।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "TWIST",
+          "text": "Aage wali jodi: haath peeche!"
+        },
+        "chip": "SHRUTI-ZOYA: 1 POINT AAGE",
+        "chipY": 620,
+        "game": [
+          {
+            "need": 4,
+            "box": [
+              365,
+              1360,
+              350,
+              260
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              375,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              545,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              395,
+              1170,
+              120,
+              90
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              565,
+              1170,
+              120,
+              90
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Aditi",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "pointUp",
+            "eyes": "open",
+            "mouth": "o"
+          },
+          {
+            "name": "Shruti",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "shrug",
+            "mouth": "o"
+          },
+          {
+            "name": "Zoya",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "facepalm",
+            "mouth": "o",
+            "eyes": "half"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.2,
+            "name": "chimes",
+            "vol": 0.5
+          }
+        ],
+        "lines": [
+          {
+            "who": "Aditi",
+            "text": "Jo jodi aage hai, woh haath peeche rakhke act karegi.",
+            "say": "जो जोड़ी आगे हे, वो हाथ पीछे रखके एक्ट करेगी।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "dur": 2.8,
+        "game": [
+          {
+            "need": 4,
+            "box": [
+              365,
+              1360,
+              350,
+              260
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              375,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              545,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              395,
+              1170,
+              120,
+              90
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              565,
+              1170,
+              120,
+              90
+            ],
+            "grab": {
+              "who": "Zoya",
+              "at": 0.3,
+              "pose": "wave"
+            }
+          }
+        ],
+        "focus": {
+          "x": 660,
+          "y": 1260,
+          "z": 1.2,
+          "at": 0.2
+        },
+        "chars": [
+          {
+            "name": "Aditi",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat"
+          },
+          {
+            "name": "Shruti",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "thinking",
+            "mouth": "o",
+            "poseAt": {
+              "at": 1.9,
+              "pose": "facepalm",
+              "mouth": "laugh",
+              "eyes": "laugh"
+            }
+          },
+          {
+            "name": "Zoya",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "hips",
+            "mouth": "smirk",
+            "poseAt": [
+              {
+                "at": 0.25,
+                "pose": "wave",
+                "mouth": "smirk"
+              },
+              {
+                "at": 0.9,
+                "pose": "relaxed",
+                "mouth": "o",
+                "eyes": "open"
+              }
+            ]
+          }
+        ],
+        "pops": [
+          {
+            "text": "Haath peeche!",
+            "x": 780,
+            "y": 960,
+            "at": 0.9,
+            "color": "red"
+          },
+          {
+            "text": "Time up! 0",
+            "x": 300,
+            "y": 1000,
+            "at": 1.9,
+            "color": "red"
+          }
+        ],
+        "stickers": [
+          {
+            "kind": "sweat",
+            "x": 920,
+            "y": 1080,
+            "at": 1.2
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.3,
+            "name": "whoosh",
+            "vol": 0.45
+          },
+          {
+            "at": 1,
+            "name": "boing",
+            "vol": 0.45
+          },
+          {
+            "at": 1.9,
+            "name": "waah",
+            "vol": 0.4
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "JEET",
+          "text": "Sabse zyada sahi guess, wahi jodi"
+        },
+        "confetti": 0.3,
+        "chip": "SHRUTI + ZOYA: 7 POINT",
+        "chipY": 640,
+        "game": [
+          {
+            "need": 4,
+            "box": [
+              365,
+              1360,
+              350,
+              260
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              375,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              545,
+              1225,
+              160,
+              140
+            ]
+          },
+          {
+            "need": 0,
+            "box": [
+              395,
+              1170,
+              120,
+              90
+            ],
+            "grab": {
+              "who": "Shruti",
+              "at": 0,
+              "dur": 0.01,
+              "pose": "cheer"
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              565,
+              1170,
+              120,
+              90
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Aditi",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat"
+          },
+          {
+            "name": "Shruti",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "cheer",
+            "mouth": "laugh",
+            "eyes": "laugh"
+          },
+          {
+            "name": "Zoya",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "cheer",
+            "mouth": "laugh",
+            "eyes": "laugh"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.3,
+            "name": "clap",
+            "vol": 0.4
+          }
+        ],
+        "lines": [
+          {
+            "who": "Aditi",
+            "text": "Teen round mein sabse zyada sahi guess wali jodi jeeti.",
+            "say": "तीन राउंड में सबसे ज़्यादा सही गेस वाली जोड़ी जीती।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "chars": [
+          {
+            "name": "Myra",
+            "x": 290,
+            "y": 1760,
+            "s": 2.1,
+            "turn": 0.5,
+            "pose": "cheer",
+            "mouth": "laugh"
+          },
+          {
+            "name": "Aditi",
+            "x": 790,
+            "y": 1760,
+            "s": 2.1,
+            "turn": -0.5,
+            "pose": "laughs",
+            "mouth": "laugh",
+            "eyes": "laugh"
+          }
+        ],
+        "hold": 1,
+        "lines": [
+          {
+            "who": "Myra",
+            "text": "Wah! Is Sunday ki kitty mein yahi khelenge.",
+            "say": "वाह! इस संडे की किटी में यही खेलेंगे।",
+            "beat": "button"
+          }
+        ]
+      }
+    ]
+  }
+}
