@@ -1,0 +1,704 @@
+{
+  "id": "KG-2026-12-01-a",
+  "title": "31st: couples kitty?",
+  "format": "Countdown: three calls home on speaker with a moving PATI HAAN chip, a group-chat reveal, and a button that flips the opening line",
+  "idea": "Ruhi wants a couples kitty on 31st; three calls home bring three excuses, then Tanya posts 'sirf ladies, DJ' in the group and all three husbands are suddenly free.",
+  "logline": "Ruhi plans a couples kitty for 31st, every husband has an excuse, but the moment Tanya announces a ladies-only DJ night, all three want to come.",
+  "game": "every call home ends in an excuse (office, match, 10 baje neend), each one less believable than the last",
+  "experiment": {
+    "type": "countdown",
+    "hook": "Ruhi waves her phone mid-Housie: 'Suno! Is baar 31st, couples kitty!' with Myra gasping, chip PATI HAAN: 0/3 under a 31ST KA PLAN banner",
+    "variable": "a countdown of three calls home (the calls-from-home situation the team asked for) kept to about 37 s with a chip that names each excuse, plus a see-it group-chat reveal",
+    "hypothesis": "a New Year plan every wife is making this month should keep skip under 32% and watched above 40%; the caption asking for 'aapke ghar ka excuse' should bring 3+ comments and 2+ shares"
+  },
+  "mute": [
+    "banner 31ST KA PLAN, chip PATI HAAN: 0/3: Ruhi waves her phone, Myra excited: a couples kitty on 31st",
+    "chip 0/3: Ruhi tells everyone to call their husbands, Shruti says you go first",
+    "chip OFFICE: Ruhi on the phone, sweating: office work on 31st; Myra: at midnight?",
+    "chip MATCH: Myra on the phone, flat: he wants to watch match highlights; Shruti deadpan",
+    "chip NEEND: Shruti on the phone next to an alarm clock: Sharma ji sleeps at 10",
+    "chip 0/3: Ruhi asks every year? Shruti: for 25 years",
+    "chip 0/3: Tanya laughs on her phone: posted in the group: ladies only, DJ; Ruhi glum",
+    "phone screen 31st Kitty Group: Ruhi ke pati, Myra ke pati and Sharma ji all reply that they are coming",
+    "chip PATI HAAN: 3/3: Ruhi shocked, Shruti smirks: the DJ woke them up",
+    "banner again, chip 3/3: Ruhi cancels the couples plan, ladies only, all laugh"
+  ],
+  "beats": "hook: Ruhi announces a couples 31st kitty / setup: call your husbands / esc: office on 31st; match highlights; Sharma ji sleeps at 10 for 25 years / turn: Tanya posts 'sirf ladies, DJ', all three husbands reply they are coming / button: Ruhi flips her own opening line, 'is baar 31st, sirf ladies!'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type countdown (last four gang reels were meme-format, door-arrivals, news-bulletin, types-of). Lead Ruhi (last reel was Tanya-led). 10 shots, 70 words, no ellipses, every line with a pause sits in a two-line shot of 8 words or fewer, so about 37 s at 0.45 s a word plus 1 s a shot. Every line answers the one before: plan, gasp; order, 'pehle tu'; excuse, 'raat barah baje?'; excuse, deadpan 'zaroori hain'; Sharma ji, 'har saal?', 'pachees saal se'. The twist is a see-it chat screen, not a fact to reason out, and the button mirrors the opening line with the opposite meaning. Three endings tried: (1) husbands arrive at the door in party hats, needs a new set and a 4th face; (2) Ruhi sighs and says 'theek hai, sirf ladies', no flip; (3) kept: the husbands invite themselves and Ruhi cancels them, the wife wins. Kind humour: the husbands are teased for timing, nobody is mocked. Punchlines: 'Pachees saal se', the button."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 1.9,
+    "title": [
+      "31st: couples kitty?",
+      "Pati ka excuse kya hai?"
+    ]
+  },
+  "caption": "Couples kitty bola toh office, match, neend. Sirf ladies bola toh sab free! Aapke ghar ka 31st excuse kya hai? Comment karo aur tag your Ruhi!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#newyearparty",
+    "#31stnight",
+    "#decemberkitty"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 0/3",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 0
+      },
+      "banner": "31ST KA PLAN",
+      "front": true,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "laugh",
+          "hop": true
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "clapL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        },
+        {
+          "name": "Housie ticket",
+          "x": 930,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Suno! Is baar 31st, couples kitty!",
+          "say": "सुनो! इस बार थर्टी फ़र्स्ट, कपल्स किटी!",
+          "beat": "hook",
+          "gap": 0.05
+        },
+        {
+          "who": "Myra",
+          "text": "Haaye, sach?",
+          "say": "हाय, सच?",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 0/3",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 2
+      },
+      "front": true,
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "talkR",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        },
+        {
+          "name": "Samosa plate",
+          "x": 960,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Sab apne pati ko phone karo!",
+          "say": "सब अपने पति को फ़ोन करो!",
+          "beat": "setup",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "Pehle tu.",
+          "say": "पहले तू।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 0/3 · OFFICE",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 3
+      },
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "phone2",
+          "turn": 0.4,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Phone + notification",
+          "x": 540,
+          "y": 1560,
+          "s": 1.1,
+          "at": 0.1
+        },
+        {
+          "name": "Housie ticket",
+          "x": 960,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 330,
+          "y": 900,
+          "at": 0.6,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "ding",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Office ka kaam? 31st ko bhi?",
+          "say": "ऑफ़िस का काम? थर्टी फ़र्स्ट को भी?",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Myra",
+          "text": "Raat barah baje?",
+          "say": "रात बारह बजे?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 0/3 · MATCH",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 5
+      },
+      "front": true,
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "phone2",
+          "turn": 0.5,
+          "eyes": "side",
+          "mouth": "flat"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Inko match ke highlights dekhne hain.",
+          "say": "इनको मैच के हाइलाइट्स देखने हैं।",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "Haan, zaroori hain.",
+          "say": "हाँ, ज़रूरी हैं।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 0/3 · NEEND",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 7
+      },
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "phone2",
+          "turn": 0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Alarm clock",
+          "x": 540,
+          "y": 1560,
+          "s": 1,
+          "at": 0.3
+        },
+        {
+          "name": "Cutting chai",
+          "x": 960,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Sharma ji toh dus baje so jaate hain.",
+          "say": "शर्मा जी तो दस बजे सो जाते हैं।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 0/3",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 7
+      },
+      "front": true,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "cup",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Har saal?",
+          "say": "हर साल?",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "Pachees saal se.",
+          "say": "पच्चीस साल से।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 0/3",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 10
+      },
+      "front": true,
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "phone2",
+          "turn": 0.5,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Samosa plate",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        },
+        {
+          "name": "Housie cage",
+          "x": 960,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Koi nahi! Group pe daala: sirf ladies, DJ!",
+          "say": "कोई नहीं! ग्रुप पे डाला: सिर्फ़ लेडीज़, डीजे!",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "31st Kitty Group",
+      "camera": "still",
+      "chip": "5:11 PM",
+      "chipY": 200,
+      "music": false,
+      "hold": 0.3,
+      "dur": 2.6,
+      "chat": [
+        [
+          "Ruhi ke pati",
+          "Office cancel. Aa raha hoon!",
+          0,
+          "5:11 PM",
+          0.1
+        ],
+        [
+          "Myra ke pati",
+          "Highlights baad mein. Main bhi!",
+          0,
+          "5:11 PM",
+          0.8
+        ],
+        [
+          "Sharma ji",
+          "DJ hai? Main jaag lunga.",
+          0,
+          "5:11 PM",
+          1.5
+        ]
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "ping",
+          "vol": 0.5
+        },
+        {
+          "at": 0.8,
+          "name": "ping",
+          "vol": 0.5
+        },
+        {
+          "at": 1.5,
+          "name": "ping",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 3/3",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 11
+      },
+      "front": true,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 300,
+          "y": 900,
+          "at": 0.2,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "haww",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Ab sab free ho gaye?",
+          "say": "अब सब फ़्री हो गए?",
+          "beat": "turn",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "DJ sunke neend gayab.",
+          "say": "डीजे सुनके नींद गायब।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "PATI HAAN: 3/3",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 12
+      },
+      "banner": "31ST KA PLAN",
+      "front": true,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "talkR",
+          "turn": 0.4,
+          "eyes": "open",
+          "mouth": "smile",
+          "hop": true
+        },
+        {
+          "name": "Tanya",
+          "x": 560,
+          "y": 1700,
+          "s": 1.8,
+          "pose": "laughs",
+          "turn": -0.3,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Myra",
+          "x": 820,
+          "y": 1700,
+          "s": 1.8,
+          "pose": "clapL",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.8,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Cancel! Is baar 31st, sirf ladies!",
+          "say": "कैंसल! इस बार थर्टी फ़र्स्ट, सिर्फ़ लेडीज़!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    }
+  ]
+}
