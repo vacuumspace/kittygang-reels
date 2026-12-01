@@ -17402,6 +17402,162 @@
       "yt_id": "ECMGEgLzTqA",
       "yt_url": "https://youtube.com/shorts/ECMGEgLzTqA",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-01-a",
+      "created": "2026-12-01",
+      "title": "31st: couples kitty?",
+      "format": "Countdown: three calls home on speaker with a moving PATI HAAN chip, a group-chat reveal, and a button that flips the opening line",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Myra",
+        "Shruti",
+        "Tanya"
+      ],
+      "caption": "Couples kitty bola toh office, match, neend. Sirf ladies bola toh sab free! Aapke ghar ka 31st excuse kya hai? Comment karo aur tag your Ruhi!",
+      "status": "queued",
+      "idea": "Ruhi wants a couples kitty on 31st; three calls home bring three excuses, then Tanya posts 'sirf ladies, DJ' in the group and all three husbands are suddenly free.",
+      "beats": "hook: Ruhi announces a couples 31st kitty / setup: call your husbands / esc: office on 31st; match highlights; Sharma ji sleeps at 10 for 25 years / turn: Tanya posts 'sirf ladies, DJ', all three husbands reply they are coming / button: Ruhi flips her own opening line, 'is baar 31st, sirf ladies!'",
+      "experiment": {
+        "type": "countdown",
+        "hook": "Ruhi waves her phone mid-Housie: 'Suno! Is baar 31st, couples kitty!' with Myra gasping, chip PATI HAAN: 0/3 under a 31ST KA PLAN banner",
+        "variable": "a countdown of three calls home (the calls-from-home situation the team asked for) kept to about 37 s with a chip that names each excuse, plus a see-it group-chat reveal",
+        "hypothesis": "a New Year plan every wife is making this month should keep skip under 32% and watched above 40%; the caption asking for 'aapke ghar ka excuse' should bring 3+ comments and 2+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Suno! Is baar 31st, couples kitty!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Haaye, sach?",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Sab apne pati ko phone karo!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Pehle tu.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Office ka kaam? 31st ko bhi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Raat barah baje?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Inko match ke highlights dekhne hain.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Haan, zaroori hain.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sharma ji toh dus baje so jaate hain.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Har saal?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Pachees saal se.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Koi nahi! Group pe daala: sirf ladies, DJ!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Ab sab free ho gaye?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "DJ sunke neend gayab.",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Cancel! Is baar 31st, sirf ladies!",
+          "beat": "button"
+        }
+      ],
+      "duration": 38.37,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type countdown (last four gang reels were meme-format, door-arrivals, news-bulletin, types-of). Lead Ruhi (last reel was Tanya-led). 10 shots, 70 words, no ellipses, every line with a pause sits in a two-line shot of 8 words or fewer, so about 37 s at 0.45 s a word plus 1 s a shot. Every line answers the one before: plan, gasp; order, 'pehle tu'; excuse, 'raat barah baje?'; excuse, deadpan 'zaroori hain'; Sharma ji, 'har saal?', 'pachees saal se'. The twist is a see-it chat screen, not a fact to reason out, and the button mirrors the opening line with the opposite meaning. Three endings tried: (1) husbands arrive at the door in party hats, needs a new set and a 4th face; (2) Ruhi sighs and says 'theek hai, sirf ladies', no flip; (3) kept: the husbands invite themselves and Ruhi cancels them, the wife wins. Kind humour: the husbands are teased for timing, nobody is mocked. Punchlines: 'Pachees saal se', the button."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-01-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-01-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-01-a-board.jpg",
+      "queue_id": "b0adf968-d1ce-4c1e-b00d-85c5a1357472",
+      "scheduled_ist": "2026-12-01 13:37",
+      "yt_id": "2x0cUySfolQ",
+      "yt_url": "https://youtube.com/shorts/2x0cUySfolQ",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
