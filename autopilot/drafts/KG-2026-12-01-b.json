@@ -1,0 +1,293 @@
+{
+  "id": "KG-2026-12-01-b",
+  "title": "Late fine, sau rupaye!",
+  "format": "Door arrivals: Tanya fines every late guest at her own door, a LATE FINE chip that climbs, a wall clock that jumps each ring, and a phone-screen twist where her own samosas are late with the first guest's excuse",
+  "idea": "Tanya collects a late fine at the door from Ruhi (lift band), Myra (chart paper) and Shruti (sat in the wrong flat having chai), then Shruti asks where the samosas are and the halwai texts that he is 20 minutes late because the lift is band, so the gang fines the host.",
+  "logline": "Tanya fines every friend who is late to her kitty, until her own samosas turn up late with the same 'lift band thi' excuse and the gang fines her back.",
+  "game": "every late guest has an excuse and every excuse gets a bigger fine",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "Doorbell, wall clock at 4:10, Tanya in her doorway holding a calculator with her palm up: '4:10! Sau rupaye fine!' and Ruhi, out of breath: 'Arre, lift band thi!', chip LATE FINE: Rs 0",
+    "variable": "the late fine, the most common real kitty rule (LEARNINGS: door reels need a rule groups really argue about), with a moving wall clock as a second mute-proof counter, kept to 66 words and 11 shots for about 38 s",
+    "hypothesis": "a rule every group has plus the proven door shape and a short run should keep skip under 30% and watched above 45%; the caption asking 'aapki kitty ka late fine kitna hai?' should bring 5+ comments and 3+ shares tagging the host"
+  },
+  "mute": [
+    "chip LATE FINE: Rs 0, clock 4:10: Tanya at her door with a calculator, Ruhi arriving late, a Rs 100 fine",
+    "chip Rs 100: Ruhi blames the lift, Tanya asks about the stairs, Ruhi pays",
+    "chip Rs 100, clock 4:25: doorbell, Myra late, went to buy her son's chart paper",
+    "chip Rs 300: Tanya says Rs 200, Myra shocked the chart cost only 50",
+    "chip Rs 300, clock 4:40: doorbell, Shruti says she came at 4, Tanya asks where",
+    "chip Rs 300: Shruti sat in the wrong flat A-204 and had chai there",
+    "chip Rs 600: Tanya adds Rs 300, happy with a full kitty pot",
+    "chip Rs 600: empty snack table, Shruti asks where the samosas are, silence",
+    "phone screen Halwai Bhaiya: Tanya asked for samosas at 4, he replies 20 minutes, lift band hai",
+    "chip FINE: TANYA?: Ruhi holds the calculator now and throws the lift excuse back",
+    "chip FINE: TANYA Rs 600: Shruti fines Tanya with Tanya's own opening line, everyone laughs"
+  ],
+  "beats": "hook: Tanya fines Ruhi at the door, lift band thi / setup: aur seedhiyan? / esc: Myra's chart paper, Rs 200; Shruti came at 4 but to A-204 and had chai, Rs 300 / turn: chhe sau in the pot, samose kahan hain?, the halwai texts 20 minute, lift band hai / button: Ruhi throws the stairs line back, Shruti fines Tanya with her own opening line",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 4,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type door-arrivals: the last four gang reels were countdown (12-01-a), types-of (11-30-b), news-bulletin (11-30-a) and news-bulletin (11-29-b, needs-fix), so door is allowed, and the last door reel was three reels ago (every 2nd reel at most). Bank idea adapted: the door 'cake achievement' idea whose ending was '12 kitty, 12 baar khana late'; kept the host-whose-food-is-late payoff and swapped the invented cake rule for the late fine every group really has. Lead Tanya (last reel was Ruhi-led); 4 characters, max 3 a shot. Game: every late excuse gets a bigger fine, played ordinary (lift band), ordinary (son's chart paper), absurd (Shruti came on time, to the wrong flat, and stayed for chai). Every line reacts to the one before (lift band / aur seedhiyan?; do sau / do sau?! chart pachaas ka tha; chaar baje aa gayi thi / kahan? / A-204 mein; chhe sau / samose kahan hain?). The twist is see-it: the halwai's text on Tanya's own phone uses Ruhi's 'lift band' excuse. Endings tried: (1) Tanya pays the halwai from the fine pot, no flip; (2) the samosas arrive at the door and the gang blocks Tanya, needs a 5th face; (3) kept: Ruhi throws back 'aur seedhiyan' and Shruti fines Tanya with her own opening line, a mirror that loops into the first shot. No ellipses; the silenceBefore line sits alone. 66 spoken words, 11 shots, about 38 s. Kind humour: everyone is teased for the same small sin. Punchlines: A-204 chai, Ruhi's seedhiyan, the button."
+  },
+  "cover": {
+    "shot": 9,
+    "at": 1.0,
+    "title": [
+      "Late fine, sau rupaye!",
+      "Par host ke samose?"
+    ]
+  },
+  "caption": "Late fine sabse zyada wahi leti hai jiske samose khud late aate hain. Aapki kitty ka late fine kitna hai? Comment karo aur tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#latefine",
+    "#decemberkitty",
+    "#housie"
+  ],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 10 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 860, "y": 900, "at": 0.8, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 },
+        { "at": 0.6, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "4:10! Sau rupaye fine!", "say": "चार बजकर दस! सौ रुपये फाइन!", "beat": "hook" },
+        { "who": "Ruhi", "text": "Arre, lift band thi!", "say": "अरे, लिफ्ट बंद थी!", "beat": "setup", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 100",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 10 },
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "side", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Kitty pot", "x": 470, "y": 1840, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Aur seedhiyan? Woh bhi band thi?", "say": "और सीढ़ियाँ? वो भी बंद थीं?", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 100",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 25 },
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "wave", "turn": -0.5, "eyes": "open", "mouth": "smile", "from": [1150, 1460], "moveAt": 0, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Shopping bags", "x": 900, "y": 1480, "s": 0.8 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Sorry! Bete ka chart paper lene gayi thi.", "say": "सॉरी! बेटे का चार्ट पेपर लेने गई थी।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 300",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 25 },
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "sfx": [
+        { "at": 0.1, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Do sau.", "say": "दो सौ।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Myra", "text": "Do sau?! Chart pachaas ka tha!", "say": "दो सौ?! चार्ट पचास का था!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 300",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 40 },
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "hips", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Main toh chaar baje aa gayi thi!", "say": "मैं तो चार बजे आ गई थी!", "beat": "escalation" },
+        { "who": "Tanya", "text": "Kahan?", "say": "कहाँ?", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 300",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 40 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "A-204 mein. Unhone chai bhi pila di.", "say": "ए दो सौ चार में। उन्होंने चाय भी पिला दी।", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "LATE FINE: Rs 600",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 41 },
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "calc", "turn": 0, "eyes": "laugh", "mouth": "smile", "hop": true }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 820, "y": 1840, "s": 1.2 },
+        { "name": "Tea table", "x": 260, "y": 1850, "s": 1.1 }
+      ],
+      "stickers": [
+        { "kind": "spark", "x": 820, "y": 1250, "at": 0.4, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.1, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Teen sau! Total chhe sau, kitty pot mein.", "say": "तीन सौ! टोटल छह सौ, किटी पॉट में।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "LATE FINE: Rs 600",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 42 },
+      "camera": "still",
+      "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 320, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Tea table", "x": 540, "y": 1850, "s": 1.2 }
+      ],
+      "stickers": [
+        { "kind": "question", "x": 540, "y": 1300, "at": 0.4, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Achha, samose kahan hain?", "say": "अच्छा, समोसे कहाँ हैं?", "beat": "turn", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Halwai Bhaiya",
+      "camera": "still",
+      "chip": "4:42 PM",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        ["Tanya", "Bhaiya, samose kahan hain? 4 baje bola tha!", 1, "4:42 PM", 0.1],
+        ["Bhaiya", "Didi, bas 20 minute.", 0, "4:42 PM", 0.9],
+        ["Bhaiya", "Lift band hai.", 0, "4:42 PM", 1.6]
+      ],
+      "hold": 0.3,
+      "dur": 2.6
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "LATE FINE: TANYA?",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 43 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.5, "eyes": "half", "mouth": "smirk" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Tea table", "x": 540, "y": 1850, "s": 1.1 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 900, "y": 900, "at": 0.6, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Lift band? Aur seedhiyan, Tanya?", "say": "लिफ्ट बंद? और सीढ़ियाँ, तान्या?", "beat": "button", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "LATE FINE: TANYA, Rs 600",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 45 },
+      "camera": "still",
+      "chars": [
+        { "name": "Shruti", "x": 240, "y": 1730, "s": 1.95, "pose": "talkR", "turn": 0.5, "eyes": "half", "mouth": "smirk" },
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 1.95, "pose": "hold", "prop": "phone", "turn": -0.3, "eyes": "side", "mouth": "flat" },
+        { "name": "Myra", "x": 840, "y": 1730, "s": 1.95, "pose": "laughs", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1850, "s": 1.1 }
+      ],
+      "sfx": [
+        { "at": 1.9, "name": "laughv", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "4:45! Chhe sau rupaye fine!", "say": "चार बजकर पैंतालीस! छह सौ रुपये फाइन!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
