@@ -22372,6 +22372,107 @@
       "yt_id": "KQvBtXhDuDU",
       "yt_url": "https://youtube.com/shorts/KQvBtXhDuDU",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-043",
+      "n": 43,
+      "created": "2026-12-02",
+      "game": "Present Ma'am",
+      "tagline": "Roll number 7? Present ma'am!",
+      "players": "8 to 20",
+      "time": "10 to 15 minutes",
+      "slug": "present-maam-school-days-roll-call-kitty-party-game",
+      "caption": "Roll number bola toh khade ho, \"Present ma'am!\" bolo aur 3 second mein school ki cheez batao. Aur \"Principal aa rahi hai!\" pe hasi aayi toh out! School mein aapko sabse badi saza kya mili thi?",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-043/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/present-maam-school-days-roll-call-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/gajarkahalwa/v2/music.m4a",
+      "experiment": {
+        "hook": "curiosity question about yesterday's kitty (\"sab Present ma'am kyun bol rahe the?\"), same hook type as KGI-041 and 042 so the change below is the only variable",
+        "variable": "topic: school-days nostalgia (our 90s nostalgia reel pulled 264 comments) with an elimination game and a silent freeze moment, and a caption question that asks for a personal story (worst school punishment) instead of a name",
+        "hypothesis": "a story question everyone has an answer to (school punishment) gets more comments than \"tag a name\", and the freeze-then-giggle action shot lowers skip % in the second half"
+      },
+      "hook": "",
+      "duration": 49.31,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 43: Present Ma'am!"
+        },
+        {
+          "shot": 2,
+          "who": "Avika",
+          "line": "Megha, kal kitty mein sab \"Present ma'am\" kyun bol rahe the?"
+        },
+        {
+          "shot": 2,
+          "who": "Megha",
+          "line": "Present Ma'am khela tha! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Megha",
+          "line": "Steel thaali, chammach, roll number chits aur toffee."
+        },
+        {
+          "shot": 4,
+          "who": "Megha",
+          "line": "Sabko roll number do, host teacher ban jaaye."
+        },
+        {
+          "shot": 5,
+          "who": "Megha",
+          "line": "Teacher thaali bajaye aur ek roll number bole."
+        },
+        {
+          "shot": 6,
+          "who": "Megha",
+          "line": "Woh lady \"Present ma'am\" bole aur ek school cheez bataye."
+        },
+        {
+          "shot": 8,
+          "who": "Megha",
+          "line": "Teen second mein nahi bola ya dohraya, toh out."
+        },
+        {
+          "shot": 9,
+          "who": "Megha",
+          "line": "Teacher bole \"Principal aa rahi hai\", toh pandrah second chup."
+        },
+        {
+          "shot": 11,
+          "who": "Megha",
+          "line": "Aakhri bachi lady Class Monitor, toffee usi ki."
+        },
+        {
+          "shot": 12,
+          "who": "Avika",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-043-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-043-reel-r1-cover.jpg",
+      "queue_id": "ff58de39-04e0-48f7-ac43-ee65e7fe2849",
+      "scheduled_ist": "2026-12-04 11:28",
+      "yt_id": "Kj_dYgGkOB8",
+      "yt_url": "https://youtube.com/shorts/Kj_dYgGkOB8",
+      "yt_privacy": "private"
     }
   ],
   "research": [
