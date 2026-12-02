@@ -1,0 +1,185 @@
+{
+  "id": "KG-2026-12-02-a",
+  "title": "Ghar ka bana hai!",
+  "format": "Living-room sitcom: Christmas kitty potluck, Shruti cuts each 'ghar ka bana' plum cake and every slice gives the baker away, a GHAR KA chip that falls each cut, the ugliest cake is the only real one",
+  "idea": "Ruhi and Myra put down perfect plum cakes they swear are home made while Tanya hides hers; Shruti cuts them and finds a Rs 340 price tag under Ruhi's and a bakery name on Myra's butter paper; Tanya's burnt cake is the only real one and everyone wants a second piece of it.",
+  "logline": "At the Christmas kitty everyone swears her plum cake is home made, Shruti cuts them and catches the bakery cakes, and Tanya's burnt one is the only real cake, so everyone wants seconds of hers.",
+  "game": "every 'ghar ka bana' cake gets caught by one small bakery clue when Shruti cuts it",
+  "experiment": {
+    "type": "sitcom",
+    "hook": "Christmas kitty table, Ruhi and Myra slam down two perfect plum cakes: 'Plum cake, ghar ka bana!' / 'Mera bhi!' while Tanya hides her cake behind her back, chip GHAR KA: 3/3",
+    "variable": "a sitcom built like a reveal-per-shot: a falling GHAR KA chip with a see-it clue on every slice (price tag, bakery butter paper, burnt edge), 61 words and 10 shots for about 37 s",
+    "hypothesis": "the potluck 'ghar ka bana' fib is something every group has seen, so a sitcom with a moving chip should do better than the old sitcoms: skip under 35%, watched above 40%, and 3+ shares from the caption asking who brings the bakery cake"
+  },
+  "mute": [
+    "chip GHAR KA: 3/3, Christmas kitty banner: Ruhi and Myra proudly show plum cakes, Tanya hides hers behind her back",
+    "chip 3/3: Shruti steps up with a plate, she will cut them",
+    "chip 3/3: Shruti lifts Ruhi's cake and reads a Rs 340 price tag under it",
+    "chip GHAR KA: 2/3: Ruhi caught, says the tag is the plate's, nobody buys it",
+    "chip 2/3: Shruti reads a bakery name on the butter paper under Myra's cake",
+    "chip GHAR KA: 1/3: Myra caught, says the paper is theirs but the cake is hers",
+    "chip 1/3: Tanya shyly shows her own cake, burnt at the edge",
+    "chip 1/3: a quiet pause, Shruti tastes it and says this one is really home made",
+    "chip 1/3: Ruhi asks, even burnt? Shruti: that is how I knew",
+    "chip SECOND PIECE: TANYA KA: Ruhi and Myra hold out plates to Tanya with Ruhi's own opening line, Tanya beams"
+  ],
+  "beats": "hook: Ruhi and Myra claim ghar ka bana, Tanya hides hers / setup: Shruti will cut them / esc: Ruhi's Rs 340 price tag, 'plate ka hai'; Myra's bakery butter paper, 'paper unka, cake mera'; Tanya's cake jal gaya / turn: silence, Shruti: yeh sach mein ghar ka hai; jala hua phir bhi? isiliye pata chala / button: Ruhi wants a second piece of Tanya's with her own opening line",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 4,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type sitcom: the last four gang reels were door-arrivals (12-01-b), countdown (12-01-a), types-of (11-30-b) and news-bulletin (11-30-a), so sitcom is open; it is played with the reveal-per-shot chip that our winners share. Bank idea 'Christmas plum cake ghar ka bana' (score 9), used as written with Tanya's burnt cake as the only real one. Lead Shruti (last reel was Tanya-led); 4 characters, max 3 a shot. Game: every fake home made cake is caught by one see-it clue, ordinary (price tag), ordinary (bakery butter paper), flipped (the burnt cake is the real one). Every line reacts to the last (teen sau chalis? / woh toh plate ka hai; Bake House kyun? / paper unka, cake mera; jala hua, phir bhi? / isiliye pata chala). Claim before reveal: proud at the table first, caught after. Endings tried: (1) Shruti declares Tanya winner of a prize, flat; (2) Ruhi and Myra secretly peel off their tags, side joke; (3) kept: Ruhi asks Tanya for seconds with her own opening line, flipping 'ghar ka bana' from a fib to a compliment, which loops to shot 1. No ellipses; the silenceBefore line sits alone. Kind humour: a small potluck fib everyone forgives; no brand names. 61 spoken words, 10 shots, about 37 s."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.8,
+    "title": ["Ghar ka plum cake?", "Sirf ek sach nikla!"]
+  },
+  "caption": "Potluck mein har cake 'ghar ka bana' hota hai, jab tak koi kaat na de. Aapki kitty mein bakery wala cake kaun laati hai? Tag her!",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#christmaskitty", "#plumcake", "#potluck", "#kittypartyfun"],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene", "set": "living", "banner": "CHRISTMAS KITTY", "front": true,
+      "chip": "GHAR KA: 3/3", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 260, "y": 1740, "s": 2.0, "pose": "hold", "turn": 0.4, "eyes": "open", "mouth": "smile" },
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.0, "pose": "clapL", "turn": -0.3, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tanya", "x": 830, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Celebration cake", "x": 330, "y": 1830, "s": 1.0, "at": 0.1 },
+        { "name": "Celebration cake", "x": 560, "y": 1830, "s": 1.0, "at": 0.9 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 900, "y": 900, "at": 1.2, "s": 1 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Plum cake, ghar ka bana!", "say": "प्लम केक, घर का बना!", "beat": "hook", "gap": 0.05 },
+        { "who": "Myra", "text": "Mera bhi!", "say": "मेरा भी!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "CHRISTMAS KITTY", "front": true,
+      "chip": "GHAR KA: 3/3", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 330, "y": 1740, "s": 2.05, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "smirk", "from": [-150, 1740], "moveAt": 0, "moveDur": 0.5 },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [{ "name": "Cake slice", "x": 540, "y": 1840, "s": 1.0 }],
+      "lines": [
+        { "who": "Shruti", "text": "Achha? Pehle main kaatungi.", "say": "अच्छा? पहले मैं काटूँगी।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "GHAR KA: 3/3", "chipY": 600, "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 330, "y": 1740, "s": 2.05, "pose": "hold", "turn": 0.5, "eyes": "half", "mouth": "o" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [{ "name": "Celebration cake", "x": 420, "y": 1500, "s": 1.0, "rot": -12 }],
+      "stickers": [{ "kind": "exclaim", "x": 500, "y": 1250, "at": 0.6, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Ruhi, neeche price tag? Teen sau chalis?", "say": "रूही, नीचे प्राइस टैग? तीन सौ चालीस?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "GHAR KA: 2/3", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 330, "y": 1740, "s": 2.05, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "side", "mouth": "smile" }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 870, "y": 900, "at": 0.4, "s": 1 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Woh toh plate ka hai!", "say": "वो तो प्लेट का है!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "GHAR KA: 2/3", "chipY": 600, "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 330, "y": 1740, "s": 2.05, "pose": "hold", "turn": 0.5, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [{ "name": "Celebration cake", "x": 560, "y": 1840, "s": 1.0 }],
+      "stickers": [{ "kind": "question", "x": 560, "y": 1300, "at": 0.5, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Aur Myra, butter paper pe Bake House kyun?", "say": "और मायरा, बटर पेपर पे बेक हाउस क्यों?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "GHAR KA: 1/3", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 330, "y": 1740, "s": 2.05, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Paper unka hai, cake mera!", "say": "पेपर उनका है, केक मेरा!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "GHAR KA: 1/3", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 330, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": 0.5, "eyes": "open", "mouth": "flat" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "turn": -0.5, "eyes": "side", "mouth": "flat" }
+      ],
+      "props": [{ "name": "Celebration cake", "x": 640, "y": 1500, "s": 0.9, "rot": 8 }],
+      "stickers": [{ "kind": "sweat", "x": 880, "y": 900, "at": 0.5, "s": 1 }],
+      "lines": [
+        { "who": "Tanya", "text": "Mera thoda jal gaya.", "say": "मेरा थोड़ा जल गया।", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "GHAR KA: 1/3", "chipY": 600, "camera": "still", "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 330, "y": 1740, "s": 2.05, "pose": "cup", "turn": 0.5, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [{ "name": "Cake slice", "x": 540, "y": 1840, "s": 1.1 }],
+      "stickers": [{ "kind": "heart", "x": 420, "y": 1150, "at": 0.9, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Yeh sach mein ghar ka hai!", "say": "ये सच में घर का है!", "beat": "turn", "silenceBefore": true, "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "GHAR KA: 1/3", "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 260, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2.0, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [{ "name": "Cake slice", "x": 540, "y": 1840, "s": 1.0 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Jala hua, phir bhi?", "say": "जला हुआ, फिर भी?", "beat": "turn" },
+        { "who": "Shruti", "text": "Isiliye toh pata chala!", "say": "इसीलिए तो पता चला!", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "CHRISTMAS KITTY", "front": true,
+      "chip": "SECOND PIECE: TANYA KA", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 240, "y": 1740, "s": 1.95, "pose": "talkR", "turn": 0.5, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 1.95, "pose": "laughs", "turn": 0, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Myra", "x": 840, "y": 1740, "s": 1.95, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [{ "name": "Celebration cake", "x": 540, "y": 1840, "s": 1.0 }],
+      "sfx": [{ "at": 2.2, "name": "laughv", "vol": 0.4 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Tanya, ek piece aur! Ghar ka bana hai na!", "say": "तान्या, एक पीस और! घर का बना है ना!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
