@@ -17765,6 +17765,141 @@
       "yt_id": "sM-c24DuZuY",
       "yt_url": "https://youtube.com/shorts/sM-c24DuZuY",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-02-a",
+      "created": "2026-12-02",
+      "title": "Ghar ka bana hai!",
+      "format": "Living-room sitcom: Christmas kitty potluck, Shruti cuts each 'ghar ka bana' plum cake and every slice gives the baker away, a GHAR KA chip that falls each cut, the ugliest cake is the only real one",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Myra",
+        "Tanya",
+        "Shruti"
+      ],
+      "caption": "Potluck mein har cake 'ghar ka bana' hota hai, jab tak koi kaat na de. Aapki kitty mein bakery wala cake kaun laati hai? Tag her!",
+      "status": "queued",
+      "idea": "Ruhi and Myra put down perfect plum cakes they swear are home made while Tanya hides hers; Shruti cuts them and finds a Rs 340 price tag under Ruhi's and a bakery name on Myra's butter paper; Tanya's burnt cake is the only real one and everyone wants a second piece of it.",
+      "beats": "hook: Ruhi and Myra claim ghar ka bana, Tanya hides hers / setup: Shruti will cut them / esc: Ruhi's Rs 340 price tag, 'plate ka hai'; Myra's bakery butter paper, 'paper unka, cake mera'; Tanya's cake jal gaya / turn: silence, Shruti: yeh sach mein ghar ka hai; jala hua phir bhi? isiliye pata chala / button: Ruhi wants a second piece of Tanya's with her own opening line",
+      "experiment": {
+        "type": "sitcom",
+        "hook": "Christmas kitty table, Ruhi and Myra slam down two perfect plum cakes: 'Plum cake, ghar ka bana!' / 'Mera bhi!' while Tanya hides her cake behind her back, chip GHAR KA: 3/3",
+        "variable": "a sitcom built like a reveal-per-shot: a falling GHAR KA chip with a see-it clue on every slice (price tag, bakery butter paper, burnt edge), 61 words and 10 shots for about 37 s",
+        "hypothesis": "the potluck 'ghar ka bana' fib is something every group has seen, so a sitcom with a moving chip should do better than the old sitcoms: skip under 35%, watched above 40%, and 3+ shares from the caption asking who brings the bakery cake"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Plum cake, ghar ka bana!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Mera bhi!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Achha? Pehle main kaatungi.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ruhi, neeche price tag? Teen sau chalis?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Woh toh plate ka hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aur Myra, butter paper pe Bake House kyun?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Paper unka hai, cake mera!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Mera thoda jal gaya.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Yeh sach mein ghar ka hai!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Jala hua, phir bhi?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Isiliye toh pata chala!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Tanya, ek piece aur! Ghar ka bana hai na!",
+          "beat": "button"
+        }
+      ],
+      "duration": 30.48,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 4,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type sitcom: the last four gang reels were door-arrivals (12-01-b), countdown (12-01-a), types-of (11-30-b) and news-bulletin (11-30-a), so sitcom is open; it is played with the reveal-per-shot chip that our winners share. Bank idea 'Christmas plum cake ghar ka bana' (score 9), used as written with Tanya's burnt cake as the only real one. Lead Shruti (last reel was Tanya-led); 4 characters, max 3 a shot. Game: every fake home made cake is caught by one see-it clue, ordinary (price tag), ordinary (bakery butter paper), flipped (the burnt cake is the real one). Every line reacts to the last (teen sau chalis? / woh toh plate ka hai; Bake House kyun? / paper unka, cake mera; jala hua, phir bhi? / isiliye pata chala). Claim before reveal: proud at the table first, caught after. Endings tried: (1) Shruti declares Tanya winner of a prize, flat; (2) Ruhi and Myra secretly peel off their tags, side joke; (3) kept: Ruhi asks Tanya for seconds with her own opening line, flipping 'ghar ka bana' from a fib to a compliment, which loops to shot 1. No ellipses; the silenceBefore line sits alone. Kind humour: a small potluck fib everyone forgives; no brand names. 61 spoken words, 10 shots, about 37 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-02-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-02-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-02-a-board.jpg",
+      "queue_id": "d86bf84f-5422-42cb-9c07-03eb9251b362",
+      "scheduled_ist": "2026-12-02 12:45",
+      "yt_id": "ZUXBiCnrQ9Y",
+      "yt_url": "https://youtube.com/shorts/ZUXBiCnrQ9Y",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
