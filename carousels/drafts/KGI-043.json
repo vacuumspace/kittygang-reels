@@ -1,0 +1,1890 @@
+{
+  "id": "KGI-043",
+  "n": 43,
+  "slug": "present-maam-school-days-roll-call-kitty-party-game",
+  "game": "Present Ma'am",
+  "tagline": "Roll number 7? Present ma'am!",
+  "candidates": [
+    {
+      "game": "Present Ma'am / Roll call, ma'am (bank 2026-12-02)",
+      "scores": {
+        "payoff": 4,
+        "laugh": 5,
+        "easy": 5,
+        "fresh": 4,
+        "fits": 5
+      },
+      "total": 23,
+      "note": "school-days nostalgia (our 90s nostalgia reel pulled 264 comments); a raised hand and a frozen silent room are easy to SEE on video; the Principal twist makes someone crack up and tell her worst school punishment, a ready comment prompt"
+    },
+    {
+      "game": "Santa Ki Chitthi (bank 2026-12-01)",
+      "scores": {
+        "payoff": 4,
+        "laugh": 5,
+        "easy": 4,
+        "fresh": 4,
+        "fits": 4
+      },
+      "total": 21,
+      "note": "great Christmas game, but needs writing first and its straight-face payoff is close to Reaction Mat Do (KGI-039); keep for mid December"
+    },
+    {
+      "game": "Baarah Baje Ka Lota (bank 2026-11-30)",
+      "scores": {
+        "payoff": 5,
+        "laugh": 4,
+        "easy": 5,
+        "fresh": 3,
+        "fits": 4
+      },
+      "total": 21,
+      "note": "a New Year countdown pass game works better in the last week of December"
+    },
+    {
+      "game": "Kitty Dictionary (bank 2026-11-27)",
+      "scores": {
+        "payoff": 3,
+        "laugh": 4,
+        "easy": 4,
+        "fresh": 3,
+        "fits": 4
+      },
+      "total": 18,
+      "note": "taboo-style word game, mostly talking, weaker to watch"
+    },
+    {
+      "game": "Jingle Pehchano 90s (bank 2026-11-29)",
+      "scores": {
+        "payoff": 2,
+        "laugh": 3,
+        "easy": 4,
+        "fresh": 4,
+        "fits": 4
+      },
+      "total": 17,
+      "note": "dropped: the fun is humming real ad tunes, which the animated reel cannot show or play"
+    }
+  ],
+  "cover_art": [
+    {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20,
+      "color": "ink",
+      "a": "middle"
+    },
+    {
+      "k": "text",
+      "x": 1080,
+      "y": 360,
+      "text": " ",
+      "size": 20,
+      "color": "ink",
+      "a": "middle"
+    },
+    {
+      "k": "svg",
+      "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "k": "person",
+      "x": 250,
+      "y": 230,
+      "s": 1,
+      "color": "pink",
+      "label": "Teacher"
+    },
+    {
+      "k": "svg",
+      "markup": "<g transform=\"translate(250 110) scale(0.55)\"><ellipse cx=\"0\" cy=\"8\" rx=\"124\" ry=\"58\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"124\" ry=\"58\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"92\" ry=\"40\" fill=\"#DDE1E7\" stroke=\"#8C93A0\" stroke-width=\"3\"/><path d=\"M-70 -18 Q-30 -34 20 -32\" stroke=\"#FFFFFF\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+    },
+    {
+      "k": "spoon",
+      "x": 340,
+      "y": 90,
+      "s": 0.8,
+      "rot": -30
+    },
+    {
+      "k": "text",
+      "x": 540,
+      "y": 120,
+      "text": "Roll no. 7!",
+      "size": 64,
+      "color": "pink",
+      "a": "middle"
+    },
+    {
+      "k": "arrow",
+      "x1": 430,
+      "y1": 170,
+      "x2": 660,
+      "y2": 170,
+      "color": "pink",
+      "w": 7
+    },
+    {
+      "k": "person",
+      "x": 830,
+      "y": 230,
+      "s": 1,
+      "color": "yel",
+      "label": "No. 7"
+    },
+    {
+      "k": "hand",
+      "x": 930,
+      "y": 80,
+      "s": 0.7,
+      "rot": -20
+    },
+    {
+      "k": "text",
+      "x": 830,
+      "y": 40,
+      "text": "Present ma'am!",
+      "size": 44,
+      "color": "ink",
+      "a": "middle"
+    }
+  ],
+  "need": {
+    "title": "Bas yeh 4 cheezein",
+    "body": "Sab ghar mein hai, kuch khareedna nahi.",
+    "items": [
+      {
+        "label": "Steel thaali",
+        "sub": "teacher ka register",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20,
+            "color": "ink",
+            "a": "middle"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20,
+            "color": "ink",
+            "a": "middle"
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 115) scale(1.05)\"><ellipse cx=\"0\" cy=\"8\" rx=\"124\" ry=\"58\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"124\" ry=\"58\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"92\" ry=\"40\" fill=\"#DDE1E7\" stroke=\"#8C93A0\" stroke-width=\"3\"/><path d=\"M-70 -18 Q-30 -34 20 -32\" stroke=\"#FFFFFF\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+          }
+        ]
+      },
+      {
+        "label": "Ek chammach",
+        "sub": "thaali bajane ke liye",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20,
+            "color": "ink",
+            "a": "middle"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20,
+            "color": "ink",
+            "a": "middle"
+          },
+          {
+            "k": "spoon",
+            "x": 150,
+            "y": 110,
+            "s": 1.6,
+            "rot": -35
+          }
+        ]
+      },
+      {
+        "label": "Roll number chits",
+        "sub": "1 se 20, do set",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20,
+            "color": "ink",
+            "a": "middle"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20,
+            "color": "ink",
+            "a": "middle"
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(110 170) scale(1)\"><path d=\"M-46 -40 L-30 -66 L-10 -44 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-6 -46 L14 -76 L28 -46 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M24 -42 L48 -64 L56 -40 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(235 80) rotate(8) scale(0.75)\"><rect x=\"-60\" y=\"-44\" width=\"120\" height=\"88\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"20\" text-anchor=\"middle\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"56\" fill=\"#E8458B\">7</text></g>"
+          }
+        ]
+      },
+      {
+        "label": "Toffee",
+        "sub": "monitor ka inaam",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20,
+            "color": "ink",
+            "a": "middle"
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20,
+            "color": "ink",
+            "a": "middle"
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 110) scale(1)\"><g transform=\"translate(-60 20) scale(1)\"><path d=\"M-40 0 L-70 -24 L-66 24 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M40 0 L70 -24 L66 24 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"44\" ry=\"28\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-22 -10 Q0 -20 22 -10\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g><g transform=\"translate(70 26) scale(1)\"><path d=\"M-40 0 L-70 -24 L-66 24 Z\" fill=\"#F2B233\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M40 0 L70 -24 L66 24 Z\" fill=\"#F2B233\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"44\" ry=\"28\" fill=\"#F2B233\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-22 -10 Q0 -20 22 -10\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g><g transform=\"translate(4 -30) scale(1)\"><path d=\"M-40 0 L-70 -24 L-66 24 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M40 0 L70 -24 L66 24 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"44\" ry=\"28\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-22 -10 Q0 -20 22 -10\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g></g>"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Host bani class teacher",
+      "body": "Sabko ek roll number chit do. Host teacher ban ke baithe.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 480,
+          "y": 300,
+          "s": 1.2,
+          "color": "pink",
+          "label": "Teacher"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(480 470) scale(0.7)\"><ellipse cx=\"0\" cy=\"8\" rx=\"124\" ry=\"58\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"124\" ry=\"58\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"92\" ry=\"40\" fill=\"#DDE1E7\" stroke=\"#8C93A0\" stroke-width=\"3\"/><path d=\"M-70 -18 Q-30 -34 20 -32\" stroke=\"#FFFFFF\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+        },
+        {
+          "k": "person",
+          "x": 140,
+          "y": 560,
+          "s": 0.8,
+          "color": "yel"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(140 370) rotate(-6) scale(0.6)\"><rect x=\"-60\" y=\"-44\" width=\"120\" height=\"88\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"20\" text-anchor=\"middle\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"56\" fill=\"#E8458B\">1</text></g>"
+        },
+        {
+          "k": "person",
+          "x": 820,
+          "y": 560,
+          "s": 0.8,
+          "color": "blue"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(820 370) rotate(6) scale(0.6)\"><rect x=\"-60\" y=\"-44\" width=\"120\" height=\"88\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"20\" text-anchor=\"middle\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"56\" fill=\"#E8458B\">2</text></g>"
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 90,
+          "text": "Class shuru!",
+          "size": 52,
+          "color": "pink",
+          "a": "middle"
+        }
+      ]
+    },
+    {
+      "title": "Thaali bajao, number bolo",
+      "body": "Host chammach se thaali bajaye aur katori se ek number bole.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(170 600) scale(0.9)\"><path d=\"M-46 -40 L-30 -66 L-10 -44 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-6 -46 L14 -76 L28 -46 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M24 -42 L48 -64 L56 -40 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(250 330) rotate(-8) scale(0.9)\"><rect x=\"-60\" y=\"-44\" width=\"120\" height=\"88\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"20\" text-anchor=\"middle\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"56\" fill=\"#E8458B\">7</text></g>"
+        },
+        {
+          "k": "arrow",
+          "x1": 190,
+          "y1": 520,
+          "x2": 230,
+          "y2": 400,
+          "color": "pink",
+          "w": 7
+        },
+        {
+          "k": "person",
+          "x": 520,
+          "y": 450,
+          "s": 1.3,
+          "color": "pink",
+          "label": "Teacher"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(760 520) scale(0.8)\"><ellipse cx=\"0\" cy=\"8\" rx=\"124\" ry=\"58\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"124\" ry=\"58\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"92\" ry=\"40\" fill=\"#DDE1E7\" stroke=\"#8C93A0\" stroke-width=\"3\"/><path d=\"M-70 -18 Q-30 -34 20 -32\" stroke=\"#FFFFFF\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+        },
+        {
+          "k": "spoon",
+          "x": 800,
+          "y": 420,
+          "s": 1,
+          "rot": -40
+        },
+        {
+          "k": "text",
+          "x": 800,
+          "y": 330,
+          "text": "Tann!",
+          "size": 48,
+          "color": "pink",
+          "a": "middle"
+        },
+        {
+          "k": "text",
+          "x": 520,
+          "y": 160,
+          "text": "Roll number 7!",
+          "size": 56,
+          "color": "ink",
+          "a": "middle"
+        }
+      ]
+    },
+    {
+      "title": "Present ma'am, ek school cheez",
+      "body": "Woh lady khadi ho, Present ma'am bole, 3 second mein school cheez bataye.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 300,
+          "y": 440,
+          "s": 1.4,
+          "color": "yel",
+          "label": "No. 7"
+        },
+        {
+          "k": "hand",
+          "x": 420,
+          "y": 190,
+          "s": 0.9,
+          "rot": -15
+        },
+        {
+          "k": "text",
+          "x": 640,
+          "y": 220,
+          "text": "Present ma'am!",
+          "size": 48,
+          "color": "ink",
+          "a": "start"
+        },
+        {
+          "k": "text",
+          "x": 640,
+          "y": 320,
+          "text": "Camlin box!",
+          "size": 52,
+          "color": "pink",
+          "a": "start"
+        },
+        {
+          "k": "tick",
+          "x": 860,
+          "y": 400,
+          "s": 0.6
+        },
+        {
+          "k": "timer",
+          "x": 760,
+          "y": 520,
+          "s": 0.6,
+          "text": "0:03"
+        }
+      ]
+    },
+    {
+      "title": "Dohraya ya late? Back bench!",
+      "body": "Cheez dohrayi ya 3 second nikle, toh woh back bench pe, bahar.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 220,
+          "y": 440,
+          "s": 1.3,
+          "color": "blue"
+        },
+        {
+          "k": "text",
+          "x": 220,
+          "y": 190,
+          "text": "Camlin box!",
+          "size": 42,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "cross",
+          "x": 420,
+          "y": 190,
+          "s": 0.6
+        },
+        {
+          "k": "text",
+          "x": 220,
+          "y": 120,
+          "text": "Pehle bol chuke!",
+          "size": 36,
+          "color": "mute",
+          "a": "middle"
+        },
+        {
+          "k": "arrow",
+          "x1": 360,
+          "y1": 430,
+          "x2": 600,
+          "y2": 430,
+          "color": "pink",
+          "w": 7
+        },
+        {
+          "k": "box",
+          "x": 780,
+          "y": 500,
+          "w": 260,
+          "h": 110,
+          "color": "mute",
+          "text": "Back bench"
+        },
+        {
+          "k": "person",
+          "x": 780,
+          "y": 300,
+          "s": 0.8,
+          "color": "blue"
+        }
+      ]
+    },
+    {
+      "title": "Principal aa rahi hai!",
+      "body": "Host yeh bole toh sab 15 second chup. Pehle hasi, out.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 0,
+          "y": 0,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "text",
+          "x": 960,
+          "y": 700,
+          "text": " ",
+          "size": 20,
+          "color": "ink",
+          "a": "middle"
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "person",
+          "x": 160,
+          "y": 460,
+          "s": 1,
+          "color": "pink"
+        },
+        {
+          "k": "text",
+          "x": 160,
+          "y": 290,
+          "text": "Shhh!",
+          "size": 44,
+          "color": "mute",
+          "a": "middle"
+        },
+        {
+          "k": "person",
+          "x": 400,
+          "y": 460,
+          "s": 1,
+          "color": "yel"
+        },
+        {
+          "k": "text",
+          "x": 400,
+          "y": 290,
+          "text": "Shhh!",
+          "size": 44,
+          "color": "mute",
+          "a": "middle"
+        },
+        {
+          "k": "person",
+          "x": 640,
+          "y": 460,
+          "s": 1,
+          "color": "blue"
+        },
+        {
+          "k": "text",
+          "x": 640,
+          "y": 280,
+          "text": "Hee hee!",
+          "size": 46,
+          "color": "pink",
+          "a": "middle"
+        },
+        {
+          "k": "cross",
+          "x": 640,
+          "y": 200,
+          "s": 0.6
+        },
+        {
+          "k": "timer",
+          "x": 860,
+          "y": 480,
+          "s": 0.6,
+          "text": "0:15"
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 90,
+          "text": "Principal aa rahi hai!",
+          "size": 50,
+          "color": "ink",
+          "a": "middle"
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "title": "Aakhri bachi lady jeeti",
+    "items": [
+      {
+        "ok": false,
+        "text": [
+          "Cheez dohrayi ya 3 second nikle?",
+          "Back bench, game se bahar."
+        ]
+      },
+      {
+        "ok": false,
+        "text": [
+          "Principal time pe hasi aayi?",
+          "Out, aur school ki saza sunao."
+        ]
+      },
+      {
+        "ok": false,
+        "text": [
+          "Galat number pe khadi ho gayi?",
+          "Woh bhi back bench!"
+        ]
+      },
+      {
+        "ok": true,
+        "text": [
+          "Aakhri bachi lady Class Monitor,",
+          "toffee usi ki!"
+        ]
+      }
+    ]
+  },
+  "levels": {
+    "title": "Aur mazedaar banao",
+    "items": [
+      [
+        "Har round ek topic do:",
+        "tiffin, stationery, PT period."
+      ],
+      [
+        "Do number ek saath bolo,",
+        "jo pehle khadi, wahi bolegi."
+      ],
+      [
+        "Class Monitor agli kitty mein",
+        "teacher banegi, thaali uski."
+      ]
+    ],
+    "tip": "Chits do set mein likho: ek sabko, ek katori mein host ke paas."
+  },
+  "comment_hint": "aapki saza?",
+  "caption": "Roll number bola toh khade ho, \"Present ma'am!\" bolo aur 3 second mein school ki cheez batao. Aur \"Principal aa rahi hai!\" pe hasi aayi toh out! School mein aapko sabse badi saza kya mili thi?",
+  "hashtags": [
+    "#kittyparty",
+    "#kittypartygames",
+    "#kittypartyideas",
+    "#ladieskitty",
+    "#partygames",
+    "#presentmaam",
+    "#schooldays"
+  ],
+  "web": {
+    "title": "Present Ma'am: School Days Roll Call Kitty Party Game",
+    "description": "Present Ma'am is a school-days roll call kitty party game: say Present ma'am, name a school memory in 3 seconds, stay quiet for the Principal. Rules, FAQ.",
+    "intro": "Present Ma'am is a school-days kitty party game where the host plays a strict class teacher and calls out roll numbers; the lady with that number stands, says \"Present ma'am!\" and names one thing from her school days (Camlin box, slam book, ink pen) within 3 seconds without repeating anything already said. Anyone who repeats or is too slow goes to the \"back bench\" and is out, and the last lady left becomes the Class Monitor and wins. The twist: when the host shouts \"Principal aa rahi hai!\", the whole room must stay silent for 15 seconds, and the first lady to giggle is out and must tell everyone her worst school punishment.",
+    "players": "8 to 20",
+    "time": "10 to 15 minutes",
+    "materials": [
+      "One steel thaali (plate) to use as the teacher's register and bell",
+      "One steel spoon to bang the thaali",
+      "Two sets of paper chits numbered 1 to 20: one set handed out, one set in a katori or bowl for the host",
+      "A few toffees as the prize",
+      "A phone timer for the 15 second silence (optional)"
+    ],
+    "steps": [
+      "Give every lady one roll number chit and keep the matching chits in a katori. The host sits in front as the class teacher with the thaali and spoon.",
+      "The host bangs the thaali with the spoon, draws a chit from the katori and calls out the roll number, for example \"Roll number 7!\"",
+      "The lady with that number stands up, says \"Present ma'am!\" and names one thing from her school days within 3 seconds, like a Camlin geometry box, slam book, Parle-G in the tiffin or a leaking ink pen.",
+      "If she repeats something already said or takes longer than 3 seconds, she moves to the back bench and is out. Her chit goes back in the katori only if you want a longer game.",
+      "At any moment the host can shout \"Principal aa rahi hai!\". Everyone must put a finger on their lips and stay completely silent for 15 seconds. The first lady to giggle or speak is out and must tell the room her worst school punishment.",
+      "Keep calling numbers until one lady is left. She becomes the Class Monitor and wins the toffees."
+    ],
+    "rules": [
+      "Answer within 3 seconds of saying \"Present ma'am!\".",
+      "No repeating an answer that anyone has already said.",
+      "If a lady stands up for the wrong roll number, she is out too.",
+      "During \"Principal aa rahi hai!\" the first to laugh or speak is out and shares her worst school punishment.",
+      "The last lady left is the Class Monitor and wins."
+    ],
+    "variations": [
+      "Topic rounds: only tiffin items in round 1, only stationery in round 2, only teachers' sayings in round 3.",
+      "Double call: the host calls two numbers at once and only the lady who stands first may answer.",
+      "Hindi teacher round: the host speaks only in shudh Hindi and every answer must be in Hindi too.",
+      "Monitor rule: the winner becomes the teacher at the next kitty and keeps the thaali."
+    ],
+    "tips": [
+      "Write the two sets of chits before the kitty so the game starts in a minute.",
+      "The host should play the strict teacher fully: glasses on the nose, a stern face, a loud \"Silence!\"",
+      "Call \"Principal aa rahi hai!\" when the room is laughing the most; that is when someone cracks.",
+      "Keep a list of answers on a phone if your group is big, so repeats are easy to catch.",
+      "Record the 15 second silence on video; the first giggle is the funniest clip of the kitty."
+    ],
+    "faq": [
+      {
+        "q": "How many players do you need for Present Ma'am?",
+        "a": "It works for 8 to 20 ladies plus one host who plays the teacher. With fewer than 8, give each lady two roll numbers."
+      },
+      {
+        "q": "What do you need to play Present Ma'am?",
+        "a": "A steel thaali, a spoon, two sets of paper chits numbered 1 to 20, a bowl and a few toffees. Nothing needs to be bought."
+      },
+      {
+        "q": "What school things can we say in Present Ma'am?",
+        "a": "Anything from your school days: Camlin box, slam book, Parle-G, ink pen, PT period, school bus, report card, tiffin box, Nataraj pencil, morning assembly."
+      },
+      {
+        "q": "Is this game good for a mixed age kitty?",
+        "a": "Yes. Every lady went to school, so 30 year olds and 55 year olds both have answers, and comparing them is half the fun."
+      },
+      {
+        "q": "How long does Present Ma'am take?",
+        "a": "About 10 to 15 minutes for 15 ladies, since each turn is only a few seconds and the silence twist is 15 seconds."
+      }
+    ]
+  },
+  "reel": {
+    "rev": 1,
+    "title": "Present Ma'am",
+    "gameSay": "प्रेज़ेंट मैम",
+    "logline": "Megha explains Present Ma'am step by step while Tanya and Ishita play it: the host calls a roll number, that lady says Present ma'am and names a school-days thing in 3 seconds, and on \"Principal aa rahi hai!\" the first to giggle is out.",
+    "experiment": {
+      "hook": "curiosity question about yesterday's kitty (\"sab Present ma'am kyun bol rahe the?\"), same hook type as KGI-041 and 042 so the change below is the only variable",
+      "variable": "topic: school-days nostalgia (our 90s nostalgia reel pulled 264 comments) with an elimination game and a silent freeze moment, and a caption question that asks for a personal story (worst school punishment) instead of a name",
+      "hypothesis": "a story question everyone has an answer to (school punishment) gets more comments than \"tag a name\", and the freeze-then-giggle action shot lowers skip % in the second half"
+    },
+    "shots": [
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "chars": [
+          {
+            "name": "Avika",
+            "x": 290,
+            "y": 1760,
+            "s": 2.1,
+            "turn": 0.5,
+            "pose": "thinking",
+            "mouth": "o"
+          },
+          {
+            "name": "Megha",
+            "x": 790,
+            "y": 1760,
+            "s": 2.1,
+            "turn": -0.5,
+            "pose": "cup",
+            "mouth": "flat",
+            "eyes": "half",
+            "poseAt": {
+              "at": 2.6,
+              "pose": "laughs",
+              "mouth": "laugh",
+              "eyes": "laugh"
+            }
+          }
+        ],
+        "stickers": [
+          {
+            "kind": "question",
+            "x": 300,
+            "y": 1000,
+            "at": 0.4
+          }
+        ],
+        "lines": [
+          {
+            "who": "Avika",
+            "text": "Megha, kal kitty mein sab \"Present ma'am\" kyun bol rahe the?",
+            "say": "मेघा, कल किटी में सब \"प्रेज़ेंट मैम\" क्यों बोल रहे थे?"
+          },
+          {
+            "who": "Megha",
+            "text": "Present Ma'am khela tha! Main step by step batati hun.",
+            "say": "प्रेज़ेंट मैम खेला था! में स्टेप बाय स्टेप बताती हूँ।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "KYA CHAHIYE",
+          "text": "Thaali, chammach, chits, toffee"
+        },
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 200,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "present",
+            "mouth": "flat"
+          }
+        ],
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ],
+            "at": 0.3,
+            "ring": {
+              "at": 0.6
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ],
+            "at": 0.9
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ],
+            "at": 1.4
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ],
+            "at": 1.9,
+            "ring": {
+              "at": 2.1
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.55,
+            "name": "ding",
+            "vol": 0.45
+          },
+          {
+            "at": 1,
+            "name": "pop",
+            "vol": 0.4
+          },
+          {
+            "at": 1.5,
+            "name": "pop",
+            "vol": 0.4
+          },
+          {
+            "at": 2.1,
+            "name": "chimes",
+            "vol": 0.4
+          }
+        ],
+        "hold": 0.6,
+        "lines": [
+          {
+            "who": "Megha",
+            "text": "Steel thaali, chammach, roll number chits aur toffee.",
+            "say": "स्टील थाली, चम्मच, रोल नंबर चिट्स और टॉफ़ी।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 1",
+          "text": "Sabko roll number, host teacher"
+        },
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat"
+          },
+          {
+            "name": "Tanya",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "mouth": "smile",
+            "from": [
+              -220,
+              1760
+            ],
+            "moveDur": 1
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "relaxed",
+            "mouth": "smirk",
+            "from": [
+              1300,
+              1760
+            ],
+            "moveDur": 1,
+            "moveAt": 0.2
+          }
+        ],
+        "hold": 0.4,
+        "lines": [
+          {
+            "who": "Megha",
+            "text": "Sabko roll number do, host teacher ban jaaye.",
+            "say": "सबको रोल नंबर दो, होस्ट टीचर बन जाए।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 2",
+          "text": "Thaali bajao, number bolo"
+        },
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ],
+            "ring": {
+              "at": 0.5
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat",
+            "poseAt": {
+              "at": 0.4,
+              "pose": "pointUp",
+              "mouth": "o",
+              "eyes": "open"
+            }
+          },
+          {
+            "name": "Tanya",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "mouth": "smile"
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "thinking",
+            "mouth": "smirk"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.5,
+            "name": "ding",
+            "vol": 0.5
+          }
+        ],
+        "lines": [
+          {
+            "who": "Megha",
+            "text": "Teacher thaali bajaye aur ek roll number bole.",
+            "say": "टीचर थाली बजाए और एक रोल नंबर बोले।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 3",
+          "text": "Present ma'am, ek school cheez"
+        },
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat"
+          },
+          {
+            "name": "Tanya",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "wave",
+            "mouth": "o"
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "relaxed",
+            "mouth": "smile"
+          }
+        ],
+        "lines": [
+          {
+            "who": "Megha",
+            "text": "Woh lady \"Present ma'am\" bole aur ek school cheez bataye.",
+            "say": "वो लेडी \"प्रेज़ेंट मैम\" बोले और एक स्कूल चीज़ बताए।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "dur": 2.6,
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ],
+            "ring": {
+              "at": 0.2
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ]
+          }
+        ],
+        "focus": {
+          "x": 380,
+          "y": 1300,
+          "z": 1.25,
+          "at": 0.2
+        },
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat",
+            "poseAt": {
+              "at": 0.1,
+              "pose": "pointUp",
+              "mouth": "o",
+              "eyes": "open"
+            }
+          },
+          {
+            "name": "Tanya",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "mouth": "smile",
+            "poseAt": [
+              {
+                "at": 0.6,
+                "pose": "wave",
+                "mouth": "o"
+              },
+              {
+                "at": 1.5,
+                "pose": "cheer",
+                "mouth": "laugh",
+                "eyes": "laugh"
+              }
+            ]
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "clapR",
+            "mouth": "smile"
+          }
+        ],
+        "pops": [
+          {
+            "text": "Roll no. 7!",
+            "x": 540,
+            "y": 960,
+            "at": 0.2,
+            "color": "red"
+          },
+          {
+            "text": "Present ma'am!",
+            "x": 300,
+            "y": 1040,
+            "at": 0.7,
+            "color": "green"
+          },
+          {
+            "text": "Camlin box! +1",
+            "x": 300,
+            "y": 1140,
+            "at": 1.4,
+            "color": "green"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.2,
+            "name": "ding",
+            "vol": 0.5
+          },
+          {
+            "at": 0.7,
+            "name": "whoosh",
+            "vol": 0.4
+          },
+          {
+            "at": 1.5,
+            "name": "chimes",
+            "vol": 0.5
+          },
+          {
+            "at": 1.9,
+            "name": "clap",
+            "vol": 0.4
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 4",
+          "text": "Dohraya ya late? Out!"
+        },
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat",
+            "poseAt": {
+              "at": 1.2,
+              "pose": "pointUp",
+              "mouth": "o",
+              "eyes": "open"
+            }
+          },
+          {
+            "name": "Tanya",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "mouth": "smile"
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "facepalm",
+            "mouth": "o",
+            "eyes": "half"
+          }
+        ],
+        "pops": [
+          {
+            "text": "Back bench!",
+            "x": 800,
+            "y": 1000,
+            "at": 1.4,
+            "color": "red"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 1.4,
+            "name": "boing",
+            "vol": 0.4
+          }
+        ],
+        "lines": [
+          {
+            "who": "Megha",
+            "text": "Teen second mein nahi bola ya dohraya, toh out.",
+            "say": "तीन सेकंड में नहीं बोला या दोहराया, तो आउट।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "TWIST",
+          "text": "Principal aa rahi hai!"
+        },
+        "chip": "SHHH! 15 SECOND CHUP",
+        "chipY": 620,
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ],
+            "ring": {
+              "at": 0.3
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "pointUp",
+            "prop": "phone",
+            "eyes": "open",
+            "mouth": "o"
+          },
+          {
+            "name": "Tanya",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "thinking",
+            "mouth": "flat",
+            "eyes": "open"
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "thinking",
+            "mouth": "flat",
+            "eyes": "open"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.3,
+            "name": "ding",
+            "vol": 0.5
+          }
+        ],
+        "lines": [
+          {
+            "who": "Megha",
+            "text": "Teacher bole \"Principal aa rahi hai\", toh pandrah second chup.",
+            "say": "टीचर बोले \"प्रिंसिपल आ रही हे\", तो पंद्रह सेकंड चुप।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "dur": 2.8,
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ]
+          }
+        ],
+        "focus": {
+          "x": 700,
+          "y": 1300,
+          "z": 1.25,
+          "at": 0.2
+        },
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half",
+            "mouth": "flat",
+            "poseAt": {
+              "at": 1.6,
+              "pose": "pointUp",
+              "mouth": "o",
+              "eyes": "open"
+            }
+          },
+          {
+            "name": "Tanya",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "thinking",
+            "mouth": "flat",
+            "eyes": "half"
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "thinking",
+            "mouth": "flat",
+            "eyes": "open",
+            "poseAt": [
+              {
+                "at": 1.1,
+                "pose": "laughs",
+                "mouth": "laugh",
+                "eyes": "laugh"
+              },
+              {
+                "at": 2,
+                "pose": "facepalm",
+                "mouth": "o",
+                "eyes": "half"
+              }
+            ]
+          }
+        ],
+        "pops": [
+          {
+            "text": "Shhh...",
+            "x": 300,
+            "y": 1000,
+            "at": 0.2,
+            "color": "green"
+          },
+          {
+            "text": "Hasi aayi! OUT",
+            "x": 790,
+            "y": 980,
+            "at": 1.2,
+            "color": "red"
+          }
+        ],
+        "stickers": [
+          {
+            "kind": "exclaim",
+            "x": 930,
+            "y": 1040,
+            "at": 1.2,
+            "s": 0.6
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.2,
+            "name": "tick",
+            "vol": 0.35
+          },
+          {
+            "at": 1.1,
+            "name": "giggle",
+            "vol": 0.5
+          },
+          {
+            "at": 1.7,
+            "name": "haww",
+            "vol": 0.45
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "JEET",
+          "text": "Aakhri bachi lady: Class Monitor"
+        },
+        "confetti": 0.3,
+        "chip": "TANYA: CLASS MONITOR",
+        "chipY": 640,
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1450,
+              320,
+              170
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              570,
+              1410,
+              120,
+              80
+            ]
+          },
+          {
+            "need": 2,
+            "box": [
+              380,
+              1250,
+              150,
+              140
+            ]
+          },
+          {
+            "need": 3,
+            "box": [
+              550,
+              1270,
+              150,
+              110
+            ],
+            "grab": {
+              "who": "Tanya",
+              "at": 0,
+              "dur": 0.01,
+              "pose": "cheer"
+            }
+          }
+        ],
+        "chars": [
+          {
+            "name": "Megha",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "clapR",
+            "eyes": "laugh",
+            "mouth": "laugh"
+          },
+          {
+            "name": "Tanya",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "cheer",
+            "mouth": "laugh",
+            "eyes": "laugh"
+          },
+          {
+            "name": "Ishita",
+            "x": 800,
+            "y": 1760,
+            "s": 2,
+            "turn": -0.5,
+            "pose": "clapL",
+            "mouth": "smile"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.3,
+            "name": "clap",
+            "vol": 0.4
+          }
+        ],
+        "lines": [
+          {
+            "who": "Megha",
+            "text": "Aakhri bachi lady Class Monitor, toffee usi ki.",
+            "say": "आख़िरी बची लेडी क्लास मॉनिटर, टॉफ़ी उसी की।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "chars": [
+          {
+            "name": "Avika",
+            "x": 290,
+            "y": 1760,
+            "s": 2.1,
+            "turn": 0.5,
+            "pose": "cheer",
+            "mouth": "laugh"
+          },
+          {
+            "name": "Megha",
+            "x": 790,
+            "y": 1760,
+            "s": 2.1,
+            "turn": -0.5,
+            "pose": "laughs",
+            "mouth": "laugh",
+            "eyes": "laugh"
+          }
+        ],
+        "hold": 1,
+        "lines": [
+          {
+            "who": "Avika",
+            "text": "Wah! Is Sunday ki kitty mein yahi khelenge.",
+            "say": "वाह! इस संडे की किटी में यही खेलेंगे।",
+            "beat": "button"
+          }
+        ]
+      }
+    ]
+  }
+}
