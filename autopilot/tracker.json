@@ -17900,6 +17900,155 @@
       "yt_id": "ZUXBiCnrQ9Y",
       "yt_url": "https://youtube.com/shorts/ZUXBiCnrQ9Y",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KG-2026-12-02-b",
+      "created": "2026-12-02",
+      "title": "Kitty cancel bola, sab free!",
+      "format": "Group chat: Tanya asks the kitty group 25 ya 1 for the December kitty, chat screens with home cutaways, a moving AA RAHI chip, the cancel threat flips every excuse, door ending",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Ruhi",
+        "Myra",
+        "Shruti"
+      ],
+      "caption": "Kitty ki date poochho toh sab busy, kitty cancel bolo toh sab free. Har group mein yahi hota hai na? Tag your Tanya!",
+      "status": "queued",
+      "idea": "Christmas and New Year are both Fridays; Tanya asks the group which day for the December kitty and every friend has an excuse for both days, so Tanya types that this month's kitty is cancelled, every excuse vanishes in seconds, and on the 25th they are all at her door asking about the 1st too.",
+      "beats": "hook: Christmas and New Year both Friday / setup: Tanya asks 25 ya 1 / esc: Ruhi's carol show, Myra's saas, Shruti's geyser man on both days / turn: Tanya types kitty cancel, every excuse folds (papa le jayenge, saas ko le aaungi, geyser wala wait karega) / button: on the 25th at her door, '1 ko bhi aaogi?' 'Haan!', 25 ya 1 becomes 25 aur 1",
+      "experiment": {
+        "type": "group-chat",
+        "hook": "Tanya on the sofa holding two calendar pages, both Fridays circled: 'Christmas Friday, naya saal bhi Friday!' with the chip '25 YA 1? AA RAHI: 0'",
+        "variable": "first group-chat since the October flop, rebuilt with the winners' ingredients: a live AA RAHI chip on every shot, chat screens cut with a home cutaway, one see-it twist (the burst of replies after 'cancel'), 66 words in 10 shots for about 35 s",
+        "hypothesis": "December kitty date fights happen in every group this week, so a group-chat built like our door reels should get skip under 35% and watched above 35%, and the 'kitty cancel bolo, sab free' caption should get 3+ shares (the October group-chat got skip 70.9% and 0 shares)"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Christmas Friday, naya saal bhi Friday!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "phone",
+          "who": "Tanya",
+          "line": "25 ya 1? Bolo!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "phone",
+          "who": "Ruhi",
+          "line": "Arre, 25 ko carol show hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "phone",
+          "who": "Myra",
+          "line": "1 ko saas ke ghar!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "phone",
+          "who": "Tanya",
+          "line": "1 bhi gaya?",
+          "beat": ""
+        },
+        {
+          "shot": 4,
+          "kit": "phone",
+          "who": "Tanya",
+          "line": "Shruti? Tu toh free hai na?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Dono din geyser wala aayega.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dono din?!",
+          "beat": ""
+        },
+        {
+          "shot": 6,
+          "kit": "phone",
+          "who": "Tanya",
+          "line": "Theek hai. Is mahine kitty cancel.",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "phone",
+          "who": "Ruhi",
+          "line": "Nahi nahi! Carol show papa dekh lenge!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "phone",
+          "who": "Myra",
+          "line": "Saas ko bhi yahin le aaungi!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Geyser wala wait kar lega!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Toh 1 ko bhi aaogi?",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "ALL",
+          "line": "Haan!",
+          "beat": "button"
+        }
+      ],
+      "duration": 29.27,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 5,
+        "character": 4,
+        "shareable": 5,
+        "total": 53,
+        "notes": "Type group-chat: the last four gang reels were sitcom (12-02-a), door-arrivals (12-01-b), countdown (12-01-a) and types-of (11-30-b), so group-chat is open and gets its first retest since the October flop, now with the moving chip, short shots and a see-it twist our winners share. Bank idea 'Christmas Friday, New Year Friday, December kitty kab?' (score 8), adapted: instead of Tanya simply saying 'dono din', the twist is the cancel threat that makes every excuse fold, a moment every kitty admin knows. Lead Tanya (last reel was Shruti-led); 4 characters, max 3 a shot, Myra is a voice in the last shot. Game: real excuse, real excuse, absurd excuse (geyser man on both days), then all three fold in the same order. Every line reacts to the last (25 ya 1? / carol show; 1 ko saas ke ghar / 1 bhi gaya?; tu toh free hai na? / geyser wala; dono din?!). Claim before reveal: Tanya hopeful with two Fridays, then loses both. Endings tried: (1) Tanya types 'Dono din!' as in the bank, no twist; (2) Tanya un-cancels and nobody replies, sour; (3) kept: at the door on the 25th she asks about the 1st and all say haan, flipping '25 ya 1?' into '25 aur 1!'. The silenceBefore line sits alone, no ellipses, two-line shots at 8 words or fewer. Kind humour: friends caught being busy, no money troubles. 66 spoken words, 10 shots, about 35 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-02-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-02-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-02-b-board.jpg",
+      "queue_id": "96a71c0d-b581-4c59-90fc-81cf9dfeb9c9",
+      "scheduled_ist": "2026-12-02 20:37",
+      "yt_id": "CwaW4kT-q6Y",
+      "yt_url": "https://youtube.com/shorts/CwaW4kT-q6Y",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
