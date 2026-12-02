@@ -1,0 +1,200 @@
+{
+  "id": "KG-2026-12-02-b",
+  "title": "Kitty cancel bola, sab free!",
+  "format": "Group chat: Tanya asks the kitty group 25 ya 1 for the December kitty, chat screens with home cutaways, a moving AA RAHI chip, the cancel threat flips every excuse, door ending",
+  "idea": "Christmas and New Year are both Fridays; Tanya asks the group which day for the December kitty and every friend has an excuse for both days, so Tanya types that this month's kitty is cancelled, every excuse vanishes in seconds, and on the 25th they are all at her door asking about the 1st too.",
+  "logline": "Nobody in the group can come to the December kitty on the 25th or the 1st, until Tanya writes 'kitty cancel' and suddenly everyone is free on both days.",
+  "game": "every friend has a real excuse, and the cancel message makes each excuse fold the same way",
+  "experiment": {
+    "type": "group-chat",
+    "hook": "Tanya on the sofa holding two calendar pages, both Fridays circled: 'Christmas Friday, naya saal bhi Friday!' with the chip '25 YA 1? AA RAHI: 0'",
+    "variable": "first group-chat since the October flop, rebuilt with the winners' ingredients: a live AA RAHI chip on every shot, chat screens cut with a home cutaway, one see-it twist (the burst of replies after 'cancel'), 66 words in 10 shots for about 35 s",
+    "hypothesis": "December kitty date fights happen in every group this week, so a group-chat built like our door reels should get skip under 35% and watched above 35%, and the 'kitty cancel bolo, sab free' caption should get 3+ shares (the October group-chat got skip 70.9% and 0 shares)"
+  },
+  "mute": [
+    "chip 25 YA 1? AA RAHI: 0: Tanya on her sofa holds two calendar pages, Christmas and New Year, both Friday",
+    "chat screen: Tanya asks the group 25 ya 1, Ruhi says 25 is her daughter's carol show",
+    "chat screen, chip 25: NAHI 1: NAHI: Myra says the 1st is at her saas's house, Tanya is losing both days",
+    "chat screen: Tanya asks Shruti if at least she is free",
+    "Shruti at home with a bucket of cold water: the geyser man is coming on both days, Tanya cannot believe it",
+    "chat screen, chip KITTY: CANCEL?: a quiet pause, Tanya types that this month's kitty is cancelled",
+    "chat screen, chip AA RAHI: 1: Ruhi replies at once, papa will take the kid to the carol show",
+    "chat screen, chip AA RAHI: 2: Myra will bring her saas to the kitty",
+    "chip AA RAHI: 3: Shruti, bucket in hand, says the geyser man can wait",
+    "chip 25 AUR 1! AA RAHI: 3/3: 25th, the friends ring Tanya's bell with gifts, she asks about the 1st, everyone says haan"
+  ],
+  "beats": "hook: Christmas and New Year both Friday / setup: Tanya asks 25 ya 1 / esc: Ruhi's carol show, Myra's saas, Shruti's geyser man on both days / turn: Tanya types kitty cancel, every excuse folds (papa le jayenge, saas ko le aaungi, geyser wala wait karega) / button: on the 25th at her door, '1 ko bhi aaogi?' 'Haan!', 25 ya 1 becomes 25 aur 1",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 4,
+    "shareable": 5,
+    "total": 53,
+    "notes": "Type group-chat: the last four gang reels were sitcom (12-02-a), door-arrivals (12-01-b), countdown (12-01-a) and types-of (11-30-b), so group-chat is open and gets its first retest since the October flop, now with the moving chip, short shots and a see-it twist our winners share. Bank idea 'Christmas Friday, New Year Friday, December kitty kab?' (score 8), adapted: instead of Tanya simply saying 'dono din', the twist is the cancel threat that makes every excuse fold, a moment every kitty admin knows. Lead Tanya (last reel was Shruti-led); 4 characters, max 3 a shot, Myra is a voice in the last shot. Game: real excuse, real excuse, absurd excuse (geyser man on both days), then all three fold in the same order. Every line reacts to the last (25 ya 1? / carol show; 1 ko saas ke ghar / 1 bhi gaya?; tu toh free hai na? / geyser wala; dono din?!). Claim before reveal: Tanya hopeful with two Fridays, then loses both. Endings tried: (1) Tanya types 'Dono din!' as in the bank, no twist; (2) Tanya un-cancels and nobody replies, sour; (3) kept: at the door on the 25th she asks about the 1st and all say haan, flipping '25 ya 1?' into '25 aur 1!'. The silenceBefore line sits alone, no ellipses, two-line shots at 8 words or fewer. Kind humour: friends caught being busy, no money troubles. 66 spoken words, 10 shots, about 35 s."
+  },
+  "cover": {
+    "shot": 6,
+    "at": 0.9,
+    "title": ["Kitty cancel bola,", "sab free ho gayi!"]
+  },
+  "caption": "Kitty ki date poochho toh sab busy, kitty cancel bolo toh sab free. Har group mein yahi hota hai na? Tag your Tanya!",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#decemberkitty", "#christmaskitty", "#kittypartyfun", "#groupchat"],
+  "ambience": { "name": "crowd", "vol": 0.06 },
+  "shots": [
+    {
+      "kit": "scene", "set": "living",
+      "chip": "25 YA 1? · AA RAHI: 0", "chipY": 600, "camera": "punch",
+      "clock": { "h": 9, "m": 0 },
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "open", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Calendar page", "x": 250, "y": 1250, "s": 1.3, "at": 0.1, "rot": -8 },
+        { "name": "Calendar page", "x": 830, "y": 1250, "s": 1.3, "at": 0.9, "rot": 8 },
+        { "name": "Chai kettle", "x": 900, "y": 1830, "s": 1.0 }
+      ],
+      "stickers": [{ "kind": "question", "x": 540, "y": 700, "at": 1.4, "s": 1 }],
+      "hold": 0.1,
+      "lines": [
+        { "who": "Tanya", "text": "Christmas Friday, naya saal bhi Friday!", "say": "क्रिसमस फ्राइडे, नया साल भी फ्राइडे!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "phone", "title": "Kitty Gang", "camera": "still",
+      "chip": "25 YA 1? · AA RAHI: 0", "chipY": 200,
+      "chat": [
+        ["Tanya", "December kitty: 25 ya 1? Bolo!", 1, "9:02 PM", 0.1],
+        ["Ruhi", "25 ko Pihu ka school carol show hai", 0, "9:03 PM", 1.2]
+      ],
+      "hold": 0.1,
+      "lines": [
+        { "who": "Tanya", "text": "25 ya 1? Bolo!", "say": "पच्चीस या एक? बोलो!", "beat": "setup" },
+        { "who": "Ruhi", "text": "Arre, 25 ko carol show hai!", "say": "अरे, पच्चीस को कैरल शो है!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "phone", "title": "Kitty Gang", "camera": "still",
+      "chip": "25: NAHI · 1: NAHI", "chipY": 200,
+      "chat": [
+        ["Ruhi", "25 ko Pihu ka school carol show hai", 0, "9:03 PM", 0],
+        ["Myra", "1 Jan saas ke ghar, sorry didi", 0, "9:04 PM", 0.2]
+      ],
+      "hold": 0.1,
+      "lines": [
+        { "who": "Myra", "text": "1 ko saas ke ghar!", "say": "एक को सास के घर!", "beat": "escalation", "gap": 0.3 },
+        { "who": "Tanya", "text": "1 bhi gaya?", "say": "एक भी गया?" }
+      ]
+    },
+    {
+      "kit": "phone", "title": "Kitty Gang", "camera": "still",
+      "chip": "25: NAHI · 1: NAHI", "chipY": 200,
+      "typing": "Shruti",
+      "chat": [
+        ["Myra", "1 Jan saas ke ghar, sorry didi", 0, "9:04 PM", 0],
+        ["Tanya", "Shruti? Tu toh free hai na?", 1, "9:05 PM", 0.2]
+      ],
+      "hold": 0.1,
+      "lines": [
+        { "who": "Tanya", "text": "Shruti? Tu toh free hai na?", "say": "श्रुति? तू तो फ्री है ना?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "25: NAHI · 1: NAHI", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "phone", "turn": -0.2, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Bucket", "x": 250, "y": 1830, "s": 1.3 },
+        { "name": "Calendar page", "x": 840, "y": 1250, "s": 1.1, "at": 0.2, "rot": 6 }
+      ],
+      "stickers": [{ "kind": "exclaim", "x": 820, "y": 860, "at": 1.6, "s": 1 }],
+      "hold": 0.1,
+      "lines": [
+        { "who": "Shruti", "text": "Dono din geyser wala aayega.", "say": "दोनों दिन गीज़र वाला आएगा।", "beat": "escalation", "punch": true, "gap": 0.05 },
+        { "who": "Tanya", "text": "Dono din?!", "say": "दोनों दिन?!" }
+      ]
+    },
+    {
+      "kit": "phone", "title": "Kitty Gang", "camera": "still",
+      "chip": "KITTY: CANCEL?", "chipY": 200, "music": false,
+      "chat": [
+        ["Shruti", "Dono din geyser wala aayega", 0, "9:06 PM", 0],
+        ["Tanya", "Theek hai. Is mahine kitty CANCEL.", 1, "9:08 PM", 0.7]
+      ],
+      "hold": 0.2,
+      "lines": [
+        { "who": "Tanya", "text": "Theek hai. Is mahine kitty cancel.", "say": "ठीक है। इस महीने किटी कैंसल।", "beat": "turn", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "phone", "title": "Kitty Gang", "camera": "punch",
+      "chip": "AA RAHI: 1", "chipY": 200,
+      "chat": [
+        ["Tanya", "Theek hai. Is mahine kitty CANCEL.", 1, "9:08 PM", 0],
+        ["Ruhi", "NAHI NAHI! 25 chalega!", 0, "9:08 PM", 0.1],
+        ["Ruhi", "Show papa dekh lenge", 0, "9:08 PM", 0.8]
+      ],
+      "hold": 0.1,
+      "lines": [
+        { "who": "Ruhi", "text": "Nahi nahi! Carol show papa dekh lenge!", "say": "नहीं नहीं! कैरल शो पापा देख लेंगे!", "beat": "turn", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "phone", "title": "Kitty Gang", "camera": "still",
+      "chip": "AA RAHI: 2", "chipY": 200,
+      "chat": [
+        ["Ruhi", "Show papa dekh lenge", 0, "9:08 PM", 0],
+        ["Myra", "1 bhi chalega!!", 0, "9:08 PM", 0.1],
+        ["Myra", "Saas ko bhi le aaungi", 0, "9:08 PM", 0.7]
+      ],
+      "hold": 0.1,
+      "lines": [
+        { "who": "Myra", "text": "Saas ko bhi yahin le aaungi!", "say": "सास को भी यहीं ले आऊँगी!", "beat": "turn", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "AA RAHI: 3", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "phone", "turn": 0.2, "eyes": "open", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Bucket", "x": 250, "y": 1830, "s": 1.3 },
+        { "name": "Gift box", "x": 850, "y": 1830, "s": 1.1, "at": 0.3 }
+      ],
+      "hold": 0.2,
+      "lines": [
+        { "who": "Shruti", "text": "Geyser wala wait kar lega!", "say": "गीज़र वाला वेट कर लेगा!", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "entrance",
+      "chip": "25 AUR 1! · AA RAHI: 3/3", "chipY": 600,
+      "clock": { "h": 4, "m": 0 },
+      "sfx": [{ "at": 0.1, "name": "doorbell", "vol": 0.5 }],
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 700, "y": 1460, "s": 2.1, "pose": "wave", "turn": -0.5, "eyes": "laugh", "mouth": "smile", "from": [1150, 1460], "moveAt": 0, "moveDur": 0.4 },
+        { "name": "Shruti", "x": 900, "y": 1470, "s": 2.05, "pose": "hold", "turn": -0.5, "eyes": "open", "mouth": "smile", "from": [1250, 1470], "moveAt": 0.1, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Fairy lights", "x": 540, "y": 560, "s": 1.6 },
+        { "name": "Gift box", "x": 820, "y": 1640, "s": 1.0, "at": 0.3 }
+      ],
+      "hold": 0.6,
+      "lines": [
+        { "who": "Tanya", "text": "Toh 1 ko bhi aaogi?", "say": "तो एक को भी आओगी?", "beat": "button", "gap": 0.1 },
+        { "who": "ALL", "text": "Haan!", "say": "हाँ!", "beat": "button" }
+      ]
+    }
+  ]
+}
