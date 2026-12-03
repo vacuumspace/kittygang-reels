@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-02T15:15:01.607Z",
+ "updated": "2026-12-03T02:48:34.827Z",
  "days": [
-  {
-   "date": "2026-12-02",
-   "day": "Wed, 2 Dec",
-   "times": [
-    "12:30 AM",
-    "12 PM",
-    "3 PM",
-    "4 PM",
-    "7 PM",
-    "9 PM",
-    "11 PM"
-   ],
-   "theme": {
-    "id": "gajarkahalwa",
-    "name": "Gajar Ka Halwa",
-    "pack": "themes/gajarkahalwa/v1",
-    "sounds": "sounds/gajarkahalwa/v2",
-    "colors": {
-     "accent": "#E0501C",
-     "accentDeep": "#9E2E08",
-     "gameInk": "#FFFFFF"
-    },
-    "reactions": [
-     "fire",
-     "crazy",
-     "ghost",
-     "crying",
-     "love"
-    ],
-    "ticketGroups": [
-     {
-      "name": "Gajar",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Kadhai",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Khoya",
-      "points": 50,
-      "numbers": 3
-     },
-     {
-      "name": "Badaam",
-      "points": 50,
-      "numbers": 4
-     }
-    ],
-    "art": {
-     "home": [
-      "gh_3",
-      "gh_4",
-      "gh_0",
-      "gh_1",
-      "gh_2"
-     ],
-     "housie": [
-      "gs_1",
-      "gs_2",
-      "gs_0"
-     ],
-     "mascotBall": [
-      "sc_1",
-      "sc_0"
-     ],
-     "particles": []
-    }
-   }
-  },
   {
    "date": "2026-12-03",
    "day": "Thu, 3 Dec",
@@ -201,6 +129,76 @@
       "gh_1",
       "gh_2",
       "gh_0"
+     ],
+     "housie": [
+      "gs_0",
+      "gs_1"
+     ],
+     "mascotBall": [
+      "sc_1",
+      "sc_0"
+     ],
+     "particles": []
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat, 5 Dec",
+   "times": [
+    "12:30 AM",
+    "12 PM",
+    "3 PM",
+    "4 PM",
+    "7 PM",
+    "9 PM",
+    "11 PM"
+   ],
+   "theme": {
+    "id": "shaadikipacking",
+    "name": "Shaadi Ki Packing",
+    "pack": "themes/shaadikipacking/v1",
+    "sounds": "sounds/shaadikipacking/v2",
+    "colors": {
+     "accent": "#2B3A67",
+     "accentDeep": "#1A2444",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Trolley",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Lehenga Bag",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Gift Pack",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Shagun",
+      "points": 50,
+      "numbers": 3
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_2",
+      "gh_3",
+      "gh_0",
+      "gh_1"
      ],
      "housie": [
       "gs_0",
