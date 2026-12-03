@@ -1,0 +1,257 @@
+{
+  "id": "KG-2026-12-03-a",
+  "title": "Winter vacation ki kitty, 4 type!",
+  "format": "Types-of: Shruti, the budget queen, reads the group's winter vacation question at a Housie kitty, a TYPE n/4 chip that moves every shot, each type a small exchange with a reaction, and Shruti turns out to be type 4",
+  "idea": "At a December Housie kitty Shruti asks the gang their winter vacation plans: Myra booked Shimla in August but does not know the school dates, Ruhi goes to nani ke ghar and her suitcase was never unpacked from last year, Tina stays home for tuition (her own French class); Shruti scolds the spending, then shows her only plan: a kitty Goa trip, kids with papa.",
+  "logline": "Shruti teases the gang's winter vacation plans as too costly, then pulls out her own: a kitty girls' trip to Goa with the kids left with papa.",
+  "game": "every mummy's family vacation plan has a funny catch",
+  "experiment": {
+    "type": "types-of",
+    "hook": "Housie paused, Shruti reads the group question off her phone \"Winter vacation ka plan bana? Bolo!\" and Myra is already waving her phone \"Main! Shimla!\", chip WINTER VACATION: 4 TYPE MUMMY",
+    "variable": "types-of with the budget queen (Shruti) as narrator and type 4, her catchphrase \"Itna kharcha kyun?\" set up as the claim before her own Goa reveal, and a button where the guests throw their own lines back (Main! Main!, suitcase ready) on the winter vacation planning every mother is doing this week",
+    "hypothesis": "types-of tied to what is happening at home this week holds our shares record (pre-boards: 11); winter vacation is just as universal, so skip under 33%, watched above 35% at about 38 s, and 5+ shares as mothers tag the August-booking and packed-suitcase friends"
+  },
+  "mute": [
+    "Housie table, chip WINTER VACATION: 4 TYPE MUMMY: Shruti reads her phone, Myra waves her phone, excited",
+    "chip TYPE 1: AUGUST SE BOOKED: Myra proud, she booked Shimla in August",
+    "chip TYPE 1: TICKET HAI, DATE NAHI: Shruti asks when school is off, Myra has no idea",
+    "chip TYPE 2: NANI KE GHAR: Ruhi with a suitcase at her feet, Shruti points at it",
+    "chip TYPE 2: PACKED SINCE 2025: Ruhi never unpacked it from last year",
+    "chip TYPE 3: GHAR PE, TUITION: Tina sighs, staying home for tuition, Shruti assumes it is for the kids",
+    "chip TYPE 3: TUITION TINA KI: it is Tina's own French class",
+    "chip TYPE 4: ?: Ruhi turns to Shruti, Shruti says it all costs too much",
+    "chip TYPE 4: SIRF KITTY TRIP, GOA: Shruti holds up a printed Goa plan, a plane and palm, kids stay with papa",
+    "chip GOA: SEAT 4/4: Myra waves the same way as the opening, Ruhi points at her ready suitcase"
+  ],
+  "beats": "hook: Shruti reads the group's vacation question, Myra already waving / esc: type 1 Myra Shimla booked in August, no school dates; type 2 Ruhi nani ke ghar, suitcase packed since last year; type 3 Tina home for tuition, her own French class / turn: Shruti \"Itna kharcha kyun?\" then shows a kitty Goa trip, kids with papa / button: Myra \"Main! Main! Goa!\" mirrors the hook, Ruhi \"Suitcase toh ready hai\"",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type types-of: the last 4 gang reels were countdown (12-01-a), door-arrivals (12-01-b), sitcom (12-02-a) and group-chat (12-02-b); LEARNINGS asks for types-of tied to this week's season every 2nd or 3rd reel (last one 11-30-b) and it holds the shares and saves records. Bank idea (winter vacation, 4 mummy types, score 9) used with Shruti as narrator and type 4 in place of Tanya, who led the last reel. 4 characters, max 3 a shot. Every line answers the one before (Chhutti kab se hai? / Woh toh pata nahi; Suitcase abhi se? / Pichhle saal se khola hi nahi; Bachchon ki? / Nahi, meri; Aur tum? / Itna kharcha kyun?). Real details: Shimla booked in August, nani ke ghar, the suitcase from last year, French class, Goa, papa ke saath. Claim before reveal: Shruti's catchphrase then her Goa printout. Twist is see-it (the printout, chip). Endings tried: Shruti's husband calls asking where the kids go (needs a 5th voice), the gang cancels their family trips (too long), Myra mirrors the hook and Ruhi's suitcase pays off (kept: loops to the start). Three punchlines. About 70 words, 10 shots, no silenceBefore, two-line shots at 8 words or fewer."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 0.8,
+    "title": [
+      "Winter vacation:",
+      "4 type ki mummy"
+    ]
+  },
+  "caption": "Winter vacation ka plan poochho toh har kitty mein yeh 4 mummy pakka milti hain. Aap kaunsi type ho? 1, 2, 3 ya 4? Tag your Goa wali Shruti!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#wintervacation",
+    "#momlife",
+    "#girlstrip",
+    "#housie"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "WINTER VACATION: 4 TYPE MUMMY",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "phone", "turn": 0.4, "eyes": "open", "mouth": "smile" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2, "pose": "wave", "turn": -0.5, "eyes": "open", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Housie ticket", "x": 960, "y": 1830, "s": 1 },
+        { "name": "Cutting chai", "x": 140, "y": 1840, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Winter vacation ka plan bana? Bolo!", "say": "विंटर वेकेशन का प्लान बना? बोलो!", "beat": "hook", "gap": 0.05 },
+        { "who": "Myra", "text": "Main! Shimla!", "say": "मैं! शिमला!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 1: AUGUST SE BOOKED",
+      "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.15, "pose": "phone2", "turn": 0, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Hills", "x": 880, "y": 1300, "s": 1, "at": 0.2 }
+      ],
+      "stickers": [{ "kind": "plane", "x": 820, "y": 760, "at": 0.3, "s": 1 }],
+      "lines": [
+        { "who": "Myra", "text": "August mein hi book kar liya tha!", "say": "अगस्त में ही बुक कर लिया था!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 1: TICKET HAI, DATE NAHI",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "relaxed", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Calendar page", "x": 560, "y": 1300, "s": 1, "at": 0.2 }
+      ],
+      "stickers": [{ "kind": "question", "x": 820, "y": 820, "at": 1.2, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Chhutti kab se hai?", "say": "छुट्टी कब से है?", "beat": "escalation", "gap": 0.4 },
+        { "who": "Myra", "text": "Woh toh pata nahi.", "say": "वो तो पता नहीं।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 2: NANI KE GHAR",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "talkR", "turn": 0.5, "eyes": "half", "mouth": "smile" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Shopping bags", "x": 140, "y": 1840, "s": 1.1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Hum? Nani ke ghar. Har saal.", "say": "हम? नानी के घर। हर साल।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Shruti", "text": "Suitcase abhi se?", "say": "सूटकेस अभी से?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 2: PACKED SINCE 2025",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.15, "pose": "hips", "turn": 0, "eyes": "open", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Shopping bags", "x": 860, "y": 1840, "s": 1.1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Pichhle saal se khola hi nahi!", "say": "पिछले साल से खोला ही नहीं!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 3: GHAR PE, TUITION",
+      "chipY": 600,
+      "chars": [
+        { "name": "Tina", "x": 300, "y": 1730, "s": 2.05, "pose": "relaxed", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Handbag", "x": 140, "y": 1840, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tina", "text": "Darling, ghar pe hi. Tuition hai.", "say": "डार्लिंग, घर पे ही। ट्यूशन है।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Shruti", "text": "Bachchon ki?", "say": "बच्चों की?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 3: TUITION TINA KI",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Tina", "x": 540, "y": 1740, "s": 2.15, "pose": "hips", "turn": 0, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Laptop", "x": 880, "y": 1820, "s": 1 }
+      ],
+      "stickers": [{ "kind": "palace", "x": 820, "y": 760, "at": 0.4, "s": 1 }],
+      "lines": [
+        { "who": "Tina", "text": "Nahi, meri. Paris se pehle French!", "say": "नहीं, मेरी। पेरिस से पहले फ़्रेंच!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 4: ?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2, "pose": "hold", "prop": "calc", "turn": -0.4, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Cutting chai", "x": 960, "y": 1840, "s": 1 }
+      ],
+      "sfx": [{ "at": 1.0, "name": "calc", "vol": 0.4 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Aur tum, Shruti?", "say": "और तुम, श्रुति?", "beat": "turn", "gap": 0.3 },
+        { "who": "Shruti", "text": "Main? Itna kharcha kyun?", "say": "मैं? इतना ख़र्चा क्यों?", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 4: SIRF KITTY TRIP, GOA",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Calendar page", "x": 300, "y": 1300, "s": 1.1, "at": 0.1 },
+        { "name": "Palm", "x": 880, "y": 1420, "s": 1.2, "at": 0.3 }
+      ],
+      "stickers": [{ "kind": "plane", "x": 800, "y": 760, "at": 0.3, "s": 1.1 }],
+      "sfx": [{ "at": 0.05, "name": "sparkle", "vol": 0.4 }],
+      "lines": [
+        { "who": "Shruti", "text": "Bas kitty ka Goa trip. Bachche papa ke saath!", "say": "बस किटी का गोवा ट्रिप। बच्चे पापा के साथ!", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "GOA: SEAT 4/4",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        { "name": "Myra", "x": 220, "y": 1730, "s": 1.85, "pose": "wave", "turn": 0.6, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 1.95, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Ruhi", "x": 860, "y": 1740, "s": 1.85, "pose": "talkL", "turn": -0.6, "eyes": "open", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Shopping bags", "x": 980, "y": 1840, "s": 1 }
+      ],
+      "sfx": [{ "at": 1.6, "name": "laughv", "vol": 0.45 }],
+      "lines": [
+        { "who": "Myra", "text": "Main! Main! Goa!", "say": "मैं! मैं! गोवा!", "beat": "button", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Suitcase toh ready hai.", "say": "सूटकेस तो रेडी है।", "beat": "button" }
+      ]
+    }
+  ]
+}
