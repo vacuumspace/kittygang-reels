@@ -1,0 +1,258 @@
+{
+  "id": "KG-2026-12-03-b",
+  "title": "Secret Santa, sirf Rs 200!",
+  "format": "News-bulletin: Ruhi reports the December kitty Secret Santa live with a dabber mic, a price chip that jumps with every gift opened, the reporter gets caught mid-bulletin, and the budget queen who made the rule broke it the most",
+  "idea": "At the December kitty Secret Santa Shruti fixes the budget at Rs 200 and Ruhi reports it live; Myra's name mug cost Rs 350, Ruhi's own jhumke Rs 600, and the biggest rule breaker is Shruti, who gave Ruhi a Rs 2,400 silk saree because it would suit her.",
+  "logline": "Ruhi reports the kitty Secret Santa live, every gift opened costs more than the Rs 200 budget, and the biggest one came from Shruti, who made the rule.",
+  "game": "every gift opened blows the Rs 200 budget, and the price chip catches its giver",
+  "experiment": {
+    "type": "news-bulletin",
+    "hook": "Ruhi holds a dabber like a mic, \"Breaking news! Secret Santa, budget sirf do sau!\", with a stack of gift boxes in front, chip LIVE · BUDGET: Rs 200",
+    "variable": "news-bulletin rebuilt on the door-arrivals winning pattern (one rule, a chip that moves every shot, the rule maker breaks her own rule), with the reporter caught by her own story in the middle instead of at the end, at about 38 s, on December Secret Santa which every group is planning now",
+    "hypothesis": "the first news-bulletin got skip 31.6% and 2 shares; adding a price chip that jumps every shot and the rule-breaker twist should keep skip under 30%, watched above 40% at about 38 s and bring 3+ shares from friends tagging the one who always overspends on gifts"
+  },
+  "mute": [
+    "Living room with gift boxes, chip LIVE · BUDGET: Rs 200: Ruhi talks into a dabber like a reporter, Shruti and Myra behind her",
+    "Shruti holds up a gift box and a finger: not one rupee over",
+    "chip GIFT 1: Rs 350 · FAIL: Shruti opens a mug and stares at the price",
+    "chip FROM MYRA: Myra hides her face, Ruhi points the dabber mic at her",
+    "chip GIFT 2: Rs 600 · FAIL: Myra opens jhumke, Shruti asks who gave it",
+    "chip FROM RUHI: Ruhi lowers her mic and tries to cut to a break, Myra points at her",
+    "chip GIFT 3: ?: Myra pushes Ruhi to open her own gift",
+    "chip GIFT 3: Rs 2,400: Ruhi pulls out a silk saree, shocked",
+    "chip FROM SHRUTI: Shruti, the rule maker, shrugs, Ruhi melts with a heart",
+    "chip BUDGET Rs 200 · KHARCHA Rs 3,350: Ruhi back on the mic, same line as the start, all three laughing"
+  ],
+  "beats": "hook: Ruhi live, budget Rs 200 / setup: Shruti, not one rupee over / esc: Myra's name mug Rs 350; Ruhi's own jhumke Rs 600, she cuts to a break / turn: Ruhi's gift, a Rs 2,400 silk saree, from Shruti / button: Ruhi repeats the opening, budget sirf do sau... tha",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 57,
+    "notes": "Type news-bulletin: the last 4 gang reels were door-arrivals (12-01-b), sitcom (12-02-a), group-chat (12-02-b) and types-of (12-03-a); LEARNINGS asked for a news-bulletin test and the first one did well (skip 31.6%, 2 shares). Bank idea (Secret Santa Rs 200, score 9) adapted: three givers in a circle (Myra to Shruti, Ruhi to Myra, Shruti to Ruhi) so each price is ordinary, ordinary, absurd, and the rule maker is the budget queen herself, which is the door-arrivals winner pattern. Lead Ruhi (last reel was Shruti). 3 characters only. Each line answers the last (Kisne diya? / Naam likha hai, di!; Kiska kaam hai? / break; Silk saree? / Sale mein thi, tum pe jachegi). Real details: a name mug, jhumke, sale wali silk saree, Rs 200 Secret Santa. Real feeling in the twist: Shruti overspent because she loves her friend, kind not mean. Twist is see-it (saree pops, chip FROM SHRUTI). Endings tried: Myra asks for a Rs 2,400 budget next year (weaker), Shruti splits the extra on UPI (mean), Ruhi repeats her opening line with 'tha' (kept: loops to the start). Punchlines 3 (break, jachegi, tha). 67 words, 10 shots, no silenceBefore, every two-line shot at 8 words or fewer."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.8,
+    "title": [
+      "Secret Santa:",
+      "budget sirf Rs 200!"
+    ]
+  },
+  "caption": "Secret Santa ka budget Rs 200, aur har gift Rs 200 se upar. Har kitty mein ek Shruti hoti hai jo rule banati hai aur sabse pehle todti hai. Tag your Shruti!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#secretsanta",
+    "#decemberkitty",
+    "#christmaskitty"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA",
+      "front": true,
+      "chip": "LIVE · BUDGET: Rs 200",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": 0.3, "eyes": "open", "mouth": "o", "hop": true },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Dabber marker", "x": 360, "y": 1310, "s": 1.3, "rot": -20 },
+        { "name": "Gift box", "x": 560, "y": 1830, "s": 1.1 },
+        { "name": "Gift box", "x": 680, "y": 1850, "s": 0.8 },
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 1 }
+      ],
+      "sfx": [{ "at": 0, "name": "sting", "vol": 0.4 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Breaking news! Secret Santa, budget sirf do sau!", "say": "ब्रेकिंग न्यूज़! सीक्रेट सैंटा, बजट सिर्फ़ दो सौ!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "LIVE · BUDGET: Rs 200",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.4, "eyes": "open", "mouth": "flat" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 1.95, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Gift box", "x": 470, "y": 1560, "s": 1.1 },
+        { "name": "Cutting chai", "x": 960, "y": 1840, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Ek rupaya upar nahi. Pehle main kholti hun.", "say": "एक रुपया ऊपर नहीं। पहले मैं खोलती हूँ।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GIFT 1: Rs 350 · FAIL",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "prop": "calc", "turn": 0, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Coffee mug", "x": 760, "y": 1420, "s": 1.3, "at": 0.2 },
+        { "name": "Gift box", "x": 300, "y": 1830, "s": 0.9 }
+      ],
+      "sfx": [{ "at": 0.2, "name": "rip", "vol": 0.4 }, { "at": 1.2, "name": "calc", "vol": 0.4 }],
+      "lines": [
+        { "who": "Shruti", "text": "Mug? Teen sau pachaas ka? Kisne diya?", "say": "मग? तीन सौ पचास का? किसने दिया?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GIFT 1: Rs 350 · FROM MYRA",
+      "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 1.95, "pose": "wave", "turn": 0.4, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Dabber marker", "x": 720, "y": 1310, "s": 1.3, "rot": 20 },
+        { "name": "Coffee mug", "x": 540, "y": 1830, "s": 1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 380, "y": 900, "at": 0.3, "s": 1 }],
+      "lines": [
+        { "who": "Myra", "text": "Naam likha hai, di!", "say": "नाम लिखा है, दी!", "beat": "escalation", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Sootron ke mutabik, Myra!", "say": "सूत्रों के मुताबिक, मायरा!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GIFT 2: Rs 600 · FAIL",
+      "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 1.95, "pose": "clapL", "turn": 0.4, "eyes": "open", "mouth": "laugh", "hop": true },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Jewellery box", "x": 470, "y": 1500, "s": 1.2, "at": 0.1 },
+        { "name": "Gift box", "x": 960, "y": 1840, "s": 0.9 }
+      ],
+      "sfx": [{ "at": 0.1, "name": "sparkle", "vol": 0.4 }, { "at": 1.4, "name": "calc", "vol": 0.4 }],
+      "lines": [
+        { "who": "Myra", "text": "Jhumke! Chhe sau ke!", "say": "झुमके! छह सौ के!", "beat": "escalation", "gap": 0.2 },
+        { "who": "Shruti", "text": "Kiska kaam hai?", "say": "किसका काम है?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GIFT 2: Rs 600 · FROM RUHI",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "side", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Dabber marker", "x": 600, "y": 1310, "s": 1.3, "rot": -20 },
+        { "name": "Jewellery box", "x": 860, "y": 1830, "s": 1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 640, "y": 880, "at": 0.4, "s": 1 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Hum ek chhota sa break lete hain!", "say": "हम एक छोटा सा ब्रेक लेते हैं!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GIFT 3: ?",
+      "chipY": 600,
+      "music": false,
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 1.95, "pose": "talkR", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.4, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Gift box", "x": 560, "y": 1560, "s": 1.3 }
+      ],
+      "sfx": [{ "at": 0.3, "name": "riser", "vol": 0.35 }],
+      "lines": [
+        { "who": "Myra", "text": "Break nahi! Ab aapka gift, Ruhi di!", "say": "ब्रेक नहीं! अब आपका गिफ़्ट, रूही दी!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GIFT 3: Rs 2,400",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "turn": 0, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Saree on hanger", "x": 820, "y": 1450, "s": 1.4, "at": 0.1 },
+        { "name": "Gift box", "x": 260, "y": 1830, "s": 0.9 }
+      ],
+      "sfx": [{ "at": 0.1, "name": "sparkle", "vol": 0.45 }, { "at": 1.3, "name": "gasp", "vol": 0.4 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Silk saree? Chaubees sau ki?", "say": "सिल्क साड़ी? चौबीस सौ की?", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GIFT 3: Rs 2,400 · FROM SHRUTI",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "cup", "turn": 0.4, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "turn": -0.5, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Saree on hanger", "x": 790, "y": 1450, "s": 1.2 },
+        { "name": "Cutting chai", "x": 140, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "heart", "x": 820, "y": 820, "at": 1.6, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Sale mein thi. Tum pe jachegi.", "say": "सेल में थी। तुम पे जचेगी।", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA",
+      "front": true,
+      "chip": "BUDGET Rs 200 · KHARCHA Rs 3,350",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        { "name": "Myra", "x": 220, "y": 1730, "s": 1.85, "pose": "laughs", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 1.95, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "open", "mouth": "smirk" },
+        { "name": "Shruti", "x": 860, "y": 1740, "s": 1.85, "pose": "hold", "prop": "calc", "turn": -0.6, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Dabber marker", "x": 600, "y": 1330, "s": 1.2, "rot": -20 },
+        { "name": "Saree on hanger", "x": 1000, "y": 1450, "s": 0.9 },
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 1 }
+      ],
+      "sfx": [{ "at": 2.4, "name": "laughv", "vol": 0.45 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Breaking news! Budget sirf do sau... tha.", "say": "ब्रेकिंग न्यूज़! बजट सिर्फ़ दो सौ... था।", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
