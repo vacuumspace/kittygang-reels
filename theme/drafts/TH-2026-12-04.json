@@ -1,0 +1,161 @@
+{
+ "title": "Haath aage karo, naap lena hai!",
+ "format": "Kitty Gang mummy lines on the Sweater Bunai game: three friends knit and say the lines every Indian mother said while knitting a sweater, Aditi wins the Topi group and closes on her own line",
+ "experiment": {
+  "format": "mummy-lines",
+  "hook": "Tanya with both hands out like a measuring tape on the Sweater Bunai home art, heartbeat at 0 s, mascot ball spinning above, chip 'MUMMY KI LINE 1/3: NAAP' pinned from the first frame, she says 'Haath aage karo, naap lena hai!'",
+  "variable": "the known-by-heart voice is the viewer's own mother from childhood winters (naap lena hai, ek seedha ek ulta, agle saal bhi aayega) instead of a public voice (TV host, railway announcer, dhaba waiter), with a 'MUMMY KI LINE x/3' counter and a callback button that repeats line 3",
+  "hypothesis": "a line from your own mother is more known by heart and more personal than any TV or station voice, and the callback ending pays off the middle: skip under 50% (best 45.2), watched % above 22 (best 26), and at least 1 share or tag from 'apni mummy ko tag karo' since it is a nostalgia line people send to family"
+ },
+ "idea": "On Sweater Bunai day the gang knits and says the three lines every mummy said while knitting; Myra asks when her sweater will be ready, Aditi wins the Topi group and answers 'Agle saal.'",
+ "beats": "hook: haath aage karo, naap lena hai / setup: Myra caught mid chai / line 2/3: ek seedha ek ulta / line 3/3: agle saal bhi aayega / comeback: Tina's Dubai sweater / the call on the game / reveal: Topi is Aditi's / turn: Myra asks for her sweater / button: Aditi, agle saal",
+ "logline": "The Kitty Gang plays Sweater Bunai Housie saying the knitting lines every Indian mother said, Aditi wins the Topi group and makes Myra wait for her sweater till next year.",
+ "game": "every friend says one famous mummy knitting line in her own style, counted like a list",
+ "caption": "Inme se kaunsi line aapki mummy kehti thi? Mummy ko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#sweaterbunai", "#mummy", "#winter", "#knitting"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 22,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "MUMMY KI LINE 1/3: NAAP",
+   "chipY": 1560,
+   "camera": "punch",
+   "ball": { "n": 27, "x": 540, "y": 700, "size": 380, "revealAt": 99 },
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.2, "pose": "talkR", "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Haath aage karo, naap lena hai!", "say": "हाथ आगे करो, नाप लेना है!", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MUMMY KI LINE 1/3: NAAP",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.2, "pose": "wave", "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Abhi? Main toh chai pee rahi thi!", "say": "अभी? मैं तो चाय पी रही थी!", "beat": "setup" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "MUMMY KI LINE 2/3: SALAAI",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Shruti", "x": 540, "y": 1780, "s": 2.2, "pose": "talkL", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Ek seedha, ek ulta. Ginti mat bigaado!", "say": "एक सीधा, एक उल्टा। गिनती मत बिगाड़ो!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.5, "name": "tick", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "MUMMY KI LINE 3/3: OON GOLA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Aditi", "x": 540, "y": 1780, "s": 2.2, "pose": "cup", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Bada bunaa hai. Agle saal bhi aayega.", "say": "बड़ा बुना है। अगले साल भी आएगा।", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 1.6, "name": "laughv", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MUMMY KI LINE 3/3: OON GOLA",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Tina", "x": 540, "y": 1780, "s": 2.2, "pose": "hips", "eyes": "side", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Darling, mera sweater Dubai se aaya.", "say": "डार्लिंग, मेरा स्वेटर दुबई से आया।", "beat": "comeback" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.4, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 27,
+   "dab": true,
+   "dur": 1.4,
+   "music": false,
+   "chip": "TOPI: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "TOPI: ADITI! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "TOPI: ADITI JEET GAYI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 360, "y": 1780, "s": 2.0, "pose": "talkR", "eyes": "open", "mouth": "smile", "turn": 0.5, "hop": true },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.2, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Aur mera sweater kab banega?", "say": "और मेरा स्वेटर कब बनेगा?", "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "clap", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MUMMY KI LINE 3/3: PHIR SE",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Aditi", "x": 540, "y": 1780, "s": 2.2, "pose": "cup", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Agle saal.", "say": "अगले साल।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 0.3, "name": "slurp", "vol": 0.4 }
+   ]
+  }
+ ]
+}
