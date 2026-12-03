@@ -18114,6 +18114,169 @@
       "yt_id": "oseWd-WUoO8",
       "yt_url": "https://youtube.com/shorts/oseWd-WUoO8",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-03-a",
+      "created": "2026-12-03",
+      "title": "Winter vacation ki kitty, 4 type!",
+      "format": "Types-of: Shruti, the budget queen, reads the group's winter vacation question at a Housie kitty, a TYPE n/4 chip that moves every shot, each type a small exchange with a reaction, and Shruti turns out to be type 4",
+      "hook": "",
+      "cast": [
+        "Shruti",
+        "Myra",
+        "Ruhi",
+        "Tina"
+      ],
+      "caption": "Winter vacation ka plan poochho toh har kitty mein yeh 4 mummy pakka milti hain. Aap kaunsi type ho? 1, 2, 3 ya 4? Tag your Goa wali Shruti!",
+      "status": "queued",
+      "idea": "At a December Housie kitty Shruti asks the gang their winter vacation plans: Myra booked Shimla in August but does not know the school dates, Ruhi goes to nani ke ghar and her suitcase was never unpacked from last year, Tina stays home for tuition (her own French class); Shruti scolds the spending, then shows her only plan: a kitty Goa trip, kids with papa.",
+      "beats": "hook: Shruti reads the group's vacation question, Myra already waving / esc: type 1 Myra Shimla booked in August, no school dates; type 2 Ruhi nani ke ghar, suitcase packed since last year; type 3 Tina home for tuition, her own French class / turn: Shruti \"Itna kharcha kyun?\" then shows a kitty Goa trip, kids with papa / button: Myra \"Main! Main! Goa!\" mirrors the hook, Ruhi \"Suitcase toh ready hai\"",
+      "experiment": {
+        "type": "types-of",
+        "hook": "Housie paused, Shruti reads the group question off her phone \"Winter vacation ka plan bana? Bolo!\" and Myra is already waving her phone \"Main! Shimla!\", chip WINTER VACATION: 4 TYPE MUMMY",
+        "variable": "types-of with the budget queen (Shruti) as narrator and type 4, her catchphrase \"Itna kharcha kyun?\" set up as the claim before her own Goa reveal, and a button where the guests throw their own lines back (Main! Main!, suitcase ready) on the winter vacation planning every mother is doing this week",
+        "hypothesis": "types-of tied to what is happening at home this week holds our shares record (pre-boards: 11); winter vacation is just as universal, so skip under 33%, watched above 35% at about 38 s, and 5+ shares as mothers tag the August-booking and packed-suitcase friends"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Winter vacation ka plan bana? Bolo!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Main! Shimla!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "August mein hi book kar liya tha!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Chhutti kab se hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Woh toh pata nahi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Hum? Nani ke ghar. Har saal.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Suitcase abhi se?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Pichhle saal se khola hi nahi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Darling, ghar pe hi. Tuition hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Bachchon ki?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Nahi, meri. Paris se pehle French!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aur tum, Shruti?",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Main? Itna kharcha kyun?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Bas kitty ka Goa trip. Bachche papa ke saath!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Main! Main! Goa!",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Suitcase toh ready hai.",
+          "beat": "button"
+        }
+      ],
+      "duration": 41.85,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type types-of: the last 4 gang reels were countdown (12-01-a), door-arrivals (12-01-b), sitcom (12-02-a) and group-chat (12-02-b); LEARNINGS asks for types-of tied to this week's season every 2nd or 3rd reel (last one 11-30-b) and it holds the shares and saves records. Bank idea (winter vacation, 4 mummy types, score 9) used with Shruti as narrator and type 4 in place of Tanya, who led the last reel. 4 characters, max 3 a shot. Every line answers the one before (Chhutti kab se hai? / Woh toh pata nahi; Suitcase abhi se? / Pichhle saal se khola hi nahi; Bachchon ki? / Nahi, meri; Aur tum? / Itna kharcha kyun?). Real details: Shimla booked in August, nani ke ghar, the suitcase from last year, French class, Goa, papa ke saath. Claim before reveal: Shruti's catchphrase then her Goa printout. Twist is see-it (the printout, chip). Endings tried: Shruti's husband calls asking where the kids go (needs a 5th voice), the gang cancels their family trips (too long), Myra mirrors the hook and Ruhi's suitcase pays off (kept: loops to the start). Three punchlines. About 70 words, 10 shots, no silenceBefore, two-line shots at 8 words or fewer."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-03-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-03-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-03-a-board.jpg",
+      "queue_id": "10c51967-ccda-4dd2-bed4-20996c0eb125",
+      "scheduled_ist": "2026-12-03 13:59",
+      "yt_id": "9PLwTD5GEBk",
+      "yt_url": "https://youtube.com/shorts/9PLwTD5GEBk",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
