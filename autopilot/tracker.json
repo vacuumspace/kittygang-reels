@@ -18277,6 +18277,140 @@
       "yt_id": "9PLwTD5GEBk",
       "yt_url": "https://youtube.com/shorts/9PLwTD5GEBk",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KG-2026-12-03-b",
+      "created": "2026-12-03",
+      "title": "Secret Santa, sirf Rs 200!",
+      "format": "News-bulletin: Ruhi reports the December kitty Secret Santa live with a dabber mic, a price chip that jumps with every gift opened, the reporter gets caught mid-bulletin, and the budget queen who made the rule broke it the most",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Shruti",
+        "Myra"
+      ],
+      "caption": "Secret Santa ka budget Rs 200, aur har gift Rs 200 se upar. Har kitty mein ek Shruti hoti hai jo rule banati hai aur sabse pehle todti hai. Tag your Shruti!",
+      "status": "queued",
+      "idea": "At the December kitty Secret Santa Shruti fixes the budget at Rs 200 and Ruhi reports it live; Myra's name mug cost Rs 350, Ruhi's own jhumke Rs 600, and the biggest rule breaker is Shruti, who gave Ruhi a Rs 2,400 silk saree because it would suit her.",
+      "beats": "hook: Ruhi live, budget Rs 200 / setup: Shruti, not one rupee over / esc: Myra's name mug Rs 350; Ruhi's own jhumke Rs 600, she cuts to a break / turn: Ruhi's gift, a Rs 2,400 silk saree, from Shruti / button: Ruhi repeats the opening, budget sirf do sau... tha",
+      "experiment": {
+        "type": "news-bulletin",
+        "hook": "Ruhi holds a dabber like a mic, \"Breaking news! Secret Santa, budget sirf do sau!\", with a stack of gift boxes in front, chip LIVE · BUDGET: Rs 200",
+        "variable": "news-bulletin rebuilt on the door-arrivals winning pattern (one rule, a chip that moves every shot, the rule maker breaks her own rule), with the reporter caught by her own story in the middle instead of at the end, at about 38 s, on December Secret Santa which every group is planning now",
+        "hypothesis": "the first news-bulletin got skip 31.6% and 2 shares; adding a price chip that jumps every shot and the rule-breaker twist should keep skip under 30%, watched above 40% at about 38 s and bring 3+ shares from friends tagging the one who always overspends on gifts"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Breaking news! Secret Santa, budget sirf do sau!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ek rupaya upar nahi. Pehle main kholti hun.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Mug? Teen sau pachaas ka? Kisne diya?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Naam likha hai, di!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Sootron ke mutabik, Myra!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Jhumke! Chhe sau ke!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Kiska kaam hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Hum ek chhota sa break lete hain!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Break nahi! Ab aapka gift, Ruhi di!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Silk saree? Chaubees sau ki?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sale mein thi. Tum pe jachegi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Breaking news! Budget sirf do sau... tha.",
+          "beat": "button"
+        }
+      ],
+      "duration": 40.93,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 57,
+        "notes": "Type news-bulletin: the last 4 gang reels were door-arrivals (12-01-b), sitcom (12-02-a), group-chat (12-02-b) and types-of (12-03-a); LEARNINGS asked for a news-bulletin test and the first one did well (skip 31.6%, 2 shares). Bank idea (Secret Santa Rs 200, score 9) adapted: three givers in a circle (Myra to Shruti, Ruhi to Myra, Shruti to Ruhi) so each price is ordinary, ordinary, absurd, and the rule maker is the budget queen herself, which is the door-arrivals winner pattern. Lead Ruhi (last reel was Shruti). 3 characters only. Each line answers the last (Kisne diya? / Naam likha hai, di!; Kiska kaam hai? / break; Silk saree? / Sale mein thi, tum pe jachegi). Real details: a name mug, jhumke, sale wali silk saree, Rs 200 Secret Santa. Real feeling in the twist: Shruti overspent because she loves her friend, kind not mean. Twist is see-it (saree pops, chip FROM SHRUTI). Endings tried: Myra asks for a Rs 2,400 budget next year (weaker), Shruti splits the extra on UPI (mean), Ruhi repeats her opening line with 'tha' (kept: loops to the start). Punchlines 3 (break, jachegi, tha). 67 words, 10 shots, no silenceBefore, every two-line shot at 8 words or fewer."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-03-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-03-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-03-b-board.jpg",
+      "queue_id": "94bc9aaa-466a-4fb1-b1d8-1278bc219a92",
+      "scheduled_ist": "2026-12-03 19:14",
+      "yt_id": "wypcLXqtaFA",
+      "yt_url": "https://youtube.com/shorts/wypcLXqtaFA",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
