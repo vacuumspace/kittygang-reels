@@ -1,0 +1,189 @@
+{
+ "title": "Bas ek chhota bag!",
+ "format": "Kitty Gang flash-forward on the Shaadi Ki Packing game: the reel opens on the ending (Myra buried next to an overpacked pile the night before a shaadi), jumps back 2 hours to her promise of one small bag, then the gang overpacks her one prize group at a time, Myra wins the Shagun group and Aditi closes",
+ "experiment": {
+  "format": "flash-forward",
+  "hook": "Myra in wide-eyed panic beside a huge clothes pile, shopping bags and a gift box on the Shaadi Ki Packing home art, heartbeat and thud at 0 s, chip 'SHAADI SE 1 RAAT PEHLE' pinned from the first frame, she says 'Trolley band hi nahi ho rahi!'",
+  "variable": "story order: the reel opens on the messy result and then rewinds ('2 GHANTE PEHLE' chip) to show how it got there, instead of a known voice (TV host, announcer, mummy) narrating forward from the start; the middle keeps the proven 'x/3' counter built from the theme's real prize groups (Lehenga Bag, Gift Pack, Trolley) and the pile grows on screen each cut",
+  "hypothesis": "showing the chaos first makes 'how did this happen?' the open question, and the growing pile gives a reason to watch each cut, so the middle holds better than the voice-led reels (16 to 26% watched): skip under 52% (best 45.2), watched % above 24 (best 26), at least 1 share or tag from 'jo shaadi mein sabse zyada samaan le jaati hai' on a Saturday in peak wedding season"
+ },
+ "idea": "Myra cannot close her trolley the night before a cousin's shaadi; rewind 2 hours to her promising one small bag, then Tina adds three lehengas, Shruti a tiny gift pack, Megha her laddoo dabba, the last call gives Myra the Shagun group and Aditi says it happens at every shaadi.",
+ "beats": "hook: trolley band nahi ho rahi (the end first) / rewind: 2 ghante pehle, bas ek chhota bag / 1/3 Lehenga Bag: Tina's three lehenge / 2/3 Gift Pack: Shruti's small gift / 3/3 Trolley: Megha's laddoo dabba / the call on the game / reveal: Shagun group is Myra's / button: Aditi, har shaadi mein yahi hota hai",
+ "logline": "Myra promises to pack one small bag for a shaadi, the gang keeps adding things while they play the Shaadi Ki Packing Housie, she wins the Shagun group and her trolley still will not close.",
+ "game": "we already saw the overpacked ending, and every friend adds one more thing in her own style while the pile grows",
+ "caption": "Shaadi mein sabse zyada samaan kaun le jaati hai? Usko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#shaadikipacking", "#shaadiseason", "#packing", "#weddingseason"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 22,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "SHAADI SE 1 RAAT PEHLE",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 700, "y": 1780, "s": 2.2, "pose": "relaxed", "eyes": "open", "mouth": "o", "turn": -0.4 }
+   ],
+   "props": [
+    { "name": "Clothes pile", "x": 300, "y": 1760, "s": 2.6 },
+    { "name": "Shopping bags", "x": 230, "y": 1500, "s": 1.6 },
+    { "name": "Gift box", "x": 420, "y": 1480, "s": 1.4 }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 860, "y": 980, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Trolley band hi nahi ho rahi!", "say": "ट्रॉली बंद ही नहीं हो रही!", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.2, "name": "thud", "vol": 0.5 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "2 GHANTE PEHLE",
+   "chipY": 1560,
+   "camera": "push",
+   "ball": { "n": 27, "x": 540, "y": 700, "size": 360, "revealAt": 99 },
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.2, "pose": "wave", "eyes": "open", "mouth": "smile", "hop": true }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Main toh bas ek chhota bag!", "say": "मैं तो बस एक छोटा बैग!", "beat": "setup" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slidedown", "vol": 0.5 },
+    { "at": 0.3, "name": "tick", "vol": 0.3 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "1/3: LEHENGA BAG",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Tina", "x": 640, "y": 1780, "s": 2.2, "pose": "hips", "eyes": "side", "mouth": "smirk" }
+   ],
+   "props": [
+    { "name": "Saree on hanger", "x": 270, "y": 1640, "s": 1.8, "at": 0.4 }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Darling, teen lehenge. Minimum!", "say": "डार्लिंग, तीन लहंगे। मिनिमम!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.4, "name": "swish", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "2/3: GIFT PACK",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Shruti", "x": 640, "y": 1780, "s": 2.2, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat" }
+   ],
+   "props": [
+    { "name": "Saree on hanger", "x": 270, "y": 1640, "s": 1.8 },
+    { "name": "Gift box", "x": 300, "y": 1780, "s": 1.1, "at": 0.4 }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Gift chhota lo. Dabba bada lagta hai.", "say": "गिफ़्ट छोटा लो। डब्बा बड़ा लगता है।", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.5, "name": "calc", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "3/3: TROLLEY",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 660, "y": 1780, "s": 2.2, "pose": "hold", "prop": "bottle", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "props": [
+    { "name": "Saree on hanger", "x": 270, "y": 1640, "s": 1.8 },
+    { "name": "Gift box", "x": 300, "y": 1780, "s": 1.1 },
+    { "name": "Mithai box", "x": 250, "y": 1500, "s": 1.4, "at": 0.4 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Mere laddoo ka dabba bhi daal!", "say": "मेरे लड्डू का डब्बा भी डाल!", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.6, "name": "boing", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 27,
+   "dab": true,
+   "dur": 1.4,
+   "music": false,
+   "chip": "SHAGUN: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 3,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "SHAGUN: MYRA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "SHAGUN: MYRA JEET GAYI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 700, "y": 1780, "s": 2.2, "pose": "clapR", "eyes": "laugh", "mouth": "laugh", "turn": -0.4, "hop": true }
+   ],
+   "props": [
+    { "name": "Clothes pile", "x": 300, "y": 1760, "s": 2.6 },
+    { "name": "Shopping bags", "x": 230, "y": 1500, "s": 1.6 },
+    { "name": "Gift box", "x": 420, "y": 1480, "s": 1.4 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Shagun mil gaya! Trolley abhi bhi khuli.", "say": "शगुन मिल गया! ट्रॉली अभी भी खुली।", "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slideup", "vol": 0.4 },
+    { "at": 0.5, "name": "clap", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "AAJ RAAT: TROLLEY 0, SAMAAN 1",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Aditi", "x": 540, "y": 1780, "s": 2.2, "pose": "cup", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Har shaadi mein yahi hota hai.", "say": "हर शादी में यही होता है।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slurp", "vol": 0.4 }
+   ]
+  }
+ ]
+}
