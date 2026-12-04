@@ -1,0 +1,775 @@
+{
+  "id": "KG-2026-12-04-a",
+  "title": "Mehmaan ki entry, paanch sau!",
+  "format": "Door arrivals: Tanya charges every friend Rs 500 for the December relative she brings, an EXTRA ENTRY chip that climbs each ring, and a phone-screen twist where Tanya's own saas is downstairs wanting to play",
+  "idea": "Winter vacation week: Tanya fines Ruhi's nanad, Shruti's mummy (two tickets) and Myra's Housie-champion college friend at the door, then her own saas texts that she is downstairs to play Housie, and the gang charges Tanya at her own door.",
+  "logline": "Tanya charges every friend Rs 500 for the relative she brings to kitty, until her own saas rings the bell to play Housie and the gang charges Tanya back.",
+  "game": "every friend says her mehmaan should be free and every mehmaan costs more",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "Doorbell, Tanya blocks her own door with a calculator, palm up: 'Mehmaan laayi ho? Paanch sau entry!' and Ruhi, with shopping bags: 'Arre, nanad hai!', chip EXTRA ENTRY: Rs 0",
+    "variable": "the guest fee, a rule groups really argue about in December when relatives are visiting (LEARNINGS: door reels need a rule groups fight over), with the host's own guest as the see-it twist on a phone screen, about 64 words and 11 shots",
+    "hypothesis": "the proven door shape (KG-2026-12-01-b: 8488 views, skip 24.8%, watched 66%) plus a season every viewer is living this week should keep skip under 28% and watched above 50%; the caption question 'mehmaan free hai ya nahi?' should bring 5+ comments and 3+ shares tagging the host"
+  },
+  "mute": [
+    "chip EXTRA ENTRY: Rs 0: Tanya at her door with a calculator stops Ruhi, who has brought her nanad, a Rs 500 entry",
+    "chip Rs 0: Ruhi says the nanad will only watch, Tanya says watching also costs 500, Ruhi gasps",
+    "chip Rs 500: doorbell, Shruti with her mummy, asks if mummy is free",
+    "chip Rs 500: Tanya points out two tickets, so Rs 1000",
+    "chip Rs 1500: Shruti on her calculator tells mummy to return one ticket",
+    "chip Rs 1500: doorbell, Myra with her college friend, a Housie champion",
+    "chip Rs 1500: Tanya says a champion costs 1000, Myra asks when this rule was made",
+    "chip Rs 2500: Tanya happy in the living room with the kitty pot",
+    "phone screen Mummy ji: Tanya's saas is downstairs and wants to play Housie today",
+    "chip EXTRA ENTRY: TANYA?: doorbell, Ruhi now holds the calculator at the door and repeats Tanya's opening line",
+    "chip Rs 3000: Shruti throws her mummy line back, Tanya drops an envelope in the kitty pot, everyone laughs"
+  ],
+  "beats": "hook: Tanya stops Ruhi's nanad at the door, paanch sau / setup: sirf dekhegi, dekhne ka bhi paanch sau / esc: Shruti's mummy with two tickets, hazaar, ek ticket wapas karo; Myra's Lucknow Housie champion, phir hazaar, yeh rule kab bana / turn: dhai hazaar, kitty ban gayi; saas texts she is downstairs to play / button: Ruhi repeats the opening line at Tanya, Shruti asks 'saas toh free hai na, Tanya?'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 4,
+    "shareable": 5,
+    "total": 57,
+    "notes": "Type door-arrivals: the last four gang reels were sitcom (12-02-a), group-chat (12-02-b), types-of (12-03-a) and news-bulletin (12-03-b), so door is allowed, and door-arrivals is the clear winner (12-01-b: 8488 views, skip 24.8%, watched 66%), last used four reels ago. Bank idea used: 'Mehmaan laayi ho? Uski bhi entry Rs 500!' (score 9); the saas cannot be drawn, so she arrives as a text on Tanya's phone, a see-it reveal, and the doorbell. Lead Tanya (last reel was Ruhi-led); 4 characters, max 3 a shot. Game played ordinary (nanad who only watches), ordinary (mummy with two tickets, Shruti the budget queen returns one), absurd (Myra brings a Lucknow Housie champion, so the fee goes up). Every line reacts to the last (nanad hai / sirf dekhegi / dekhne ka bhi; mummy toh free / do ticket toh hazaar / hazaar?!; champion / phir hazaar / yeh rule kab bana). Endings tried: (1) Tanya hides the saas in the kitchen, needs a 5th face; (2) the saas wins full house, too much to show; (3) kept: Ruhi repeats Tanya's opening line at her and Shruti flips her own mummy line, a mirror that loops to shot 1. Two-line shots at 8 words or fewer, the silenceBefore line alone, no ellipses. About 64 spoken words, 11 shots, about 38 s. Kind humour: everyone loves her relatives, the joke is the fee."
+  },
+  "cover": {
+    "shot": 9,
+    "at": 0.8,
+    "title": [
+      "Mehmaan ki entry Rs 500!",
+      "Par host ki saas?"
+    ]
+  },
+  "caption": "Mehmaan ki entry fee sabse zyada wahi leti hai jiski saas khud Housie khelne aa jaati hai. Aapki kitty mein mehmaan free hai ya nahi? Comment karo aur tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#decemberkitty",
+    "#wintervacation",
+    "#housie"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "EXTRA ENTRY: Rs 0",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 5
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Shopping bags",
+          "x": 900,
+          "y": 1480,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        },
+        {
+          "at": 0.6,
+          "name": "calc",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Mehmaan laayi ho? Paanch sau entry!",
+          "say": "मेहमान लाई हो? पाँच सौ एंट्री!",
+          "beat": "hook"
+        },
+        {
+          "who": "Ruhi",
+          "text": "Arre, nanad hai!",
+          "say": "अरे, ननद है!",
+          "beat": "setup",
+          "gap": 0.05
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "EXTRA ENTRY: Rs 0",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 5
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Shopping bags",
+          "x": 900,
+          "y": 1480,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Sirf dekhegi!",
+          "say": "सिर्फ़ देखेगी!",
+          "beat": "setup"
+        },
+        {
+          "who": "Tanya",
+          "text": "Dekhne ka bhi paanch sau.",
+          "say": "देखने का भी पाँच सौ।",
+          "beat": "setup",
+          "gap": 0.05
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.6,
+          "name": "haww",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "EXTRA ENTRY: Rs 500",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 20
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "prop": "calc",
+          "from": [
+            1150,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Kitty pot",
+          "x": 470,
+          "y": 1840,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Mummy hai! Mummy toh free hai na?",
+          "say": "मम्मी है! मम्मी तो फ्री है ना?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "EXTRA ENTRY: Rs 500",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 20
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o",
+          "prop": "calc"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Housie ticket",
+          "x": 1000,
+          "y": 1400,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "calc",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Do ticket pakde hain? Hazaar.",
+          "say": "दो टिकट पकड़े हैं? हज़ार।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "EXTRA ENTRY: Rs 1500",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 21
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "prop": "calc"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 860,
+          "y": 900,
+          "at": 0.5,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Hazaar?! Mummy, ek ticket wapas karo.",
+          "say": "हज़ार?! मम्मी, एक टिकट वापस करो।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "EXTRA ENTRY: Rs 1500",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 35
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "wave",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "from": [
+            1150,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Trophy",
+          "x": 960,
+          "y": 1440,
+          "s": 0.7
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Didi, college friend! Lucknow ki Housie champion.",
+          "say": "दीदी, कॉलेज फ्रेंड! लखनऊ की हाउज़ी चैंपियन।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "EXTRA ENTRY: Rs 1500",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 35
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 860,
+          "y": 900,
+          "at": 1.2,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "calc",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Champion? Phir hazaar.",
+          "say": "चैंपियन? फिर हज़ार।",
+          "beat": "escalation"
+        },
+        {
+          "who": "Myra",
+          "text": "Yeh rule kab bana?",
+          "say": "ये रूल कब बना?",
+          "beat": "escalation",
+          "gap": 0.05
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "EXTRA ENTRY: Rs 2500",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 36
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1740,
+          "s": 2.1,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "hop": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 820,
+          "y": 1840,
+          "s": 1.2
+        },
+        {
+          "name": "Tea table",
+          "x": 260,
+          "y": 1850,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "spark",
+          "x": 820,
+          "y": 1250,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Dhai hazaar! Kitty ban gayi.",
+          "say": "ढाई हज़ार! किटी बन गई।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Mummy ji",
+      "camera": "still",
+      "chip": "4:37 PM",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        [
+          "Mummy ji",
+          "Beta, main neeche hoon.",
+          0,
+          "4:37 PM",
+          0.1
+        ],
+        [
+          "Mummy ji",
+          "Aaj Housie main bhi khelungi.",
+          0,
+          "4:37 PM",
+          0.9
+        ],
+        [
+          "Mummy ji",
+          "Darwaza kholo.",
+          0,
+          "4:37 PM",
+          1.7
+        ]
+      ],
+      "hold": 0.3,
+      "dur": 2.8
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "EXTRA ENTRY: TANYA?",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 38
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 860,
+          "y": 900,
+          "at": 0.6,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Mehmaan aayi hai? Paanch sau entry!",
+          "say": "मेहमान आई है? पाँच सौ एंट्री!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "EXTRA ENTRY: Rs 3000",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 39
+      },
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 240,
+          "y": 1730,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.5,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.3,
+          "eyes": "side",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 840,
+          "y": 1730,
+          "s": 1.95,
+          "pose": "laughs",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 540,
+          "y": 1850,
+          "s": 1.1
+        },
+        {
+          "name": "Prize envelope",
+          "x": 620,
+          "y": 1700,
+          "s": 0.8,
+          "at": 1.6
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.9,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Saas toh free hai na, Tanya?",
+          "say": "सास तो फ्री है ना, तान्या?",
+          "beat": "button",
+          "punch": true,
+          "silenceBefore": true
+        }
+      ]
+    }
+  ]
+}
