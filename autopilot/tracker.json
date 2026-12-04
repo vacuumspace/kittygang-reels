@@ -18476,6 +18476,148 @@
       "yt_id": "4ahtVS3S4E4",
       "yt_url": "https://youtube.com/shorts/4ahtVS3S4E4",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-04-a",
+      "created": "2026-12-04",
+      "title": "Mehmaan ki entry, paanch sau!",
+      "format": "Door arrivals: Tanya charges every friend Rs 500 for the December relative she brings, an EXTRA ENTRY chip that climbs each ring, and a phone-screen twist where Tanya's own saas is downstairs wanting to play",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Ruhi",
+        "Shruti",
+        "Myra"
+      ],
+      "caption": "Mehmaan ki entry fee sabse zyada wahi leti hai jiski saas khud Housie khelne aa jaati hai. Aapki kitty mein mehmaan free hai ya nahi? Comment karo aur tag your Tanya!",
+      "status": "queued",
+      "idea": "Winter vacation week: Tanya fines Ruhi's nanad, Shruti's mummy (two tickets) and Myra's Housie-champion college friend at the door, then her own saas texts that she is downstairs to play Housie, and the gang charges Tanya at her own door.",
+      "beats": "hook: Tanya stops Ruhi's nanad at the door, paanch sau / setup: sirf dekhegi, dekhne ka bhi paanch sau / esc: Shruti's mummy with two tickets, hazaar, ek ticket wapas karo; Myra's Lucknow Housie champion, phir hazaar, yeh rule kab bana / turn: dhai hazaar, kitty ban gayi; saas texts she is downstairs to play / button: Ruhi repeats the opening line at Tanya, Shruti asks 'saas toh free hai na, Tanya?'",
+      "experiment": {
+        "type": "door-arrivals",
+        "hook": "Doorbell, Tanya blocks her own door with a calculator, palm up: 'Mehmaan laayi ho? Paanch sau entry!' and Ruhi, with shopping bags: 'Arre, nanad hai!', chip EXTRA ENTRY: Rs 0",
+        "variable": "the guest fee, a rule groups really argue about in December when relatives are visiting (LEARNINGS: door reels need a rule groups fight over), with the host's own guest as the see-it twist on a phone screen, about 64 words and 11 shots",
+        "hypothesis": "the proven door shape (KG-2026-12-01-b: 8488 views, skip 24.8%, watched 66%) plus a season every viewer is living this week should keep skip under 28% and watched above 50%; the caption question 'mehmaan free hai ya nahi?' should bring 5+ comments and 3+ shares tagging the host"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Mehmaan laayi ho? Paanch sau entry!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Arre, nanad hai!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Sirf dekhegi!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dekhne ka bhi paanch sau.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Mummy hai! Mummy toh free hai na?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Do ticket pakde hain? Hazaar.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Hazaar?! Mummy, ek ticket wapas karo.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Didi, college friend! Lucknow ki Housie champion.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Champion? Phir hazaar.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Yeh rule kab bana?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dhai hazaar! Kitty ban gayi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Mehmaan aayi hai? Paanch sau entry!",
+          "beat": "button"
+        },
+        {
+          "shot": 11,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Saas toh free hai na, Tanya?",
+          "beat": "button"
+        }
+      ],
+      "duration": 39.38,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 4,
+        "shareable": 5,
+        "total": 57,
+        "notes": "Type door-arrivals: the last four gang reels were sitcom (12-02-a), group-chat (12-02-b), types-of (12-03-a) and news-bulletin (12-03-b), so door is allowed, and door-arrivals is the clear winner (12-01-b: 8488 views, skip 24.8%, watched 66%), last used four reels ago. Bank idea used: 'Mehmaan laayi ho? Uski bhi entry Rs 500!' (score 9); the saas cannot be drawn, so she arrives as a text on Tanya's phone, a see-it reveal, and the doorbell. Lead Tanya (last reel was Ruhi-led); 4 characters, max 3 a shot. Game played ordinary (nanad who only watches), ordinary (mummy with two tickets, Shruti the budget queen returns one), absurd (Myra brings a Lucknow Housie champion, so the fee goes up). Every line reacts to the last (nanad hai / sirf dekhegi / dekhne ka bhi; mummy toh free / do ticket toh hazaar / hazaar?!; champion / phir hazaar / yeh rule kab bana). Endings tried: (1) Tanya hides the saas in the kitchen, needs a 5th face; (2) the saas wins full house, too much to show; (3) kept: Ruhi repeats Tanya's opening line at her and Shruti flips her own mummy line, a mirror that loops to shot 1. Two-line shots at 8 words or fewer, the silenceBefore line alone, no ellipses. About 64 spoken words, 11 shots, about 38 s. Kind humour: everyone loves her relatives, the joke is the fee."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-04-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-04-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-04-a-board.jpg",
+      "queue_id": "75226315-d583-4f1b-bba4-c1ad12ce868c",
+      "scheduled_ist": "2026-12-04 12:38",
+      "yt_id": "Cp4UrjP4mUI",
+      "yt_url": "https://youtube.com/shorts/Cp4UrjP4mUI",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
