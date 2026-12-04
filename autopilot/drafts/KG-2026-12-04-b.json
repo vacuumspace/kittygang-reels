@@ -1,0 +1,279 @@
+{
+  "id": "KG-2026-12-04-b",
+  "title": "Myra ne kuch kiya hi nahi?",
+  "format": "Countdown: Myra says she did nothing in 2026, the gang counts down her year from the kitty register (No. 3, No. 2, No. 1) with a chip that climbs, and No. 1 is a see-it phone message from Tanya's saas",
+  "idea": "December kitty at Tanya's: Myra sighs that she did nothing this year; Shruti opens the register and the gang counts down three things she did, the last one being that she taught Tanya's saas to play Housie, who now wins more than Tanya.",
+  "logline": "Myra thinks she did nothing this year, so her friends count down three things she did, and number one is that Tanya's saas now plays Housie because of her.",
+  "game": "every time the gang names something Myra did, she shrugs it off as nothing",
+  "experiment": {
+    "type": "countdown",
+    "hook": "Myra on the sofa with cutting chai, flat: 'Is saal maine kuch kiya hi nahi.' and the chip MYRA KA 2026: 0 sits under her, a feeling every viewer has in December",
+    "variable": "a warm year-end countdown (No. 3, No. 2, No. 1) about one friend, with a see-it phone reveal on No. 1, instead of a rule or a fight; about 62 words and 11 shots",
+    "hypothesis": "a year-end feeling plus a numbered chip that climbs should keep skip under 40% (the last countdown, KG-2026-12-01-a, got 42.3%) and watched above 35%; the caption 'Tag the friend who thinks she did nothing this year' should bring 3+ shares and 3+ saves"
+  },
+  "mute": [
+    "chip MYRA KA 2026: 0: Myra on the sofa with chai looks glum, caption says she did nothing this year",
+    "chip MYRA KA 2026: 0: Shruti picks up the kitty register to check, Myra waves no",
+    "chip NO. 3: 11/12 KITTY: Shruti reads Myra came to 11 of 12 kitties",
+    "chip NO. 3: Myra shrugs, says it was only for the samosas, samosa plate in front",
+    "chip NO. 2: Rs 2000 UDHAAR: Ruhi says Myra lent her Rs 2000",
+    "chip NO. 2: Myra says she got it back, Shruti says eleven months later, Ruhi hides her face",
+    "chip NO. 1: ?: Tanya walks in with her phone, says number one is about her saas",
+    "phone screen Mummy ji: the saas asks if Myra has come, says Myra taught her Housie and she won jaldi five",
+    "chip NO. 1: SAAS KO HOUSIE: Myra, shy, says she only showed her the ticket",
+    "chip NO. 1: Tanya says now her saas wins more than her",
+    "chip MYRA KA 2026: BAHUT KUCH: Myra holds a trophy, proud, flips her opening line"
+  ],
+  "beats": "hook: Myra, 'is saal maine kuch kiya hi nahi' / setup: Shruti opens the register / esc: No. 3, 11 of 12 kitties, 'samose ke liye'; No. 2, Ruhi's Rs 2000 udhaar, 'wapas bhi toh kar diye', 'gyarah mahine baad' / turn: No. 1, Tanya's saas texts that Myra taught her Housie, 'ab woh mujhse zyada jeetti hain' / button: Myra with a trophy, 'is saal toh maine bahut kiya!'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type countdown: the last four gang reels were group-chat (12-02-b), types-of (12-03-a), news-bulletin (12-03-b) and door-arrivals (12-04-a), so countdown is allowed and the last one (12-01-a, skip 42.3%) was a year-end topic too. Bank idea used: 'Myra ka 2026' (score 9), adapted from a list to a 3-2-1 countdown with the twist on No. 1. Lead Myra (the last reel was Tanya-led); 4 characters, max 3 a shot. Game: she shrugs off each thing (samose ke liye; wapas bhi toh kar diye; bas ticket dikhaya tha) while the chip climbs, ordinary, ordinary, absurd (the saas who now beats Tanya). Every line answers the last: register? / mat kholo; Rs 2000 / wapas toh kar diye / gyarah mahine baad. The No. 1 reveal is a see-it phone screen from Mummy ji. Endings tried: (1) everyone points at Myra as next year's host, a second idea in the last second; (2) the saas rings the bell, needs a 5th face; (3) kept: Myra with a trophy flips her own opening line, a loop to shot 1. Two-line shots at 8 words or fewer, no ellipses. About 62 spoken words, 11 shots, about 38 s. Kind humour: the udhaar joke is on Ruhi's slowness, not money trouble."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 2.2,
+    "title": [
+      "Myra: maine kuch",
+      "kiya hi nahi?"
+    ]
+  },
+  "caption": "Har kitty mein ek Myra hoti hai jo kehti hai 'maine toh kuch kiya hi nahi', aur poori kitty usi ke bharose chalti hai. Tag the friend who thinks she did nothing this year!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#decemberkitty",
+    "#yearender",
+    "#housie"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "front": true,
+      "chip": "MYRA KA 2026: 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 40 },
+      "camera": "push",
+      "chars": [
+        { "name": "Ruhi", "x": 330, "y": 1330, "s": 1.25, "pose": "relaxed", "turn": 0.5, "eyes": "side", "mouth": "smile" },
+        { "name": "Myra", "x": 560, "y": 1330, "s": 1.25, "pose": "cup", "turn": 0, "eyes": "half", "mouth": "flat" },
+        { "name": "Shruti", "x": 790, "y": 1330, "s": 1.25, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Cutting chai", "x": 420, "y": 1700, "s": 1 },
+        { "name": "Samosa plate", "x": 680, "y": 1700, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Is saal maine kuch kiya hi nahi.", "say": "इस साल मैंने कुछ किया ही नहीं।", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "chip": "MYRA KA 2026: 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 40 },
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 780, "y": 1740, "s": 2.0, "pose": "hold", "prop": "calc", "turn": -0.6, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Calendar page", "x": 900, "y": 1500, "s": 0.8, "at": 0.2 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Achha? Register dekhte hain.", "say": "अच्छा? रजिस्टर देखते हैं।", "beat": "setup" },
+        { "who": "Myra", "text": "Arre, mat kholo!", "say": "अरे, मत खोलो!", "beat": "setup", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "chip": "NO. 3: 11/12 KITTY",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 41 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "calc", "turn": 0, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Calendar page", "x": 820, "y": 1450, "s": 0.9 },
+        { "name": "Kitty pot", "x": 260, "y": 1850, "s": 1 }
+      ],
+      "sfx": [ { "at": 0.1, "name": "tick", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Number teen. Barah mein se gyarah kitty.", "say": "नंबर तीन। बारह में से ग्यारह किटी।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "front": true,
+      "chip": "NO. 3: 11/12 KITTY",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 41 },
+      "chars": [
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "turn": -0.2, "eyes": "side", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 760, "y": 1700, "s": 1.2 }
+      ],
+      "stickers": [ { "kind": "heart", "x": 780, "y": 1250, "at": 0.6, "s": 0.9 } ],
+      "lines": [
+        { "who": "Myra", "text": "Woh toh samose ke liye.", "say": "वो तो समोसे के लिए।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "chip": "NO. 2: Rs 2000 UDHAAR",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 42 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Myra", "x": 780, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 540, "y": 1600, "s": 0.9, "at": 0.3 }
+      ],
+      "sfx": [ { "at": 0.1, "name": "tick", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Ruhi", "text": "Number do. Mujhe do hazaar udhaar diye.", "say": "नंबर दो। मुझे दो हज़ार उधार दिए।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "chip": "NO. 2: Rs 2000 UDHAAR",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 42 },
+      "chars": [
+        { "name": "Ruhi", "x": 240, "y": 1730, "s": 1.95, "pose": "relaxed", "turn": 0.5, "eyes": "side", "mouth": "flat" },
+        { "name": "Myra", "x": 540, "y": 1740, "s": 1.95, "pose": "talkL", "turn": -0.4, "eyes": "open", "mouth": "smile" },
+        { "name": "Shruti", "x": 840, "y": 1730, "s": 1.95, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "smirk" }
+      ],
+      "stickers": [ { "kind": "sweat", "x": 300, "y": 1050, "at": 1.4, "s": 1 } ],
+      "lines": [
+        { "who": "Myra", "text": "Wapas bhi toh kar diye.", "say": "वापस भी तो कर दिए।", "beat": "escalation" },
+        { "who": "Shruti", "text": "Gyarah mahine baad.", "say": "ग्यारह महीने बाद।", "beat": "escalation", "punch": true, "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "chip": "NO. 1: ?",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 43 },
+      "chars": [
+        { "name": "Tanya", "x": 760, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.6, "eyes": "open", "mouth": "smile", "from": [1150, 1740], "moveAt": 0, "moveDur": 0.5 },
+        { "name": "Myra", "x": 300, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": 0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1850, "s": 1 }
+      ],
+      "sfx": [ { "at": 0.05, "name": "footsteps", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Tanya", "text": "Number ek mera hai! Meri saas.", "say": "नंबर एक मेरा है! मेरी सास।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Mummy ji",
+      "camera": "still",
+      "chip": "NO. 1: SAAS KO HOUSIE",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        ["Mummy ji", "Myra aa gayi?", 0, "4:43 PM", 0.1],
+        ["Mummy ji", "Usi ne mujhe Housie sikhaya.", 0, "4:43 PM", 0.9],
+        ["Mummy ji", "Kal jaldi five maine jeeta!", 0, "4:44 PM", 1.7]
+      ],
+      "hold": 0.3,
+      "dur": 3.0
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "chip": "NO. 1: SAAS KO HOUSIE",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 44 },
+      "chars": [
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "turn": 0, "eyes": "side", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 780, "y": 1500, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Maine toh bas ticket dikhaya tha.", "say": "मैंने तो बस टिकट दिखाया था।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "chip": "NO. 1: SAAS KO HOUSIE",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 44 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "hips", "turn": 0, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 800, "y": 1500, "s": 1 },
+        { "name": "Dabber marker", "x": 280, "y": 1700, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Ab woh mujhse zyada jeetti hain.", "say": "अब वो मुझसे ज़्यादा जीतती हैं।", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "DECEMBER KITTY",
+      "front": true,
+      "chip": "MYRA KA 2026: BAHUT KUCH",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 45 },
+      "camera": "still",
+      "chars": [
+        { "name": "Ruhi", "x": 240, "y": 1730, "s": 1.95, "pose": "clapR", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 540, "y": 1740, "s": 1.95, "pose": "twirl", "turn": 0, "eyes": "laugh", "mouth": "smile", "hop": true },
+        { "name": "Tanya", "x": 840, "y": 1730, "s": 1.95, "pose": "clapL", "turn": -0.5, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Trophy", "x": 620, "y": 1560, "s": 0.8, "at": 0.2 }
+      ],
+      "stickers": [ { "kind": "spark", "x": 540, "y": 900, "at": 0.4, "s": 1 } ],
+      "sfx": [ { "at": 1.9, "name": "laughv", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Myra", "text": "Is saal toh maine bahut kiya!", "say": "इस साल तो मैंने बहुत किया!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
