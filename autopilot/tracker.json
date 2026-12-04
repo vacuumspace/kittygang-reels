@@ -23422,6 +23422,101 @@
       "yt_id": "zmbYcis1-MA",
       "yt_url": "https://youtube.com/shorts/zmbYcis1-MA",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-045",
+      "n": 45,
+      "created": "2026-12-04",
+      "game": "Kiska Haath?",
+      "tagline": "Chudi jhooth bolegi, haath nahi!",
+      "players": "8 to 20",
+      "time": "15 minutes",
+      "slug": "kiska-haath-guess-the-hand-kitty-party-game",
+      "caption": "Chadar ke peeche 4 ladies, bahar sirf 4 haath. Chudi dekh ke naam bola? Arre, chudi toh badli thi! Aap apni kitty mein kiska haath aankh band karke bhi pehchan logi? Naam likho!",
+      "status": "queued",
+      "slides": 9,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-045/s9.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/kiska-haath-guess-the-hand-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/sweaterbunai/v2/music.m4a",
+      "experiment": {
+        "hook": "same question hook as KGI-041 and KGI-044 (a strange sight at the kitty: \"chadar se haath kyun nikal rahe the?\")",
+        "variable": "game type: a \"how well do you know your gang\" guessing game that only a group that has known each other for years can win, with no props to buy, and a fail beat where the most confident guesser is fooled by swapped bangles",
+        "hypothesis": "a game about knowing your friends should pull name-tag comments (\"Neha ka haath toh main andhere mein pehchan lun\") and shares to kitty groups, more than the Housie twists did"
+      },
+      "hook": "",
+      "duration": 52.81,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 45: Kiska Haath?!"
+        },
+        {
+          "shot": 2,
+          "who": "Myra",
+          "line": "Ruhi, kal kitty mein chadar se haath kyun nikal rahe the?"
+        },
+        {
+          "shot": 2,
+          "who": "Ruhi",
+          "line": "Kiska Haath khel rahe the! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Ruhi",
+          "line": "Ek purani chadar mein chaar chhote chhed karo, bas."
+        },
+        {
+          "shot": 4,
+          "who": "Ruhi",
+          "line": "Do ladies chadar pakdengi, chaar ladies uske peeche chhupengi."
+        },
+        {
+          "shot": 5,
+          "who": "Ruhi",
+          "line": "Har chhupi lady ek chhed se apna haath bahar nikalegi."
+        },
+        {
+          "shot": 6,
+          "who": "Ruhi",
+          "line": "Baaki sab tees second mein likhengi, kaunsa haath kiska hai."
+        },
+        {
+          "shot": 8,
+          "who": "Ruhi",
+          "line": "Teesre round se chhupi ladies chudi aur anguthi badal lengi."
+        },
+        {
+          "shot": 10,
+          "who": "Ruhi",
+          "line": "Teen round mein jiske sabse zyada naam sahi, wahi jeeti."
+        },
+        {
+          "shot": 11,
+          "who": "Myra",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-045-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-045-reel-r1-cover.jpg",
+      "queue_id": "2f628b90-fb4e-43ca-b614-82ee28893260",
+      "scheduled_ist": "2026-12-06 10:47",
+      "yt_id": "inysQ_jskDc",
+      "yt_url": "https://youtube.com/shorts/inysQ_jskDc",
+      "yt_privacy": "private"
     }
   ],
   "research": [
