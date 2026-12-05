@@ -1,0 +1,652 @@
+{
+  "id": "KG-2026-12-05-a",
+  "title": "Bas ek cheez le aana!",
+  "format": "Map journey: Avika drives to the Christmas kitty with the plum cake, Tanya keeps calling with one more errand, cut between the live map and Tanya's living room, ends at the front door",
+  "idea": "For once Avika leaves on time with her potluck plum cake, but Tanya keeps calling with 'bas ek cheez' (candles, Santa caps, her red saree from the dry cleaner); Avika reaches late, Tanya fines her Rs 100, and Avika hands over the Rs 700 errand bill.",
+  "logline": "Avika is finally on time for the Christmas kitty until Tanya's 'bas ek cheez' calls make her late, and when Tanya fines her, Avika hands Tanya the errand bill.",
+  "game": "every 'bas ek cheez' call adds one stop on the map and pushes Avika's ETA later",
+  "experiment": {
+    "type": "map-journey",
+    "hook": "Avika in her car, keys up, the plum cake on the seat beside her, proud: 'Cake le liya! 4:50 pakka.' with the chip 'AVIKA PEHLI BAAR TIME PE? · ETA 4:50'",
+    "variable": "a map story where the delay is the host's own 'bas ek cheez' errand calls, not traffic or wrong turns; the ETA chip climbs at every stop and the bill flips who pays; 74 words in 10 shots for about 37 s",
+    "hypothesis": "every viewer has a friend or saas who calls on the way with one more errand, so skip under 34% (the Google map reel got 34.4%) and watched above 35%; the 'Tag your Tanya' caption about 'bas ek cheez aur' should get 2+ shares"
+  },
+  "mute": [
+    "Avika in her car with keys and the plum cake, chip PEHLI BAAR TIME PE? ETA 4:50: Avika is coming on time",
+    "Tanya's living room with a Christmas kitty banner, Shruti shocked that Avika is on time, Tanya on the phone asks for candles",
+    "map: the dot stops at a bakery with candles, chip STOP 1 ETA 5:00, Tanya now wants Santa caps",
+    "map: the dot stops at a shop with party hats, chip STOP 2 ETA 5:15, Avika asks 'Bas?' and Tanya says one more thing",
+    "living room: Tanya asks for her red saree from the dry cleaner, Shruti stares at her",
+    "map: the dot stops at a saree on a hanger, chip STOP 3 ETA 5:40, Avika begs: no more calls",
+    "front door, clock 5:40, Avika loaded with bags, Tanya with the register: late, Rs 100 fine",
+    "Avika holds out a bill, chip BILL Rs 700, Shruti with her calculator",
+    "Shruti does the maths, chip TANYA DEGI: Rs 600, Tanya gapes",
+    "Tanya, beaten, tells Avika to come late next time; Avika smiles: pakka"
+  ],
+  "beats": "hook: Avika on time for once, 'Cake le liya! 4:50 pakka.' / setup: Shruti can't believe it, Tanya 'bas candles le aana' / esc: candles (5:00), 8 Santa caps (5:15), Tanya's red saree from the dry cleaner (5:40) / turn: Tanya fines her Rs 100 for being late, Avika hands over the Rs 700 bill, Shruti: Tanya pays Rs 600 / button: Tanya flips the opening, 'agli baar late hi aana', Avika: 'Pakka.'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type map-journey: the last four gang reels were countdown (12-04-b), door-arrivals (12-04-a), news-bulletin (12-03-b) and types-of (12-03-a), so map-journey is open, and LEARNINGS says it works with a real pain (Google band 2718 views, skip 34.4%) and not with a plain late friend. The pain here is the host who calls on the way with 'bas ek cheez aur'. Adapted from the bank idea 'Christmas kitty potluck, plum cake vs gajar halwa' (score 8): kept the Christmas kitty and Avika's potluck plum cake, dropped the cake vs halwa debate because a map reel needs one journey and one want. Lead Avika (last reel was Myra-led), only 3 characters, max 3 a shot. Avika's character is turned inside out: the always-late friend is on time for once and the host makes her late. Game played three times: candles (ordinary), Santa caps (ordinary), Tanya's own red saree from the dry cleaner (absurd). Every line answers the last (Avika? Time pe? / Haan!; Topi le li. Bas? / Haan bas, ek cheez aur; Saree bhi! Ab koi call mat karna). Claim before reveal: Avika proud at 4:50, then the ETA chip climbs. Twist is a see-it bill and Shruti's calculator; button flips the opening (time pe, pakka) into Tanya begging her to be late and Avika's 'Pakka.' Endings tried: (1) Tanya pays the fine herself, flat; (2) the gang has not even started, no flip; (3) kept, the bill plus the 'late hi aana' callback. No ellipses, no line over 9 words, two-line shots at 8 words or fewer, kind humour (a bill split, no money troubles). 74 spoken words, 10 shots, about 37 s."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 1.0,
+    "title": [
+      "Bas ek cheez",
+      "le aana!"
+    ]
+  },
+  "caption": "Har kitty mein ek Tanya hoti hai jo raaste mein phone karke bolti hai 'bas ek cheez aur'. Candles, topi, saree... Tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#christmaskitty",
+    "#desiaunty",
+    "#basekcheez"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "solo",
+      "char": {
+        "name": "Avika",
+        "pose": "hold",
+        "prop": "keys",
+        "eyes": "open",
+        "mouth": "laugh",
+        "turn": 0.3,
+        "hop": true
+      },
+      "props": [
+        {
+          "name": "Car",
+          "x": 830,
+          "y": 1760,
+          "s": 1.5
+        },
+        {
+          "name": "Celebration cake",
+          "x": 260,
+          "y": 1800,
+          "s": 1.1
+        }
+      ],
+      "chip": "AVIKA PEHLI BAAR TIME PE? · ETA 4:50",
+      "chipY": 600,
+      "camera": "punch",
+      "hold": 0.2,
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Cake le liya! 4:50 pakka.",
+          "say": "केक ले लिया! चार पचास, पक्का।",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "clock": {
+        "h": 4,
+        "m": 35
+      },
+      "chip": "AVIKA · ETA 4:50",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.4,
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "cup",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 560,
+          "y": 1800,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 980,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "hold": 0.1,
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Avika? Time pe?",
+          "say": "अविका? टाइम पे?",
+          "beat": "setup",
+          "gap": 0.05
+        },
+        {
+          "who": "Tanya",
+          "text": "Haan! Avika, bas candles le aana.",
+          "say": "हाँ! अविका, बस कैंडल्स ले आना।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "map",
+      "from": [
+        220,
+        520
+      ],
+      "to": [
+        460,
+        780
+      ],
+      "clock": {
+        "h": 4,
+        "m": 50
+      },
+      "chip": "STOP 1: CANDLES · ETA 5:00",
+      "chipY": 760,
+      "props": [
+        {
+          "name": "Celebration cake",
+          "x": 470,
+          "y": 960,
+          "s": 1
+        },
+        {
+          "name": "Diya",
+          "x": 600,
+          "y": 980,
+          "s": 0.9
+        }
+      ],
+      "hold": 0.1,
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Candles le li!",
+          "say": "कैंडल्स ले लीं!",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Tanya",
+          "text": "Aur aath Santa topi bhi.",
+          "say": "और आठ सैंटा टोपी भी।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "map",
+      "from": [
+        460,
+        780
+      ],
+      "to": [
+        720,
+        1020
+      ],
+      "clock": {
+        "h": 5,
+        "m": 5
+      },
+      "chip": "STOP 2: SANTA TOPI · ETA 5:15",
+      "chipY": 760,
+      "props": [
+        {
+          "name": "Party hat",
+          "x": 720,
+          "y": 1180,
+          "s": 1
+        },
+        {
+          "name": "Shopping bags",
+          "x": 860,
+          "y": 1200,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 720,
+          "y": 900,
+          "at": 0.5,
+          "s": 1
+        }
+      ],
+      "hold": 0.1,
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Topi le li. Bas?",
+          "say": "टोपी ले ली। बस?",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Haan bas, ek cheez aur.",
+          "say": "हाँ बस, एक चीज़ और।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "clock": {
+        "h": 5,
+        "m": 10
+      },
+      "chip": "AVIKA · ETA 5:15",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "talkR",
+          "turn": 0.5,
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "cup",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 560,
+          "y": 1800,
+          "s": 1.1
+        },
+        {
+          "name": "Saree on hanger",
+          "x": 150,
+          "y": 1300,
+          "s": 1,
+          "at": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Dry cleaner se meri laal saree! Theme hai.",
+          "say": "ड्राई क्लीनर से मेरी लाल साड़ी! थीम है।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "map",
+      "from": [
+        720,
+        1020
+      ],
+      "to": [
+        820,
+        1360
+      ],
+      "clock": {
+        "h": 5,
+        "m": 30
+      },
+      "chip": "STOP 3: SAREE · ETA 5:40",
+      "chipY": 760,
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 600,
+          "y": 1300,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 820,
+          "y": 1180,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "tick",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Saree bhi! Ab koi call mat karna.",
+          "say": "साड़ी भी! अब कोई कॉल मत करना।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "clock": {
+        "h": 5,
+        "m": 40
+      },
+      "chip": "AVIKA PAHUNCHI · 5:40",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Avika",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "keys",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shopping bags",
+          "x": 960,
+          "y": 1640,
+          "s": 1.2
+        },
+        {
+          "name": "Celebration cake",
+          "x": 620,
+          "y": 1640,
+          "s": 0.9
+        },
+        {
+          "name": "Shoe rack",
+          "x": 980,
+          "y": 1840,
+          "s": 1.3
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "doorbell",
+          "vol": 0.5
+        },
+        {
+          "at": 0.2,
+          "name": "creak",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "5:40? Phir late! Sau rupaye fine.",
+          "say": "पाँच चालीस? फिर लेट! सौ रुपये फाइन।",
+          "beat": "turn",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "clock": {
+        "h": 5,
+        "m": 41
+      },
+      "chip": "FINE: Rs 100 · BILL: Rs 700",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Avika",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "mouth": "o"
+        },
+        {
+          "name": "Shruti",
+          "x": 560,
+          "y": 1760,
+          "s": 1.85,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.4,
+          "eyes": "open",
+          "mouth": "flat",
+          "from": [
+            -200,
+            1760
+          ],
+          "moveAt": 0.6,
+          "moveDur": 0.4
+        }
+      ],
+      "props": [
+        {
+          "name": "Shopping bags",
+          "x": 960,
+          "y": 1640,
+          "s": 1.2
+        },
+        {
+          "name": "Shoe rack",
+          "x": 980,
+          "y": 1840,
+          "s": 1.3
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.7,
+          "name": "calc",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Theek hai. Aur yeh bill, saat sau.",
+          "say": "ठीक है। और ये बिल, सात सौ।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "clock": {
+        "h": 5,
+        "m": 42
+      },
+      "chip": "TANYA DEGI: Rs 600",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 560,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Tanya",
+          "x": 250,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Avika",
+          "x": 860,
+          "y": 1460,
+          "s": 2.1,
+          "pose": "hips",
+          "turn": -0.5,
+          "mouth": "smile"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 250,
+          "y": 1000,
+          "at": 0.9,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Sau kaat ke, Tanya, tu chhe sau de.",
+          "say": "सौ काट के, तान्या, तू छह सौ दे।",
+          "beat": "turn",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "clock": {
+        "h": 5,
+        "m": 43
+      },
+      "chip": "AGLI KITTY · AVIKA LATE HI AANA",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Avika",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "keys",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shopping bags",
+          "x": 960,
+          "y": 1640,
+          "s": 1.2
+        },
+        {
+          "name": "Shoe rack",
+          "x": 980,
+          "y": 1840,
+          "s": 1.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Avika, agli baar late hi aana.",
+          "say": "अविका, अगली बार लेट ही आना।",
+          "beat": "button",
+          "punch": true,
+          "gap": 0.3
+        },
+        {
+          "who": "Avika",
+          "text": "Pakka.",
+          "say": "पक्का।",
+          "beat": "button"
+        }
+      ]
+    }
+  ]
+}
