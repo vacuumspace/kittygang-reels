@@ -18966,6 +18966,169 @@
       "yt_id": "_nItaG-XwOY",
       "yt_url": "https://youtube.com/shorts/_nItaG-XwOY",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KG-2026-12-05-b",
+      "created": "2026-12-05",
+      "title": "December ka kharcha, 4 type!",
+      "format": "Types-of: Shruti, the budget queen, reads her December UPI history at a Housie kitty, a TYPE n/4 chip that moves every shot, each type a small exchange with a reaction, and the host Tanya turns out to be type 4",
+      "hook": "",
+      "cast": [
+        "Shruti",
+        "Ruhi",
+        "Myra",
+        "Tanya"
+      ],
+      "caption": "December mein kharcha poochho toh har kitty mein yeh 4 type pakka milti hain. Aap kaunsi type ho? 1, 2, 3 ya 4? Tag your 'sale mein liya, bachat hai' friend!",
+      "status": "queued",
+      "idea": "At a December Housie kitty Shruti checks the month's spending: Ruhi has three weddings and three shagun envelopes but wore one saree to all of them, Myra ordered a 2 kg Christmas cake for three people and brought the rest to the kitty, Shruti herself spent nothing because everything was on sale; then Tanya, the host, says her spend is zero because today's kitty draw came out in her name.",
+      "beats": "hook: Shruti reads the December spending, Ruhi hides / esc: type 1 Ruhi three weddings, one saree; type 2 Myra 2 kg cake for three, the rest to the kitty; type 3 Shruti many bags, all sale so it is saving / turn: Tanya spent nothing, she holds up today's kitty envelope / button: Shruti \"Baap re\" again, now the dinner is on Tanya",
+      "experiment": {
+        "type": "types-of",
+        "hook": "Housie paused, Shruti scrolls her phone and gasps \"Baap re, December ka kharcha!\" while Ruhi covers her face \"Mera mat dekhna!\", chip DECEMBER KA KHARCHA: 4 TYPE",
+        "variable": "types-of where the season is the month's spending (shaadi shagun, Christmas cake, year end sale) instead of a family event, with the host as type 4 winning the kitty draw, and a 'Baap re' button that mirrors the hook flipped from shock to delight",
+        "hypothesis": "December spending is something every viewer is living this week, like pre-boards (11 shares); skip under 36%, watched above 33% at about 35 s, and 5+ shares as women tag the one-saree and sale-is-saving friends"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Baap re, December ka kharcha!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Mera mat dekhna!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Teen shaadi, teen lifafe.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aur saree?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Ek hi! Bas dupatta badla.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Cake liya, do kilo!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Teen log ke liye?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Isliye toh kitty mein le aayi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aur tum? Itne bags?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Maine kuch nahi kharcha.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sab sale mein. Woh toh bachat hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Aur Tanya didi?",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Mera? Kuch bhi nahi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Aaj ki kitty meri nikli hai!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Baap re, dinner Tanya ka!",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Cake mera!",
+          "beat": "button"
+        }
+      ],
+      "duration": 32.5,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type types-of: the last 4 gang reels were news-bulletin (12-03-b), door-arrivals (12-04-a), countdown (12-04-b) and map-journey (12-05-a); LEARNINGS asks for types-of tied to this week's season every 2nd or 3rd reel (last one 12-03-a) with a 'kaunsi type ho?' caption, and it holds the shares and saves records. Bank idea (December kharcha, score 9) adapted to 4 characters: Shruti narrates and is type 3 (the budget queen whose sale is 'bachat'), Tina dropped to keep the cast at 4; Avika led the last reel, Shruti leads this one. Every line answers the one before (Aur saree? / Ek hi!; Teen log ke liye? / Isliye toh kitty mein; Itne bags? / Maine kuch nahi kharcha; Aur Tanya didi? / Mera? Kuch bhi nahi). Real details: three shagun envelopes, dupatta badla, 2 kg cake, sale. Claim before reveal: Tanya's calm 'kuch bhi nahi' then the kitty envelope (see-it). Endings tried: the gang asks Tanya for udhaar (money trouble, cut), Tanya's husband walks in with shopping bags (5th voice), Shruti's 'Baap re' flips to delight with dinner on Tanya (kept: mirrors the hook). Three punchlines. About 68 words, 10 shots, no silenceBefore, no ellipses, two-line shots at 8 words or fewer."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-05-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-05-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-05-b-board.jpg",
+      "queue_id": "431664ae-d81a-4798-8587-8c91074ec2b2",
+      "scheduled_ist": "2026-12-05 19:02",
+      "yt_id": "kLrjZWURWqU",
+      "yt_url": "https://youtube.com/shorts/kLrjZWURWqU",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
