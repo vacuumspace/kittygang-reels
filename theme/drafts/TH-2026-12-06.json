@@ -1,0 +1,167 @@
+{
+ "title": "Aaj ka mausam: saag!",
+ "format": "Kitty Gang TV weather forecast on the Sarson Da Saag game: Ishita reads the Sunday weather like a news channel anchor, each forecast is one of the theme's prize groups, the late one wins the Gur group and Aditi gives tomorrow's forecast",
+ "experiment": {
+  "format": "weather-forecast",
+  "hook": "Ishita pointing at the Sarson Da Saag home art like a TV weather map, heartbeat and chimes at 0 s, mascot ball spinning beside her, a cloud and a sun on the art, chip 'AAJ KA MAUSAM: SARSON DA SAAG' pinned from the first frame, she says 'Aaj ka mausam: saag ki baarish!'",
+  "variable": "the known TV voice is the weather report (a news-channel pattern every viewer knows by heart, like the 45.2% skip news bulletin) on a food day, with a new face as host (Ishita) and the 'MAUSAM x/3' counter built from the theme's real prize groups (Saag, Makki Roti, Lassi, then the Gur claim)",
+  "hypothesis": "news voice plus food plus a 15 to 18 s cut combines the two best results (news-bulletin hook, cooking-show middle) on a Punjabi winter Sunday people are living today: skip under 50% (best 45.2), watched % above 24 (best 26), at least 1 share or tag from 'jiske ghar saag teen din chalta hai'"
+ },
+ "idea": "Ishita reads a TV weather forecast for the Sunday saag lunch while the gang plays: Megha takes one more katori, Shruti rations the makkhan, Avika runs in late asking for lassi, the last call gives Avika the Gur group and Aditi forecasts leftover saag for tomorrow.",
+ "beats": "hook: aaj ka mausam, saag ki baarish / 1/3 Saag: Megha's ek aur katori / 2/3 Makki Roti: Shruti's ek chammach makkhan / 3/3 Lassi: Avika late, lassi bachi? / the call on the game / reveal: Gur group is Avika's / turn: late aayi, meetha mila / button: Aditi, kal ka mausam, bacha hua saag",
+ "logline": "Ishita reads the weather like a TV anchor during the Sarson Da Saag Housie, the friend who came late wins the Gur group, and Aditi says tomorrow is saag again.",
+ "game": "every forecast is a dish from the Sunday thali and each friend reacts to it in her own style",
+ "caption": "Jiske ghar saag teen din chalta hai, usko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#sarsondasaag", "#makkikiroti", "#sundaylunch", "#punjabifood"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 22,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "AAJ KA MAUSAM: SARSON DA SAAG",
+   "chipY": 1560,
+   "camera": "punch",
+   "ball": { "n": 63, "x": 360, "y": 760, "size": 360, "revealAt": 99 },
+   "chars": [
+    { "name": "Ishita", "x": 760, "y": 1780, "s": 2.2, "pose": "talkL", "eyes": "open", "mouth": "smile", "turn": -0.4 }
+   ],
+   "props": [
+    { "name": "Cloud", "x": 300, "y": 1180, "s": 1.4 },
+    { "name": "Sun", "x": 220, "y": 1000, "s": 1.0 }
+   ],
+   "lines": [
+    { "who": "Ishita", "text": "Aaj ka mausam: saag ki baarish!", "say": "आज का मौसम: साग की बारिश!", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.1, "name": "chimes", "vol": 0.5 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "MAUSAM 1/3: SAAG 100%",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Megha", "x": 640, "y": 1780, "s": 2.2, "pose": "hold", "prop": "bottle", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "props": [
+    { "name": "Thali", "x": 280, "y": 1760, "s": 1.8, "at": 0.3 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Bas ek katori aur. Cheat day!", "say": "बस एक कटोरी और। चीट डे!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.5, "name": "slurp", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "MAUSAM 2/3: MAKKI ROTI GARAM",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Shruti", "x": 640, "y": 1780, "s": 2.2, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat" }
+   ],
+   "props": [
+    { "name": "Thali", "x": 280, "y": 1760, "s": 1.8 }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Makkhan ek chammach. Do nahi!", "say": "मक्खन एक चम्मच। दो नहीं!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.5, "name": "calc", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "MAUSAM 3/3: LASSI KI THANDI LEHAR",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Avika", "x": 660, "y": 1780, "s": 2.2, "pose": "hold", "prop": "keys", "eyes": "open", "mouth": "o", "from": [1200, 1780], "moveAt": 0, "moveDur": 0.4 }
+   ],
+   "props": [
+    { "name": "Mocktail glasses", "x": 280, "y": 1760, "s": 1.6, "at": 0.4 }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 840, "y": 980, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Avika", "text": "Aa gayi! Lassi bachi hai na?", "say": "आ गई! लस्सी बची है ना?", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "footsteps", "vol": 0.5 },
+    { "at": 0.4, "name": "whoosh", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 63,
+   "dab": true,
+   "dur": 1.4,
+   "music": false,
+   "chip": "GUR: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 3,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "GUR: AVIKA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "GUR: AVIKA JEET GAYI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Avika", "x": 540, "y": 1780, "s": 2.2, "pose": "clapR", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "lines": [
+    { "who": "Avika", "text": "Late aayi, par meetha mujhe mila!", "say": "लेट आई, पर मीठा मुझे मिला!", "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slideup", "vol": 0.4 },
+    { "at": 0.5, "name": "clap", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "KAL KA MAUSAM: PHIR SE SAAG",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Aditi", "x": 540, "y": 1780, "s": 2.2, "pose": "cup", "eyes": "half", "mouth": "flat" }
+   ],
+   "props": [
+    { "name": "Cloud", "x": 260, "y": 1180, "s": 1.2 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Kal ka mausam? Bacha hua saag.", "say": "कल का मौसम? बचा हुआ साग।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slurp", "vol": 0.4 }
+   ]
+  }
+ ]
+}
