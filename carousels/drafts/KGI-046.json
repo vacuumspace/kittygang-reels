@@ -1,0 +1,1523 @@
+{
+  "id": "KGI-046",
+  "n": 46,
+  "slug": "rui-ki-dadhi-santa-cotton-beard-christmas-kitty-party-game",
+  "game": "Rui Ki Dadhi",
+  "tagline": "Aankh band, Santa ki dadhi!",
+  "candidates": [
+    {
+      "game": "Rui Ki Dadhi (bank 2026-12-05)",
+      "scores": {
+        "payoff": 5,
+        "laugh": 5,
+        "easy": 5,
+        "fresh": 4,
+        "fits": 4
+      },
+      "total": 23,
+      "note": "the beard grows on a face on screen, the blindfolded elf sticks cotton on the forehead, and the singing Santa laughs and shakes it off. Christmas tie-in 20 days out, pairs format (our best saves)"
+    },
+    {
+      "game": "Chhupa Ke Pack Karo (bank 2026-12-04)",
+      "scores": {
+        "payoff": 4,
+        "laugh": 4,
+        "easy": 4,
+        "fresh": 4,
+        "fits": 4
+      },
+      "total": 20,
+      "note": "good for Christmas week, but wrapping is slow on video; keep for the week of 25 Dec"
+    },
+    {
+      "game": "Saas Ka Interview (bank 2026-12-05)",
+      "scores": {
+        "payoff": 3,
+        "laugh": 5,
+        "easy": 5,
+        "fresh": 4,
+        "fits": 5
+      },
+      "total": 22,
+      "note": "strong saas topic, but the fail is a spoken word, hard to see in an animated reel; next non-Housie pick"
+    },
+    {
+      "game": "Gulab Jamun Kisne Khaya? (bank 2026-12-03)",
+      "scores": {
+        "payoff": 4,
+        "laugh": 4,
+        "easy": 4,
+        "fresh": 3,
+        "fits": 4
+      },
+      "total": 19,
+      "note": "straight-face bluff is close to Reaction Mat Do (KGI-039)"
+    },
+    {
+      "game": "Is Saal Kya Kiya? (bank 2026-12-03)",
+      "scores": {
+        "payoff": 3,
+        "laugh": 3,
+        "easy": 4,
+        "fresh": 4,
+        "fits": 4
+      },
+      "total": 18,
+      "note": "nice New Year web of wool, but slow and talky; better close to 31 Dec"
+    }
+  ],
+  "cover_art": [
+    {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+    },
+    {
+      "k": "text",
+      "x": 1080,
+      "y": 360,
+      "text": " ",
+      "size": 20
+    },
+    {
+      "k": "svg",
+      "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+      "k": "svg",
+      "markup": "<g transform=\"translate(700 330) scale(0.9)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#9E6A40\"/><rect x=\"-70\" y=\"-6\" width=\"140\" height=\"20\" rx=\"8\" fill=\"#C98B5A\"/><path d=\"M-60 14 L-64 90 M60 14 L64 90\" stroke=\"#9E6A40\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+      "k": "person",
+      "x": 700,
+      "y": 255,
+      "s": 1.1,
+      "color": "yel"
+    },
+    {
+      "k": "svg",
+      "markup": "<circle cx=\"667\" cy=\"230.8\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"663.7\" cy=\"227.5\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/><circle cx=\"669.2\" cy=\"248.4\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"665.9000000000001\" cy=\"245.1\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/><circle cx=\"680.2\" cy=\"261.6\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"676.9000000000001\" cy=\"258.3\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/><circle cx=\"700\" cy=\"266\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"696.7\" cy=\"262.7\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/><circle cx=\"719.8\" cy=\"261.6\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"716.5\" cy=\"258.3\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/><circle cx=\"730.8\" cy=\"248.4\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"727.5\" cy=\"245.1\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/><circle cx=\"733\" cy=\"230.8\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"729.7\" cy=\"227.5\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/><circle cx=\"689\" cy=\"248.4\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"685.7\" cy=\"245.1\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/><circle cx=\"711\" cy=\"248.4\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"707.7\" cy=\"245.1\" r=\"3.8499999999999996\" fill=\"#EFEAF3\"/>"
+    },
+    {
+      "k": "blindfold",
+      "x": 380,
+      "y": 290,
+      "s": 1.15
+    },
+    {
+      "k": "hand",
+      "x": 500,
+      "y": 190,
+      "rot": 80,
+      "s": 0.7
+    },
+    {
+      "k": "svg",
+      "markup": "<circle cx=\"540\" cy=\"190\" r=\"16\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"535.2\" cy=\"185.2\" r=\"5.6\" fill=\"#EFEAF3\"/>"
+    },
+    {
+      "k": "svg",
+      "markup": "<circle cx=\"124\" cy=\"296\" r=\"13.2\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"120.04\" cy=\"292.04\" r=\"4.619999999999999\" fill=\"#EFEAF3\"/><circle cx=\"148\" cy=\"288.8\" r=\"14.399999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"143.68\" cy=\"284.48\" r=\"5.039999999999999\" fill=\"#EFEAF3\"/><circle cx=\"173.2\" cy=\"291.2\" r=\"14.399999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"168.88\" cy=\"286.88\" r=\"5.039999999999999\" fill=\"#EFEAF3\"/><circle cx=\"196\" cy=\"297.2\" r=\"13.2\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"192.04\" cy=\"293.24\" r=\"4.619999999999999\" fill=\"#EFEAF3\"/><circle cx=\"160\" cy=\"302\" r=\"13.2\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"156.04\" cy=\"298.04\" r=\"4.619999999999999\" fill=\"#EFEAF3\"/><circle cx=\"136\" cy=\"304.4\" r=\"10.799999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"132.76\" cy=\"301.15999999999997\" r=\"3.7799999999999994\" fill=\"#EFEAF3\"/><circle cx=\"184\" cy=\"305.6\" r=\"10.799999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"180.76\" cy=\"302.36\" r=\"3.7799999999999994\" fill=\"#EFEAF3\"/>"
+    },
+    {
+      "k": "bowl",
+      "x": 160,
+      "y": 320,
+      "s": 0.6,
+      "color": "blue"
+    },
+    {
+      "k": "note",
+      "x": 860,
+      "y": 120,
+      "s": 0.9,
+      "color": "pink"
+    },
+    {
+      "k": "text",
+      "x": 930,
+      "y": 250,
+      "text": "Ho ho ho!",
+      "size": 44,
+      "color": "yel"
+    }
+  ],
+  "need": {
+    "title": "Bas yeh 4 cheezein",
+    "body": "Sab ghar mein mil jayega.",
+    "items": [
+      {
+        "label": "Rui ke gole",
+        "sub": "har jodi 40 se 50",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<circle cx=\"99\" cy=\"116\" r=\"18.7\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"93.39\" cy=\"110.39\" r=\"6.544999999999999\" fill=\"#EFEAF3\"/><circle cx=\"133\" cy=\"105.80000000000001\" r=\"20.4\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"126.88\" cy=\"99.68\" r=\"7.139999999999999\" fill=\"#EFEAF3\"/><circle cx=\"168.7\" cy=\"109.2\" r=\"20.4\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"162.57999999999998\" cy=\"103.08\" r=\"7.139999999999999\" fill=\"#EFEAF3\"/><circle cx=\"201\" cy=\"117.7\" r=\"18.7\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"195.39\" cy=\"112.09\" r=\"6.544999999999999\" fill=\"#EFEAF3\"/><circle cx=\"150\" cy=\"124.5\" r=\"18.7\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"144.39\" cy=\"118.89\" r=\"6.544999999999999\" fill=\"#EFEAF3\"/><circle cx=\"116\" cy=\"127.9\" r=\"15.299999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"111.41\" cy=\"123.31\" r=\"5.3549999999999995\" fill=\"#EFEAF3\"/><circle cx=\"184\" cy=\"129.6\" r=\"15.299999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"179.41\" cy=\"125.00999999999999\" r=\"5.3549999999999995\" fill=\"#EFEAF3\"/>"
+          },
+          {
+            "k": "bowl",
+            "x": 150,
+            "y": 150,
+            "s": 0.85,
+            "color": "blue"
+          }
+        ]
+      },
+      {
+        "label": "Boroline ya Vaseline",
+        "sub": "bas zara si",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 110) rotate(20) scale(0.85)\"><rect x=\"-26\" y=\"-90\" width=\"52\" height=\"150\" rx=\"10\" fill=\"#2E7D4F\" stroke=\"#1E5A37\" stroke-width=\"5\"/><rect x=\"-28\" y=\"-98\" width=\"56\" height=\"16\" rx=\"4\" fill=\"#1E5A37\"/><rect x=\"-14\" y=\"60\" width=\"28\" height=\"34\" rx=\"6\" fill=\"#F2F2F2\" stroke=\"#9A9AA6\" stroke-width=\"4\"/><rect x=\"-20\" y=\"-50\" width=\"40\" height=\"56\" rx=\"6\" fill=\"#F6E7A8\"/><text x=\"0\" y=\"-16\" text-anchor=\"middle\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"16\" fill=\"#1E5A37\">CREAM</text></g>"
+          }
+        ]
+      },
+      {
+        "label": "Ek dupatta",
+        "sub": "aankh pe patti",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "svg",
+            "markup": "<g transform=\"translate(150 110) scale(1)\"><path d=\"M-120 -30 Q0 -60 120 -30 L120 30 Q0 0 -120 30 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"5\"/><path d=\"M-116 -14 Q0 -44 116 -14\" stroke=\"#FFD166\" stroke-width=\"5\" fill=\"none\"/><path d=\"M-116 18 Q0 -12 116 18\" stroke=\"#FFD166\" stroke-width=\"5\" fill=\"none\"/><path d=\"M110 30 L118 56 M96 26 L102 52 M-110 30 L-118 56 M-96 26 L-102 52\" stroke=\"#FFD166\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>"
+          }
+        ]
+      },
+      {
+        "label": "Phone timer",
+        "sub": "60 second",
+        "draw": [
+          {
+            "k": "text",
+            "x": 0,
+            "y": 0,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "text",
+            "x": 300,
+            "y": 220,
+            "text": " ",
+            "size": 20
+          },
+          {
+            "k": "timer",
+            "x": 150,
+            "y": 110,
+            "s": 0.7,
+            "text": "1:00"
+          }
+        ]
+      }
+    ]
+  },
+  "steps": [
+    {
+      "title": "Jodi banao: Santa aur elf",
+      "body": "Ek lady kursi pe Santa, doosri ki aankh pe dupatta.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 60,
+          "y": 60,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 900,
+          "y": 690,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M80 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(640 560) scale(1.4)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#9E6A40\"/><rect x=\"-70\" y=\"-6\" width=\"140\" height=\"20\" rx=\"8\" fill=\"#C98B5A\"/><path d=\"M-60 14 L-64 90 M60 14 L64 90\" stroke=\"#9E6A40\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+        },
+        {
+          "k": "person",
+          "x": 640,
+          "y": 420,
+          "s": 2,
+          "color": "yel"
+        },
+        {
+          "k": "text",
+          "x": 640,
+          "y": 200,
+          "text": "Santa",
+          "size": 46,
+          "color": "ink"
+        },
+        {
+          "k": "blindfold",
+          "x": 280,
+          "y": 470,
+          "s": 2
+        },
+        {
+          "k": "text",
+          "x": 280,
+          "y": 200,
+          "text": "Elf",
+          "size": 46,
+          "color": "ink"
+        },
+        {
+          "k": "text",
+          "x": 280,
+          "y": 260,
+          "text": "aankh band",
+          "size": 34,
+          "color": "pink"
+        }
+      ]
+    },
+    {
+      "title": "Gaal aur thodi pe cream",
+      "body": "Santa ke gaal aur thodi pe zara si Boroline lagao.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 60,
+          "y": 40,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 900,
+          "y": 690,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<circle cx=\"480\" cy=\"360\" r=\"200\" fill=\"#F3C9A8\" stroke=\"#C99472\" stroke-width=\"8\"/><path d=\"M290 300 Q300 130 480 140 Q660 130 670 300 Q620 200 480 200 Q340 200 290 300 Z\" fill=\"#3A1E14\"/><circle cx=\"410\" cy=\"330\" r=\"14\" fill=\"#3A1E14\"/><circle cx=\"550\" cy=\"330\" r=\"14\" fill=\"#3A1E14\"/><path d=\"M440 450 Q480 480 520 450\" stroke=\"#B43C5C\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<ellipse cx=\"370\" cy=\"430\" rx=\"34\" ry=\"16\" fill=\"#FFFFFF\" opacity=\"0.85\"/><ellipse cx=\"590\" cy=\"430\" rx=\"34\" ry=\"16\" fill=\"#FFFFFF\" opacity=\"0.85\"/><ellipse cx=\"480\" cy=\"520\" rx=\"38\" ry=\"14\" fill=\"#FFFFFF\" opacity=\"0.85\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(800 330) rotate(25) scale(1)\"><rect x=\"-26\" y=\"-90\" width=\"52\" height=\"150\" rx=\"10\" fill=\"#2E7D4F\" stroke=\"#1E5A37\" stroke-width=\"5\"/><rect x=\"-28\" y=\"-98\" width=\"56\" height=\"16\" rx=\"4\" fill=\"#1E5A37\"/><rect x=\"-14\" y=\"60\" width=\"28\" height=\"34\" rx=\"6\" fill=\"#F2F2F2\" stroke=\"#9A9AA6\" stroke-width=\"4\"/><rect x=\"-20\" y=\"-50\" width=\"40\" height=\"56\" rx=\"6\" fill=\"#F6E7A8\"/><text x=\"0\" y=\"-16\" text-anchor=\"middle\" font-family=\"Fredoka\" font-weight=\"700\" font-size=\"16\" fill=\"#1E5A37\">CREAM</text></g>"
+        },
+        {
+          "k": "arrow",
+          "x1": 760,
+          "y1": 440,
+          "x2": 640,
+          "y2": 500,
+          "color": "pink"
+        },
+        {
+          "k": "text",
+          "x": 480,
+          "y": 640,
+          "text": "aankh aur naak se door",
+          "size": 38,
+          "color": "mute"
+        }
+      ]
+    },
+    {
+      "title": "60 second, rui chipkao",
+      "body": "Elf bowl se rui uthaye aur Santa ke chehre pe chipkaye.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 40,
+          "y": 40,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 940,
+          "y": 690,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M60 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(660 560) scale(1.4)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#9E6A40\"/><rect x=\"-70\" y=\"-6\" width=\"140\" height=\"20\" rx=\"8\" fill=\"#C98B5A\"/><path d=\"M-60 14 L-64 90 M60 14 L64 90\" stroke=\"#9E6A40\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+        },
+        {
+          "k": "person",
+          "x": 660,
+          "y": 420,
+          "s": 2,
+          "color": "yel"
+        },
+        {
+          "k": "svg",
+          "markup": "<circle cx=\"600\" cy=\"376\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"594\" cy=\"370\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"604\" cy=\"408\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"598\" cy=\"402\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"624\" cy=\"432\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"618\" cy=\"426\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"660\" cy=\"440\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"654\" cy=\"434\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"696\" cy=\"432\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"690\" cy=\"426\" r=\"7\" fill=\"#EFEAF3\"/>"
+        },
+        {
+          "k": "blindfold",
+          "x": 200,
+          "y": 470,
+          "s": 2
+        },
+        {
+          "k": "hand",
+          "x": 390,
+          "y": 330,
+          "rot": 80,
+          "s": 1
+        },
+        {
+          "k": "svg",
+          "markup": "<circle cx=\"445\" cy=\"330\" r=\"22\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"438.4\" cy=\"323.4\" r=\"7.699999999999999\" fill=\"#EFEAF3\"/>"
+        },
+        {
+          "k": "arrow",
+          "x1": 480,
+          "y1": 330,
+          "x2": 570,
+          "y2": 370,
+          "color": "pink"
+        },
+        {
+          "k": "svg",
+          "markup": "<circle cx=\"388\" cy=\"572\" r=\"15.399999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"383.38\" cy=\"567.38\" r=\"5.389999999999999\" fill=\"#EFEAF3\"/><circle cx=\"416\" cy=\"563.6\" r=\"16.799999999999997\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"410.96\" cy=\"558.5600000000001\" r=\"5.879999999999999\" fill=\"#EFEAF3\"/><circle cx=\"445.4\" cy=\"566.4\" r=\"16.799999999999997\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"440.35999999999996\" cy=\"561.36\" r=\"5.879999999999999\" fill=\"#EFEAF3\"/><circle cx=\"472\" cy=\"573.4\" r=\"15.399999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"467.38\" cy=\"568.78\" r=\"5.389999999999999\" fill=\"#EFEAF3\"/><circle cx=\"430\" cy=\"579\" r=\"15.399999999999999\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"425.38\" cy=\"574.38\" r=\"5.389999999999999\" fill=\"#EFEAF3\"/><circle cx=\"402\" cy=\"581.8\" r=\"12.6\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"398.22\" cy=\"578.02\" r=\"4.409999999999999\" fill=\"#EFEAF3\"/><circle cx=\"458\" cy=\"583.2\" r=\"12.6\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"454.22\" cy=\"579.4200000000001\" r=\"4.409999999999999\" fill=\"#EFEAF3\"/>"
+        },
+        {
+          "k": "bowl",
+          "x": 430,
+          "y": 600,
+          "s": 0.7,
+          "color": "blue"
+        },
+        {
+          "k": "timer",
+          "x": 870,
+          "y": 230,
+          "s": 0.7,
+          "text": "1:00"
+        }
+      ]
+    },
+    {
+      "title": "Santa gaati rahegi!",
+      "body": "Gaana ruka ya hasi aayi? Santa sar hilaye, rui giregi.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 60,
+          "y": 40,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 900,
+          "y": 690,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M80 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(480 560) scale(1.4)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#9E6A40\"/><rect x=\"-70\" y=\"-6\" width=\"140\" height=\"20\" rx=\"8\" fill=\"#C98B5A\"/><path d=\"M-60 14 L-64 90 M60 14 L64 90\" stroke=\"#9E6A40\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+        },
+        {
+          "k": "person",
+          "x": 480,
+          "y": 420,
+          "s": 2,
+          "color": "yel"
+        },
+        {
+          "k": "svg",
+          "markup": "<circle cx=\"420\" cy=\"376\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"414\" cy=\"370\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"424\" cy=\"408\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"418\" cy=\"402\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"444\" cy=\"432\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"438\" cy=\"426\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"480\" cy=\"440\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"474\" cy=\"434\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"516\" cy=\"432\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"510\" cy=\"426\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"536\" cy=\"408\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"530\" cy=\"402\" r=\"7\" fill=\"#EFEAF3\"/>"
+        },
+        {
+          "k": "note",
+          "x": 640,
+          "y": 220,
+          "s": 1.2,
+          "color": "pink"
+        },
+        {
+          "k": "note",
+          "x": 720,
+          "y": 300,
+          "s": 0.9,
+          "color": "blue"
+        },
+        {
+          "k": "svg",
+          "markup": "<circle cx=\"330\" cy=\"520\" r=\"14\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"325.8\" cy=\"515.8\" r=\"4.8999999999999995\" fill=\"#EFEAF3\"/><circle cx=\"640\" cy=\"560\" r=\"14\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"635.8\" cy=\"555.8\" r=\"4.8999999999999995\" fill=\"#EFEAF3\"/><circle cx=\"380\" cy=\"610\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"376.4\" cy=\"606.4\" r=\"4.199999999999999\" fill=\"#EFEAF3\"/>"
+        },
+        {
+          "k": "arrow",
+          "x1": 400,
+          "y1": 420,
+          "x2": 340,
+          "y2": 500,
+          "color": "mute"
+        },
+        {
+          "k": "arrow",
+          "x1": 560,
+          "y1": 420,
+          "x2": 630,
+          "y2": 530,
+          "color": "mute"
+        },
+        {
+          "k": "text",
+          "x": 240,
+          "y": 240,
+          "text": "Ho ho ho!",
+          "size": 54,
+          "color": "pink"
+        },
+        {
+          "k": "text",
+          "x": 240,
+          "y": 300,
+          "text": "sar hilao",
+          "size": 36,
+          "color": "mute"
+        }
+      ]
+    },
+    {
+      "title": "Gole gino, jodi jeete",
+      "body": "Gaal aur thodi pe chipke gole gino. Sabse zyada wali jodi jeeti.",
+      "draw": [
+        {
+          "k": "text",
+          "x": 60,
+          "y": 40,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "text",
+          "x": 900,
+          "y": 690,
+          "text": " ",
+          "size": 20
+        },
+        {
+          "k": "svg",
+          "markup": "<path d=\"M80 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+        },
+        {
+          "k": "svg",
+          "markup": "<g transform=\"translate(400 560) scale(1.4)\"><rect x=\"-60\" y=\"-150\" width=\"120\" height=\"150\" rx=\"14\" fill=\"#9E6A40\"/><rect x=\"-70\" y=\"-6\" width=\"140\" height=\"20\" rx=\"8\" fill=\"#C98B5A\"/><path d=\"M-60 14 L-64 90 M60 14 L64 90\" stroke=\"#9E6A40\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+        },
+        {
+          "k": "person",
+          "x": 400,
+          "y": 420,
+          "s": 2,
+          "color": "yel"
+        },
+        {
+          "k": "svg",
+          "markup": "<circle cx=\"340\" cy=\"376\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"334\" cy=\"370\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"344\" cy=\"408\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"338\" cy=\"402\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"364\" cy=\"432\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"358\" cy=\"426\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"400\" cy=\"440\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"394\" cy=\"434\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"436\" cy=\"432\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"430\" cy=\"426\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"456\" cy=\"408\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"402\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"460\" cy=\"376\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"454\" cy=\"370\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"380\" cy=\"408\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"374\" cy=\"402\" r=\"7\" fill=\"#EFEAF3\"/><circle cx=\"420\" cy=\"408\" r=\"20\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"414\" cy=\"402\" r=\"7\" fill=\"#EFEAF3\"/>"
+        },
+        {
+          "k": "person",
+          "x": 720,
+          "y": 470,
+          "s": 2,
+          "color": "green"
+        },
+        {
+          "k": "text",
+          "x": 720,
+          "y": 250,
+          "text": "32 gole!",
+          "size": 56,
+          "color": "pink"
+        },
+        {
+          "k": "tick",
+          "x": 560,
+          "y": 200,
+          "s": 1.2
+        },
+        {
+          "k": "text",
+          "x": 400,
+          "y": 170,
+          "text": "Santa",
+          "size": 40,
+          "color": "ink"
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "title": "Sabse ghani dadhi jeete",
+    "items": [
+      {
+        "ok": false,
+        "text": [
+          "Elf ne dupatta hata ke",
+          "jhaanka? Jodi out."
+        ]
+      },
+      {
+        "ok": false,
+        "text": [
+          "Santa ka gaana ruka?",
+          "Sar hilao, rui giregi."
+        ]
+      },
+      {
+        "ok": false,
+        "text": [
+          "Maathe ya baal mein",
+          "lagi rui nahi ginegi."
+        ]
+      },
+      {
+        "ok": true,
+        "text": [
+          "Gaal aur thodi pe",
+          "sabse zyada gole jeete."
+        ]
+      }
+    ]
+  },
+  "levels": {
+    "title": "Aur mazedaar banao",
+    "items": [
+      [
+        "Elf bhi saath mein",
+        "Christmas gaana gaayegi."
+      ],
+      [
+        "Elf sirf ulte haath se",
+        "rui chipkayegi."
+      ],
+      [
+        "Final mein Santa khadi hoke",
+        "teen baar \"Ho ho ho\" bolegi."
+      ]
+    ],
+    "tip": "Rui aankh aur naak se door rakho, wet tissue paas rakho."
+  },
+  "comment_hint": "Santa kaun?",
+  "caption": "Aankh pe dupatta, haath mein rui, aur Santa ko gaate rehna hai! Hasi aayi toh dadhi gayi. Aapki kitty mein sabse acchi Santa kaun banegi? Naam likho!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittypartygames",
+    "#kittypartyideas",
+    "#ladieskitty",
+    "#partygames",
+    "#christmasgames",
+    "#ruikidadhi"
+  ],
+  "web": {
+    "title": "Rui Ki Dadhi: Santa Cotton Beard Kitty Party Game Rules",
+    "description": "Rui Ki Dadhi is a Christmas kitty party game where a blindfolded lady builds a cotton Santa beard on her partner. Rules, twists, tips and FAQ.",
+    "intro": "Rui Ki Dadhi (\"cotton beard\") is a Christmas kitty party game for pairs: one lady sits as Santa with a little Boroline or Vaseline on her cheeks and chin, and her blindfolded partner has 60 seconds to stick cotton balls on her face to build the fullest Santa beard. When time is up, the pair with the most cotton balls on the cheeks and chin wins. The twist: Santa must keep singing the whole time, and if she stops or laughs she has to shake her head, so half the beard falls off. It needs only cotton wool, a little cream, a dupatta and a phone timer.",
+    "players": "8 to 20 (in pairs)",
+    "time": "10 to 15 minutes",
+    "materials": [
+      "Cotton wool rolled into small balls, about 40 to 50 per pair",
+      "A little Boroline, Vaseline or any cold cream",
+      "One dupatta or scarf per pair for the blindfold",
+      "A bowl for each pair's cotton balls",
+      "A chair for each Santa",
+      "A phone timer set to 60 seconds",
+      "Wet tissues to clean faces after the game",
+      "A small prize for the winning pair"
+    ],
+    "steps": [
+      "Split the group into pairs. In each pair one lady is Santa and sits on a chair; the other is the elf.",
+      "Tie a dupatta over the elf's eyes so she cannot see, and put a bowl of cotton balls in front of her.",
+      "Dab a little Boroline or Vaseline on Santa's cheeks and chin, keeping it away from the eyes and nose.",
+      "The host starts a 60 second timer. The blindfolded elf picks up cotton balls one by one and sticks them on Santa's face to build a beard.",
+      "The twist: Santa has to sing a song the whole time. If she stops singing or laughs, the host shouts \"Ho ho ho!\" and Santa must shake her head three times, so loose cotton falls off.",
+      "When the timer ends, the elf takes off her blindfold and the host counts the cotton balls stuck on Santa's cheeks and chin.",
+      "The pair with the most cotton balls in the beard wins. Pairs can swap roles for a second round."
+    ],
+    "rules": [
+      "The elf must stay blindfolded for the full 60 seconds; peeking puts the pair out.",
+      "Santa may not touch the cotton or guide the elf's hand.",
+      "If Santa stops singing or laughs, she shakes her head three times on the host's \"Ho ho ho!\".",
+      "Only cotton on the cheeks and chin counts; cotton on the forehead or in the hair does not.",
+      "The pair with the most cotton balls in the beard wins."
+    ],
+    "variations": [
+      "Both sing: the elf also has to sing a Christmas or Hindi film song while she works.",
+      "Ulta haath: the elf may use only her non-writing hand.",
+      "Ho ho ho final: before counting, every Santa stands up and says \"Ho ho ho!\" three times, and only the cotton that stays counts.",
+      "Team relay: in teams of four, elves take turns of 15 seconds each on the same Santa."
+    ],
+    "tips": [
+      "Roll the cotton into balls before the party so the game starts fast.",
+      "Use only a thin layer of cream; too much makes the cotton slide.",
+      "Keep cotton away from the eyes and nose and tell elves to press gently.",
+      "Keep wet tissues and a mirror ready so everyone can clean up and laugh at their beard.",
+      "Take a photo of all the Santas in a row before counting; it is the best picture of the kitty."
+    ],
+    "faq": [
+      {
+        "q": "How many players do you need for Rui Ki Dadhi?",
+        "a": "It works for 8 to 20 ladies playing in pairs. With a big group, play in two batches and the waiting ladies act as judges and cheer."
+      },
+      {
+        "q": "What do you need to play the cotton beard game?",
+        "a": "Cotton wool rolled into balls, a little Boroline or Vaseline, a dupatta for each blindfold, a bowl, a chair and a phone timer. Everything is already at home."
+      },
+      {
+        "q": "Is Rui Ki Dadhi a good Christmas kitty party game?",
+        "a": "Yes. Every pair ends up with a Santa beard, so it fits a Christmas or December kitty theme and gives you a great group photo."
+      },
+      {
+        "q": "Is the cotton beard game safe?",
+        "a": "Yes, if you use only a thin layer of cream on the cheeks and chin and keep cotton away from the eyes and nose. Ask first if anyone is allergic to a cream, and keep wet tissues ready."
+      },
+      {
+        "q": "How long does Rui Ki Dadhi take?",
+        "a": "Each round is just 60 seconds. With counting and swapping roles, the game takes 10 to 15 minutes for the whole group."
+      }
+    ]
+  },
+  "reel": {
+    "rev": 1,
+    "title": "Rui Ki Dadhi",
+    "gameSay": "रुई की दाढ़ी",
+    "logline": "Tanya explains Rui Ki Dadhi step by step while the gang plays it: a blindfolded elf sticks cotton balls on Aditi's face to build a Santa beard, and when Santa stops singing and laughs she has to shake half of it off.",
+    "experiment": {
+      "hook": "question hook like KGI-041 and KGI-043 (our lowest skip %): \"Aditi ki dadhi kaise aa gayi?\"",
+      "variable": "festival tie-in + visible transformation: our first Christmas game reel, where a face on screen changes shot by shot (cream shine, half beard, beard lost, full beard)",
+      "hypothesis": "a beard that grows and falls on a character's face keeps people watching to see the final beard, raising watched % above the 23% of Present Ma'am, and the \"who will be our Santa\" caption pulls name comments"
+    },
+    "shots": [
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "chars": [
+          {
+            "name": "Avika",
+            "x": 290,
+            "y": 1760,
+            "s": 2.1,
+            "turn": 0.5,
+            "pose": "thinking",
+            "mouth": "o"
+          },
+          {
+            "name": "Tanya",
+            "x": 790,
+            "y": 1760,
+            "s": 2.1,
+            "turn": -0.5,
+            "pose": "laughs",
+            "mouth": "laugh",
+            "eyes": "laugh"
+          }
+        ],
+        "stickers": [
+          {
+            "kind": "question",
+            "x": 300,
+            "y": 1000,
+            "at": 0.4
+          }
+        ],
+        "lines": [
+          {
+            "who": "Avika",
+            "text": "Tanya, kal kitty mein Aditi ki dadhi kaise aa gayi?",
+            "say": "तान्या, कल किटी में अदिति की दाढ़ी कैसे आ गई?"
+          },
+          {
+            "who": "Tanya",
+            "text": "Rui Ki Dadhi khel rahe the! Main step by step batati hun.",
+            "say": "रुई की दाढ़ी खेल रहे थे! में स्टेप बाय स्टेप बताती हूँ।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "KYA CHAHIYE",
+          "text": "Rui, cream aur dupatta"
+        },
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 200,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "present"
+          }
+        ],
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              380,
+              1380,
+              300,
+              210
+            ],
+            "at": 0.4,
+            "ring": {
+              "at": 2.4
+            }
+          },
+          {
+            "need": 1,
+            "box": [
+              700,
+              1380,
+              160,
+              220
+            ],
+            "at": 1
+          },
+          {
+            "need": 2,
+            "box": [
+              440,
+              1120,
+              260,
+              150
+            ],
+            "at": 1.5
+          },
+          {
+            "need": 3,
+            "box": [
+              760,
+              1080,
+              170,
+              200
+            ],
+            "at": 1.9
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.65,
+            "name": "thud",
+            "vol": 0.4
+          },
+          {
+            "at": 1.2,
+            "name": "pop",
+            "vol": 0.4
+          },
+          {
+            "at": 1.7,
+            "name": "pop",
+            "vol": 0.4
+          },
+          {
+            "at": 2.1,
+            "name": "pop",
+            "vol": 0.4
+          },
+          {
+            "at": 2.4,
+            "name": "chimes",
+            "vol": 0.5
+          }
+        ],
+        "hold": 0.6,
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Rui ke gole, zara si Boroline aur ek dupatta, bas.",
+            "say": "रुई के गोले, ज़रा सी बोरोलीन और एक दुपट्टा, बस।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 1",
+          "text": "Ek Santa, ek elf"
+        },
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              400,
+              1440,
+              240,
+              170
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "mouth": "o",
+            "headProp": "<path d=\"M58 104 Q120 96 182 104 L182 134 Q120 126 58 134 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/><path d=\"M62 112 Q120 104 178 112\" stroke=\"#FFD166\" stroke-width=\"3\" fill=\"none\"/><path d=\"M180 112 C198 112 204 126 212 150 L200 154 C194 134 190 126 180 126 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/>",
+            "from": [
+              -220,
+              1760
+            ],
+            "moveDur": 1
+          },
+          {
+            "name": "Aditi",
+            "x": 820,
+            "y": 1760,
+            "s": 1.8,
+            "turn": -0.4,
+            "pose": "hips",
+            "mouth": "smile",
+            "from": [
+              1300,
+              1760
+            ],
+            "moveDur": 1,
+            "moveAt": 0.2,
+            "sitAt": 1.4,
+            "poseAt": {
+              "at": 1.4,
+              "pose": "hold"
+            }
+          }
+        ],
+        "hold": 0.4,
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Jodi mein ek Santa baithegi, doosri ki aankh pe dupatta.",
+            "say": "जोड़ी में एक सैंटा बेठेगी, दूसरी की आँख पे दुपट्टा।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 2",
+          "text": "Gaal aur thodi pe cream"
+        },
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              400,
+              1440,
+              240,
+              170
+            ]
+          },
+          {
+            "need": 1,
+            "box": [
+              640,
+              1150,
+              120,
+              170
+            ],
+            "at": 0.3,
+            "ring": {
+              "at": 0.8
+            }
+          }
+        ],
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "thinking",
+            "mouth": "o",
+            "headProp": "<path d=\"M58 104 Q120 96 182 104 L182 134 Q120 126 58 134 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/><path d=\"M62 112 Q120 104 178 112\" stroke=\"#FFD166\" stroke-width=\"3\" fill=\"none\"/><path d=\"M180 112 C198 112 204 126 212 150 L200 154 C194 134 190 126 180 126 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/>"
+          },
+          {
+            "name": "Aditi",
+            "x": 820,
+            "y": 1760,
+            "s": 1.8,
+            "turn": -0.4,
+            "pose": "thinking",
+            "seated": true,
+            "mouth": "smile",
+            "poseAt": {
+              "at": 0.9,
+              "headProp": "<ellipse cx=\"88\" cy=\"150\" rx=\"8\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/><ellipse cx=\"152\" cy=\"150\" rx=\"8\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/><ellipse cx=\"120\" cy=\"172\" rx=\"9\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/>",
+              "mouth": "o"
+            }
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.9,
+            "name": "ding",
+            "vol": 0.4
+          }
+        ],
+        "hold": 0.3,
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Santa ke gaal aur thodi pe zara si Boroline lagao.",
+            "say": "सैंटा के गाल और ठोड़ी पे ज़रा सी बोरोलीन लगाओ।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "STEP 3",
+          "text": "60 second, dadhi banao"
+        },
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              400,
+              1440,
+              240,
+              170
+            ]
+          }
+        ],
+        "chip": "60 SECOND",
+        "chipY": 620,
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "open"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "talkR",
+            "mouth": "o",
+            "headProp": "<path d=\"M58 104 Q120 96 182 104 L182 134 Q120 126 58 134 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/><path d=\"M62 112 Q120 104 178 112\" stroke=\"#FFD166\" stroke-width=\"3\" fill=\"none\"/><path d=\"M180 112 C198 112 204 126 212 150 L200 154 C194 134 190 126 180 126 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/>"
+          },
+          {
+            "name": "Aditi",
+            "x": 820,
+            "y": 1760,
+            "s": 1.8,
+            "turn": -0.4,
+            "pose": "hold",
+            "seated": true,
+            "mouth": "o",
+            "headProp": "<ellipse cx=\"88\" cy=\"150\" rx=\"8\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/><ellipse cx=\"152\" cy=\"150\" rx=\"8\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/><ellipse cx=\"120\" cy=\"172\" rx=\"9\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/>"
+          }
+        ],
+        "hold": 0.3,
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Ab saath second mein elf rui chipka ke dadhi banayegi.",
+            "say": "अब साठ सेकंड में एल्फ़ रुई चिपका के दाढ़ी बनाएगी।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "dur": 2.6,
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              400,
+              1440,
+              240,
+              170
+            ],
+            "ring": {
+              "at": 0.3
+            }
+          },
+          {
+            "draw": [
+              {
+                "k": "text",
+                "x": 0,
+                "y": 0,
+                "text": " ",
+                "size": 20
+              },
+              {
+                "k": "text",
+                "x": 80,
+                "y": 80,
+                "text": " ",
+                "size": 20
+              },
+              {
+                "k": "svg",
+                "markup": "<circle cx=\"40\" cy=\"40\" r=\"30\" fill=\"#FFFFFF\" stroke=\"#BDB3C6\" stroke-width=\"3\"/><circle cx=\"31\" cy=\"31\" r=\"10.5\" fill=\"#EFEAF3\"/>"
+              }
+            ],
+            "box": [
+              470,
+              1380,
+              70,
+              70
+            ],
+            "grab": {
+              "who": "Megha",
+              "at": 0.45
+            }
+          }
+        ],
+        "focus": {
+          "x": 640,
+          "y": 1350,
+          "z": 1.25,
+          "at": 0.2
+        },
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "relaxed",
+            "mouth": "o",
+            "headProp": "<path d=\"M58 104 Q120 96 182 104 L182 134 Q120 126 58 134 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/><path d=\"M62 112 Q120 104 178 112\" stroke=\"#FFD166\" stroke-width=\"3\" fill=\"none\"/><path d=\"M180 112 C198 112 204 126 212 150 L200 154 C194 134 190 126 180 126 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/>",
+            "poseAt": {
+              "at": 0.4,
+              "pose": "wave",
+              "mouth": "laugh"
+            }
+          },
+          {
+            "name": "Aditi",
+            "x": 820,
+            "y": 1760,
+            "s": 1.8,
+            "turn": -0.4,
+            "pose": "hold",
+            "seated": true,
+            "mouth": "o",
+            "headProp": "<ellipse cx=\"88\" cy=\"150\" rx=\"8\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/><ellipse cx=\"152\" cy=\"150\" rx=\"8\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/><ellipse cx=\"120\" cy=\"172\" rx=\"9\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.75\"/>",
+            "poseAt": {
+              "at": 1.1,
+              "headProp": "<circle cx=\"72\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"68.4\" cy=\"146.4\" r=\"4.2\" fill=\"#F3EFF6\"/><circle cx=\"98\" cy=\"178\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"94.1\" cy=\"174.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"142\" cy=\"178\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"138.1\" cy=\"174.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"168\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"164.4\" cy=\"146.4\" r=\"4.2\" fill=\"#F3EFF6\"/>",
+              "mouth": "smile"
+            }
+          }
+        ],
+        "pops": [
+          {
+            "text": "+4 gole",
+            "x": 720,
+            "y": 1000,
+            "at": 1.2,
+            "color": "green"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.4,
+            "name": "whoosh",
+            "vol": 0.4
+          },
+          {
+            "at": 1.1,
+            "name": "pop",
+            "vol": 0.5
+          },
+          {
+            "at": 1.4,
+            "name": "waah",
+            "vol": 0.4
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "TWIST",
+          "text": "Santa gaati rahegi!"
+        },
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              400,
+              1440,
+              240,
+              170
+            ]
+          }
+        ],
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "pointUp",
+            "prop": "",
+            "eyes": "open",
+            "mouth": "o"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "hips",
+            "mouth": "smirk",
+            "headProp": "<path d=\"M58 104 Q120 96 182 104 L182 134 Q120 126 58 134 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/><path d=\"M62 112 Q120 104 178 112\" stroke=\"#FFD166\" stroke-width=\"3\" fill=\"none\"/><path d=\"M180 112 C198 112 204 126 212 150 L200 154 C194 134 190 126 180 126 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/>"
+          },
+          {
+            "name": "Aditi",
+            "x": 820,
+            "y": 1760,
+            "s": 1.8,
+            "turn": -0.4,
+            "pose": "cheer",
+            "seated": true,
+            "mouth": "o",
+            "headProp": "<circle cx=\"72\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"68.4\" cy=\"146.4\" r=\"4.2\" fill=\"#F3EFF6\"/><circle cx=\"98\" cy=\"178\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"94.1\" cy=\"174.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"142\" cy=\"178\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"138.1\" cy=\"174.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"168\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"164.4\" cy=\"146.4\" r=\"4.2\" fill=\"#F3EFF6\"/>"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.2,
+            "name": "chimes",
+            "vol": 0.5
+          }
+        ],
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Par Santa poore time gaayegi, ruki toh sar hilana padega.",
+            "say": "पर सैंटा पूरे टाइम गाएगी, रुकी तो सर हिलाना पड़ेगा।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "dur": 2.8,
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              400,
+              1440,
+              240,
+              170
+            ]
+          }
+        ],
+        "focus": {
+          "x": 780,
+          "y": 1350,
+          "z": 1.2,
+          "at": 0.2
+        },
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "laughs",
+            "prop": "",
+            "eyes": "laugh",
+            "mouth": "laugh"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "laughs",
+            "mouth": "laugh",
+            "headProp": "<path d=\"M58 104 Q120 96 182 104 L182 134 Q120 126 58 134 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/><path d=\"M62 112 Q120 104 178 112\" stroke=\"#FFD166\" stroke-width=\"3\" fill=\"none\"/><path d=\"M180 112 C198 112 204 126 212 150 L200 154 C194 134 190 126 180 126 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/>"
+          },
+          {
+            "name": "Aditi",
+            "x": 820,
+            "y": 1760,
+            "s": 1.8,
+            "turn": -0.4,
+            "pose": "laughs",
+            "seated": true,
+            "mouth": "laugh",
+            "headProp": "<circle cx=\"72\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"68.4\" cy=\"146.4\" r=\"4.2\" fill=\"#F3EFF6\"/><circle cx=\"98\" cy=\"178\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"94.1\" cy=\"174.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"142\" cy=\"178\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"138.1\" cy=\"174.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"168\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"164.4\" cy=\"146.4\" r=\"4.2\" fill=\"#F3EFF6\"/>",
+            "eyes": "laugh",
+            "poseAt": {
+              "at": 1.1,
+              "headProp": "<circle cx=\"82\" cy=\"166\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"78.1\" cy=\"162.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"120\" cy=\"183\" r=\"14\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"115.8\" cy=\"178.8\" r=\"4.9\" fill=\"#F3EFF6\"/><circle cx=\"120\" cy=\"70\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"116.4\" cy=\"66.4\" r=\"4.2\" fill=\"#F3EFF6\"/><circle cx=\"186\" cy=\"116\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"183.0\" cy=\"113.0\" r=\"3.5\" fill=\"#F3EFF6\"/>",
+              "pose": "shrug",
+              "mouth": "o",
+              "eyes": "half"
+            }
+          }
+        ],
+        "pops": [
+          {
+            "text": "Hasi aayi! Ho ho ho!",
+            "x": 560,
+            "y": 960,
+            "at": 0.3,
+            "color": "blue"
+          },
+          {
+            "text": "Rui giri! -2",
+            "x": 760,
+            "y": 1060,
+            "at": 1.1,
+            "color": "red"
+          }
+        ],
+        "stickers": [
+          {
+            "kind": "sweat",
+            "x": 920,
+            "y": 1080,
+            "at": 1.2
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.3,
+            "name": "giggle",
+            "vol": 0.45
+          },
+          {
+            "at": 1.1,
+            "name": "haww",
+            "vol": 0.45
+          },
+          {
+            "at": 1.4,
+            "name": "waah",
+            "vol": 0.4
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "label": {
+          "kicker": "JEET",
+          "text": "Sabse ghani dadhi, wahi jeeti"
+        },
+        "confetti": 0.3,
+        "game": [
+          {
+            "need": 0,
+            "box": [
+              400,
+              1440,
+              240,
+              170
+            ]
+          }
+        ],
+        "chip": "ADITI + MEGHA: 32 GOLE",
+        "chipY": 640,
+        "chars": [
+          {
+            "name": "Tanya",
+            "x": 540,
+            "y": 1330,
+            "s": 1.25,
+            "pose": "hold",
+            "prop": "phone",
+            "eyes": "half"
+          },
+          {
+            "name": "Megha",
+            "x": 230,
+            "y": 1760,
+            "s": 2,
+            "turn": 0.5,
+            "pose": "cheer",
+            "mouth": "laugh",
+            "headProp": "<path d=\"M58 104 Q120 96 182 104 L182 134 Q120 126 58 134 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/><path d=\"M62 112 Q120 104 178 112\" stroke=\"#FFD166\" stroke-width=\"3\" fill=\"none\"/><path d=\"M180 112 C198 112 204 126 212 150 L200 154 C194 134 190 126 180 126 Z\" fill=\"#E8458B\" stroke=\"#9B2C5E\" stroke-width=\"3\"/>"
+          },
+          {
+            "name": "Aditi",
+            "x": 820,
+            "y": 1760,
+            "s": 1.8,
+            "turn": -0.4,
+            "pose": "clapR",
+            "seated": true,
+            "mouth": "laugh",
+            "headProp": "<circle cx=\"70\" cy=\"132\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"66.7\" cy=\"128.7\" r=\"3.8\" fill=\"#F3EFF6\"/><circle cx=\"72\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"68.4\" cy=\"146.4\" r=\"4.2\" fill=\"#F3EFF6\"/><circle cx=\"82\" cy=\"166\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"78.1\" cy=\"162.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"98\" cy=\"178\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"94.1\" cy=\"174.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"120\" cy=\"183\" r=\"14\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"115.8\" cy=\"178.8\" r=\"4.9\" fill=\"#F3EFF6\"/><circle cx=\"142\" cy=\"178\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"138.1\" cy=\"174.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"158\" cy=\"166\" r=\"13\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"154.1\" cy=\"162.1\" r=\"4.5\" fill=\"#F3EFF6\"/><circle cx=\"168\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"164.4\" cy=\"146.4\" r=\"4.2\" fill=\"#F3EFF6\"/><circle cx=\"170\" cy=\"132\" r=\"11\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"166.7\" cy=\"128.7\" r=\"3.8\" fill=\"#F3EFF6\"/><circle cx=\"108\" cy=\"165\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"105.0\" cy=\"162.0\" r=\"3.5\" fill=\"#F3EFF6\"/><circle cx=\"132\" cy=\"165\" r=\"10\" fill=\"#FFFFFF\" stroke=\"#D9D2E0\" stroke-width=\"2.5\"/><circle cx=\"129.0\" cy=\"162.0\" r=\"3.5\" fill=\"#F3EFF6\"/>",
+            "eyes": "laugh"
+          }
+        ],
+        "sfx": [
+          {
+            "at": 0.3,
+            "name": "clap",
+            "vol": 0.4
+          }
+        ],
+        "lines": [
+          {
+            "who": "Tanya",
+            "text": "Gaal aur thodi pe sabse zyada gole, wahi jodi jeeti.",
+            "say": "गाल और ठोड़ी पे सबसे ज़्यादा गोले, वही जोड़ी जीती।"
+          }
+        ]
+      },
+      {
+        "kit": "scene",
+        "set": "living",
+        "decor": true,
+        "hold": 1,
+        "chars": [
+          {
+            "name": "Avika",
+            "x": 290,
+            "y": 1760,
+            "s": 2.1,
+            "turn": 0.5,
+            "pose": "cheer",
+            "mouth": "laugh"
+          },
+          {
+            "name": "Tanya",
+            "x": 790,
+            "y": 1760,
+            "s": 2.1,
+            "turn": -0.5,
+            "pose": "laughs",
+            "mouth": "laugh"
+          }
+        ],
+        "lines": [
+          {
+            "who": "Avika",
+            "text": "Wah! Is Sunday ki kitty mein yahi khelenge.",
+            "say": "वाह! इस संडे की किटी में यही खेलेंगे।",
+            "beat": "button"
+          }
+        ]
+      }
+    ]
+  }
+}
