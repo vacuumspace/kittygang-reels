@@ -19159,6 +19159,41 @@
         "watched_pct": 37,
         "as_of": "2026-12-05"
       }
+    },
+    {
+      "id": "TH-2026-12-06",
+      "created": "2026-12-06",
+      "title": "Aaj ka mausam: saag!",
+      "format": "Theme Housie",
+      "theme": "sarsondasaag",
+      "story": "ai",
+      "variant": "weather-forecast",
+      "hook": "",
+      "cast": [],
+      "status": "posted",
+      "idea": "Ishita reads a TV weather forecast for the Sunday saag lunch while the gang plays: Megha takes one more katori, Shruti rations the makkhan, Avika runs in late asking for lassi, the last call gives Avika the Gur group and Aditi forecasts leftover saag for tomorrow.",
+      "beats": "hook: aaj ka mausam, saag ki baarish / 1/3 Saag: Megha's ek aur katori / 2/3 Makki Roti: Shruti's ek chammach makkhan / 3/3 Lassi: Avika late, lassi bachi? / the call on the game / reveal: Gur group is Avika's / turn: late aayi, meetha mila / button: Aditi, kal ka mausam, bacha hua saag",
+      "experiment": {
+        "format": "weather-forecast",
+        "hook": "Ishita pointing at the Sarson Da Saag home art like a TV weather map, heartbeat and chimes at 0 s, mascot ball spinning beside her, a cloud and a sun on the art, chip 'AAJ KA MAUSAM: SARSON DA SAAG' pinned from the first frame, she says 'Aaj ka mausam: saag ki baarish!'",
+        "variable": "the known TV voice is the weather report (a news-channel pattern every viewer knows by heart, like the 45.2% skip news bulletin) on a food day, with a new face as host (Ishita) and the 'MAUSAM x/3' counter built from the theme's real prize groups (Saag, Makki Roti, Lassi, then the Gur claim)",
+        "hypothesis": "news voice plus food plus a 15 to 18 s cut combines the two best results (news-bulletin hook, cooking-show middle) on a Punjabi winter Sunday people are living today: skip under 50% (best 45.2), watched % above 24 (best 26), at least 1 share or tag from 'jiske ghar saag teen din chalta hai'"
+      },
+      "duration": 30.4,
+      "lufs": null,
+      "caption": "Jiske ghar saag teen din chalta hai, usko tag karo! Aaj ki Sarson Da Saag Housie mein milte hain.\n\nPublic Housie aaj 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM.\n\nDownload \"Kitty Party\" app from Play Store or App Store.\n\n#kittyparty #housie #tambola #kittygang #sarsondasaag #makkikiroti #sundaylunch #punjabifood",
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-06.mp4",
+      "story_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-06-story.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-06-cover.jpg",
+      "ig_type": "story",
+      "job_id": "ac1e3d92-0808-499a-b184-80035919b9fc",
+      "permalink": "https://www.instagram.com/stories/kittyparty.app/4045630779193094286",
+      "media_id": "18103901909431939",
+      "fb_status": "posted",
+      "fb_post_id": "1851393225905263",
+      "yt_id": "Vt-GgI77icM",
+      "yt_url": "https://youtube.com/shorts/Vt-GgI77icM",
+      "yt_privacy": "public"
     }
   ],
   "ideas": [
