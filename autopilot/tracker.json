@@ -18818,6 +18818,154 @@
       "yt_id": "su7Bzjm3-rc",
       "yt_url": "https://youtube.com/shorts/su7Bzjm3-rc",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-05-a",
+      "created": "2026-12-05",
+      "title": "Bas ek cheez le aana!",
+      "format": "Map journey: Avika drives to the Christmas kitty with the plum cake, Tanya keeps calling with one more errand, cut between the live map and Tanya's living room, ends at the front door",
+      "hook": "",
+      "cast": [
+        "Avika",
+        "Tanya",
+        "Shruti"
+      ],
+      "caption": "Har kitty mein ek Tanya hoti hai jo raaste mein phone karke bolti hai 'bas ek cheez aur'. Candles, topi, saree... Tag your Tanya!",
+      "status": "queued",
+      "idea": "For once Avika leaves on time with her potluck plum cake, but Tanya keeps calling with 'bas ek cheez' (candles, Santa caps, her red saree from the dry cleaner); Avika reaches late, Tanya fines her Rs 100, and Avika hands over the Rs 700 errand bill.",
+      "beats": "hook: Avika on time for once, 'Cake le liya! 4:50 pakka.' / setup: Shruti can't believe it, Tanya 'bas candles le aana' / esc: candles (5:00), 8 Santa caps (5:15), Tanya's red saree from the dry cleaner (5:40) / turn: Tanya fines her Rs 100 for being late, Avika hands over the Rs 700 bill, Shruti: Tanya pays Rs 600 / button: Tanya flips the opening, 'agli baar late hi aana', Avika: 'Pakka.'",
+      "experiment": {
+        "type": "map-journey",
+        "hook": "Avika in her car, keys up, the plum cake on the seat beside her, proud: 'Cake le liya! 4:50 pakka.' with the chip 'AVIKA PEHLI BAAR TIME PE? · ETA 4:50'",
+        "variable": "a map story where the delay is the host's own 'bas ek cheez' errand calls, not traffic or wrong turns; the ETA chip climbs at every stop and the bill flips who pays; 74 words in 10 shots for about 37 s",
+        "hypothesis": "every viewer has a friend or saas who calls on the way with one more errand, so skip under 34% (the Google map reel got 34.4%) and watched above 35%; the 'Tag your Tanya' caption about 'bas ek cheez aur' should get 2+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "solo",
+          "who": "Avika",
+          "line": "Cake le liya! 4:50 pakka.",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Avika? Time pe?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haan! Avika, bas candles le aana.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "map",
+          "who": "Avika",
+          "line": "Candles le li!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "map",
+          "who": "Tanya",
+          "line": "Aur aath Santa topi bhi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "map",
+          "who": "Avika",
+          "line": "Topi le li. Bas?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "map",
+          "who": "Tanya",
+          "line": "Haan bas, ek cheez aur.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dry cleaner se meri laal saree! Theme hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "map",
+          "who": "Avika",
+          "line": "Saree bhi! Ab koi call mat karna.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "5:40? Phir late! Sau rupaye fine.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Avika",
+          "line": "Theek hai. Aur yeh bill, saat sau.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sau kaat ke, Tanya, tu chhe sau de.",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Avika, agli baar late hi aana.",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Avika",
+          "line": "Pakka.",
+          "beat": "button"
+        }
+      ],
+      "duration": 36.69,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 56,
+        "notes": "Type map-journey: the last four gang reels were countdown (12-04-b), door-arrivals (12-04-a), news-bulletin (12-03-b) and types-of (12-03-a), so map-journey is open, and LEARNINGS says it works with a real pain (Google band 2718 views, skip 34.4%) and not with a plain late friend. The pain here is the host who calls on the way with 'bas ek cheez aur'. Adapted from the bank idea 'Christmas kitty potluck, plum cake vs gajar halwa' (score 8): kept the Christmas kitty and Avika's potluck plum cake, dropped the cake vs halwa debate because a map reel needs one journey and one want. Lead Avika (last reel was Myra-led), only 3 characters, max 3 a shot. Avika's character is turned inside out: the always-late friend is on time for once and the host makes her late. Game played three times: candles (ordinary), Santa caps (ordinary), Tanya's own red saree from the dry cleaner (absurd). Every line answers the last (Avika? Time pe? / Haan!; Topi le li. Bas? / Haan bas, ek cheez aur; Saree bhi! Ab koi call mat karna). Claim before reveal: Avika proud at 4:50, then the ETA chip climbs. Twist is a see-it bill and Shruti's calculator; button flips the opening (time pe, pakka) into Tanya begging her to be late and Avika's 'Pakka.' Endings tried: (1) Tanya pays the fine herself, flat; (2) the gang has not even started, no flip; (3) kept, the bill plus the 'late hi aana' callback. No ellipses, no line over 9 words, two-line shots at 8 words or fewer, kind humour (a bill split, no money troubles). 74 spoken words, 10 shots, about 37 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-05-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-05-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-05-a-board.jpg",
+      "queue_id": "dcebfd7b-272e-4497-a308-2fa30fbc6532",
+      "scheduled_ist": "2026-12-05 13:29",
+      "yt_id": "_nItaG-XwOY",
+      "yt_url": "https://youtube.com/shorts/_nItaG-XwOY",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
