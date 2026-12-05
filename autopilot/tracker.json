@@ -23928,6 +23928,102 @@
       "yt_id": "inysQ_jskDc",
       "yt_url": "https://youtube.com/shorts/inysQ_jskDc",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-046",
+      "n": 46,
+      "created": "2026-12-05",
+      "game": "Rui Ki Dadhi",
+      "tagline": "Aankh band, Santa ki dadhi!",
+      "players": "8 to 20 (in pairs)",
+      "time": "10 to 15 minutes",
+      "slug": "rui-ki-dadhi-santa-cotton-beard-christmas-kitty-party-game",
+      "caption": "Aankh pe dupatta, haath mein rui, aur Santa ko gaate rehna hai! Hasi aayi toh dadhi gayi. Aapki kitty mein sabse acchi Santa kaun banegi? Naam likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-046/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/rui-ki-dadhi-santa-cotton-beard-christmas-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/shaadikipacking/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook like KGI-041 and KGI-043 (our lowest skip %): \"Aditi ki dadhi kaise aa gayi?\"",
+        "variable": "festival tie-in + visible transformation: our first Christmas game reel, where a face on screen changes shot by shot (cream shine, half beard, beard lost, full beard)",
+        "hypothesis": "a beard that grows and falls on a character's face keeps people watching to see the final beard, raising watched % above the 23% of Present Ma'am, and the \"who will be our Santa\" caption pulls name comments"
+      },
+      "hook": "",
+      "duration": 49.15,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 46: Rui Ki Dadhi!"
+        },
+        {
+          "shot": 2,
+          "who": "Avika",
+          "line": "Tanya, kal kitty mein Aditi ki dadhi kaise aa gayi?"
+        },
+        {
+          "shot": 2,
+          "who": "Tanya",
+          "line": "Rui Ki Dadhi khel rahe the! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Tanya",
+          "line": "Rui ke gole, zara si Boroline aur ek dupatta, bas."
+        },
+        {
+          "shot": 4,
+          "who": "Tanya",
+          "line": "Jodi mein ek Santa baithegi, doosri ki aankh pe dupatta."
+        },
+        {
+          "shot": 5,
+          "who": "Tanya",
+          "line": "Santa ke gaal aur thodi pe zara si Boroline lagao."
+        },
+        {
+          "shot": 6,
+          "who": "Tanya",
+          "line": "Ab saath second mein elf rui chipka ke dadhi banayegi."
+        },
+        {
+          "shot": 8,
+          "who": "Tanya",
+          "line": "Par Santa poore time gaayegi, ruki toh sar hilana padega."
+        },
+        {
+          "shot": 10,
+          "who": "Tanya",
+          "line": "Gaal aur thodi pe sabse zyada gole, wahi jodi jeeti."
+        },
+        {
+          "shot": 11,
+          "who": "Avika",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-046-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-046-reel-r1-cover.jpg",
+      "queue_id": "0f059d22-a164-4d63-9415-d35313f59a05",
+      "scheduled_ist": "2026-12-07 10:53",
+      "yt_id": "sVURuLNv50s",
+      "yt_url": "https://youtube.com/shorts/sVURuLNv50s",
+      "yt_privacy": "private"
     }
   ],
   "research": [
