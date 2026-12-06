@@ -1,0 +1,289 @@
+{
+  "id": "KG-2026-12-06-b",
+  "title": "Laal ya hara, warna fine!",
+  "format": "Door arrivals: Christmas kitty dress code (red or green), Tanya fines every friend Rs 100 at her own door for a loophole outfit, a FINE chip that climbs each ring, and a group-photo twist where the camera focus box lands on Tanya's own fuchsia saree",
+  "idea": "Christmas kitty dress code: Tanya fines Ruhi's maroon suit, Myra's black kurta with a red bindi and Shruti's mustard kurti with a plant she calls a Christmas tree, then the Christmas group photo shows the host herself in pink, and Ruhi fines her with her own words.",
+  "logline": "Tanya fines every friend Rs 100 for not wearing red or green to her Christmas kitty, until the group photo shows she is in pink herself.",
+  "game": "every friend has a loophole for the dress code and every loophole still costs Rs 100",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "Doorbell, Tanya blocks her own door with a calculator, palm up: 'Laal ya hara nahi, toh entry nahi!' while Ruhi stands in the doorway in maroon, chip FINE: Rs 0",
+    "variable": "a dress code rule (the original door winner, 'Pink nahi toh entry nahi!', 6031 views) tied to the Christmas kitty every group is planning this month, with the host's own outfit as a see-it twist through the camera focus box instead of a phone text; 59 words and 10 shots",
+    "hypothesis": "the door shape plus a dress code every group really sets in December should keep skip under 27% and watched above 55%; the caption 'aapki kitty ka dress code kaun todti hai?' should bring 3+ shares tagging the host"
+  },
+  "mute": [
+    "chip FINE: Rs 0: Tanya at her door with a calculator blocks Ruhi; caption says red or green, or no entry",
+    "chip Rs 0: Ruhi in maroon says maroon is red too, Tanya says Rs 100",
+    "chip Rs 100: doorbell, Myra in black points at her red bindi",
+    "chip Rs 100: Tanya says the bindi is free, Myra pays 100 and gasps",
+    "chip Rs 200: doorbell, Shruti in yellow holds up a green plant as her Christmas tree",
+    "chip Rs 200: Tanya lets the plant in, not Shruti; Shruti says the plant also cost 100",
+    "chip Rs 300: Tanya happy in the living room with the kitty pot, calls for a Christmas photo",
+    "phone camera screen: Ruhi in maroon, Myra in black, Tanya in pink in the middle; the yellow focus box lands on Tanya; caption: Tanya, aap toh pink ho!",
+    "chip HOST: Rs ?: Tanya says fuchsia is red too, the same excuse as Ruhi; Ruhi says Rs 100",
+    "chip FINE: Rs 400: Tanya drops a note in the kitty pot, everyone laughs"
+  ],
+  "beats": "hook: Tanya blocks Ruhi in maroon, laal ya hara nahi toh entry nahi / setup: maroon bhi laal hi hai, sau rupaye / esc: Myra's red bindi, bindi free, Myra sau; Shruti's plant as a Christmas tree, paudha andar, sau, paudha bhi sau ka tha / turn: teen sau, Christmas photo; the focus box lands on Tanya in pink / button: Tanya repeats Ruhi's excuse 'fuchsia bhi laal hi hai' and Ruhi repeats Tanya's 'sau rupaye'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 58,
+    "notes": "Type door-arrivals: the last four gang reels were countdown (12-04-b), map-journey (12-05-a), types-of (12-05-b) and meme-format (12-06-a), so door is allowed, and it is the clear winner (12-01-b: 8606 views, skip 25.2%, watched 66%), last used on 12-04-a, so every 2nd-3rd reel holds. Bank idea used: 'Laal ya hara nahi, toh entry nahi!' (score 9, added 2026-12-05), adapted: the husband cannot be drawn, so the twist is Tanya's signature fuchsia saree caught by the camera focus box in the Christmas group photo, a see-it reveal the viewer has been looking at the whole time (pink is not red). Lead Tanya (last reel was Myra-led); 4 characters, max 3 a shot; Shruti speaks the reveal from behind the camera. Game: ordinary (maroon is red too), ordinary (a red bindi on black), absurd (Shruti brings a gamla as her Christmas tree and argues the plant cost 100 too, the budget queen). Every line answers the last (maroon bhi laal / sau rupaye; bindi dekho / bindi free, Myra sau / haaw; tree laayi hoon / paudha andar, sau / paudha bhi sau ka tha). Endings tried: (1) Tanya's husband at the door with the cake, cannot be drawn; (2) Tanya hides in the kitchen to change, needs an outfit swap mid-shot; (3) kept: Tanya uses Ruhi's own excuse and Ruhi uses Tanya's own 'sau rupaye', a double mirror of shots 1 and 2 that loops to the start. Two-line shots at 8 words or fewer, the silenceBefore line alone in its shot, no ellipses. 59 spoken words, 10 shots, about 36 s. Kind humour: the joke is the loopholes and the host, nobody's body or money."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 1.2,
+    "title": [
+      "Laal ya hara, warna fine!",
+      "Aur host khud pink?"
+    ]
+  },
+  "caption": "Dress code sabse strict wahi rakhti hai jo khud fuchsia mein aati hai. Aapki kitty mein dress code sabse pehle kaun todti hai? Tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#christmaskitty",
+    "#dresscode",
+    "#decemberkitty"
+  ],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 5 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o", "main": "#7A1F2B", "mainSh": "#561520" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Laal ya hara nahi, toh entry nahi!", "say": "लाल या हरा नहीं, तो एंट्री नहीं!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 5 },
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile", "main": "#7A1F2B", "mainSh": "#561520" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "sfx": [
+        { "at": 1.5, "name": "calc", "vol": 0.4 },
+        { "at": 2.1, "name": "haww", "vol": 0.3 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Arre, maroon bhi laal hi hai!", "say": "अरे, मैरून भी लाल ही है!", "beat": "setup" },
+        { "who": "Tanya", "text": "Sau rupaye.", "say": "सौ रुपये।", "beat": "setup", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 100",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 15 },
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile", "main": "#26262B", "mainSh": "#141417", "from": [1150, 1460], "moveAt": 0, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "exclaim", "x": 860, "y": 760, "at": 0.8, "s": 0.9 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Didi, bindi dekho! Laal hai na?", "say": "दीदी, बिंदी देखो! लाल है ना?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 100",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 15 },
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o", "main": "#26262B", "mainSh": "#141417" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "sfx": [
+        { "at": 0.4, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Bindi free. Myra, sau.", "say": "बिंदी फ्री। मायरा, सौ।", "beat": "escalation" },
+        { "who": "Myra", "text": "Haaw, didi!", "say": "हाव, दीदी!", "beat": "escalation", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 200",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 25 },
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile", "from": [1150, 1460], "moveAt": 0, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Indoor plant", "x": 960, "y": 1480, "s": 0.9 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Main Christmas tree laayi hoon. Hara!", "say": "मैं क्रिसमस ट्री लाई हूँ। हरा!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 200",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 25 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Indoor plant", "x": 520, "y": 1840, "s": 0.9 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 860, "y": 900, "at": 1.2, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Paudha andar. Sau.", "say": "पौधा अंदर। सौ।", "beat": "escalation" },
+        { "who": "Shruti", "text": "Paudha bhi sau ka tha!", "say": "पौधा भी सौ का था!", "beat": "escalation", "gap": 0.05, "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "FINE: Rs 300",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 30 },
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "laugh", "mouth": "smile", "hop": true }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 820, "y": 1840, "s": 1.2 },
+        { "name": "Indoor plant", "x": 220, "y": 1820, "s": 1 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "spark", "x": 820, "y": 1250, "at": 0.4, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Teen sau! Ab Christmas photo.", "say": "तीन सौ! अब क्रिसमस फ़ोटो।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "banner": "CHRISTMAS KITTY",
+      "focus": [540, 1150],
+      "chip": "LAAL YA HARA?",
+      "chipY": 600,
+      "music": false,
+      "camera": "still",
+      "chars": [
+        { "name": "Ruhi", "x": 230, "y": 1500, "s": 1.55, "pose": "wave", "turn": 0.3, "eyes": "laugh", "mouth": "smile", "main": "#7A1F2B", "mainSh": "#561520" },
+        { "name": "Tanya", "x": 540, "y": 1500, "s": 1.6, "pose": "hips", "turn": 0, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 850, "y": 1500, "s": 1.55, "pose": "wave", "turn": -0.4, "eyes": "open", "mouth": "smile", "main": "#26262B", "mainSh": "#141417" }
+      ],
+      "props": [
+        { "name": "Indoor plant", "x": 980, "y": 1700, "s": 1 },
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 3 }
+      ],
+      "sfx": [
+        { "at": 1.0, "name": "sting", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Ek minute. Tanya, aap toh pink ho!", "say": "एक मिनट। तान्या, आप तो पिंक हो!", "beat": "turn", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "HOST: Rs ?",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 32 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.5, "eyes": "side", "mouth": "smile" },
+        { "name": "Ruhi", "x": 780, "y": 1740, "s": 2.05, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "smirk", "main": "#7A1F2B", "mainSh": "#561520" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1850, "s": 1.1 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Fuchsia bhi laal hi hai!", "say": "फ़ुशिया भी लाल ही है!", "beat": "button", "punch": true },
+        { "who": "Ruhi", "text": "Sau rupaye.", "say": "सौ रुपये।", "beat": "button", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "FINE: Rs 400",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 33 },
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        { "name": "Myra", "x": 240, "y": 1730, "s": 1.95, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh", "main": "#26262B", "mainSh": "#141417" },
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 1.95, "pose": "relaxed", "turn": 0, "eyes": "half", "mouth": "flat" },
+        { "name": "Shruti", "x": 840, "y": 1730, "s": 1.95, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1850, "s": 1.1 },
+        { "name": "Prize envelope", "x": 600, "y": 1700, "s": 0.8, "at": 0.2 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "sfx": [
+        { "at": 0.3, "name": "laughv", "vol": 0.4 }
+      ]
+    }
+  ]
+}
