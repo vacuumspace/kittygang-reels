@@ -1,0 +1,228 @@
+{
+  "id": "KG-2026-12-06-a",
+  "title": "Jaldi Five ka chutta kahan?",
+  "format": "Meme-format: the 'rehne do... nahi nahi, de do!' pattern and the kirana-shop toffee change, played at a Housie kitty with a CHUTTA chip that climbs every shot",
+  "idea": "Myra wins Jaldi Five, Rs 70, but the kitty pouch has only Rs 500 notes; Ruhi finds one Rs 10 coin, Tanya's UPI spins forever, Myra politely says rehne do and grabs it back, and Shruti pays her like a kirana shop: Rs 50, Rs 10 and two toffees.",
+  "logline": "Myra wins Rs 70 at Housie, nobody has change, and the treasurer finally pays her with a note, a coin and two toffees.",
+  "game": "every try to find Rs 70 in chutta fails in a way every kitty knows",
+  "experiment": {
+    "type": "meme-format",
+    "hook": "Myra hops with her Housie ticket, \"Jaldi Five! Mere sattar rupaye!\" while Shruti opens a pouch of Rs 500 notes, chip CHUTTA: Rs 0 / 70",
+    "variable": "meme-format built on two patterns every Indian viewer knows (the polite 'rehne do' then 'nahi nahi, de do', and toffee given as change) instead of a progress-bar meme, with a money chip that climbs to a toffee punchline",
+    "hypothesis": "Chutta at the kitty is a tiny universal pain with a treasurer in every group; skip under 33%, watched above 40% at about 28 s, and 3+ shares from the 'tag the friend who keeps chutta' caption, beating meme-format's 0-share history"
+  },
+  "mute": [
+    "Housie table, chip CHUTTA: Rs 0 / 70: Myra hops waving her ticket, she won Rs 70",
+    "Shruti opens the kitty pouch, Rs 500 notes only, asks the room for change",
+    "chip CHUTTA: Rs 10 / 70: Ruhi digs in her handbag, holds up one coin, Myra says 60 more",
+    "Tanya lifts her phone, offers UPI, Myra says yes",
+    "chip CHUTTA: Rs 10 / 70 · NET GAYA: Tanya stares at a spinning phone, Ruhi teases her",
+    "Myra waves it off politely, rehne do",
+    "Shruti happily shuts the pouch, Myra grabs her hand: nahi nahi, de do",
+    "chip CHUTTA: Rs 70 (2 TOFFEE): Shruti counts a note, a coin and two toffees into Myra's palm",
+    "Myra hops again with the toffees held high, same pose as the opening"
+  ],
+  "beats": "hook: Myra wins Jaldi Five, wants her Rs 70 / setup: the pouch has only Rs 500 notes / esc: Ruhi finds Rs 10; Tanya's UPI spins; Myra says rehne do, then nahi nahi de do / turn: Shruti pays like a kirana shop, 50 + 10 + two toffees / button: Myra hops again, 'Meri do toffee!' mirrors 'Mere sattar rupaye!'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 4,
+    "ending": 4,
+    "tight": 5,
+    "character": 4,
+    "shareable": 4,
+    "total": 51,
+    "notes": "Type meme-format: the last 4 gang reels were door-arrivals (12-04-a), countdown (12-04-b), map-journey (12-05-a) and types-of (12-05-b); meme-format has been steady but has 0 shares, so this tests whether a meme pattern everyone knows (rehne do / de do, toffee as change) earns shares. Bank idea (chutta, score 8) used nearly as written; Shruti led the last reel, so Myra (the winner with the want) leads and Shruti is the treasurer who reacts. Every line answers the last (Chutta hai kisi ke paas? / Das ka sikka mila! / Bas? Abhi Rs 60 aur!; Rehne do / Sach? Thank you! / Nahi nahi, de do!). Claim before reveal: Myra happy, then the Rs 500 notes. Endings tried: Tanya's UPI lands twice (money angle, cut), 'baaki agli kitty mein' (flat), the toffee change mirrored by Myra's hop (kept). Three punchlines. About 61 words, 9 shots, no silenceBefore, no ellipses, two-line shots at 8 words or fewer."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 1.0,
+    "title": ["Jaldi Five: Rs 70", "Chutta: 2 toffee!"]
+  },
+  "caption": "Jaldi Five jeeto toh inaam milta hai, chutta nahi. Har kitty mein ek treasurer hoti hai jiske paas sirf paanch sau ke note hote hain. Tag the friend jo hamesha chutta rakhti hai!",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#housie", "#kittypartyfun", "#tambola", "#chutta"],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 0 / 70",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1730, "s": 2.05, "pose": "wave", "turn": 0.5, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 420, "y": 1500, "s": 1.2, "rot": -10 },
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Cutting chai", "x": 140, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "spark", "x": 300, "y": 820, "at": 0.2, "s": 1 }],
+      "lines": [
+        { "who": "Myra", "text": "Jaldi Five! Mere sattar rupaye!", "say": "जल्दी फ़ाइव! मेरे सत्तर रुपये!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 0 / 70",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "turn": 0, "eyes": "half", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 540, "y": 1560, "s": 1.4 },
+        { "name": "Housie cage", "x": 860, "y": 1800, "s": 1.1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 660, "y": 760, "at": 0.4, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Sab paanch sau ke hain. Chutta hai kisi ke paas?", "say": "सब पाँच सौ के हैं। छुट्टा है किसी के पास?", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 10 / 70",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2, "pose": "hips", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Handbag", "x": 330, "y": 1560, "s": 1.3 },
+        { "name": "Samosa plate", "x": 560, "y": 1830, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Das ka sikka mila!", "say": "दस का सिक्का मिला!", "beat": "escalation" },
+        { "who": "Myra", "text": "Bas? Abhi Rs 60 aur!", "say": "बस? अभी साठ और!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 10 / 70",
+      "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2, "pose": "clapR", "turn": -0.5, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 },
+        { "name": "Mocktail glasses", "x": 940, "y": 1840, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "UPI kar deti hun na.", "say": "यूपीआई कर देती हूँ ना।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Myra", "text": "Haan, karo!", "say": "हाँ, करो!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 10 / 70 · NET GAYA",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1730, "s": 2.05, "pose": "phone2", "turn": 0.3, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2, "pose": "talkL", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Phone + notification", "x": 330, "y": 1500, "s": 1.2 }
+      ],
+      "stickers": [{ "kind": "question", "x": 330, "y": 800, "at": 0.3, "s": 1 }],
+      "sfx": [{ "at": 0.2, "name": "tick", "vol": 0.3 }],
+      "lines": [
+        { "who": "Tanya", "text": "Net ghoom raha hai.", "say": "नेट घूम रहा है।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Yahan net? Kabhi nahi!", "say": "यहाँ नेट? कभी नहीं!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 10 / 70",
+      "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1730, "s": 2.05, "pose": "wave", "turn": 0.5, "eyes": "half", "mouth": "smile" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2, "pose": "hold", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 800, "y": 1560, "s": 1.2 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Achha rehne do, koi baat nahi.", "say": "अच्छा रहने दो, कोई बात नहीं।", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 10 / 70",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "clapR", "turn": 0.5, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2, "pose": "talkL", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 330, "y": 1560, "s": 1.2 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Sach? Thank you!", "say": "सच? थैंक यू!", "beat": "escalation", "gap": 0.05 },
+        { "who": "Myra", "text": "Nahi nahi, de do!", "say": "नहीं नहीं, दे दो!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 70 (2 TOFFEE)",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "talkR", "turn": 0.5, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2, "pose": "hold", "turn": -0.5, "eyes": "open", "mouth": "o" },
+        { "name": "Ruhi", "x": 980, "y": 1330, "s": 1.25, "pose": "laughs", "turn": -0.3, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 560, "y": 1560, "s": 1.1, "at": 0.3 },
+        { "name": "Cake slice", "x": 700, "y": 1540, "s": 0.7, "at": 0.9 }
+      ],
+      "sfx": [{ "at": 0.4, "name": "calc", "vol": 0.3 }],
+      "lines": [
+        { "who": "Shruti", "text": "Pachaas, das, aur do toffee.", "say": "पचास, दस, और दो टॉफ़ी।", "beat": "turn", "gap": 0.2 },
+        { "who": "Myra", "text": "Toffee?", "say": "टॉफ़ी?", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "CHUTTA: Rs 70 (2 TOFFEE)",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1730, "s": 2.05, "pose": "wave", "turn": 0.5, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2, "pose": "laughs", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 420, "y": 1500, "s": 1.2, "rot": -10 },
+        { "name": "Housie cage", "x": 560, "y": 1800, "s": 1.1 }
+      ],
+      "stickers": [{ "kind": "heart", "x": 300, "y": 820, "at": 0.3, "s": 1 }],
+      "sfx": [{ "at": 1.2, "name": "laughv", "vol": 0.5 }],
+      "lines": [
+        { "who": "Myra", "text": "Jaldi Five! Meri do toffee!", "say": "जल्दी फ़ाइव! मेरी दो टॉफ़ी!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
