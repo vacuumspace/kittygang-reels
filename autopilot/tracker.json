@@ -19194,6 +19194,155 @@
       "yt_id": "Vt-GgI77icM",
       "yt_url": "https://youtube.com/shorts/Vt-GgI77icM",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-06-a",
+      "created": "2026-12-06",
+      "title": "Jaldi Five ka chutta kahan?",
+      "format": "Meme-format: the 'rehne do... nahi nahi, de do!' pattern and the kirana-shop toffee change, played at a Housie kitty with a CHUTTA chip that climbs every shot",
+      "hook": "",
+      "cast": [
+        "Myra",
+        "Shruti",
+        "Ruhi",
+        "Tanya"
+      ],
+      "caption": "Jaldi Five jeeto toh inaam milta hai, chutta nahi. Har kitty mein ek treasurer hoti hai jiske paas sirf paanch sau ke note hote hain. Tag the friend jo hamesha chutta rakhti hai!",
+      "status": "queued",
+      "idea": "Myra wins Jaldi Five, Rs 70, but the kitty pouch has only Rs 500 notes; Ruhi finds one Rs 10 coin, Tanya's UPI spins forever, Myra politely says rehne do and grabs it back, and Shruti pays her like a kirana shop: Rs 50, Rs 10 and two toffees.",
+      "beats": "hook: Myra wins Jaldi Five, wants her Rs 70 / setup: the pouch has only Rs 500 notes / esc: Ruhi finds Rs 10; Tanya's UPI spins; Myra says rehne do, then nahi nahi de do / turn: Shruti pays like a kirana shop, 50 + 10 + two toffees / button: Myra hops again, 'Meri do toffee!' mirrors 'Mere sattar rupaye!'",
+      "experiment": {
+        "type": "meme-format",
+        "hook": "Myra hops with her Housie ticket, \"Jaldi Five! Mere sattar rupaye!\" while Shruti opens a pouch of Rs 500 notes, chip CHUTTA: Rs 0 / 70",
+        "variable": "meme-format built on two patterns every Indian viewer knows (the polite 'rehne do' then 'nahi nahi, de do', and toffee given as change) instead of a progress-bar meme, with a money chip that climbs to a toffee punchline",
+        "hypothesis": "Chutta at the kitty is a tiny universal pain with a treasurer in every group; skip under 33%, watched above 40% at about 28 s, and 3+ shares from the 'tag the friend who keeps chutta' caption, beating meme-format's 0-share history"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Jaldi Five! Mere sattar rupaye!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sab paanch sau ke hain. Chutta hai kisi ke paas?",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Das ka sikka mila!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Bas? Abhi Rs 60 aur!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "UPI kar deti hun na.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Haan, karo!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Net ghoom raha hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Yahan net? Kabhi nahi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Achha rehne do, koi baat nahi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sach? Thank you!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Nahi nahi, de do!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Pachaas, das, aur do toffee.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Toffee?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Jaldi Five! Meri do toffee!",
+          "beat": "button"
+        }
+      ],
+      "duration": 33.6,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 4,
+        "ending": 4,
+        "tight": 5,
+        "character": 4,
+        "shareable": 4,
+        "total": 51,
+        "notes": "Type meme-format: the last 4 gang reels were door-arrivals (12-04-a), countdown (12-04-b), map-journey (12-05-a) and types-of (12-05-b); meme-format has been steady but has 0 shares, so this tests whether a meme pattern everyone knows (rehne do / de do, toffee as change) earns shares. Bank idea (chutta, score 8) used nearly as written; Shruti led the last reel, so Myra (the winner with the want) leads and Shruti is the treasurer who reacts. Every line answers the last (Chutta hai kisi ke paas? / Das ka sikka mila! / Bas? Abhi Rs 60 aur!; Rehne do / Sach? Thank you! / Nahi nahi, de do!). Claim before reveal: Myra happy, then the Rs 500 notes. Endings tried: Tanya's UPI lands twice (money angle, cut), 'baaki agli kitty mein' (flat), the toffee change mirrored by Myra's hop (kept). Three punchlines. About 61 words, 9 shots, no silenceBefore, no ellipses, two-line shots at 8 words or fewer."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-06-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-06-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-06-a-board.jpg",
+      "queue_id": "a3ba0467-98dc-4956-a9a4-20c5c1356670",
+      "scheduled_ist": "2026-12-06 13:04",
+      "yt_id": "V7hBPjbP6_M",
+      "yt_url": "https://youtube.com/shorts/V7hBPjbP6_M",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
