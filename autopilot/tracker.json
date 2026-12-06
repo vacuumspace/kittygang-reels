@@ -19515,6 +19515,41 @@
         "watched_pct": 64,
         "as_of": "2026-12-06"
       }
+    },
+    {
+      "id": "TH-2026-12-07",
+      "created": "2026-12-07",
+      "title": "Doosra jhumka kahan gaya?",
+      "format": "Theme Housie",
+      "theme": "jhumkabox",
+      "story": "ai",
+      "variant": "hidden-in-plain-sight",
+      "hook": "",
+      "cast": [],
+      "status": "posted",
+      "idea": "Tanya swears one jhumka is missing and searches the gang: Ruhi blames gossip, Tina guards her own, Shruti says don't buy a new one; on the game Tanya wins the Jhumka group and Aditi calmly tells her both jhumkas are in her ears.",
+      "beats": "hook: doosra jhumka gaya / 1/3 Ruhi: maine suna Tina ne pehna / 2/3 Tina: mera limited edition hai / 3/3 Shruti: naya mat lena / the call on the game / reveal: Jhumka group is Tanya's / turn: ticket pe mil gaya / button: Aditi, dono kaan mein hain",
+      "experiment": {
+        "format": "hidden-in-plain-sight",
+        "hook": "Tanya in panic on the Jhumka Box home art, both hands at her ears, heartbeat at 0 s, mascot ball spinning above, chip 'DOOSRA JHUMKA KAHAN GAYA?!' pinned from the first frame, she says 'Mera jhumka gaya! Doosra wala!'",
+        "variable": "the answer is in the frame from the first second (Tanya is wearing both jhumkas the whole time), so the viewer can solve the mystery before the character does, instead of a known voice (TV host, announcer, mummy) or a counter the viewer just waits through",
+        "hypothesis": "a puzzle the viewer can win ('main pehle samajh gayi') keeps eyes on the screen through the middle and makes the button land as 'I knew it': skip under 52% (best 45.2), watched % above 24 (best 26), at least 1 comment like 'kaan mein hai!' and 1 share or tag from 'jo chashma sar pe rakh ke dhoondhti hai'"
+      },
+      "duration": 32,
+      "lufs": null,
+      "caption": "Jo chashma sar pe rakh ke dhoondhti hai, usko tag karo! Aaj ki Jhumka Box Housie mein milte hain.\n\nPublic Housie aaj 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM.\n\nDownload \"Kitty Party\" app from Play Store or App Store.\n\n#kittyparty #housie #tambola #kittygang #jhumka #jhumkalove #indianjewellery #kittypartygames",
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-07.mp4",
+      "story_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-07-story.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-07-cover.jpg",
+      "ig_type": "story",
+      "job_id": "ab315655-89d5-4dd1-bd96-d2daefde0b92",
+      "permalink": "https://www.instagram.com/stories/kittyparty.app/4046355616980478543",
+      "media_id": "18293789704293942",
+      "fb_status": "posted",
+      "fb_post_id": "1882045982950685",
+      "yt_id": "898NSTC6rV0",
+      "yt_url": "https://youtube.com/shorts/898NSTC6rV0",
+      "yt_privacy": "public"
     }
   ],
   "ideas": [
