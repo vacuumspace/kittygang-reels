@@ -24469,6 +24469,102 @@
       "yt_id": "sVURuLNv50s",
       "yt_url": "https://youtube.com/shorts/sVURuLNv50s",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-047",
+      "n": 47,
+      "created": "2026-12-06",
+      "game": "Maun Housie",
+      "tagline": "Ek shabd bola? Toffee gayi!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "maun-housie-silent-tambola-kitty-party-game",
+      "caption": "Poori kitty chup, host chammach se number bajaye aur ungli se dikhaye. \"Arre, mera 34!\" bola toh toffee gayi! Aapki kitty mein sabse pehle kaun bolegi? Naam likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-047/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/maun-housie-silent-tambola-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/sarsondasaag/v2/music.m4a",
+      "experiment": {
+        "hook": "same question hook as KGI-041, 043 and 044 (our lowest skip %): \"sab chup chaap ungliyan kyun dikha rahe the?\"",
+        "variable": "game type: a Housie twist where the fail is a sound, not a wrong move: a silent room broken by one blurt (\"Arre, mera 34!\"), plus a counted spoon-tap beat (tan, tan, tan) in step 2",
+        "hypothesis": "a silent-room-then-blurt fail is something every kitty has lived, so the caption question \"sabse pehle kaun bolegi?\" pulls name comments (still 0 on game reels), and the counted taps keep watched % above Patti Wali Housie's 16%"
+      },
+      "hook": "",
+      "duration": 48.39,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 47: Maun Housie!"
+        },
+        {
+          "shot": 2,
+          "who": "Zoya",
+          "line": "Megha, kal kitty mein sab chup chaap ungliyan kyun dikha rahe the?"
+        },
+        {
+          "shot": 2,
+          "who": "Megha",
+          "line": "Maun Housie! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Megha",
+          "line": "Ticket, pen, glass, chammach aur toffee ki katori."
+        },
+        {
+          "shot": 4,
+          "who": "Megha",
+          "line": "Ticket milte hi sab chup, koi ek shabd nahi bolega."
+        },
+        {
+          "shot": 5,
+          "who": "Megha",
+          "line": "Host glass pe teen baar chammach maare, chaar ungli dikhaye: chautees."
+        },
+        {
+          "shot": 7,
+          "who": "Megha",
+          "line": "Jo bol padi ya zor se hasi, woh katori mein toffee daalegi."
+        },
+        {
+          "shot": 9,
+          "who": "Megha",
+          "line": "Claim ke liye haath uthao aur ticket table pe rakho."
+        },
+        {
+          "shot": 10,
+          "who": "Megha",
+          "line": "Pehla full house jeeta, saari toffee usi ki."
+        },
+        {
+          "shot": 11,
+          "who": "Zoya",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-047-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-047-reel-r1-cover.jpg",
+      "queue_id": "343436c2-d3a0-4160-9303-dd5c2a9c5cda",
+      "scheduled_ist": "2026-12-08 11:45",
+      "yt_id": "_BWnJL-lmlo",
+      "yt_url": "https://youtube.com/shorts/_BWnJL-lmlo",
+      "yt_privacy": "private"
     }
   ],
   "research": [
