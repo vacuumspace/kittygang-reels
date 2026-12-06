@@ -1,76 +1,6 @@
 {
- "updated": "2026-12-05T18:16:57.350Z",
+ "updated": "2026-12-06T00:25:41.624Z",
  "days": [
-  {
-   "date": "2026-12-05",
-   "day": "Sat, 5 Dec",
-   "times": [
-    "12:30 AM",
-    "12 PM",
-    "3 PM",
-    "4 PM",
-    "7 PM",
-    "9 PM",
-    "11 PM"
-   ],
-   "theme": {
-    "id": "shaadikipacking",
-    "name": "Shaadi Ki Packing",
-    "pack": "themes/shaadikipacking/v1",
-    "sounds": "sounds/shaadikipacking/v2",
-    "colors": {
-     "accent": "#2B3A67",
-     "accentDeep": "#1A2444",
-     "gameInk": "#FFFFFF"
-    },
-    "reactions": [
-     "fire",
-     "crazy",
-     "ghost",
-     "crying",
-     "love"
-    ],
-    "ticketGroups": [
-     {
-      "name": "Trolley",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Lehenga Bag",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Gift Pack",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Shagun",
-      "points": 50,
-      "numbers": 3
-     }
-    ],
-    "art": {
-     "home": [
-      "gh_2",
-      "gh_3",
-      "gh_0",
-      "gh_1"
-     ],
-     "housie": [
-      "gs_0",
-      "gs_1"
-     ],
-     "mascotBall": [
-      "sc_1",
-      "sc_0"
-     ],
-     "particles": []
-    }
-   }
-  },
   {
    "date": "2026-12-06",
    "day": "Sun, 6 Dec",
@@ -232,6 +162,81 @@
      "particles": [
       "gh_3"
      ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue, 8 Dec",
+   "times": [
+    "12:30 AM",
+    "12 PM",
+    "3 PM",
+    "4 PM",
+    "7 PM",
+    "9 PM",
+    "11 PM"
+   ],
+   "theme": {
+    "id": "kohra",
+    "name": "Kohra",
+    "pack": "themes/kohra/v1",
+    "sounds": "sounds/kohra/v1",
+    "colors": {
+     "accent": "#C8402E",
+     "accentDeep": "#8A2414",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Muffler",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Thermos",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Kulhad",
+      "points": 50,
+      "numbers": 3
+     },
+     {
+      "name": "Rajai",
+      "points": 50,
+      "numbers": 4
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_3",
+      "gh_4",
+      "gh_0",
+      "gh_1",
+      "gh_2"
+     ],
+     "housie": [
+      "gs_1",
+      "gs_2",
+      "gs_0"
+     ],
+     "mascotBall": [
+      "sc_4",
+      "sc_0",
+      "sc_1",
+      "sc_2",
+      "sc_3"
+     ],
+     "particles": []
     }
    }
   }
