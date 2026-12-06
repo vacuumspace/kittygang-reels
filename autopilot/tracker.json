@@ -19343,6 +19343,148 @@
       "yt_id": "V7hBPjbP6_M",
       "yt_url": "https://youtube.com/shorts/V7hBPjbP6_M",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KG-2026-12-06-b",
+      "created": "2026-12-06",
+      "title": "Laal ya hara, warna fine!",
+      "format": "Door arrivals: Christmas kitty dress code (red or green), Tanya fines every friend Rs 100 at her own door for a loophole outfit, a FINE chip that climbs each ring, and a group-photo twist where the camera focus box lands on Tanya's own fuchsia saree",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Ruhi",
+        "Myra",
+        "Shruti"
+      ],
+      "caption": "Dress code sabse strict wahi rakhti hai jo khud fuchsia mein aati hai. Aapki kitty mein dress code sabse pehle kaun todti hai? Tag your Tanya!",
+      "status": "queued",
+      "idea": "Christmas kitty dress code: Tanya fines Ruhi's maroon suit, Myra's black kurta with a red bindi and Shruti's mustard kurti with a plant she calls a Christmas tree, then the Christmas group photo shows the host herself in pink, and Ruhi fines her with her own words.",
+      "beats": "hook: Tanya blocks Ruhi in maroon, laal ya hara nahi toh entry nahi / setup: maroon bhi laal hi hai, sau rupaye / esc: Myra's red bindi, bindi free, Myra sau; Shruti's plant as a Christmas tree, paudha andar, sau, paudha bhi sau ka tha / turn: teen sau, Christmas photo; the focus box lands on Tanya in pink / button: Tanya repeats Ruhi's excuse 'fuchsia bhi laal hi hai' and Ruhi repeats Tanya's 'sau rupaye'",
+      "experiment": {
+        "type": "door-arrivals",
+        "hook": "Doorbell, Tanya blocks her own door with a calculator, palm up: 'Laal ya hara nahi, toh entry nahi!' while Ruhi stands in the doorway in maroon, chip FINE: Rs 0",
+        "variable": "a dress code rule (the original door winner, 'Pink nahi toh entry nahi!', 6031 views) tied to the Christmas kitty every group is planning this month, with the host's own outfit as a see-it twist through the camera focus box instead of a phone text; 59 words and 10 shots",
+        "hypothesis": "the door shape plus a dress code every group really sets in December should keep skip under 27% and watched above 55%; the caption 'aapki kitty ka dress code kaun todti hai?' should bring 3+ shares tagging the host"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Laal ya hara nahi, toh entry nahi!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Arre, maroon bhi laal hi hai!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Sau rupaye.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Didi, bindi dekho! Laal hai na?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Bindi free. Myra, sau.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Haaw, didi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Main Christmas tree laayi hoon. Hara!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Paudha andar. Sau.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Paudha bhi sau ka tha!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Teen sau! Ab Christmas photo.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ek minute. Tanya, aap toh pink ho!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Fuchsia bhi laal hi hai!",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Sau rupaye.",
+          "beat": "button"
+        }
+      ],
+      "duration": 34.3,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 58,
+        "notes": "Type door-arrivals: the last four gang reels were countdown (12-04-b), map-journey (12-05-a), types-of (12-05-b) and meme-format (12-06-a), so door is allowed, and it is the clear winner (12-01-b: 8606 views, skip 25.2%, watched 66%), last used on 12-04-a, so every 2nd-3rd reel holds. Bank idea used: 'Laal ya hara nahi, toh entry nahi!' (score 9, added 2026-12-05), adapted: the husband cannot be drawn, so the twist is Tanya's signature fuchsia saree caught by the camera focus box in the Christmas group photo, a see-it reveal the viewer has been looking at the whole time (pink is not red). Lead Tanya (last reel was Myra-led); 4 characters, max 3 a shot; Shruti speaks the reveal from behind the camera. Game: ordinary (maroon is red too), ordinary (a red bindi on black), absurd (Shruti brings a gamla as her Christmas tree and argues the plant cost 100 too, the budget queen). Every line answers the last (maroon bhi laal / sau rupaye; bindi dekho / bindi free, Myra sau / haaw; tree laayi hoon / paudha andar, sau / paudha bhi sau ka tha). Endings tried: (1) Tanya's husband at the door with the cake, cannot be drawn; (2) Tanya hides in the kitchen to change, needs an outfit swap mid-shot; (3) kept: Tanya uses Ruhi's own excuse and Ruhi uses Tanya's own 'sau rupaye', a double mirror of shots 1 and 2 that loops to the start. Two-line shots at 8 words or fewer, the silenceBefore line alone in its shot, no ellipses. 59 spoken words, 10 shots, about 36 s. Kind humour: the joke is the loopholes and the host, nobody's body or money."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-06-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-06-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-06-b-board.jpg",
+      "queue_id": "55cce714-404a-4060-a25a-784fbcae80d7",
+      "scheduled_ist": "2026-12-06 20:10",
+      "yt_id": "PapMNpzSexw",
+      "yt_url": "https://youtube.com/shorts/PapMNpzSexw",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
