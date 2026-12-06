@@ -1,0 +1,162 @@
+{
+ "title": "Doosra jhumka kahan gaya?",
+ "format": "Kitty Gang hidden-in-plain-sight mystery on the Jhumka Box game: Tanya hunts for her missing jhumka through the gang while wearing both from the first frame, wins the Jhumka group on the game, and Aditi points at her ears",
+ "experiment": {
+  "format": "hidden-in-plain-sight",
+  "hook": "Tanya in panic on the Jhumka Box home art, both hands at her ears, heartbeat at 0 s, mascot ball spinning above, chip 'DOOSRA JHUMKA KAHAN GAYA?!' pinned from the first frame, she says 'Mera jhumka gaya! Doosra wala!'",
+  "variable": "the answer is in the frame from the first second (Tanya is wearing both jhumkas the whole time), so the viewer can solve the mystery before the character does, instead of a known voice (TV host, announcer, mummy) or a counter the viewer just waits through",
+  "hypothesis": "a puzzle the viewer can win ('main pehle samajh gayi') keeps eyes on the screen through the middle and makes the button land as 'I knew it': skip under 52% (best 45.2), watched % above 24 (best 26), at least 1 comment like 'kaan mein hai!' and 1 share or tag from 'jo chashma sar pe rakh ke dhoondhti hai'"
+ },
+ "idea": "Tanya swears one jhumka is missing and searches the gang: Ruhi blames gossip, Tina guards her own, Shruti says don't buy a new one; on the game Tanya wins the Jhumka group and Aditi calmly tells her both jhumkas are in her ears.",
+ "beats": "hook: doosra jhumka gaya / 1/3 Ruhi: maine suna Tina ne pehna / 2/3 Tina: mera limited edition hai / 3/3 Shruti: naya mat lena / the call on the game / reveal: Jhumka group is Tanya's / turn: ticket pe mil gaya / button: Aditi, dono kaan mein hain",
+ "logline": "Tanya hunts for her lost jhumka through the whole Jhumka Box Housie, wins the Jhumka group, and Aditi tells her both jhumkas were in her ears all along.",
+ "game": "everyone searches for a jhumka the viewer can already see in Tanya's ears",
+ "caption": "Jo chashma sar pe rakh ke dhoondhti hai, usko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#jhumka", "#jhumkalove", "#indianjewellery", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 22,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "DOOSRA JHUMKA KAHAN GAYA?!",
+   "chipY": 1560,
+   "camera": "punch",
+   "ball": { "n": 27, "x": 540, "y": 700, "size": 340, "revealAt": 99 },
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.3, "pose": "hips", "eyes": "open", "mouth": "o" }
+   ],
+   "stickers": [
+    { "kind": "question", "x": 800, "y": 900, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Mera jhumka gaya! Doosra wala!", "say": "मेरा झुमका गया! दूसरा वाला!", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.1, "name": "gasp", "vol": 0.5 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "KHOJ 1/3: RUHI KO PATA HAI?",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Ruhi", "x": 680, "y": 1780, "s": 2.2, "pose": "hold", "prop": "phone", "eyes": "side", "mouth": "smirk", "turn": -0.4 }
+   ],
+   "props": [
+    { "name": "Jewellery box", "x": 280, "y": 1760, "s": 1.6, "at": 0.3 }
+   ],
+   "lines": [
+    { "who": "Ruhi", "text": "Maine suna, Tina ne pehna tha.", "say": "मैंने सुना, टीना ने पहना था।", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.6, "name": "ohho", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "KHOJ 2/3: TINA KE KAAN MEIN?",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Tina", "x": 640, "y": 1780, "s": 2.2, "pose": "hips", "eyes": "half", "mouth": "smirk", "turn": -0.3 }
+   ],
+   "props": [
+    { "name": "Hand mirror", "x": 280, "y": 1760, "s": 1.6, "at": 0.3 }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Darling, mera toh limited edition hai.", "say": "डार्लिंग, मेरा तो लिमिटेड एडिशन है।", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.6, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "KHOJ 3/3: CHOODIYON KE BEECH?",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Shruti", "x": 640, "y": 1780, "s": 2.2, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat", "turn": -0.3 }
+   ],
+   "props": [
+    { "name": "Bangles stack", "x": 280, "y": 1760, "s": 1.6, "at": 0.3 }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Dhoondho. Naya bilkul mat lena!", "say": "ढूंढो। नया बिल्कुल मत लेना!", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.5, "name": "calc", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 27,
+   "dab": true,
+   "dur": 1.4,
+   "music": false,
+   "chip": "JHUMKA GROUP: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "JHUMKA: TANYA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "JHUMKA MIL GAYA?",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.2, "pose": "clapR", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Mil gaya jhumka! Ticket pe!", "say": "मिल गया झुमका! टिकट पे!", "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slideup", "vol": 0.4 },
+    { "at": 0.5, "name": "clap", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "DONO KAAN MEIN THE!",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.0, "pose": "relaxed", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Tanya. Dono kaan mein hain.", "say": "तान्या। दोनों कान में हैं।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slurp", "vol": 0.4 },
+    { "at": 1.6, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
