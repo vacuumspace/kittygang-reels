@@ -1,0 +1,1757 @@
+{
+ "id": "KGI-047",
+ "n": 47,
+ "slug": "maun-housie-silent-tambola-kitty-party-game",
+ "game": "Maun Housie",
+ "tagline": "Ek shabd bola? Toffee gayi!",
+ "candidates": [
+  {
+   "game": "Maun Housie (bank 2026-12-06)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 24,
+   "note": "Housie is due (every 3rd game). A silent room plus the one lady who blurts \"Arre, mera 34!\" is a visible and loud fail, and the toffee fine pot goes to the winner. Normal tickets, one glass and spoon"
+  },
+  {
+   "game": "Chhupa Ke Pack Karo (bank 2026-12-04)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 20,
+   "note": "good Christmas gift-guess game, but wrapping takes 2 minutes of setup on video; keep for the week of 25 Dec"
+  },
+  {
+   "game": "Saas Ka Interview (bank 2026-12-05)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 23,
+   "note": "strong, but it is a pairs talking game right after Rui Ki Dadhi (pairs); save it for the next non-Housie day"
+  },
+  {
+   "game": "Ghungroo Kiske Paas? (bank 2026-12-06)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 3,
+    "easy": 5,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "a soft bell sound is hard to show on video, and blindfold games ran twice this week"
+  },
+  {
+   "game": "Jingle Ticket Housie (bank 2026-11-28)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 3,
+    "easy": 5,
+    "fresh": 1,
+    "fits": 4
+   },
+   "total": 16,
+   "note": "dropped: ticket pass is a near-copy of Shaadi Hai Housie (KGI-038)"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "k": "person",
+   "x": 200,
+   "y": 200,
+   "s": 1,
+   "color": "green",
+   "label": "Host"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(300 110) scale(0.8)\"><rect x=\"-30\" y=\"-70\" width=\"13\" height=\"58\" rx=\"6\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"-14\" y=\"-70\" width=\"13\" height=\"58\" rx=\"6\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"2\" y=\"-70\" width=\"13\" height=\"58\" rx=\"6\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"18\" y=\"-70\" width=\"13\" height=\"58\" rx=\"6\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"-34\" y=\"-20\" width=\"70\" height=\"56\" rx=\"16\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3.5\"/><path d=\"M-34 0 Q-52 -10 -50 -30\" stroke=\"#2B1B2E\" stroke-width=\"3.5\" fill=\"#E8B48E\"/></g>"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(110 90) scale(0.55)\"><path d=\"M-40 -70 L40 -70 L32 60 Q0 70 -32 60 Z\" fill=\"#D5DAE2\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-26 -52 L-20 44\" stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.7\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"40\" ry=\"9\" fill=\"#EEF1F5\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(60 40) rotate(-40) scale(0.5)\"><rect x=\"-70\" y=\"-6\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"52\" cy=\"0\" rx=\"26\" ry=\"17\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"48\" cy=\"-4\" rx=\"10\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/></g>"
+  },
+  {
+   "k": "text",
+   "x": 200,
+   "y": 40,
+   "text": "tan tan tan",
+   "size": 30,
+   "color": "mute",
+   "a": "middle"
+  },
+  {
+   "k": "person",
+   "x": 560,
+   "y": 200,
+   "s": 1,
+   "color": "yel"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(560 192) scale(0.9)\"><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(-12)\"/><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(12)\"/></g>"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(560 320) rotate(0) scale(0.5)\"><rect x=\"-130\" y=\"-52\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#FFF3D1\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-117\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">4</text><rect x=\"-91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">23</text><rect x=\"-39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">41</text><rect x=\"13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">67</text><rect x=\"65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">85</text><rect x=\"-117\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-79\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">12</text><rect x=\"-65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-27\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">35</text><rect x=\"-13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">48</text><rect x=\"13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"77\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">72</text><rect x=\"91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">90</text><rect x=\"-117\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">7</text><rect x=\"-91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">29</text><rect x=\"-39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"25\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">56</text><rect x=\"39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">63</text><rect x=\"65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">88</text></g>"
+  },
+  {
+   "k": "person",
+   "x": 880,
+   "y": 200,
+   "s": 1,
+   "color": "blue"
+  },
+  {
+   "k": "text",
+   "x": 860,
+   "y": 50,
+   "text": "\"Arre!\"",
+   "size": 44,
+   "color": "ink",
+   "a": "middle"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(1000 330) scale(0.4)\"><g transform=\"translate(-30 -48) rotate(-15) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><g transform=\"translate(25 -52) rotate(12) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><g transform=\"translate(0 -62) rotate(0) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+  },
+  {
+   "k": "text",
+   "x": 720,
+   "y": 110,
+   "text": "Shhh!",
+   "size": 40,
+   "color": "ink",
+   "a": "middle"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 5 cheezein",
+  "body": "Sabse pehle ek host chuno, baaki sab khelenge.",
+  "items": [
+   {
+    "label": "Housie ticket",
+    "sub": "har lady ka ek",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) rotate(0) scale(1.05)\"><rect x=\"-130\" y=\"-52\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#FFF3D1\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-117\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">4</text><rect x=\"-91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">23</text><rect x=\"-39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">41</text><rect x=\"13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">67</text><rect x=\"65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">85</text><rect x=\"-117\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-79\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">12</text><rect x=\"-65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-27\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">35</text><rect x=\"-13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">48</text><rect x=\"13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"77\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">72</text><rect x=\"91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">90</text><rect x=\"-117\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">7</text><rect x=\"-91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">29</text><rect x=\"-39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"25\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">56</text><rect x=\"39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">63</text><rect x=\"65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">88</text></g>"
+     }
+    ]
+   },
+   {
+    "label": "Sketch pen",
+    "sub": "har lady ka ek",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) rotate(-20) scale(1.6)\"><path d=\"M-70 -9 L44 -9 L44 9 L-70 9 Z\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-60 -9 L-60 9 M-48 -9 L-48 9\" stroke=\"#FFFFFF\" stroke-width=\"3\" opacity=\"0.6\"/><path d=\"M44 -9 L66 -3 L74 0 L66 3 L44 9 Z\" fill=\"#F4E4B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M66 -3 L74 0 L66 3 Z\" fill=\"#1A2A6A\"/><rect x=\"-92\" y=\"-12\" width=\"28\" height=\"24\" rx=\"6\" fill=\"#1A2A6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-86 -12 L-86 -20 L-70 -20\" stroke=\"#1A2A6A\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Steel glass, chammach",
+    "sub": "host ke paas",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(110 120) scale(1.2)\"><path d=\"M-40 -70 L40 -70 L32 60 Q0 70 -32 60 Z\" fill=\"#D5DAE2\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-26 -52 L-20 44\" stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.7\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"40\" ry=\"9\" fill=\"#EEF1F5\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(200 150) rotate(-35) scale(1.1)\"><rect x=\"-70\" y=\"-6\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"52\" cy=\"0\" rx=\"26\" ry=\"17\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"48\" cy=\"-4\" rx=\"10\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Toffee ki katori",
+    "sub": "jurmane ki katori",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 160) scale(1.25)\"><g transform=\"translate(-30 -48) rotate(-15) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><g transform=\"translate(25 -52) rotate(12) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><g transform=\"translate(0 -62) rotate(0) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Number ki katori",
+    "sub": "1 se 90 ki chit",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 160) scale(1.25)\"><path d=\"M-46 -40 L-30 -66 L-10 -44 Z\" fill=\"#FFF3D1\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-6 -46 L14 -76 L28 -46 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M24 -42 L48 -64 L56 -40 Z\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Ticket lo, munh band",
+   "body": "Sabko ticket aur pen. Ab poore game mein koi nahi bolega.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 250,
+     "y": 460,
+     "s": 1.3,
+     "color": "yel"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(250 450) scale(1.2)\"><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(-12)\"/><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(12)\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(250 600) rotate(0) scale(0.6)\"><rect x=\"-130\" y=\"-52\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#FFF3D1\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-117\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">4</text><rect x=\"-91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">23</text><rect x=\"-39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">41</text><rect x=\"13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">67</text><rect x=\"65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">85</text><rect x=\"-117\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-79\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">12</text><rect x=\"-65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-27\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">35</text><rect x=\"-13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">48</text><rect x=\"13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"77\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">72</text><rect x=\"91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">90</text><rect x=\"-117\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">7</text><rect x=\"-91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">29</text><rect x=\"-39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"25\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">56</text><rect x=\"39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">63</text><rect x=\"65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">88</text></g>"
+    },
+    {
+     "k": "person",
+     "x": 520,
+     "y": 460,
+     "s": 1.3,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(520 450) scale(1.2)\"><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(-12)\"/><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(12)\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(520 600) rotate(0) scale(0.6)\"><rect x=\"-130\" y=\"-52\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#FFF3D1\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-117\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">4</text><rect x=\"-91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">23</text><rect x=\"-39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">41</text><rect x=\"13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">67</text><rect x=\"65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">85</text><rect x=\"-117\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-79\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">12</text><rect x=\"-65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-27\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">35</text><rect x=\"-13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">48</text><rect x=\"13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"77\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">72</text><rect x=\"91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">90</text><rect x=\"-117\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">7</text><rect x=\"-91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">29</text><rect x=\"-39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"25\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">56</text><rect x=\"39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">63</text><rect x=\"65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">88</text></g>"
+    },
+    {
+     "k": "person",
+     "x": 790,
+     "y": 460,
+     "s": 1.3,
+     "color": "blue"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(790 450) scale(1.2)\"><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(-12)\"/><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(12)\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(790 600) rotate(0) scale(0.6)\"><rect x=\"-130\" y=\"-52\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#FFF3D1\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-117\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">4</text><rect x=\"-91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">23</text><rect x=\"-39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">41</text><rect x=\"13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">67</text><rect x=\"65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">85</text><rect x=\"-117\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-79\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">12</text><rect x=\"-65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-27\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">35</text><rect x=\"-13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">48</text><rect x=\"13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"77\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">72</text><rect x=\"91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">90</text><rect x=\"-117\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">7</text><rect x=\"-91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">29</text><rect x=\"-39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"25\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">56</text><rect x=\"39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">63</text><rect x=\"65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">88</text></g>"
+    },
+    {
+     "k": "text",
+     "x": 520,
+     "y": 220,
+     "text": "Shhh! Ek shabd nahi",
+     "size": 52,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Host ishaare se number dikhaye",
+   "body": "Chammach ki har tan matlab dus, ungliyan matlab ekai. 3 tan + 4 = 34.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 260,
+     "y": 460,
+     "s": 1.3,
+     "color": "green",
+     "label": "Host"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(120 560) scale(0.75)\"><path d=\"M-40 -70 L40 -70 L32 60 Q0 70 -32 60 Z\" fill=\"#D5DAE2\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-26 -52 L-20 44\" stroke=\"#FFFFFF\" stroke-width=\"7\" stroke-linecap=\"round\" opacity=\"0.7\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"40\" ry=\"9\" fill=\"#EEF1F5\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(150 450) rotate(-40) scale(0.7)\"><rect x=\"-70\" y=\"-6\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"52\" cy=\"0\" rx=\"26\" ry=\"17\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"48\" cy=\"-4\" rx=\"10\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 150,
+     "y": 360,
+     "text": "tan tan tan",
+     "size": 36,
+     "color": "mute",
+     "a": "middle"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(400 330) scale(1.1)\"><rect x=\"-30\" y=\"-70\" width=\"13\" height=\"58\" rx=\"6\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"-14\" y=\"-70\" width=\"13\" height=\"58\" rx=\"6\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"2\" y=\"-70\" width=\"13\" height=\"58\" rx=\"6\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"18\" y=\"-70\" width=\"13\" height=\"58\" rx=\"6\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"-34\" y=\"-20\" width=\"70\" height=\"56\" rx=\"16\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3.5\"/><path d=\"M-34 0 Q-52 -10 -50 -30\" stroke=\"#2B1B2E\" stroke-width=\"3.5\" fill=\"#E8B48E\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 470,
+     "y1": 350,
+     "x2": 600,
+     "y2": 350,
+     "color": "green",
+     "w": 8
+    },
+    {
+     "k": "text",
+     "x": 740,
+     "y": 380,
+     "text": "= 34",
+     "size": 110,
+     "color": "green",
+     "a": "middle"
+    },
+    {
+     "k": "chit",
+     "x": 740,
+     "y": 520,
+     "s": 0.9,
+     "text": "34"
+    }
+   ]
+  },
+  {
+   "title": "Ticket pe ho toh chup chaap kaato",
+   "body": "Number mila toh bas pen chalao. \"Mera hai!\" bola toh jurmana.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 260,
+     "y": 460,
+     "s": 1.3,
+     "color": "yel"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(260 450) scale(1.2)\"><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(-12)\"/><rect x=\"-22\" y=\"-6\" width=\"44\" height=\"12\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\" transform=\"rotate(12)\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(600 420) rotate(0) scale(1.6)\"><rect x=\"-130\" y=\"-52\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#FFF3D1\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-117\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">4</text><rect x=\"-91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">23</text><rect x=\"-39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">41</text><rect x=\"13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">67</text><rect x=\"65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">85</text><rect x=\"-117\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-79\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">12</text><rect x=\"-65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-27\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">35</text><rect x=\"-13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">48</text><rect x=\"13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"77\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">72</text><rect x=\"91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">90</text><rect x=\"-117\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">7</text><rect x=\"-91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">29</text><rect x=\"-39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"25\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">56</text><rect x=\"39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">63</text><rect x=\"65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">88</text></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(720 350) rotate(-40) scale(0.9)\"><path d=\"M-70 -9 L44 -9 L44 9 L-70 9 Z\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-60 -9 L-60 9 M-48 -9 L-48 9\" stroke=\"#FFFFFF\" stroke-width=\"3\" opacity=\"0.6\"/><path d=\"M44 -9 L66 -3 L74 0 L66 3 L44 9 Z\" fill=\"#F4E4B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M66 -3 L74 0 L66 3 Z\" fill=\"#1A2A6A\"/><rect x=\"-92\" y=\"-12\" width=\"28\" height=\"24\" rx=\"6\" fill=\"#1A2A6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-86 -12 L-86 -20 L-70 -20\" stroke=\"#1A2A6A\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M600 455 L640 415\" stroke=\"#2F5DBA\" stroke-width=\"7\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "tick",
+     "x": 840,
+     "y": 240,
+     "s": 1.2
+    },
+    {
+     "k": "text",
+     "x": 600,
+     "y": 220,
+     "text": "34 kata, bina bole",
+     "size": 46,
+     "color": "green",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Bola ya hasi? Toffee katori mein",
+   "body": "Jo bhi bol pade ya zor se hase, ek toffee jurmane ki katori mein.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 280,
+     "y": 460,
+     "s": 1.3,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 280,
+     "y": 220,
+     "text": "\"Arre, mera 34!\"",
+     "size": 50,
+     "color": "pink",
+     "a": "middle"
+    },
+    {
+     "k": "cross",
+     "x": 440,
+     "y": 300,
+     "s": 1
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(520 470) rotate(-10) scale(1.4)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 560,
+     "y1": 480,
+     "x2": 680,
+     "y2": 540,
+     "color": "ink",
+     "w": 7
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(760 620) scale(1.3)\"><g transform=\"translate(-30 -48) rotate(-15) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><g transform=\"translate(25 -52) rotate(12) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><g transform=\"translate(0 -62) rotate(0) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 760,
+     "y": 420,
+     "text": "-1 toffee",
+     "size": 52,
+     "color": "#E63946",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Claim bhi bina bole",
+   "body": "Haath uthao, ticket table pe rakho. Full house wali katori bhi le jaaye.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 260,
+     "y": 460,
+     "s": 1.3,
+     "color": "yel"
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M300 400 L340 250\" stroke=\"#E8B48E\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"342\" cy=\"244\" r=\"18\" fill=\"#E8B48E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/>"
+    },
+    {
+     "k": "table",
+     "x": 600,
+     "y": 560,
+     "w": 300,
+     "h": 40,
+     "top": false
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(600 500) rotate(0) scale(0.8)\"><rect x=\"-130\" y=\"-52\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#FFF3D1\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-117\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">4</text><rect x=\"-91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">23</text><rect x=\"-39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">41</text><rect x=\"13\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">67</text><rect x=\"65\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"-42\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"-24\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">85</text><rect x=\"-117\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-79\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">12</text><rect x=\"-65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-27\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">35</text><rect x=\"-13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-1\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">48</text><rect x=\"13\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"39\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"65\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"77\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">72</text><rect x=\"91\" y=\"-14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"4\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">90</text><rect x=\"-117\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-105\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">7</text><rect x=\"-91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"-53\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">29</text><rect x=\"-39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"-13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"13\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"25\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">56</text><rect x=\"39\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"51\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">63</text><rect x=\"65\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#F4E4B0\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><rect x=\"91\" y=\"14\" width=\"24\" height=\"26\" rx=\"3\" fill=\"#FFFFFF\" stroke=\"#D9B45A\" stroke-width=\"1.5\"/><text x=\"103\" y=\"32\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"13\" fill=\"#2B1B2E\">88</text></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(820 520) scale(0.8)\"><g transform=\"translate(-30 -48) rotate(-15) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><g transform=\"translate(25 -52) rotate(12) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><g transform=\"translate(0 -62) rotate(0) scale(0.8)\"><path d=\"M-22 0 L-42 -16 L-38 0 L-42 16 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M22 0 L42 -16 L38 0 L42 16 Z\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"24\" ry=\"16\" fill=\"#2FA37A\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-10 -6 Q0 -10 10 -6\" stroke=\"#FFFFFF\" stroke-width=\"3\" fill=\"none\" opacity=\"0.7\"/></g><path d=\"M-90 -40 L90 -40 Q84 20 0 22 Q-84 20 -90 -40 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-70 -24 Q0 -14 70 -24\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"-36\" y=\"20\" width=\"72\" height=\"12\" rx=\"5\" fill=\"#AEB4BE\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 780,
+     "y1": 420,
+     "x2": 420,
+     "y2": 330,
+     "color": "green",
+     "w": 7
+    },
+    {
+     "k": "text",
+     "x": 600,
+     "y": 230,
+     "text": "Full House! (mime mein)",
+     "size": 46,
+     "color": "green",
+     "a": "middle"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Chup raho, tabhi jeeto",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Ek shabd bhi bola?",
+     "Ek toffee katori mein."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Zor se hasi?",
+     "Woh bhi ek toffee."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Bolke claim kiya?",
+     "Claim cancel, toffee bhi."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Muskurana allowed hai,",
+     "awaaz nahi."
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "25 pe host Santa ki topi",
+    "ka ishaara kare, sab samjho."
+   ],
+   [
+    "Jo sabse aage, host usko",
+    "ghoor ke hasaane ki koshish kare."
+   ],
+   [
+    "Full house wali thank you bhi",
+    "mime mein bolegi, bina awaaz."
+   ]
+  ],
+  "tip": "Toffee pehle hi sabko 5-5 de do, jurmana usi se."
+ },
+ "comment_hint": "kaun bolegi?",
+ "caption": "Poori kitty chup, host chammach se number bajaye aur ungli se dikhaye. \"Arre, mera 34!\" bola toh toffee gayi! Aapki kitty mein sabse pehle kaun bolegi? Naam likho!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#housie",
+  "#tambola",
+  "#silentgame",
+  "#maunhousie"
+ ],
+ "web": {
+  "title": "Maun Housie: Silent Tambola Kitty Party Game Rules and Twists",
+  "description": "Maun Housie is a silent tambola game for kitty parties: the host shows numbers with spoon taps and fingers, and anyone who speaks pays a toffee. Rules and FAQ.",
+  "intro": "Maun Housie is a Housie (tambola) game for a kitty party played in complete silence: the host shows every number with spoon taps on a steel glass for the tens and fingers for the units, and nobody in the room may speak. You win the normal way, with Jaldi Five, lines and Full House, but any lady who speaks or laughs out loud drops a toffee into a fine bowl, and the Full House winner takes the whole bowl. All you need are Housie tickets, pens, a steel glass, a spoon and a bowl of toffees, and the room is full of ladies trying very hard not to shout \"Arre, mera number!\".",
+  "players": "8 to 20",
+  "time": "15 to 20 minutes",
+  "materials": [
+   "One Housie (tambola) ticket per lady",
+   "One sketch pen or pen per lady",
+   "A steel glass and a steel spoon for the host",
+   "A bowl of number chits from 1 to 90",
+   "5 toffees per lady to pay fines with",
+   "An empty katori or bowl as the fine pot (jurmane ki katori)",
+   "Small prizes for Jaldi Five and lines"
+  ],
+  "steps": [
+   "Choose one host (the caller). Give every other lady a Housie ticket, a pen and 5 toffees, and put the empty fine bowl in the middle.",
+   "From the moment the tickets are given out, nobody may speak a single word, the host included.",
+   "The host draws a chit and shows the number without speaking: one tap of the spoon on the steel glass for every ten, and fingers for the units. For 34 she taps three times and shows four fingers; for 40 she taps four times and shows a closed fist.",
+   "Players who have the number cut it quietly. Anyone who says a word or laughs out loud drops one toffee into the fine bowl.",
+   "To claim Jaldi Five, a line or Full House, raise your hand and put your ticket on the table without speaking. The host checks it against the drawn chits.",
+   "A claim made by voice is cancelled and also costs a toffee.",
+   "The first correct Full House wins the game and takes every toffee in the fine bowl. She must thank the room in mime too."
+  ],
+  "rules": [
+   "Nobody speaks after the tickets are given out, including the host.",
+   "Speaking or laughing out loud costs one toffee into the fine bowl.",
+   "Smiling and silent giggling are allowed; only sound is fined.",
+   "Claims are made only by raising a hand and placing the ticket on the table.",
+   "A voice claim is cancelled and fined.",
+   "The Full House winner takes the whole fine bowl."
+  ],
+  "variations": [
+   "Christmas Maun Housie: for 25 the host taps a pretend Santa cap on her head instead of tapping the glass.",
+   "Ghoor ke dekho: the lady who is closest to Full House must hold the host's eyes while the host pulls funny faces to make her laugh.",
+   "Mime thank you: the winner must give her thank you speech in mime, and if she says even \"thank you\" the pot goes to the runner-up.",
+   "Jodi maun: play in pairs where only one partner may look at the host and must show the number to her partner silently."
+  ],
+  "tips": [
+   "Give every lady her 5 toffees before you start so nobody has to dig in her purse mid-game.",
+   "Ask the host to tap slowly and clearly; for 80 and 90 she can show the tens with fingers on the other hand to save time.",
+   "Seat everyone so they can see the host's hands clearly.",
+   "Keep a printed board of called numbers with the host so she can check claims without saying anything.",
+   "Use wrapped toffees, not open sweets, so nothing is wasted."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Maun Housie?",
+    "a": "It works for 8 to 20 ladies plus one host. More players means more chances that someone will speak, which makes it funnier."
+   },
+   {
+    "q": "What do you need to play Maun Housie?",
+    "a": "Housie tickets and pens for everyone, a steel glass and spoon for the host, a bowl of number chits from 1 to 90, and about 5 toffees per lady for fines."
+   },
+   {
+    "q": "How does the host call numbers in silent Housie?",
+    "a": "She taps the spoon on the steel glass once for every ten and shows the units on her fingers. Three taps and four fingers means 34; four taps and a fist means 40."
+   },
+   {
+    "q": "What happens if someone speaks during Maun Housie?",
+    "a": "She drops one toffee into the fine bowl. Laughing out loud costs a toffee too, and a claim made by voice is cancelled."
+   },
+   {
+    "q": "Is Maun Housie a good kitty party game for all ages?",
+    "a": "Yes. Everyone stays seated, there is no running or touching, and the rules are the same as normal Housie. It works well for a Christmas or New Year kitty."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Maun Housie",
+  "gameSay": "मौन हाउज़ी",
+  "logline": "Megha explains Maun Housie step by step while the gang plays it: silent Housie where the host shows numbers with spoon taps and fingers, and anyone who speaks pays a toffee into the fine bowl that the Full House winner takes.",
+  "experiment": {
+   "hook": "same question hook as KGI-041, 043 and 044 (our lowest skip %): \"sab chup chaap ungliyan kyun dikha rahe the?\"",
+   "variable": "game type: a Housie twist where the fail is a sound, not a wrong move: a silent room broken by one blurt (\"Arre, mera 34!\"), plus a counted spoon-tap beat (tan, tan, tan) in step 2",
+   "hypothesis": "a silent-room-then-blurt fail is something every kitty has lived, so the caption question \"sabse pehle kaun bolegi?\" pulls name comments (still 0 on game reels), and the counted taps keep watched % above Patti Wali Housie's 16%"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Megha",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Megha, kal kitty mein sab chup chaap ungliyan kyun dikha rahe the?",
+      "say": "मेघा, कल किटी में सब चुप चाप उंगलियाँ क्यों दिखा रहे थे?"
+     },
+     {
+      "who": "Megha",
+      "text": "Maun Housie! Main step by step batati hun.",
+      "say": "मौन हाउज़ी! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Ticket, glass aur toffee"
+    },
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 3,
+      "box": [
+       365,
+       1360,
+       350,
+       260
+      ],
+      "at": 0.4
+     },
+     {
+      "need": 2,
+      "box": [
+       385,
+       1215,
+       170,
+       150
+      ],
+      "at": 0.9,
+      "ring": {
+       "at": 2.5
+      }
+     },
+     {
+      "need": 0,
+      "box": [
+       540,
+       1250,
+       170,
+       110
+      ],
+      "at": 1.4
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1180,
+       130,
+       80
+      ],
+      "at": 1.8
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "thud",
+      "vol": 0.4
+     },
+     {
+      "at": 1.15,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 1.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.05,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.5,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Megha",
+      "text": "Ticket, pen, glass, chammach aur toffee ki katori.",
+      "say": "टिकट, पेन, गिलास, चम्मच और टॉफ़ी की कटोरी।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Ticket lo, munh band"
+    },
+    "game": [
+     {
+      "need": 3,
+      "box": [
+       365,
+       1360,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       385,
+       1215,
+       170,
+       150
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       540,
+       1250,
+       170,
+       110
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1180,
+       130,
+       80
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "half",
+      "prop": "phone"
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "exclaim",
+      "x": 540,
+      "y": 1000,
+      "at": 1.2,
+      "s": 0.6
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Megha",
+      "text": "Ticket milte hi sab chup, koi ek shabd nahi bolega.",
+      "say": "टिकट मिलते ही सब चुप, कोई एक शब्द नहीं बोलेगा।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Number sirf ishaare se"
+    },
+    "game": [
+     {
+      "need": 3,
+      "box": [
+       365,
+       1360,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       385,
+       1215,
+       170,
+       150
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       540,
+       1250,
+       170,
+       110
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1180,
+       130,
+       80
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open",
+      "poseAt": [
+       {
+        "at": 0.3,
+        "pose": "wave"
+       },
+       {
+        "at": 1.2,
+        "pose": "pointUp"
+       },
+       {
+        "at": 2.1,
+        "pose": "cheer"
+       }
+      ]
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "pops": [
+     {
+      "text": "tan!",
+      "x": 400,
+      "y": 1050,
+      "at": 0.4,
+      "color": "blue"
+     },
+     {
+      "text": "tan!",
+      "x": 440,
+      "y": 1000,
+      "at": 0.8,
+      "color": "blue"
+     },
+     {
+      "text": "tan!",
+      "x": 480,
+      "y": 950,
+      "at": 1.2,
+      "color": "blue"
+     },
+     {
+      "text": "+ 4 ungli = 34",
+      "x": 540,
+      "y": 880,
+      "at": 2.1,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 0.8,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 1.2,
+      "name": "ding",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Megha",
+      "text": "Host glass pe teen baar chammach maare, chaar ungli dikhaye: chautees.",
+      "say": "होस्ट गिलास पे तीन बार चम्मच मारे, चार उंगली दिखाए: चौंतीस।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "game": [
+     {
+      "need": 3,
+      "box": [
+       365,
+       1360,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       385,
+       1215,
+       170,
+       150
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       540,
+       1250,
+       170,
+       110
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1180,
+       130,
+       80
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0.45
+      }
+     }
+    ],
+    "focus": {
+     "x": 420,
+     "y": 1300,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open"
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 0.4,
+       "pose": "wave",
+       "mouth": "smirk"
+      }
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "pops": [
+     {
+      "text": "34 kata, chup chaap",
+      "x": 420,
+      "y": 980,
+      "at": 1.1,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 1.1,
+      "name": "pop",
+      "vol": 0.5
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Bola ya hasi? Toffee gayi"
+    },
+    "game": [
+     {
+      "need": 3,
+      "box": [
+       365,
+       1360,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       385,
+       1215,
+       170,
+       150
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       540,
+       1250,
+       170,
+       110
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1180,
+       130,
+       80
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "half",
+      "prop": "phone"
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "flat"
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.2,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "lines": [
+     {
+      "who": "Megha",
+      "text": "Jo bol padi ya zor se hasi, woh katori mein toffee daalegi.",
+      "say": "जो बोल पड़ी या ज़ोर से हँसी, वो कटोरी में टॉफ़ी डालेगी।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "need": 3,
+      "box": [
+       365,
+       1360,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       385,
+       1215,
+       170,
+       150
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       540,
+       1250,
+       170,
+       110
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1180,
+       130,
+       80
+      ]
+     }
+    ],
+    "focus": {
+     "x": 700,
+     "y": 1300,
+     "z": 1.2,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open",
+      "poseAt": {
+       "at": 1,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "flat",
+      "poseAt": {
+       "at": 0.9,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "o",
+      "poseAt": {
+       "at": 0.9,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Arre, mera 34!",
+      "x": 760,
+      "y": 960,
+      "at": 0.3,
+      "color": "blue"
+     },
+     {
+      "text": "-1 toffee",
+      "x": 560,
+      "y": 1060,
+      "at": 1,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 900,
+      "y": 1080,
+      "at": 1.1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "boing",
+      "vol": 0.4
+     },
+     {
+      "at": 1,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.3,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Claim bhi bina bole"
+    },
+    "game": [
+     {
+      "need": 3,
+      "box": [
+       365,
+       1360,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       385,
+       1215,
+       170,
+       150
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       540,
+       1250,
+       170,
+       110
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0.6
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1180,
+       130,
+       80
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "half",
+      "prop": "phone"
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 0.5,
+       "pose": "wave",
+       "mouth": "smirk"
+      }
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.6,
+      "name": "whoosh",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Megha",
+      "text": "Claim ke liye haath uthao aur ticket table pe rakho.",
+      "say": "क्लेम के लिए हाथ उठाओ और टिकट टेबल पे रखो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Full house, saari toffee uski"
+    },
+    "confetti": 0.3,
+    "game": [
+     {
+      "need": 3,
+      "box": [
+       365,
+       1360,
+       350,
+       260
+      ],
+      "ring": {
+       "at": 0.6
+      }
+     },
+     {
+      "need": 2,
+      "box": [
+       385,
+       1215,
+       170,
+       150
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       540,
+       1250,
+       170,
+       110
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01,
+       "pose": "cheer"
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1180,
+       130,
+       80
+      ]
+     }
+    ],
+    "chip": "ISHITA: FULL HOUSE",
+    "chipY": 640,
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "clapR",
+      "mouth": "smirk"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Megha",
+      "text": "Pehla full house jeeta, saari toffee usi ki.",
+      "say": "पहला फ़ुल हाउस जीता, सारी टॉफ़ी उसी की।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Megha",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Wah! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "वाह! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
