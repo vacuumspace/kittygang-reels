@@ -1,0 +1,266 @@
+{
+  "id": "KG-2026-12-07-a",
+  "title": "Aaj sabka hisaab saaf!",
+  "format": "Sitcom: at the last kitty of the year treasurer Shruti reads every friend's dues from the register, busts each excuse, then reads her own unpaid line",
+  "idea": "Last kitty of 2026: Shruti settles the year's dues one friend at a time (Ruhi's late fines, Megha's extra samosas, Myra's extra sugar), until Myra spots a line in Shruti's own name: the Diwali cake, Rs 600 unpaid.",
+  "logline": "Shruti collects everyone's year-end kitty dues to the last rupee, until the register shows she still owes Rs 600 for the Diwali cake.",
+  "game": "every excuse gets busted by Shruti's register, ordinary (late fine), ordinary (samosas), absurd (Rs 2 for extra sugar), then the register busts Shruti",
+  "experiment": {
+    "type": "sitcom",
+    "hook": "Shruti stands over the sofa with her calculator, chip HISAAB: 2026 under her, and says 'Aaj sabka hisaab saaf!' while Ruhi begs for Housie first: the year-end settling every kitty has",
+    "variable": "the rule-maker-breaks-her-own-rule engine from the door winners, moved into a living-room sitcom with a dues chip that names who owes what each shot, led by Shruti instead of Tanya; 59 words, 10 shots",
+    "hypothesis": "a money register every member knows plus a strict friend caught by her own book should keep skip under 35% and watched above 45% (the last sitcom, KG-2026-12-02-a, had 35.3% and 45%); the caption 'Tag your kitty ki treasurer' should bring 3+ shares"
+  },
+  "mute": [
+    "chip HISAAB: 2026: Shruti with a calculator stands over Ruhi and Megha on the sofa, caption says today all dues get cleared, Ruhi wants Housie first",
+    "chip RUHI: Rs 1100 LATE FINE: Shruti points at Ruhi with the calculator",
+    "chip RUHI: Rs 1100 LATE FINE: Ruhi is shocked, Shruti says it is written in the register",
+    "chip MEGHA: 14 SAMOSE = Rs 280: Megha holds a samosa, says it was a cheat day",
+    "chip MEGHA: 14 SAMOSE = Rs 280: Shruti, flat, 'fourteen times?'",
+    "chip MYRA: Rs 2 (CHEENI): Myra hopes she owes nothing, Shruti charges Rs 2 for extra sugar",
+    "chip HISAAB: 2026: Myra, holding the register, says there is a line in Shruti's name too",
+    "chip SHRUTI: Rs 600 BAAKI: a cake pops in, Shruti reads her own line, Diwali cake, Rs 600 unpaid",
+    "chip SHRUTI: Rs 600 BAAKI: Ruhi throws Shruti's own line back at her, the others grin",
+    "chip SHRUTI: Rs 600 BAAKI: Shruti says the accounts will be cleared next year, everyone laughs"
+  ],
+  "beats": "hook: Shruti, 'aaj sabka hisaab saaf!' / Ruhi, 'pehle Housie!' / esc: Ruhi late fine Rs 1100, 'register mein likha hai'; Megha 14 samose, 'cheat day', 'chaudah baar?'; Myra Rs 2 for extra cheeni / turn: Myra finds Shruti's line, Diwali cake Rs 600 / button: Ruhi, 'register mein likha hai, Shruti', Shruti, 'hisaab agle saal saaf karenge'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type sitcom: the last four gang reels were map-journey (12-05-a), types-of (12-05-b), meme-format (12-06-a) and door-arrivals (12-06-b), so sitcom is allowed. Lead Shruti (the last reel was Tanya-led); 4 characters, max 3 a shot. Bank idea used: 'Saal ka hisaab' (score 9), adapted: the invented 'react karegi toh fine' rule is dropped (LEARNINGS: rules nobody has flop) and kept as the real year-end dues reading every treasurer does. Every line answers the last: hisaab / pehle Housie; gyarah sau / itni late? / register mein likha hai; samose / cheat day / chaudah baar?; mera toh kuch nahi? / extra cheeni, do rupaye. Claim before reveal: Shruti is in full control until Myra, the naive one, points at her line. Twist is see-it: chip SHRUTI: Rs 600 BAAKI plus the cake popping in. Endings tried: (1) Shruti pays Rs 600 at once by UPI, no flip; (2) Shruti fines herself Rs 50 extra, too neat; (3) kept: Ruhi throws back Shruti's own 'register mein likha hai' and Shruti pushes her own hisaab to next year, flipping the hook line. 59 spoken words, 10 shots, two-line shots at 8 words or fewer, the silenceBefore line alone, no ellipses, about 35 s. Kind humour: dues are fines and snacks, not money trouble."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 1.6,
+    "title": [
+      "Saal ka hisaab,",
+      "sabka baaki!"
+    ]
+  },
+  "caption": "Har kitty mein ek Shruti hoti hai jo chammach cheeni ka bhi hisaab rakhti hai, bas apna likhna bhool jaati hai. Tag your kitty ki treasurer!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#decemberkitty",
+    "#yearender",
+    "#housie"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "chip": "HISAAB: 2026",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 10 },
+      "camera": "push",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1330, "s": 1.25, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "o" },
+        { "name": "Megha", "x": 780, "y": 1330, "s": 1.25, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smile" },
+        { "name": "Shruti", "x": 540, "y": 1760, "s": 1.95, "pose": "hold", "prop": "calc", "turn": 0, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 200, "y": 1700, "s": 0.9 },
+        { "name": "Samosa plate", "x": 880, "y": 1700, "s": 1 }
+      ],
+      "sfx": [ { "at": 0.1, "name": "calc", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Aaj sabka hisaab saaf!", "say": "आज सबका हिसाब साफ़!", "beat": "hook" },
+        { "who": "Ruhi", "text": "Arre, pehle Housie!", "say": "अरे, पहले हाउज़ी!", "beat": "hook", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "chip": "RUHI: Rs 1100 LATE FINE",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 11 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 780, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Alarm clock", "x": 540, "y": 1600, "s": 0.8, "at": 0.3 }
+      ],
+      "sfx": [ { "at": 0.1, "name": "tick", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Ruhi, late fine. Gyarah sau.", "say": "रूही, लेट फ़ाइन। ग्यारह सौ।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "chip": "RUHI: Rs 1100 LATE FINE",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 11 },
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 780, "y": 1740, "s": 2.0, "pose": "hold", "prop": "calc", "turn": -0.6, "eyes": "half", "mouth": "smirk" }
+      ],
+      "stickers": [ { "kind": "exclaim", "x": 300, "y": 1000, "at": 0.2, "s": 0.9 } ],
+      "lines": [
+        { "who": "Ruhi", "text": "Gyarah sau? Itni late?", "say": "ग्यारह सौ? इतनी लेट?", "beat": "escalation" },
+        { "who": "Shruti", "text": "Register mein likha hai.", "say": "रजिस्टर में लिखा है।", "beat": "escalation", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "front": true,
+      "chip": "MEGHA: 14 SAMOSE = Rs 280",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 12 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Megha", "x": 780, "y": 1740, "s": 2.0, "pose": "talkL", "turn": -0.6, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 820, "y": 1560, "s": 1.1, "at": 0.2 }
+      ],
+      "sfx": [ { "at": 0.1, "name": "tick", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Megha, chaudah extra samose.", "say": "मेघा, चौदह एक्स्ट्रा समोसे।", "beat": "escalation" },
+        { "who": "Megha", "text": "Cheat day tha, yaar!", "say": "चीट डे था, यार!", "beat": "escalation", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "chip": "MEGHA: 14 SAMOSE = Rs 280",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 12 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "calc", "turn": 0.3, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 830, "y": 1700, "s": 1.1 },
+        { "name": "Kitty pot", "x": 250, "y": 1850, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Chaudah baar?", "say": "चौदह बार?", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "chip": "MYRA: Rs 2 (CHEENI)",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 13 },
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Shruti", "x": 780, "y": 1740, "s": 2.0, "pose": "hold", "prop": "calc", "turn": -0.6, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Cutting chai", "x": 540, "y": 1620, "s": 1, "at": 0.3 }
+      ],
+      "stickers": [ { "kind": "sweat", "x": 360, "y": 1020, "at": 1.6, "s": 1 } ],
+      "lines": [
+        { "who": "Myra", "text": "Mera toh kuch nahi?", "say": "मेरा तो कुछ नहीं?", "beat": "escalation" },
+        { "who": "Shruti", "text": "Extra cheeni. Do rupaye.", "say": "एक्स्ट्रा चीनी। दो रुपये।", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "chip": "HISAAB: 2026",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 13 },
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Shruti", "x": 780, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Scoreboard", "x": 540, "y": 1560, "s": 0.9, "at": 0.2 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Didi, ek line aapki bhi hai.", "say": "दीदी, एक लाइन आपकी भी है।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "chip": "SHRUTI: Rs 600 BAAKI",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 14 },
+      "camera": "still",
+      "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "calc", "turn": 0, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Celebration cake", "x": 820, "y": 1640, "s": 1, "at": 0.4 },
+        { "name": "Diya", "x": 260, "y": 1700, "s": 0.9, "at": 0.4 }
+      ],
+      "sfx": [ { "at": 0.3, "name": "sting", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Shruti. Diwali ka cake. Chhe sau baaki.", "say": "श्रुति। दिवाली का केक। छह सौ बाकी।", "beat": "turn", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "front": true,
+      "chip": "SHRUTI: Rs 600 BAAKI",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 14 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Megha", "x": 240, "y": 1730, "s": 1.95, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 1.95, "pose": "talkR", "turn": 0.5, "eyes": "side", "mouth": "smirk" },
+        { "name": "Myra", "x": 840, "y": 1730, "s": 1.95, "pose": "relaxed", "turn": -0.5, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Register mein likha hai, Shruti.", "say": "रजिस्टर में लिखा है, श्रुति।", "beat": "button", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "AAKHRI KITTY 2026",
+      "chip": "SHRUTI: Rs 600 BAAKI",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 15 },
+      "camera": "still",
+      "chars": [
+        { "name": "Ruhi", "x": 240, "y": 1730, "s": 1.95, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 1.95, "pose": "cup", "turn": 0, "eyes": "half", "mouth": "flat" },
+        { "name": "Megha", "x": 840, "y": 1730, "s": 1.95, "pose": "clapL", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Celebration cake", "x": 540, "y": 1860, "s": 0.9 }
+      ],
+      "sfx": [ { "at": 1.8, "name": "laughv", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Hisaab agle saal saaf karenge.", "say": "हिसाब अगले साल साफ़ करेंगे।", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
