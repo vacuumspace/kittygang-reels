@@ -1,0 +1,272 @@
+{
+  "id": "KG-2026-12-07-b",
+  "title": "Tanya ke toote rules!",
+  "format": "Countdown: Tanya swears she broke none of her own kitty rules this year, Ruhi and Aditi count down three she broke (No. 3, No. 2, No. 1) with a chip that climbs, then she vows to break none from today and her phone rings mid-Housie",
+  "idea": "Last kitty of the year at Tanya's: Tanya claims she never broke her own rules; Ruhi and Aditi count down the no-phone rule, the late fine and the ghar ka khana rule, each with Tanya's excuse; she promises no more broken rules from today and answers her mummy's call in the middle of Housie.",
+  "logline": "Tanya swears she never broke her own kitty rules this year, her friends count down three she broke, and the second she promises to stop, she takes a phone call in the middle of Housie.",
+  "game": "every rule the friends read out, Tanya made it, broke it and has an excuse ready",
+  "experiment": {
+    "type": "countdown",
+    "hook": "Tanya, hands on hips at her own Housie table, proud: 'Is saal maine ek bhi rule nahi toda!' while the chip TANYA KE TOOTE RULES: 0 sits over her and Ruhi smirks with her phone, a claim every viewer already doubts",
+    "variable": "the door winners' 'host breaks her own rule' engine played as a 3-2-1 countdown (the type with our best shares, 6 on KG-2026-12-04-b) with a see-it twist (her phone rings mid-Housie right after her vow); 69 words, 10 shots",
+    "hypothesis": "a rule-breaking host every group has plus a climbing chip should keep skip under 38% (last countdown 43.4%) and watched above 38%; the caption 'Tag your Tanya!' should bring 5+ shares, like the countdown and door reels that named a friend type"
+  },
+  "mute": [
+    "chip TANYA KE TOOTE RULES: 0: Tanya, proud, says she broke no rule this year; Ruhi beside her smirks with a phone",
+    "same chip: Ruhi holds up her phone, says everything is in it; Tanya looks worried",
+    "chip NO. 3: HOUSIE MEIN PHONE BAND: Ruhi asks who was on a call during Housie, a phone with a notification beside her",
+    "chip NO. 3: TOOTA: Tanya, sweating, says it was her mummy's call",
+    "chip NO. 2: LATE FINE Rs 100: Aditi with chai says Tanya was late to her own kitty",
+    "chip NO. 2: TOOTA: Tanya says she went to buy samosas (samosa plate), Aditi asks for the fine",
+    "chip NO. 1: SIRF GHAR KA KHANA: Ruhi reads the rule, Tanya says she made the halwa herself",
+    "chip NO. 1: TOOTA: Aditi, flat, says the sweet shop box is still in her fridge (mithai box)",
+    "chip TANYA KE TOOTE RULES: 3: Tanya raises her hand and promises no broken rules from today",
+    "chip TANYA KE TOOTE RULES: 4: phone rings during Housie, Tanya picks up 'Haan Mummy', Aditi says it lasted ten seconds"
+  ],
+  "beats": "hook: Tanya, 'is saal maine ek bhi rule nahi toda' / setup: Ruhi, 'phone mein sab hai' / esc: No. 3 no-phone Housie, 'Mummy ka call tha'; No. 2 late fine at her own kitty, 'samose lene gayi thi', 'aur fine?'; No. 1 ghar ka khana, 'halwa maine banaya', 'dukaan ka dabba fridge mein hai' / turn: Tanya vows, then her phone rings mid-Housie and she answers / button: Aditi, 'das second chala', chip 4",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 4,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type countdown: the last four gang reels were types-of (12-05-b), meme-format (12-06-a), door-arrivals (12-06-b) and sitcom (12-07-a), so countdown is allowed, and the last countdown (12-04-b) holds 6 shares. Bank idea used: 'Tanya ke toote rules' (score 9), adapted: Tanya makes the claim first (claim before reveal) and the friends count down; the last bank shot of her rule list became a see-it phone ring right after her vow. Lead Tanya (the last reel was Shruti-led); 3 talking characters, max 3 a shot. Game: each rule she made, broke and excuses (mummy ka call; samose lene gayi; halwa maine banaya), ordinary, ordinary, absurd (the sweet shop box still in her fridge). Every line answers the last: phone mein sab hai / call pe kaun thi / mummy ka call tha. Endings tried: (1) the gang makes her next year's host, off-game; (2) her saas walks in with the mithai receipt, a 4th face and too late; (3) kept: she vows, the phone rings, she answers, chip 4, a callback to No. 3 and a flip of her opening claim. Two-line shots at 8 words or fewer, no ellipses, silenceBefore line alone in its shot. 69 spoken words, 10 shots, about 40 s. Kind humour: the joke is on her excuses, not on anyone."
+  },
+  "cover": {
+    "shot": 9,
+    "at": 0.8,
+    "title": [
+      "Tanya ke rules,",
+      "Tanya hi todti!"
+    ]
+  },
+  "caption": "Har kitty mein ek Tanya hoti hai jo rule banati bhi hai aur sabse pehle todti bhi. Tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#decemberkitty",
+    "#housie",
+    "#yearender"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "front": true,
+      "chip": "TANYA KE TOOTE RULES: 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 30 },
+      "camera": "push",
+      "chars": [
+        { "name": "Ruhi", "x": 240, "y": 1730, "s": 1.95, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.0, "pose": "hips", "turn": 0, "eyes": "open", "mouth": "smile" },
+        { "name": "Aditi", "x": 840, "y": 1730, "s": 1.95, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 400, "y": 1820, "s": 0.9 },
+        { "name": "Samosa plate", "x": 690, "y": 1820, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Is saal maine ek bhi rule nahi toda!", "say": "इस साल मैंने एक भी रूल नहीं तोड़ा!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "chip": "TANYA KE TOOTE RULES: 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 30 },
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tanya", "x": 780, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Phone + notification", "x": 420, "y": 1450, "s": 0.8, "at": 0.3 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Achha? Mere phone mein sab hai.", "say": "अच्छा? मेरे फ़ोन में सब है।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "chip": "NO. 3: HOUSIE MEIN PHONE BAND",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 31 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.1, "pose": "phone2", "turn": 0.3, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 260, "y": 1800, "s": 1 },
+        { "name": "Phone + notification", "x": 820, "y": 1450, "s": 0.9 }
+      ],
+      "sfx": [ { "at": 0.1, "name": "tick", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Ruhi", "text": "Number teen: Housie mein phone pe kaun thi?", "say": "नंबर तीन: हाउज़ी में फ़ोन पे कौन थी?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "chip": "NO. 3: TOOTA",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 31 },
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "talkL", "turn": -0.3, "eyes": "side", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 800, "y": 1500, "s": 1 }
+      ],
+      "stickers": [ { "kind": "sweat", "x": 660, "y": 1000, "at": 0.4, "s": 1 } ],
+      "lines": [
+        { "who": "Tanya", "text": "Mummy ka call tha, kaat deti?", "say": "मम्मी का कॉल था, काट देती?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "chip": "NO. 2: LATE FINE Rs 100",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 32 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Aditi", "x": 540, "y": 1740, "s": 2.1, "pose": "cup", "turn": 0, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Alarm clock", "x": 820, "y": 1500, "s": 0.9, "at": 0.3 },
+        { "name": "Cutting chai", "x": 280, "y": 1800, "s": 1 }
+      ],
+      "sfx": [ { "at": 0.1, "name": "tick", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Aditi", "text": "Number do. Apni hi kitty mein late.", "say": "नंबर दो। अपनी ही किटी में लेट।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "chip": "NO. 2: TOOTA",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 32 },
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Aditi", "x": 780, "y": 1740, "s": 2.0, "pose": "cup", "turn": -0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 540, "y": 1620, "s": 1.1, "at": 0.2 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Samose lene gayi thi!", "say": "समोसे लेने गई थी!", "beat": "escalation" },
+        { "who": "Aditi", "text": "Aur fine?", "say": "और फ़ाइन?", "beat": "escalation", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "chip": "NO. 1: SIRF GHAR KA KHANA",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 33 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tanya", "x": 780, "y": 1740, "s": 2.0, "pose": "hips", "turn": -0.6, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Thali", "x": 540, "y": 1620, "s": 1 }
+      ],
+      "sfx": [ { "at": 0.1, "name": "tick", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Ruhi", "text": "Number ek: ghar ka khana.", "say": "नंबर एक: घर का खाना।", "beat": "escalation" },
+        { "who": "Tanya", "text": "Halwa maine banaya!", "say": "हलवा मैंने बनाया!", "beat": "escalation", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "chip": "NO. 1: TOOTA",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 33 },
+      "camera": "still",
+      "chars": [
+        { "name": "Aditi", "x": 540, "y": 1740, "s": 2.1, "pose": "cup", "turn": 0, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Mithai box", "x": 800, "y": 1520, "s": 1.1, "at": 0.4 }
+      ],
+      "lines": [
+        { "who": "Aditi", "text": "Dukaan ka dabba abhi fridge mein hai.", "say": "दुकान का डब्बा अभी फ़्रिज में है।", "beat": "escalation", "punch": true, "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "chip": "TANYA KE TOOTE RULES: 3",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 34 },
+      "camera": "push",
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "wave", "turn": 0, "eyes": "half", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 820, "y": 1800, "s": 1 },
+        { "name": "Group chat phone", "x": 260, "y": 1800, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Theek hai! Aaj se ek bhi rule nahi todungi.", "say": "ठीक है! आज से एक भी रूल नहीं तोड़ूंगी।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "LAST KITTY 2026",
+      "front": true,
+      "chip": "TANYA KE TOOTE RULES: 4",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 34 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 240, "y": 1730, "s": 1.95, "pose": "relaxed", "turn": 0.5, "eyes": "side", "mouth": "o" },
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.2, "eyes": "open", "mouth": "smile" },
+        { "name": "Aditi", "x": 840, "y": 1730, "s": 1.95, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 400, "y": 1820, "s": 0.9 },
+        { "name": "Housie ticket", "x": 690, "y": 1820, "s": 0.9 }
+      ],
+      "stickers": [ { "kind": "exclaim", "x": 660, "y": 980, "at": 0.1, "s": 1 } ],
+      "sfx": [
+        { "at": 0.0, "name": "cage", "vol": 0.3 },
+        { "at": 0.1, "name": "ding", "vol": 0.6 },
+        { "at": 0.5, "name": "ding", "vol": 0.6 },
+        { "at": 3.0, "name": "laughv", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Haan Mummy, bolo!", "say": "हाँ मम्मी, बोलो!", "beat": "turn", "gap": 0.3 },
+        { "who": "Aditi", "text": "Das second chala.", "say": "दस सेकंड चला।", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
