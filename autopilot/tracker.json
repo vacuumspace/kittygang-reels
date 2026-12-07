@@ -19550,6 +19550,155 @@
       "yt_id": "898NSTC6rV0",
       "yt_url": "https://youtube.com/shorts/898NSTC6rV0",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-07-a",
+      "created": "2026-12-07",
+      "title": "Aaj sabka hisaab saaf!",
+      "format": "Sitcom: at the last kitty of the year treasurer Shruti reads every friend's dues from the register, busts each excuse, then reads her own unpaid line",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Megha",
+        "Shruti",
+        "Myra"
+      ],
+      "caption": "Har kitty mein ek Shruti hoti hai jo chammach cheeni ka bhi hisaab rakhti hai, bas apna likhna bhool jaati hai. Tag your kitty ki treasurer!",
+      "status": "queued",
+      "idea": "Last kitty of 2026: Shruti settles the year's dues one friend at a time (Ruhi's late fines, Megha's extra samosas, Myra's extra sugar), until Myra spots a line in Shruti's own name: the Diwali cake, Rs 600 unpaid.",
+      "beats": "hook: Shruti, 'aaj sabka hisaab saaf!' / Ruhi, 'pehle Housie!' / esc: Ruhi late fine Rs 1100, 'register mein likha hai'; Megha 14 samose, 'cheat day', 'chaudah baar?'; Myra Rs 2 for extra cheeni / turn: Myra finds Shruti's line, Diwali cake Rs 600 / button: Ruhi, 'register mein likha hai, Shruti', Shruti, 'hisaab agle saal saaf karenge'",
+      "experiment": {
+        "type": "sitcom",
+        "hook": "Shruti stands over the sofa with her calculator, chip HISAAB: 2026 under her, and says 'Aaj sabka hisaab saaf!' while Ruhi begs for Housie first: the year-end settling every kitty has",
+        "variable": "the rule-maker-breaks-her-own-rule engine from the door winners, moved into a living-room sitcom with a dues chip that names who owes what each shot, led by Shruti instead of Tanya; 59 words, 10 shots",
+        "hypothesis": "a money register every member knows plus a strict friend caught by her own book should keep skip under 35% and watched above 45% (the last sitcom, KG-2026-12-02-a, had 35.3% and 45%); the caption 'Tag your kitty ki treasurer' should bring 3+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aaj sabka hisaab saaf!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Arre, pehle Housie!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ruhi, late fine. Gyarah sau.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Gyarah sau? Itni late?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Register mein likha hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Megha, chaudah extra samose.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Cheat day tha, yaar!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Chaudah baar?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Mera toh kuch nahi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Extra cheeni. Do rupaye.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Didi, ek line aapki bhi hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Shruti. Diwali ka cake. Chhe sau baaki.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Register mein likha hai, Shruti.",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Hisaab agle saal saaf karenge.",
+          "beat": "button"
+        }
+      ],
+      "duration": 36.56,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type sitcom: the last four gang reels were map-journey (12-05-a), types-of (12-05-b), meme-format (12-06-a) and door-arrivals (12-06-b), so sitcom is allowed. Lead Shruti (the last reel was Tanya-led); 4 characters, max 3 a shot. Bank idea used: 'Saal ka hisaab' (score 9), adapted: the invented 'react karegi toh fine' rule is dropped (LEARNINGS: rules nobody has flop) and kept as the real year-end dues reading every treasurer does. Every line answers the last: hisaab / pehle Housie; gyarah sau / itni late? / register mein likha hai; samose / cheat day / chaudah baar?; mera toh kuch nahi? / extra cheeni, do rupaye. Claim before reveal: Shruti is in full control until Myra, the naive one, points at her line. Twist is see-it: chip SHRUTI: Rs 600 BAAKI plus the cake popping in. Endings tried: (1) Shruti pays Rs 600 at once by UPI, no flip; (2) Shruti fines herself Rs 50 extra, too neat; (3) kept: Ruhi throws back Shruti's own 'register mein likha hai' and Shruti pushes her own hisaab to next year, flipping the hook line. 59 spoken words, 10 shots, two-line shots at 8 words or fewer, the silenceBefore line alone, no ellipses, about 35 s. Kind humour: dues are fines and snacks, not money trouble."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-07-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-07-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-07-a-board.jpg",
+      "queue_id": "d2e11f2a-f463-4db9-8097-1fec8b066fc5",
+      "scheduled_ist": "2026-12-07 13:09",
+      "yt_id": "Cs0S8sAN3sA",
+      "yt_url": "https://youtube.com/shorts/Cs0S8sAN3sA",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
