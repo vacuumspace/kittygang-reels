@@ -19699,6 +19699,147 @@
       "yt_id": "Cs0S8sAN3sA",
       "yt_url": "https://youtube.com/shorts/Cs0S8sAN3sA",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KG-2026-12-07-b",
+      "created": "2026-12-07",
+      "title": "Tanya ke toote rules!",
+      "format": "Countdown: Tanya swears she broke none of her own kitty rules this year, Ruhi and Aditi count down three she broke (No. 3, No. 2, No. 1) with a chip that climbs, then she vows to break none from today and her phone rings mid-Housie",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Tanya",
+        "Aditi"
+      ],
+      "caption": "Har kitty mein ek Tanya hoti hai jo rule banati bhi hai aur sabse pehle todti bhi. Tag your Tanya!",
+      "status": "queued",
+      "idea": "Last kitty of the year at Tanya's: Tanya claims she never broke her own rules; Ruhi and Aditi count down the no-phone rule, the late fine and the ghar ka khana rule, each with Tanya's excuse; she promises no more broken rules from today and answers her mummy's call in the middle of Housie.",
+      "beats": "hook: Tanya, 'is saal maine ek bhi rule nahi toda' / setup: Ruhi, 'phone mein sab hai' / esc: No. 3 no-phone Housie, 'Mummy ka call tha'; No. 2 late fine at her own kitty, 'samose lene gayi thi', 'aur fine?'; No. 1 ghar ka khana, 'halwa maine banaya', 'dukaan ka dabba fridge mein hai' / turn: Tanya vows, then her phone rings mid-Housie and she answers / button: Aditi, 'das second chala', chip 4",
+      "experiment": {
+        "type": "countdown",
+        "hook": "Tanya, hands on hips at her own Housie table, proud: 'Is saal maine ek bhi rule nahi toda!' while the chip TANYA KE TOOTE RULES: 0 sits over her and Ruhi smirks with her phone, a claim every viewer already doubts",
+        "variable": "the door winners' 'host breaks her own rule' engine played as a 3-2-1 countdown (the type with our best shares, 6 on KG-2026-12-04-b) with a see-it twist (her phone rings mid-Housie right after her vow); 69 words, 10 shots",
+        "hypothesis": "a rule-breaking host every group has plus a climbing chip should keep skip under 38% (last countdown 43.4%) and watched above 38%; the caption 'Tag your Tanya!' should bring 5+ shares, like the countdown and door reels that named a friend type"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Is saal maine ek bhi rule nahi toda!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Achha? Mere phone mein sab hai.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Number teen: Housie mein phone pe kaun thi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Mummy ka call tha, kaat deti?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Number do. Apni hi kitty mein late.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Samose lene gayi thi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Aur fine?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Number ek: ghar ka khana.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Halwa maine banaya!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Dukaan ka dabba abhi fridge mein hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Theek hai! Aaj se ek bhi rule nahi todungi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haan Mummy, bolo!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Das second chala.",
+          "beat": "button"
+        }
+      ],
+      "duration": 31.9,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 4,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type countdown: the last four gang reels were types-of (12-05-b), meme-format (12-06-a), door-arrivals (12-06-b) and sitcom (12-07-a), so countdown is allowed, and the last countdown (12-04-b) holds 6 shares. Bank idea used: 'Tanya ke toote rules' (score 9), adapted: Tanya makes the claim first (claim before reveal) and the friends count down; the last bank shot of her rule list became a see-it phone ring right after her vow. Lead Tanya (the last reel was Shruti-led); 3 talking characters, max 3 a shot. Game: each rule she made, broke and excuses (mummy ka call; samose lene gayi; halwa maine banaya), ordinary, ordinary, absurd (the sweet shop box still in her fridge). Every line answers the last: phone mein sab hai / call pe kaun thi / mummy ka call tha. Endings tried: (1) the gang makes her next year's host, off-game; (2) her saas walks in with the mithai receipt, a 4th face and too late; (3) kept: she vows, the phone rings, she answers, chip 4, a callback to No. 3 and a flip of her opening claim. Two-line shots at 8 words or fewer, no ellipses, silenceBefore line alone in its shot. 69 spoken words, 10 shots, about 40 s. Kind humour: the joke is on her excuses, not on anyone."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-07-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-07-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-07-b-board.jpg",
+      "queue_id": "9cb7888a-b340-4ced-972c-544758749ced",
+      "scheduled_ist": "2026-12-07 19:07",
+      "yt_id": "bjI0dt51ORc",
+      "yt_url": "https://youtube.com/shorts/bjI0dt51ORc",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
