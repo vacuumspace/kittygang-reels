@@ -24990,6 +24990,101 @@
       "yt_id": "_BWnJL-lmlo",
       "yt_url": "https://youtube.com/shorts/_BWnJL-lmlo",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-048",
+      "n": 48,
+      "created": "2026-12-07",
+      "game": "Razai Mein Kya Hai?",
+      "tagline": "Haath andar, barf pe haaye!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "razai-mein-kya-hai-feel-and-guess-winter-kitty-party-game",
+      "caption": "Razai ke neeche das cheezein, 15 second aur dono haath andar... par beech mein barf ki thaili! \"Haaye!\" nikla toh 2 point kat. Aapki razai mein kabhi sabse ajeeb cheez kya mili hai?",
+      "status": "queued",
+      "slides": 9,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-048/s9.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/razai-mein-kya-hai-feel-and-guess-winter-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/jhumkabox/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook like KGI-041, 043 and 044 (our lowest skip %), about a scream the viewer can picture: \"Ishita razai ke paas cheekhi kyun?\"",
+        "variable": "fail type: a sudden physical shock reaction (touching hidden ice and yelping \"Haaye, thanda!\") instead of a slow fail, plus a winter razai tie-in and a caption that asks for a personal story",
+        "hypothesis": "a shock-scream fail everyone can imagine doing herself keeps people watching to the twist, so watched % beats Kiska Haath (13%) and Maun Housie, and the story question about the strangest thing found in a razai pulls comments like Present Ma'am pulled saves"
+      },
+      "hook": "",
+      "duration": 56.51,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 48: Razai Mein Kya Hai?!"
+        },
+        {
+          "shot": 2,
+          "who": "Avika",
+          "line": "Shruti, kal kitty mein Ishita razai ke paas cheekhi kyun?"
+        },
+        {
+          "shot": 2,
+          "who": "Shruti",
+          "line": "Razai Mein Kya Hai! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Shruti",
+          "line": "Ek razai, ghar ki das cheezein, timer aur barf ki thaili."
+        },
+        {
+          "shot": 4,
+          "who": "Shruti",
+          "line": "Host das cheezein table pe rakhke razai se dhak deti hai."
+        },
+        {
+          "shot": 5,
+          "who": "Shruti",
+          "line": "Ek lady pandrah second razai ke andar haath daalti hai."
+        },
+        {
+          "shot": 7,
+          "who": "Shruti",
+          "line": "Phir bees second mein jitni cheezein yaad, unke naam bolo."
+        },
+        {
+          "shot": 8,
+          "who": "Shruti",
+          "line": "Andar ek barf ki thaili bhi hai. Cheekhi toh do point kat."
+        },
+        {
+          "shot": 10,
+          "who": "Shruti",
+          "line": "Sabse zyada sahi naam jiske, wahi jeetegi."
+        },
+        {
+          "shot": 11,
+          "who": "Avika",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-048-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-048-reel-r1-cover.jpg",
+      "queue_id": "6e75a407-6eb5-4e62-9cfb-dc27192ed57f",
+      "scheduled_ist": "2026-12-09 11:06",
+      "yt_id": "iCo4nYjpGV4",
+      "yt_url": "https://youtube.com/shorts/iCo4nYjpGV4",
+      "yt_privacy": "private"
     }
   ],
   "research": [
