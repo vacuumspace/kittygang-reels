@@ -1,0 +1,1677 @@
+{
+ "id": "KGI-048",
+ "n": 48,
+ "slug": "razai-mein-kya-hai-feel-and-guess-winter-kitty-party-game",
+ "game": "Razai Mein Kya Hai?",
+ "tagline": "Haath andar, barf pe haaye!",
+ "candidates": [
+  {
+   "game": "Razai Mein Kya Hai? (bank 2026-12-07, Kambal mein kya hai)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 5,
+    "easy": 4,
+    "fresh": 5,
+    "fits": 5
+   },
+   "total": 24,
+   "note": "December sardi, every home has a razai. The ice-cube scream is a loud, visible fail, and naming things aloud replaces writing (LEARNINGS: less writing). Nothing like it in our drafts"
+  },
+  {
+   "game": "Saas Ka Interview (bank 2026-12-05)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 23,
+   "note": "strong talking game, but a talking fail is less visible than a scream; keep for later this week"
+  },
+  {
+   "game": "Baarah Baje Ka Lota (bank 2026-11-30)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 3,
+    "fits": 5
+   },
+   "total": 21,
+   "note": "New Year countdown pass game, better in the last week of December"
+  },
+  {
+   "game": "Jingle Pehchano 90s (bank 2026-11-29)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 21,
+   "note": "nostalgia worked for Present Ma'am, but humming is hard to animate; try with sound-led shots later"
+  },
+  {
+   "game": "Haan, Par... (bank 2026-12-07)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 20,
+   "note": "pure word game, the fail is only a pause, weak on video"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "k": "person",
+   "x": 200,
+   "y": 230,
+   "s": 1.2,
+   "color": "yel"
+  },
+  {
+   "k": "hand",
+   "x": 340,
+   "y": 230,
+   "rot": -90,
+   "s": 0.7
+  },
+  {
+   "k": "table",
+   "x": 560,
+   "y": 270,
+   "w": 460,
+   "h": 300
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(560 205) rotate(0) scale(0.95)\"><path d=\"M-172 62 L-162 -8 Q-128 -52 -86 -22 Q-44 -64 2 -26 Q50 -68 92 -22 Q132 -48 166 -6 L172 62 Z\" fill=\"#F6B6CF\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-120 58 L-70 -22 M-40 58 L14 -24 M44 58 L96 -18 M-150 18 L-104 58 M-66 -14 L0 58 M14 -22 L80 58 M98 -16 L150 50\" stroke=\"#E8458B\" stroke-width=\"3\" opacity=\"0.55\" fill=\"none\"/><circle cx=\"-86\" cy=\"20\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"88\" cy=\"24\" r=\"6\" fill=\"#F2B233\"/><path d=\"M-172 62 L172 62\" stroke=\"#E8458B\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(800 150) rotate(0) scale(0.75)\"><rect x=\"-58\" y=\"-62\" width=\"116\" height=\"122\" rx=\"10\" fill=\"#DDF1FB\" fill-opacity=\"0.9\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-58 -46 L58 -46\" stroke=\"#E63946\" stroke-width=\"5\"/><rect x=\"-38\" y=\"-24\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\" transform=\"rotate(-10 -21 -7)\"/><rect x=\"6\" y=\"-14\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\" transform=\"rotate(12 23 3)\"/><rect x=\"-18\" y=\"18\" width=\"34\" height=\"32\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\"/><path d=\"M78 -40 L94 -50 M80 -10 L100 -10 M78 20 L94 30\" stroke=\"#2F5DBA\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>"
+  },
+  {
+   "k": "text",
+   "x": 230,
+   "y": 70,
+   "text": "Haaye!",
+   "size": 56,
+   "color": "#E63946"
+  },
+  {
+   "k": "text",
+   "x": 960,
+   "y": 110,
+   "text": "-2",
+   "size": 80,
+   "color": "#E63946"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(980 250) rotate(0) scale(0.7)\"><rect x=\"-46\" y=\"-84\" width=\"92\" height=\"168\" rx=\"16\" fill=\"#2B1B2E\"/><rect x=\"-38\" y=\"-72\" width=\"76\" height=\"144\" rx=\"10\" fill=\"#FFF4F7\"/><text x=\"0\" y=\"8\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E8458B\">0:15</text><circle cx=\"0\" cy=\"-40\" r=\"14\" fill=\"none\" stroke=\"#E8458B\" stroke-width=\"4\"/><path d=\"M0 -40 L0 -50 M0 -40 L8 -36\" stroke=\"#E8458B\" stroke-width=\"3\" stroke-linecap=\"round\"/></g>"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 5 cheezein",
+  "body": "Ek host chuno, baaki sab ek ek karke khelengi.",
+  "items": [
+   {
+    "label": "Razai ya chadar",
+    "sub": "table dhakne ko",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 120) rotate(0) scale(0.8)\"><path d=\"M-172 62 L-162 -8 Q-128 -52 -86 -22 Q-44 -64 2 -26 Q50 -68 92 -22 Q132 -48 166 -6 L172 62 Z\" fill=\"#F6B6CF\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-120 58 L-70 -22 M-40 58 L14 -24 M44 58 L96 -18 M-150 18 L-104 58 M-66 -14 L0 58 M14 -22 L80 58 M98 -16 L150 50\" stroke=\"#E8458B\" stroke-width=\"3\" opacity=\"0.55\" fill=\"none\"/><circle cx=\"-86\" cy=\"20\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"88\" cy=\"24\" r=\"6\" fill=\"#F2B233\"/><path d=\"M-172 62 L172 62\" stroke=\"#E8458B\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Ghar ki 10 cheezein",
+    "sub": "belan, chudi, nimbu...",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) rotate(0) scale(0.9)\"><g transform=\"translate(-75 -30) rotate(0) scale(0.8)\"><g transform=\"rotate(-12)\"><rect x=\"-70\" y=\"-14\" width=\"140\" height=\"28\" rx=\"14\" fill=\"#D9A066\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-100\" y=\"-7\" width=\"32\" height=\"14\" rx=\"7\" fill=\"#B9773E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"68\" y=\"-7\" width=\"32\" height=\"14\" rx=\"7\" fill=\"#B9773E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g></g><g transform=\"translate(80 -38) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"6\" rx=\"34\" ry=\"12\" fill=\"none\" stroke=\"#E8458B\" stroke-width=\"7\"/><ellipse cx=\"0\" cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"none\" stroke=\"#F2B233\" stroke-width=\"7\"/></g><g transform=\"translate(-90 40) rotate(0) scale(1)\"><path d=\"M-38 -10 L38 -10 Q34 26 0 28 Q-34 26 -38 -10 Z\" fill=\"#D5DAE2\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"8\" fill=\"#EEF1F5\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(10 42) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"26\" ry=\"20\" fill=\"#E9E04A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M24 -2 L32 -4\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"-8\" cy=\"-7\" rx=\"7\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.6\"/></g><g transform=\"translate(100 40) rotate(0) scale(0.8)\"><rect x=\"-50\" y=\"-12\" width=\"100\" height=\"16\" rx=\"5\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"-46\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-37\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-28\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-19\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-10\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-1\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"8\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"17\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"35\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"44\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/></g></g>"
+     }
+    ]
+   },
+   {
+    "label": "Barf ki thaili",
+    "sub": "zip band, ek cube",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(140 112) rotate(0) scale(1.2)\"><rect x=\"-58\" y=\"-62\" width=\"116\" height=\"122\" rx=\"10\" fill=\"#DDF1FB\" fill-opacity=\"0.9\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-58 -46 L58 -46\" stroke=\"#E63946\" stroke-width=\"5\"/><rect x=\"-38\" y=\"-24\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\" transform=\"rotate(-10 -21 -7)\"/><rect x=\"6\" y=\"-14\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\" transform=\"rotate(12 23 3)\"/><rect x=\"-18\" y=\"18\" width=\"34\" height=\"32\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\"/><path d=\"M78 -40 L94 -50 M80 -10 L100 -10 M78 20 L94 30\" stroke=\"#2F5DBA\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Phone timer",
+    "sub": "15 aur 20 second",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) rotate(0) scale(1.05)\"><rect x=\"-46\" y=\"-84\" width=\"92\" height=\"168\" rx=\"16\" fill=\"#2B1B2E\"/><rect x=\"-38\" y=\"-72\" width=\"76\" height=\"144\" rx=\"10\" fill=\"#FFF4F7\"/><text x=\"0\" y=\"8\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E8458B\">0:15</text><circle cx=\"0\" cy=\"-40\" r=\"14\" fill=\"none\" stroke=\"#E8458B\" stroke-width=\"4\"/><path d=\"M0 -40 L0 -50 M0 -40 L8 -36\" stroke=\"#E8458B\" stroke-width=\"3\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Kagaz aur pen",
+    "sub": "host ki score sheet",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(140 110) rotate(0) scale(0.85)\"><g transform=\"rotate(-5)\"><rect x=\"-80\" y=\"-100\" width=\"160\" height=\"200\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"-62\" y=\"-52\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#2B1B2E\">Megha 8</text><text x=\"-62\" y=\"-12\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#2B1B2E\">Zoya 6</text><text x=\"-62\" y=\"28\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#2B1B2E\">Ishita 7</text><text x=\"-62\" y=\"68\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#E63946\">Ritu -2</text></g><g transform=\"translate(100 20) rotate(28)\"><rect x=\"-9\" y=\"-80\" width=\"18\" height=\"120\" rx=\"4\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-9 40 L0 62 L9 40 Z\" fill=\"#F6D2B8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Razai ke neeche 10 cheezein",
+   "body": "Host chupke se 10 cheezein table pe rakhe, upar razai.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 190,
+     "y": 470,
+     "s": 1.5,
+     "color": "green",
+     "label": "Host"
+    },
+    {
+     "k": "table",
+     "x": 600,
+     "y": 470,
+     "w": 560,
+     "h": 300
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(470 400) rotate(0) scale(0.9)\"><g transform=\"translate(-75 -30) rotate(0) scale(0.8)\"><g transform=\"rotate(-12)\"><rect x=\"-70\" y=\"-14\" width=\"140\" height=\"28\" rx=\"14\" fill=\"#D9A066\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-100\" y=\"-7\" width=\"32\" height=\"14\" rx=\"7\" fill=\"#B9773E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"68\" y=\"-7\" width=\"32\" height=\"14\" rx=\"7\" fill=\"#B9773E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g></g><g transform=\"translate(80 -38) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"6\" rx=\"34\" ry=\"12\" fill=\"none\" stroke=\"#E8458B\" stroke-width=\"7\"/><ellipse cx=\"0\" cy=\"-6\" rx=\"34\" ry=\"12\" fill=\"none\" stroke=\"#F2B233\" stroke-width=\"7\"/></g><g transform=\"translate(-90 40) rotate(0) scale(1)\"><path d=\"M-38 -10 L38 -10 Q34 26 0 28 Q-34 26 -38 -10 Z\" fill=\"#D5DAE2\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"38\" ry=\"8\" fill=\"#EEF1F5\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(10 42) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"26\" ry=\"20\" fill=\"#E9E04A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M24 -2 L32 -4\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"-8\" cy=\"-7\" rx=\"7\" ry=\"4\" fill=\"#FFFFFF\" opacity=\"0.6\"/></g><g transform=\"translate(100 40) rotate(0) scale(0.8)\"><rect x=\"-50\" y=\"-12\" width=\"100\" height=\"16\" rx=\"5\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><rect x=\"-46\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-37\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-28\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-19\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-10\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"-1\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"8\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"17\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"26\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"35\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/><rect x=\"44\" y=\"2\" width=\"4\" height=\"18\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"1.2\"/></g></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(700 395) rotate(0) scale(0.7)\"><path d=\"M-172 62 L-162 -8 Q-128 -52 -86 -22 Q-44 -64 2 -26 Q50 -68 92 -22 Q132 -48 166 -6 L172 62 Z\" fill=\"#F6B6CF\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-120 58 L-70 -22 M-40 58 L14 -24 M44 58 L96 -18 M-150 18 L-104 58 M-66 -14 L0 58 M14 -22 L80 58 M98 -16 L150 50\" stroke=\"#E8458B\" stroke-width=\"3\" opacity=\"0.55\" fill=\"none\"/><circle cx=\"-86\" cy=\"20\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"88\" cy=\"24\" r=\"6\" fill=\"#F2B233\"/><path d=\"M-172 62 L172 62\" stroke=\"#E8458B\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 520,
+     "y1": 240,
+     "x2": 680,
+     "y2": 300,
+     "color": "pink",
+     "w": 12
+    },
+    {
+     "k": "text",
+     "x": 600,
+     "y": 200,
+     "text": "upar se dhak do",
+     "size": 38,
+     "color": "pink"
+    },
+    {
+     "k": "hand",
+     "x": 300,
+     "y": 400,
+     "rot": -90,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "title": "15 second, dono haath andar",
+   "body": "Ek lady razai ke andar haath daale. Jhaankna mana!",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "table",
+     "x": 560,
+     "y": 470,
+     "w": 520,
+     "h": 300
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(560 395) rotate(0) scale(0.95)\"><path d=\"M-172 62 L-162 -8 Q-128 -52 -86 -22 Q-44 -64 2 -26 Q50 -68 92 -22 Q132 -48 166 -6 L172 62 Z\" fill=\"#F6B6CF\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-120 58 L-70 -22 M-40 58 L14 -24 M44 58 L96 -18 M-150 18 L-104 58 M-66 -14 L0 58 M14 -22 L80 58 M98 -16 L150 50\" stroke=\"#E8458B\" stroke-width=\"3\" opacity=\"0.55\" fill=\"none\"/><circle cx=\"-86\" cy=\"20\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"88\" cy=\"24\" r=\"6\" fill=\"#F2B233\"/><path d=\"M-172 62 L172 62\" stroke=\"#E8458B\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "person",
+     "x": 190,
+     "y": 420,
+     "s": 1.5,
+     "color": "yel",
+     "label": "Player"
+    },
+    {
+     "k": "hand",
+     "x": 380,
+     "y": 430,
+     "rot": -90,
+     "s": 0.8
+    },
+    {
+     "k": "hand",
+     "x": 380,
+     "y": 360,
+     "rot": -90,
+     "s": 0.8
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(820 180) rotate(0) scale(0.9)\"><rect x=\"-46\" y=\"-84\" width=\"92\" height=\"168\" rx=\"16\" fill=\"#2B1B2E\"/><rect x=\"-38\" y=\"-72\" width=\"76\" height=\"144\" rx=\"10\" fill=\"#FFF4F7\"/><text x=\"0\" y=\"8\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E8458B\">0:15</text><circle cx=\"0\" cy=\"-40\" r=\"14\" fill=\"none\" stroke=\"#E8458B\" stroke-width=\"4\"/><path d=\"M0 -40 L0 -50 M0 -40 L8 -36\" stroke=\"#E8458B\" stroke-width=\"3\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 470,
+     "y": 220,
+     "text": "Jhaankna mana!",
+     "size": 40,
+     "color": "#E63946"
+    }
+   ]
+  },
+  {
+   "title": "Bahar aao, naam bolo",
+   "body": "20 second mein jitni cheezein yaad, sabke naam bolo.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 190,
+     "y": 470,
+     "s": 1.5,
+     "color": "yel",
+     "label": "Player"
+    },
+    {
+     "k": "chit",
+     "x": 450,
+     "y": 170,
+     "s": 0.85,
+     "text": "belan",
+     "rot": -6
+    },
+    {
+     "k": "chit",
+     "x": 640,
+     "y": 170,
+     "s": 0.85,
+     "text": "chudi",
+     "rot": 5
+    },
+    {
+     "k": "chit",
+     "x": 450,
+     "y": 320,
+     "s": 0.85,
+     "text": "nimbu",
+     "rot": 4
+    },
+    {
+     "k": "chit",
+     "x": 640,
+     "y": 320,
+     "s": 0.85,
+     "text": "kangha",
+     "rot": -4
+    },
+    {
+     "k": "tick",
+     "x": 545,
+     "y": 160,
+     "s": 0.5
+    },
+    {
+     "k": "tick",
+     "x": 735,
+     "y": 160,
+     "s": 0.5
+    },
+    {
+     "k": "tick",
+     "x": 545,
+     "y": 310,
+     "s": 0.5
+    },
+    {
+     "k": "tick",
+     "x": 735,
+     "y": 310,
+     "s": 0.5
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(820 520) rotate(0) scale(0.7)\"><g transform=\"rotate(-5)\"><rect x=\"-80\" y=\"-100\" width=\"160\" height=\"200\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"-62\" y=\"-52\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#2B1B2E\">Megha 8</text><text x=\"-62\" y=\"-12\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#2B1B2E\">Zoya 6</text><text x=\"-62\" y=\"28\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#2B1B2E\">Ishita 7</text><text x=\"-62\" y=\"68\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#E63946\">Ritu -2</text></g><g transform=\"translate(100 20) rotate(28)\"><rect x=\"-9\" y=\"-80\" width=\"18\" height=\"120\" rx=\"4\" fill=\"#2F5DBA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-9 40 L0 62 L9 40 Z\" fill=\"#F6D2B8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g></g>"
+    },
+    {
+     "k": "text",
+     "x": 560,
+     "y": 470,
+     "text": "+1 har sahi naam",
+     "size": 40,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "title": "Barf mili? Cheekhi toh -2",
+   "body": "Andar barf ki thaili bhi hai. Cheekh ya haaye nikla, 2 point kat.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "table",
+     "x": 580,
+     "y": 470,
+     "w": 520,
+     "h": 300
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(580 395) rotate(0) scale(0.95)\"><path d=\"M-172 62 L-162 -8 Q-128 -52 -86 -22 Q-44 -64 2 -26 Q50 -68 92 -22 Q132 -48 166 -6 L172 62 Z\" fill=\"#F6B6CF\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-120 58 L-70 -22 M-40 58 L14 -24 M44 58 L96 -18 M-150 18 L-104 58 M-66 -14 L0 58 M14 -22 L80 58 M98 -16 L150 50\" stroke=\"#E8458B\" stroke-width=\"3\" opacity=\"0.55\" fill=\"none\"/><circle cx=\"-86\" cy=\"20\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"0\" cy=\"22\" r=\"6\" fill=\"#F2B233\"/><circle cx=\"88\" cy=\"24\" r=\"6\" fill=\"#F2B233\"/><path d=\"M-172 62 L172 62\" stroke=\"#E8458B\" stroke-width=\"12\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(420 330) rotate(0) scale(0.9)\"><rect x=\"-58\" y=\"-62\" width=\"116\" height=\"122\" rx=\"10\" fill=\"#DDF1FB\" fill-opacity=\"0.9\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-58 -46 L58 -46\" stroke=\"#E63946\" stroke-width=\"5\"/><rect x=\"-38\" y=\"-24\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\" transform=\"rotate(-10 -21 -7)\"/><rect x=\"6\" y=\"-14\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\" transform=\"rotate(12 23 3)\"/><rect x=\"-18\" y=\"18\" width=\"34\" height=\"32\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#7FB8D8\" stroke-width=\"4\"/><path d=\"M78 -40 L94 -50 M80 -10 L100 -10 M78 20 L94 30\" stroke=\"#2F5DBA\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "person",
+     "x": 190,
+     "y": 420,
+     "s": 1.5,
+     "color": "yel"
+    },
+    {
+     "k": "hand",
+     "x": 350,
+     "y": 380,
+     "rot": -90,
+     "s": 0.8
+    },
+    {
+     "k": "text",
+     "x": 220,
+     "y": 200,
+     "text": "Haaye!",
+     "size": 64,
+     "color": "#E63946"
+    },
+    {
+     "k": "text",
+     "x": 780,
+     "y": 200,
+     "text": "-2",
+     "size": 96,
+     "color": "#E63946"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Sabse zyada naam, wahi jeeti",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Razai uthake jhaanka?",
+     "Us round ke 0 point."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Barf pe cheekh ya haaye?",
+     "2 point kat."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Galat cheez ka naam?",
+     "Koi point nahi."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Har sahi naam +1.",
+     "Sabse zyada wali jeeti."
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Sirf ek haath andar,",
+    "doosra peeche."
+   ],
+   [
+    "Jodi mein: ek chhooye,",
+    "doosri naam bole."
+   ],
+   [
+    "Har round ke baad host",
+    "ek cheez badal de."
+   ]
+  ],
+  "tip": "Barf zip wali thaili mein band karo, razai geeli nahi hogi."
+ },
+ "comment_hint": "kya mila?",
+ "caption": "Razai ke neeche das cheezein, 15 second aur dono haath andar... par beech mein barf ki thaili! \"Haaye!\" nikla toh 2 point kat. Aapki razai mein kabhi sabse ajeeb cheez kya mili hai?",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#wintergames",
+  "#razaimeinkyahai"
+ ],
+ "web": {
+  "title": "Razai Mein Kya Hai: Feel and Guess Kitty Party Game Rules",
+  "description": "Razai Mein Kya Hai is a winter feel-and-guess kitty party game: touch 10 hidden things under a quilt, name them, and do not scream at the ice. Rules and FAQ.",
+  "intro": "Razai Mein Kya Hai? is a feel-and-guess kitty party game where the host hides 10 household things under a razai (quilt) and each lady gets 15 seconds with both hands under it, without peeking. Then she has 20 seconds to name everything she felt, and the lady with the most correct names wins. The twist is a zip bag with an ice cube hidden among the things: anyone who screams or says \"haaye\" when she touches it loses 2 points. It needs only a razai, a table and things from your own kitchen and dressing table, so it is perfect for a winter kitty.",
+  "players": "8 to 20",
+  "time": "15 to 20 minutes",
+  "materials": [
+   "A razai, quilt or thick chadar",
+   "A small table or a clear corner of the floor",
+   "10 household things such as a belan, a chudi, a steel katori, a lemon, a comb, a TV remote, a spoon, a ball of wool, a hair clip and a key",
+   "One ice cube in a sealed zip bag",
+   "A phone timer",
+   "Paper and pen for the host to keep score"
+  ],
+  "steps": [
+   "Choose a host. Out of everyone's sight, she places 10 household things on a table and covers them fully with a razai, then hides the sealed ice bag among them.",
+   "Players come up one at a time. Each lady puts both hands under the razai and has 15 seconds on the timer to feel the things. She may not lift the razai or peek.",
+   "When the timer ends she takes her hands out and has 20 seconds to say aloud the names of as many things as she remembers.",
+   "The host ticks every correct name on her sheet: one point per correct name.",
+   "If the lady screams, jumps or says \"haaye\" when she touches the ice bag, 2 points are cut from her score.",
+   "The host can shuffle the things under the razai between turns so nobody learns the layout from the last player.",
+   "After everyone has played, the lady with the highest score wins. A tie is decided by a 5-second sudden death round."
+  ],
+  "rules": [
+   "No peeking: lifting the razai gives 0 points for that turn.",
+   "Both hands go under the razai for exactly 15 seconds.",
+   "Names are said aloud within 20 seconds after the hands come out.",
+   "One point per correct name; wrong names score nothing.",
+   "A scream or \"haaye\" at the ice bag costs 2 points.",
+   "The highest total wins."
+  ],
+  "variations": [
+   "One-hand round: only the left hand goes under the razai.",
+   "Jodi round: one partner feels, the other partner names the things without touching.",
+   "Swap round: the host secretly changes one thing after every turn, and players must also name the new thing.",
+   "Kitchen-only edition: all 10 things come from the kitchen, such as a chakla, a sieve, a tea strainer and a matchbox.",
+   "Sardi special: add a woollen sock, a muffler and a hot water bag (empty and cold) for a winter theme."
+  ],
+  "tips": [
+   "Seal the ice cube in a zip bag and put it on a small plate so the razai stays dry and nothing melts on the floor.",
+   "Avoid anything sharp or hot under the razai: no knives, scissors, pins or a filled hot water bottle.",
+   "Pick things with clear shapes, like a belan or a comb, and a few tricky ones, like a lemon versus a small ball of wool.",
+   "Keep the players who have not played yet in another room or facing away so they do not hear the names.",
+   "Film the ice-bag moment on a phone; it is the funniest part of the game."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Razai Mein Kya Hai?",
+    "a": "It works for 8 to 20 ladies. Players take turns one by one, and each turn takes under a minute, so even 20 players finish in about 20 minutes."
+   },
+   {
+    "q": "What do you need to play Razai Mein Kya Hai?",
+    "a": "A razai or thick chadar, a table, 10 household things, one ice cube in a sealed zip bag, a phone timer and paper to keep score."
+   },
+   {
+    "q": "Is the ice cube twist safe?",
+    "a": "Yes. The ice stays sealed in a zip bag, so nothing gets wet or slippery. Do not put anything sharp or hot under the razai."
+   },
+   {
+    "q": "Is Razai Mein Kya Hai a good winter kitty party game?",
+    "a": "Yes. It uses the razai every home has out in December and January, and the cold ice bag makes the twist even funnier in winter."
+   },
+   {
+    "q": "How do you stop players from hearing the answers?",
+    "a": "Keep the players who have not played yet in another room or ask them to sit facing away, and let the host shuffle the things between turns."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Razai Mein Kya Hai?",
+  "gameSay": "रज़ाई में क्या हे?",
+  "logline": "Shruti explains Razai Mein Kya Hai step by step while the gang plays it: 10 household things hidden under a razai, 15 seconds with both hands under it, 20 seconds to name them, and a hidden ice bag that costs 2 points if you scream.",
+  "experiment": {
+   "hook": "question hook like KGI-041, 043 and 044 (our lowest skip %), about a scream the viewer can picture: \"Ishita razai ke paas cheekhi kyun?\"",
+   "variable": "fail type: a sudden physical shock reaction (touching hidden ice and yelping \"Haaye, thanda!\") instead of a slow fail, plus a winter razai tie-in and a caption that asks for a personal story",
+   "hypothesis": "a shock-scream fail everyone can imagine doing herself keeps people watching to the twist, so watched % beats Kiska Haath (13%) and Maun Housie, and the story question about the strangest thing found in a razai pulls comments like Present Ma'am pulled saves"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Avika",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Shruti",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Avika",
+      "text": "Shruti, kal kitty mein Ishita razai ke paas cheekhi kyun?",
+      "say": "श्रुति, कल किटी में इशिता रज़ाई के पास चीख़ी क्यों?"
+     },
+     {
+      "who": "Shruti",
+      "text": "Razai Mein Kya Hai! Main step by step batati hun.",
+      "say": "रज़ाई में क्या हे! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Razai, cheezein aur barf"
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1330,
+       350,
+       260
+      ],
+      "at": 0.4
+     },
+     {
+      "need": 1,
+      "box": [
+       395,
+       1200,
+       200,
+       140
+      ],
+      "at": 0.9
+     },
+     {
+      "need": 2,
+      "box": [
+       600,
+       1210,
+       120,
+       130
+      ],
+      "at": 1.4,
+      "ring": {
+       "at": 2.5
+      }
+     },
+     {
+      "need": 3,
+      "box": [
+       820,
+       1180,
+       110,
+       150
+      ],
+      "at": 1.8
+     },
+     {
+      "need": 4,
+      "box": [
+       820,
+       1380,
+       130,
+       150
+      ],
+      "at": 2.1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "thud",
+      "vol": 0.4
+     },
+     {
+      "at": 1.15,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.65,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 2.05,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.35,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.5,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Ek razai, ghar ki das cheezein, timer aur barf ki thaili.",
+      "say": "एक रज़ाई, घर की दस चीज़ें, टाइमर और बर्फ़ की थैली।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Razai ke neeche 10 cheezein"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       395,
+       1200,
+       200,
+       140
+      ],
+      "at": 0
+     },
+     {
+      "need": 0,
+      "box": [
+       365,
+       1330,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 3,
+      "box": [
+       380,
+       1160,
+       110,
+       150
+      ]
+     },
+     {
+      "need": 4,
+      "box": [
+       600,
+       1160,
+       130,
+       150
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "half",
+      "prop": "phone"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "exclaim",
+      "x": 540,
+      "y": 1000,
+      "at": 1.2,
+      "s": 0.6
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Host das cheezein table pe rakhke razai se dhak deti hai.",
+      "say": "होस्ट दस चीज़ें टेबल पे रखके रज़ाई से ढक देती हे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "15 second, haath andar"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1330,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 3,
+      "box": [
+       380,
+       1160,
+       110,
+       150
+      ],
+      "ring": {
+       "at": 0.5
+      }
+     },
+     {
+      "need": 4,
+      "box": [
+       600,
+       1160,
+       130,
+       150
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "eyes": "half"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "pops": [
+     {
+      "text": "0:15",
+      "x": 435,
+      "y": 1060,
+      "at": 0.5,
+      "color": "blue"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "tick",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Ek lady pandrah second razai ke andar haath daalti hai.",
+      "say": "एक लेडी पंद्रह सेकंड रज़ाई के अंदर हाथ डालती हे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1330,
+       350,
+       260
+      ],
+      "ring": {
+       "at": 0.4
+      }
+     },
+     {
+      "need": 3,
+      "box": [
+       380,
+       1160,
+       110,
+       150
+      ]
+     },
+     {
+      "need": 4,
+      "box": [
+       600,
+       1160,
+       130,
+       150
+      ]
+     }
+    ],
+    "focus": {
+     "x": 420,
+     "y": 1350,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "eyes": "half",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "thinking",
+       "mouth": "smirk"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "pops": [
+     {
+      "text": "belan?",
+      "x": 360,
+      "y": 1080,
+      "at": 0.4,
+      "color": "blue"
+     },
+     {
+      "text": "chudi!",
+      "x": 470,
+      "y": 1010,
+      "at": 0.9,
+      "color": "blue"
+     },
+     {
+      "text": "nimbu!",
+      "x": 380,
+      "y": 940,
+      "at": 1.4,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 0.9,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.4,
+      "name": "ding",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Bahar aao, naam bolo"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1330,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 3,
+      "box": [
+       380,
+       1160,
+       110,
+       150
+      ]
+     },
+     {
+      "need": 4,
+      "box": [
+       600,
+       1160,
+       130,
+       150
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "calc"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "talkR",
+      "mouth": "open"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "pops": [
+     {
+      "text": "+1",
+      "x": 380,
+      "y": 1060,
+      "at": 0.6,
+      "color": "green"
+     },
+     {
+      "text": "+1",
+      "x": 440,
+      "y": 1000,
+      "at": 1.1,
+      "color": "green"
+     },
+     {
+      "text": "+1",
+      "x": 500,
+      "y": 940,
+      "at": 1.6,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.6,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 1.1,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 1.6,
+      "name": "ding",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Phir bees second mein jitni cheezein yaad, unke naam bolo.",
+      "say": "फिर बीस सेकंड में जितनी चीज़ें याद, उनके नाम बोलो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Barf pe cheekhi? -2"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1330,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 3,
+      "box": [
+       380,
+       1160,
+       110,
+       150
+      ]
+     },
+     {
+      "need": 4,
+      "box": [
+       600,
+       1160,
+       130,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       600,
+       1210,
+       120,
+       130
+      ],
+      "ring": {
+       "at": 0.6
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "half",
+      "prop": "phone"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.2,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Andar ek barf ki thaili bhi hai. Cheekhi toh do point kat.",
+      "say": "अंदर एक बर्फ़ की थैली भी हे। चीख़ी तो दो पॉइंट कट।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1330,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 3,
+      "box": [
+       380,
+       1160,
+       110,
+       150
+      ]
+     },
+     {
+      "need": 4,
+      "box": [
+       600,
+       1160,
+       130,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       600,
+       1210,
+       120,
+       130
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0.4
+      }
+     }
+    ],
+    "focus": {
+     "x": 700,
+     "y": 1300,
+     "z": 1.2,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open",
+      "poseAt": {
+       "at": 1,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 0.9,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "flat",
+      "poseAt": {
+       "at": 0.35,
+       "pose": "wave",
+       "mouth": "o",
+       "eyes": "open"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Haaye, thanda!",
+      "x": 760,
+      "y": 960,
+      "at": 0.5,
+      "color": "blue"
+     },
+     {
+      "text": "-2",
+      "x": 600,
+      "y": 1060,
+      "at": 1.1,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 900,
+      "y": 1080,
+      "at": 1.1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 0.5,
+      "name": "boing",
+      "vol": 0.4
+     },
+     {
+      "at": 1.1,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.4,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Sabse zyada naam, wahi jeeti"
+    },
+    "confetti": 0.3,
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1330,
+       350,
+       260
+      ]
+     },
+     {
+      "need": 3,
+      "box": [
+       380,
+       1160,
+       110,
+       150
+      ]
+     },
+     {
+      "need": 4,
+      "box": [
+       600,
+       1160,
+       130,
+       150
+      ],
+      "ring": {
+       "at": 0.6
+      }
+     }
+    ],
+    "chip": "MEGHA: 8 CHEEZEIN",
+    "chipY": 640,
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "clapR",
+      "mouth": "smirk"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Sabse zyada sahi naam jiske, wahi jeetegi.",
+      "say": "सबसे ज़्यादा सही नाम जिसके, वही जीतेगी।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Avika",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Shruti",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Avika",
+      "text": "Wah! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "वाह! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}

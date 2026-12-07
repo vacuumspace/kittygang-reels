@@ -3,6 +3,20 @@
 Read this every run before picking a game. Update it every Monday (IST) from `autopilot/tracker.json` -> `carousels`
 (stats: views, reach, saves, shares, comments, skip %, watched %) and `autopilot/data/trends.json`. Newest first, under 60 lines.
 
+## 2026-12-07 (Monday review, game reels KGI-036..045, stats as of 6 Dec)
+- Reels still win on reach (377-1408 views vs ~200-350 for carousels) but nobody stays: skip 54-70%, watched 13-23%
+  (7-13 s of ~57 s). Comments: 2 in total (Patti Wali Housie). Jodi Pehchano carousel (score 11.4) is still our best post.
+- Best reel: Present Ma'am (043): 1408 views, 6 saves, lowest skip (53.9%) and best watched (23%). School nostalgia +
+  a question hook + a caption that asks for a personal story. Bindi Housie (041) next on skip (58.4%), watched 22%.
+- The question hook helps (041, 043, 044 skip 54-58% vs 62-68% before) but not on its own: Kiska Haath (045) used it
+  and flopped (skip 69.5%, 6.7 s, 246 views). A hand-guessing game behind a sheet has nothing to see in the first seconds.
+- Flops: Kiska Haath (0.5), Purani vs Nayi (0.9): acting/guessing where the funny part is invisible on video.
+- Housie reels (038, 041, 044, 047) reach well (474-1033 views) but get few saves; keep every 3rd, not more.
+- Do more: a question hook about a moment the viewer can picture (a scream, a fall, a silence); a loud, visible fail
+  shown in an action shot; nostalgia and seasonal tie-ins (sardi, school days, New Year); story questions in the caption.
+- Do less: guessing games with a hidden payoff, acting games, cast-only experiments, "tag your partner" captions (0 tags).
+- Watch next: 046 (beard transformation), 047 (silent room blurt), 048 (ice-bag scream, winter razai) on watched %.
+
 ## 2026-11-30 (Monday review, KGI-026..040, stats as of 29 Nov)
 - Winner by far: Jodi Pehchano (KGI-035, carousel): 983 views, 11 saves, 9 shares, score 12.5. Pairs + acting +
   "tag your partner" works. Katori Housie (10.1) still second. Varmala Ki Unchai got 486 views but few saves.
