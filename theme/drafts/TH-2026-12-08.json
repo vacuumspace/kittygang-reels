@@ -1,0 +1,178 @@
+{
+ "title": "Kohre ki prajati",
+ "format": "Kitty Gang nature-documentary on the Kohra game: Aditi whispers like a wildlife narrator about the gang's winter habits (Shruti's old muffler, Avika lost in the fog, Tanya who never leaves her rajai), until one number call makes Tanya win the Rajai group without getting up",
+ "experiment": {
+  "format": "nature-documentary",
+  "hook": "Aditi whispering into the frame with her chai on the Kohra home art, heartbeat at 0 s, mascot ball spinning above, chip 'KOHRA SPECIAL: SARDI KI PRAJATI' pinned from the first frame, she says 'Shhh. Kohre mein ek prajati jaagi hai.'",
+  "variable": "a third-person wildlife narrator who watches the gang like animals (the subjects only react to her), instead of a host or character talking straight to the viewer as in the TV and real-life voice formats",
+  "hypothesis": "the hushed documentary whisper is a pattern viewers know and pairs with a winter habit they live right now (rajai, muffler, fog), so skip under 52% (best 45.2) and watched % above 22 (best 26), with at least 1 share or tag from 'jo rajai se nahi nikalti'"
+ },
+ "idea": "Aditi narrates the gang like a winter wildlife film: Shruti's five-year-old muffler, Avika lost in the kohra, Tanya who will not leave her rajai; on the game the call comes and Tanya wins the Rajai group from under her rajai.",
+ "beats": "hook: whisper, a species woke in the fog / 1/3 Shruti: muffler 5 saal purana / 2/3 Avika: kohre mein raasta bhool gayi / 3/3 Tanya: rajai se nahi nikalti / the call on the game / reveal: Rajai group is Tanya's / turn: bina uthe jeeti / button: Aditi, prakriti ka chamatkar",
+ "logline": "Aditi narrates the kitty gang's winter habits like a wildlife film, and Tanya, who never leaves her rajai, wins the Rajai group without getting up.",
+ "game": "Aditi whispers each friend's winter habit like a wildlife narrator and every friend gets caught in it",
+ "mute": [
+  "Aditi whispers with chai, chip says this is a Kohra special about a winter species",
+  "Shruti in a muffler with a calculator, chip PRAJATI 1/3",
+  "Avika with car keys lost in fog, chip PRAJATI 2/3",
+  "Tanya with an alarm clock begging for 5 more minutes, chip PRAJATI 3/3",
+  "the Kohra game calls a number, Rajai group 1 number left",
+  "the ticket marks it, chip says Rajai is Tanya's, 50 points",
+  "Tanya hops, she won without getting up",
+  "Aditi deadpan closes the documentary"
+ ],
+ "caption": "Jo rajai se nahi nikalti, usko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#kohra", "#sardi", "#winter", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.06 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "KOHRA SPECIAL: SARDI KI PRAJATI",
+   "chipY": 1560,
+   "camera": "push",
+   "ball": { "n": 61, "x": 540, "y": 700, "size": 340, "revealAt": 99 },
+   "chars": [
+    { "name": "Aditi", "x": 560, "y": 1780, "s": 2.3, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.2 }
+   ],
+   "stickers": [
+    { "kind": "question", "x": 820, "y": 900, "at": 0.4, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Shhh. Kohre mein ek prajati jaagi hai.", "say": "श्श्श। कोहरे में एक प्रजाति जागी है।", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "PRAJATI 1/3: MUFFLER WALI",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Shruti", "x": 640, "y": 1780, "s": 2.2, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat", "turn": -0.3 }
+   ],
+   "props": [
+    { "name": "Cloud", "x": 260, "y": 1700, "s": 1.6, "at": 0.3 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Iska muffler paanch saal purana hai.", "say": "इसका मफ़लर पाँच साल पुराना है।", "beat": "escalation" },
+    { "who": "Shruti", "text": "Chhe saal. Abhi bhi garam hai.", "say": "छह साल। अभी भी गरम है।", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 1.8, "name": "calc", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "PRAJATI 2/3: KOHRE MEIN GUM",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Avika", "x": 640, "y": 1780, "s": 2.2, "pose": "hold", "prop": "keys", "eyes": "open", "mouth": "o", "turn": -0.3 }
+   ],
+   "props": [
+    { "name": "Street lamp", "x": 250, "y": 1760, "s": 1.6, "at": 0.3 }
+   ],
+   "stickers": [
+    { "kind": "car", "x": 300, "y": 1000, "at": 0.5, "s": 1 },
+    { "kind": "sweat", "x": 820, "y": 1100, "at": 1.2, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Yeh kohre mein raasta bhool jaati hai.", "say": "ये कोहरे में रास्ता भूल जाती है।", "beat": "escalation" },
+    { "who": "Avika", "text": "Main ghar ke bahar hi hoon!", "say": "मैं घर के बाहर ही हूँ!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 1.9, "name": "footsteps", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "PRAJATI 3/3: RAJAI MEIN BAND",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 640, "y": 1780, "s": 2.2, "pose": "hold", "prop": "phone", "eyes": "half", "mouth": "smile", "turn": -0.3 }
+   ],
+   "props": [
+    { "name": "Alarm clock", "x": 260, "y": 1760, "s": 1.6, "at": 0.3 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Aur yeh rajai se nikalti hi nahi.", "say": "और ये रजाई से निकलती ही नहीं।", "beat": "escalation" },
+    { "who": "Tanya", "text": "Bas paanch minute aur, please!", "say": "बस पाँच मिनट और, प्लीज़!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "whoosh", "vol": 0.4 },
+    { "at": 0.4, "name": "tick", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 61,
+   "dab": true,
+   "dur": 1.6,
+   "music": false,
+   "chip": "RAJAI GROUP: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "RAJAI: TANYA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "BINA UTHE JEET GAYI!",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.2, "pose": "clapR", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Rajai group meri! Rajai ke andar se!", "say": "रजाई ग्रुप मेरी! रजाई के अंदर से!", "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slideup", "vol": 0.4 },
+    { "at": 0.5, "name": "clap", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "PRAKRITI KA CHAMATKAR",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.0, "pose": "relaxed", "eyes": "laugh", "mouth": "smile", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Prakriti ka chamatkar. Hmm.", "say": "प्रकृति का चमत्कार। हम्म।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "slurp", "vol": 0.4 },
+    { "at": 1.6, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
