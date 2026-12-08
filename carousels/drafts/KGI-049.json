@@ -1,0 +1,1637 @@
+{
+ "id": "KGI-049",
+ "n": 49,
+ "slug": "unn-ka-gola-winter-wool-ball-relay-kitty-party-game",
+ "game": "Unn Ka Gola",
+ "tagline": "Paanch chakkar, phir pass karo!",
+ "candidates": [
+  {
+   "game": "Unn Ka Gola (bank 2026-12-06, with a khoonti lady holding the lachchhi)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 5,
+    "fits": 5
+   },
+   "total": 24,
+   "note": "December sardi + nostalgia: every lady once sat with a lachchhi on her wrists while mummy wound the gola. The ball growing is visible, and a dropped ball rolling away and unwinding across the floor is a loud, visible fail. Team relay, nothing like it in our drafts"
+  },
+  {
+   "game": "Saas Ka Interview (bank 2026-12-05)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 23,
+   "note": "strong talking game, but the fail is a word slip, less visible than a rolling ball; keep for a non-winter week"
+  },
+  {
+   "game": "Jingle Pehchano 90s (bank 2026-11-29)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 21,
+   "note": "nostalgia works, but humming is hard to animate and brand jingles are risky"
+  },
+  {
+   "game": "Naam, Jagah, Kitty (bank 2026-12-08)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 19,
+   "note": "school nostalgia, but it is writing; LEARNINGS says less writing and hidden payoffs"
+  },
+  {
+   "game": "Ghungroo Kiske Paas? (bank 2026-12-06)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 3,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 3
+   },
+   "total": 18,
+   "note": "a guessing game with a hidden payoff, our flop pattern (Kiska Haath)"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "k": "person",
+   "x": 200,
+   "y": 200,
+   "s": 1.1,
+   "color": "yel"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(200 233) scale(1)\"><ellipse cx=\"-5\" cy=\"-7.5\" rx=\"104.50000000000001\" ry=\"26\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-3\" cy=\"-4.5\" rx=\"101.50000000000001\" ry=\"28\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-1\" cy=\"-1.5\" rx=\"98.50000000000001\" ry=\"30\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"1\" cy=\"1.5\" rx=\"95.50000000000001\" ry=\"32\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"3\" cy=\"4.5\" rx=\"92.50000000000001\" ry=\"34\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"5\" cy=\"7.5\" rx=\"89.50000000000001\" ry=\"36\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"0\" rx=\"112.50000000000001\" ry=\"42\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" opacity=\"0.5\"/><path d=\"M-12 -40 L-4 -48 L6 -38\" stroke=\"#2B1B2E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+  },
+  {
+   "k": "hand",
+   "x": 89.99999999999999,
+   "y": 233,
+   "rot": 0,
+   "s": 0.6050000000000001
+  },
+  {
+   "k": "hand",
+   "x": 310,
+   "y": 233,
+   "rot": 0,
+   "s": 0.6050000000000001
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M310 235 Q390 282.5 470 230\" stroke=\"#D94A7A\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "k": "person",
+   "x": 560,
+   "y": 200,
+   "s": 1.1,
+   "color": "pink"
+  },
+  {
+   "k": "hand",
+   "x": 470,
+   "y": 230,
+   "rot": -60,
+   "s": 0.6
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(470 205) scale(0.55)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#D94A7A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-42 -20 Q0 -52 44 -14 M-48 4 Q-4 -30 48 10 M-40 28 Q4 -6 42 32 M-18 -46 Q14 0 -6 48 M16 -48 Q42 0 22 46\" stroke=\"#FFFFFF\" stroke-opacity=\"0.55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+  },
+  {
+   "k": "arrow",
+   "x1": 620,
+   "y1": 120,
+   "x2": 760,
+   "y2": 120,
+   "color": "pink",
+   "w": 10
+  },
+  {
+   "k": "person",
+   "x": 840,
+   "y": 200,
+   "s": 1.1,
+   "color": "green"
+  },
+  {
+   "k": "text",
+   "x": 690,
+   "y": 80,
+   "text": "5 chakkar",
+   "size": 44,
+   "color": "ink"
+  },
+  {
+   "k": "text",
+   "x": 990,
+   "y": 90,
+   "text": "Ulta!",
+   "size": 56,
+   "color": "#E63946"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 4 cheezein",
+  "body": "Teams of 4 ya 5 ladies. Har team ka ek gola.",
+  "items": [
+   {
+    "label": "Unn ka gola",
+    "sub": "har team ka ek",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 115) scale(1.4)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#D94A7A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-42 -20 Q0 -52 44 -14 M-48 4 Q-4 -30 48 10 M-40 28 Q4 -6 42 32 M-18 -46 Q14 0 -6 48 M16 -48 Q42 0 22 46\" stroke=\"#FFFFFF\" stroke-opacity=\"0.55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 30 Q70 60 60 70\" stroke=\"#D94A7A\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Do kursiyan",
+    "sub": "lachchhi banane ko",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(70 210) scale(0.7)\"><rect x=\"-58\" y=\"-290\" width=\"116\" height=\"180\" rx=\"14\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-70\" y=\"-120\" width=\"150\" height=\"22\" rx=\"8\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-58 -98 L-58 0 M68 -98 L68 0\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(230 210) scale(0.7)\"><rect x=\"-58\" y=\"-290\" width=\"116\" height=\"180\" rx=\"14\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-70\" y=\"-120\" width=\"150\" height=\"22\" rx=\"8\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-58 -98 L-58 0 M68 -98 L68 0\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 30) scale(1)\"><ellipse cx=\"-5\" cy=\"-7.5\" rx=\"85\" ry=\"26\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-3\" cy=\"-4.5\" rx=\"82\" ry=\"28\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-1\" cy=\"-1.5\" rx=\"79\" ry=\"30\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"1\" cy=\"1.5\" rx=\"76\" ry=\"32\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"3\" cy=\"4.5\" rx=\"73\" ry=\"34\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"5\" cy=\"7.5\" rx=\"70\" ry=\"36\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"0\" rx=\"93\" ry=\"42\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" opacity=\"0.5\"/><path d=\"M-12 -40 L-4 -48 L6 -38\" stroke=\"#2B1B2E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Thaali, chammach",
+    "sub": "Ulta bolne ko",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(130 115) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"90\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"62\" ry=\"62\" fill=\"#E4E8EE\" stroke=\"#9AA3AF\" stroke-width=\"4\"/><path d=\"M-40 -30 Q-20 -50 10 -52\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+     },
+     {
+      "k": "spoon",
+      "x": 225,
+      "y": 90,
+      "s": 0.7,
+      "rot": 30
+     }
+    ]
+   },
+   {
+    "label": "Phone timer",
+    "sub": "3 minute",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) scale(1.1)\"><rect x=\"-46\" y=\"-84\" width=\"92\" height=\"168\" rx=\"16\" fill=\"#2B1B2E\"/><rect x=\"-38\" y=\"-72\" width=\"76\" height=\"144\" rx=\"10\" fill=\"#FFF4F7\"/><text x=\"0\" y=\"8\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E8458B\">3:00</text><circle cx=\"0\" cy=\"-40\" r=\"14\" fill=\"none\" stroke=\"#E8458B\" stroke-width=\"4\"/><path d=\"M0 -40 L0 -50 M0 -40 L8 -36\" stroke=\"#E8458B\" stroke-width=\"3\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Gola kholo, lachchhi banao",
+   "body": "Har team apna gola do kursiyon pe 30 chakkar lapetke khole.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M60 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(250 640) scale(1.1)\"><rect x=\"-58\" y=\"-290\" width=\"116\" height=\"180\" rx=\"14\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-70\" y=\"-120\" width=\"150\" height=\"22\" rx=\"8\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-58 -98 L-58 0 M68 -98 L68 0\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(690 640) scale(1.1)\"><rect x=\"-58\" y=\"-290\" width=\"116\" height=\"180\" rx=\"14\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-70\" y=\"-120\" width=\"150\" height=\"22\" rx=\"8\" fill=\"#C98B5A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-58 -98 L-58 0 M68 -98 L68 0\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(470 360) scale(1)\"><ellipse cx=\"-5\" cy=\"-7.5\" rx=\"230\" ry=\"26\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-3\" cy=\"-4.5\" rx=\"227\" ry=\"28\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-1\" cy=\"-1.5\" rx=\"224\" ry=\"30\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"1\" cy=\"1.5\" rx=\"221\" ry=\"32\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"3\" cy=\"4.5\" rx=\"218\" ry=\"34\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"5\" cy=\"7.5\" rx=\"215\" ry=\"36\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"0\" rx=\"238\" ry=\"42\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" opacity=\"0.5\"/><path d=\"M-12 -40 L-4 -48 L6 -38\" stroke=\"#2B1B2E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(470 560) scale(0.7)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#D94A7A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-42 -20 Q0 -52 44 -14 M-48 4 Q-4 -30 48 10 M-40 28 Q4 -6 42 32 M-18 -46 Q14 0 -6 48 M16 -48 Q42 0 22 46\" stroke=\"#FFFFFF\" stroke-opacity=\"0.55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 470,
+     "y1": 500,
+     "x2": 470,
+     "y2": 420,
+     "color": "pink",
+     "w": 8
+    },
+    {
+     "k": "text",
+     "x": 470,
+     "y": 230,
+     "text": "30 chakkar",
+     "size": 52,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "title": "Ek lady khoonti banegi",
+   "body": "Woh dono haath aage karke lachchhi pakdegi. Mummy wale din yaad?",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M60 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 300,
+     "y": 400,
+     "s": 2.4,
+     "color": "yel",
+     "label": "Khoonti"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(300 472) scale(1)\"><ellipse cx=\"-5\" cy=\"-7.5\" rx=\"228\" ry=\"26\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-3\" cy=\"-4.5\" rx=\"225\" ry=\"28\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-1\" cy=\"-1.5\" rx=\"222\" ry=\"30\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"1\" cy=\"1.5\" rx=\"219\" ry=\"32\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"3\" cy=\"4.5\" rx=\"216\" ry=\"34\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"5\" cy=\"7.5\" rx=\"213\" ry=\"36\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"0\" rx=\"236\" ry=\"42\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" opacity=\"0.5\"/><path d=\"M-12 -40 L-4 -48 L6 -38\" stroke=\"#2B1B2E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "hand",
+     "x": 60,
+     "y": 472,
+     "rot": 0,
+     "s": 1.32
+    },
+    {
+     "k": "hand",
+     "x": 540,
+     "y": 472,
+     "rot": 0,
+     "s": 1.32
+    },
+    {
+     "k": "text",
+     "x": 740,
+     "y": 260,
+     "text": "Haath seedhe,",
+     "size": 46,
+     "color": "ink"
+    },
+    {
+     "k": "text",
+     "x": 740,
+     "y": 320,
+     "text": "hilana mana!",
+     "size": 46,
+     "color": "#E63946"
+    }
+   ]
+  },
+  {
+   "title": "Paanch chakkar, phir pass",
+   "body": "Baaki line mein. Har lady 5 chakkar lapete, gola aage de.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 130,
+     "y": 440,
+     "s": 1.4,
+     "color": "yel",
+     "label": "Khoonti"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(130 482) scale(1)\"><ellipse cx=\"-5\" cy=\"-7.5\" rx=\"133\" ry=\"26\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-3\" cy=\"-4.5\" rx=\"130\" ry=\"28\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"-1\" cy=\"-1.5\" rx=\"127\" ry=\"30\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"1\" cy=\"1.5\" rx=\"124\" ry=\"32\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"3\" cy=\"4.5\" rx=\"121\" ry=\"34\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"5\" cy=\"7.5\" rx=\"118\" ry=\"36\" fill=\"none\" stroke=\"#D94A7A\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"0\" rx=\"141\" ry=\"42\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"3\" opacity=\"0.5\"/><path d=\"M-12 -40 L-4 -48 L6 -38\" stroke=\"#2B1B2E\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "hand",
+     "x": -10,
+     "y": 482,
+     "rot": 0,
+     "s": 0.77
+    },
+    {
+     "k": "hand",
+     "x": 270,
+     "y": 482,
+     "rot": 0,
+     "s": 0.77
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M260 485 Q320 507.5 380 470\" stroke=\"#D94A7A\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 400,
+     "y": 440,
+     "s": 1.4,
+     "color": "pink",
+     "label": "1"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(400 470) scale(0.6)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#D94A7A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-42 -20 Q0 -52 44 -14 M-48 4 Q-4 -30 48 10 M-40 28 Q4 -6 42 32 M-18 -46 Q14 0 -6 48 M16 -48 Q42 0 22 46\" stroke=\"#FFFFFF\" stroke-opacity=\"0.55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "person",
+     "x": 600,
+     "y": 440,
+     "s": 1.4,
+     "color": "green",
+     "label": "2"
+    },
+    {
+     "k": "person",
+     "x": 800,
+     "y": 440,
+     "s": 1.4,
+     "color": "blue",
+     "label": "3"
+    },
+    {
+     "k": "arrow",
+     "x1": 450,
+     "y1": 300,
+     "x2": 560,
+     "y2": 300,
+     "color": "pink",
+     "w": 8
+    },
+    {
+     "k": "arrow",
+     "x1": 650,
+     "y1": 300,
+     "x2": 760,
+     "y2": 300,
+     "color": "pink",
+     "w": 8
+    },
+    {
+     "k": "text",
+     "x": 400,
+     "y": 230,
+     "text": "1 2 3 4 5",
+     "size": 40,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "title": "Thaali baji? Gola ulta!",
+   "body": "Host thaali bajaye aur \"Ulta!\" bole, gola peeche wapas jaaye.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 150,
+     "y": 420,
+     "s": 1.5,
+     "color": "yel",
+     "label": "Host"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(300 330) scale(0.7)\"><ellipse cx=\"0\" cy=\"0\" rx=\"90\" ry=\"90\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"62\" ry=\"62\" fill=\"#E4E8EE\" stroke=\"#9AA3AF\" stroke-width=\"4\"/><path d=\"M-40 -30 Q-20 -50 10 -52\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "spoon",
+     "x": 330,
+     "y": 250,
+     "s": 0.6,
+     "rot": -40
+    },
+    {
+     "k": "text",
+     "x": 220,
+     "y": 170,
+     "text": "Ulta!",
+     "size": 72,
+     "color": "#E63946"
+    },
+    {
+     "k": "person",
+     "x": 520,
+     "y": 440,
+     "s": 1.4,
+     "color": "pink",
+     "label": "2"
+    },
+    {
+     "k": "person",
+     "x": 760,
+     "y": 440,
+     "s": 1.4,
+     "color": "green",
+     "label": "3"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(760 470) scale(0.6)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#D94A7A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-42 -20 Q0 -52 44 -14 M-48 4 Q-4 -30 48 10 M-40 28 Q4 -6 42 32 M-18 -46 Q14 0 -6 48 M16 -48 Q42 0 22 46\" stroke=\"#FFFFFF\" stroke-opacity=\"0.55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 700,
+     "y1": 300,
+     "x2": 580,
+     "y2": 300,
+     "color": "red",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "title": "3 minute, sabse bada gola",
+   "body": "Timer khatam. Sabse bada aur kasa gola, wahi team jeeti.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M60 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(200 560) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#2F8FB3\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-42 -20 Q0 -52 44 -14 M-48 4 Q-4 -30 48 10 M-40 28 Q4 -6 42 32 M-18 -46 Q14 0 -6 48 M16 -48 Q42 0 22 46\" stroke=\"#FFFFFF\" stroke-opacity=\"0.55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(450 520) scale(1.6)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#D94A7A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-42 -20 Q0 -52 44 -14 M-48 4 Q-4 -30 48 10 M-40 28 Q4 -6 42 32 M-18 -46 Q14 0 -6 48 M16 -48 Q42 0 22 46\" stroke=\"#FFFFFF\" stroke-opacity=\"0.55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(720 580) scale(0.7)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#F2B233\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-42 -20 Q0 -52 44 -14 M-48 4 Q-4 -30 48 10 M-40 28 Q4 -6 42 32 M-18 -46 Q14 0 -6 48 M16 -48 Q42 0 22 46\" stroke=\"#FFFFFF\" stroke-opacity=\"0.55\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "tick",
+     "x": 450,
+     "y": 330,
+     "s": 1.1
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(840 250) scale(1)\"><rect x=\"-46\" y=\"-84\" width=\"92\" height=\"168\" rx=\"16\" fill=\"#2B1B2E\"/><rect x=\"-38\" y=\"-72\" width=\"76\" height=\"144\" rx=\"10\" fill=\"#FFF4F7\"/><text x=\"0\" y=\"8\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E8458B\">0:00</text><circle cx=\"0\" cy=\"-40\" r=\"14\" fill=\"none\" stroke=\"#E8458B\" stroke-width=\"4\"/><path d=\"M0 -40 L0 -50 M0 -40 L8 -36\" stroke=\"#E8458B\" stroke-width=\"3\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 450,
+     "y": 220,
+     "text": "Jeet!",
+     "size": 60,
+     "color": "green"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Sabse bada gola, wahi jeeti",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Paanch se zyada chakkar?",
+     "Gola pichhli lady ko wapas."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Gola gira aur khul gaya?",
+     "Pehle wahi phir se lapeto."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Khoonti ne haath hilaye?",
+     "Team 10 second ruk jaaye."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "3 minute mein sabse bada,",
+     "kasa gola, wahi team jeeti."
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Khoonti aankh band rakhe,",
+    "bas haath seedhe."
+   ],
+   [
+    "Lapetne wali ladies",
+    "sirf ek haath se ghumaayein."
+   ],
+   [
+    "\"Badlo!\" pe khoonti aur",
+    "gola wali jagah badlein."
+   ]
+  ],
+  "tip": "Lachchhi ko do jagah dhaage se baandh do, ulajhegi nahi."
+ },
+ "comment_hint": "kiska gola?",
+ "caption": "Unn ki lachchhi ek lady ke haathon pe, baaki 5 chakkar lapetke gola aage... aur thaali baji toh \"Ulta!\" Bachpan mein aap kiske liye haath aage karke unn pakadti thi?",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#wintergames",
+  "#unnkagola"
+ ],
+ "web": {
+  "title": "Unn Ka Gola: Wool Ball Relay Kitty Party Game Rules",
+  "description": "Unn Ka Gola is a winter kitty party relay: teams wind a loose skein of wool into a ball, 5 turns each, and pass back on \"Ulta!\". Rules, tips and FAQ.",
+  "intro": "Unn Ka Gola is a team relay kitty party game where one lady holds a loose skein of wool (lachchhi) on her wrists, like we all did for our mothers in winter, and her teammates take turns winding it into a ball, exactly 5 turns each before passing it on. The team with the biggest, tightest ball when the 3-minute timer ends wins. The twist: whenever the host bangs a steel thaali and shouts \"Ulta!\", the ball must travel back the other way down the line, and a dropped ball that rolls away and unwinds has to be wound up again first. All you need is a ball of wool per team, two chairs, a thaali and a phone timer.",
+  "players": "8 to 20",
+  "time": "10 to 15 minutes",
+  "materials": [
+   "One ball of wool per team (any colour, thick wool is easiest)",
+   "Two chairs to make the skein",
+   "A steel thaali and a spoon for the host",
+   "A phone timer",
+   "Optional: a small prize for the winning team"
+  ],
+  "steps": [
+   "Make teams of 4 or 5 ladies. Each team turns its ball of wool into a loose skein (lachchhi) by wrapping it about 30 times around the backs of two chairs set a metre apart, then lifting the loop off.",
+   "One lady in each team becomes the \"khoonti\": she holds the skein stretched open on both wrists, arms forward, and must keep her hands still.",
+   "The rest of the team stands in a line next to her. The first lady finds the loose end and winds it into a ball, exactly 5 turns, then passes the ball to the next lady, who winds 5 turns and passes on. At the end of the line the ball comes back to the first lady.",
+   "The host starts a 3-minute timer. Whenever she bangs the steel thaali and shouts \"Ulta!\", every team must reverse the direction of passing, so the ball goes back down the line.",
+   "If the ball falls and rolls away, the wool that came off must be wound back before the team can carry on.",
+   "When the timer ends everyone stops. The host compares the balls: the biggest and tightest ball wins. A team that finishes the whole skein first wins straight away."
+  ],
+  "rules": [
+   "Exactly 5 turns per lady: more than 5 and the ball goes back to the previous lady.",
+   "The khoonti keeps her hands still; if she moves them, her team stops for 10 seconds.",
+   "A dropped ball must be wound back up before the team continues.",
+   "On \"Ulta!\" the passing direction reverses at once.",
+   "The biggest, tightest ball after 3 minutes wins."
+  ],
+  "variations": [
+   "Blindfold khoonti: the lady holding the skein keeps her eyes closed and only keeps her hands steady.",
+   "One-hand round: the winders may use only one hand to turn the wool.",
+   "\"Badlo!\" call: the khoonti swaps places with the lady holding the ball.",
+   "Dupatta rope version: no wool at home? Tie old dupattas end to end and wind them into a ball.",
+   "Best of 3: play three rounds with different khoontis and add up the wins."
+  ],
+  "tips": [
+   "Tie the skein loosely in two places with a short piece of thread so it does not tangle while you lift it off the chairs.",
+   "Use thick wool; thin yarn knots quickly and slows the game.",
+   "Keep the teams a little apart so balls from different teams do not roll into each other.",
+   "Call \"Ulta!\" more often in the last minute for the biggest laughs.",
+   "Film the moment a ball drops and rolls across the floor; it is the funniest part of the game."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Unn Ka Gola?",
+    "a": "It works for 8 to 20 ladies split into teams of 4 or 5. Each team needs one khoonti and at least 3 winders."
+   },
+   {
+    "q": "What do you need to play Unn Ka Gola?",
+    "a": "One ball of wool per team, two chairs to make the skeins, a steel thaali and spoon for the host, and a phone timer."
+   },
+   {
+    "q": "What is a lachchhi or skein of wool?",
+    "a": "It is wool wound in a big loose loop instead of a ball. Wrap a ball about 30 times around two chair backs and lift it off, and you have one."
+   },
+   {
+    "q": "Is Unn Ka Gola a good winter kitty party game?",
+    "a": "Yes. Wool is out in every home in December and January, and most ladies remember holding a skein for their mother, so it brings back sweet memories."
+   },
+   {
+    "q": "How long does Unn Ka Gola take?",
+    "a": "One round is 3 minutes plus a minute to set up. Three rounds with different khoontis take about 10 to 15 minutes."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Unn Ka Gola",
+  "gameSay": "ऊन का गोला",
+  "logline": "Ruhi explains Unn Ka Gola step by step while the gang plays it: one lady holds a skein of wool on her wrists, the team winds it into a ball 5 turns each, and on the thaali bang \"Ulta!\" the ball goes back down the line.",
+  "experiment": {
+   "hook": "question hook like KGI-041, 043 and 048, about a picture every Indian woman remembers: \"kal kitty mein Tanya haath aage karke kyun khadi thi?\"",
+   "variable": "topic: winter childhood nostalgia (holding the wool skein for mummy) in a team relay, with a dropped ball that rolls away as the action-shot fail, and a caption that asks for that memory",
+   "hypothesis": "a memory every viewer has lived (arms out, wool on the wrists) plus a visible growing ball keeps watched % above Present Ma'am (23%), and the memory question pulls more comments than a name question"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Myra",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Ruhi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Myra",
+      "text": "Ruhi, kal kitty mein Tanya haath aage karke kyun khadi thi?",
+      "say": "रूही, कल किटी में तान्या हाथ आगे करके क्यों खड़ी थी?"
+     },
+     {
+      "who": "Ruhi",
+      "text": "Unn Ka Gola khela tha! Main step by step batati hun.",
+      "say": "ऊन का गोला खेला था! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Unn, thaali aur timer"
+    },
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       400,
+       1300,
+       200,
+       200
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.4
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       620,
+       1330,
+       300,
+       160
+      ],
+      "at": 0.9
+     },
+     {
+      "need": 2,
+      "box": [
+       440,
+       1560,
+       220,
+       160
+      ],
+      "at": 1.4
+     },
+     {
+      "need": 3,
+      "box": [
+       720,
+       1540,
+       130,
+       180
+      ],
+      "at": 1.8
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.15,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.65,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 2.05,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.4,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Har team ko unn ka ek gola, aur host ko thaali aur timer.",
+      "say": "हर टीम को ऊन का एक गोला, और होस्ट को थाली और टाइमर।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Ek lady khoonti banegi"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       60,
+       1330,
+       340,
+       130
+      ],
+      "at": 0.8,
+      "ring": {
+       "at": 1.4
+      }
+     },
+     {
+      "need": 0,
+      "box": [
+       575,
+       1400,
+       120,
+       120
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       380,
+       1150,
+       140,
+       140
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Tanya",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1,
+      "poseAt": {
+       "at": 0.8,
+       "pose": "shrug"
+      }
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.8,
+      "name": "pop",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Ek lady dono haath aage karke unn ki lachchhi pakadti hai.",
+      "say": "एक लेडी दोनों हाथ आगे करके ऊन की लच्छी पकड़ती हे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Paanch chakkar, phir pass"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       60,
+       1330,
+       340,
+       130
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       575,
+       1400,
+       120,
+       120
+      ],
+      "ring": {
+       "at": 0.5
+      }
+     },
+     {
+      "need": 2,
+      "box": [
+       380,
+       1150,
+       140,
+       140
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Tanya",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "smirk"
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "o"
+     }
+    ],
+    "pops": [
+     {
+      "text": "1",
+      "x": 640,
+      "y": 1320,
+      "at": 0.5,
+      "color": "blue"
+     },
+     {
+      "text": "2",
+      "x": 680,
+      "y": 1270,
+      "at": 0.9,
+      "color": "blue"
+     },
+     {
+      "text": "3",
+      "x": 720,
+      "y": 1220,
+      "at": 1.3,
+      "color": "blue"
+     },
+     {
+      "text": "4",
+      "x": 760,
+      "y": 1170,
+      "at": 1.7,
+      "color": "blue"
+     },
+     {
+      "text": "5",
+      "x": 800,
+      "y": 1120,
+      "at": 2.1,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "tick",
+      "vol": 0.35
+     },
+     {
+      "at": 0.9,
+      "name": "tick",
+      "vol": 0.35
+     },
+     {
+      "at": 1.3,
+      "name": "tick",
+      "vol": 0.35
+     },
+     {
+      "at": 1.7,
+      "name": "tick",
+      "vol": 0.35
+     },
+     {
+      "at": 2.1,
+      "name": "ding",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Baaki ladies paanch paanch chakkar lapetkar gola aage deti hain.",
+      "say": "बाकी लेडीज़ पाँच पाँच चक्कर लपेटकर गोला आगे देती हें।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       60,
+       1330,
+       340,
+       130
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       575,
+       1400,
+       120,
+       120
+      ],
+      "grab": {
+       "who": "Aditi",
+       "at": 0.4
+      }
+     },
+     {
+      "need": 2,
+      "box": [
+       380,
+       1150,
+       140,
+       140
+      ]
+     }
+    ],
+    "focus": {
+     "x": 700,
+     "y": 1300,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Tanya",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "smirk"
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 0.35,
+       "pose": "wave",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Pass!",
+      "x": 820,
+      "y": 1060,
+      "at": 0.6,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 0.7,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 1.2,
+      "name": "clap",
+      "vol": 0.35
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Thaali baji? Gola ulta!"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       60,
+       1330,
+       340,
+       130
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       575,
+       1400,
+       120,
+       120
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       380,
+       1150,
+       140,
+       140
+      ],
+      "ring": {
+       "at": 0.5
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "open",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Tanya",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "o"
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "shrug",
+      "mouth": "o"
+     }
+    ],
+    "pops": [
+     {
+      "text": "Ulta!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.5,
+      "color": "red"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.45,
+      "name": "ding",
+      "vol": 0.5
+     },
+     {
+      "at": 0.6,
+      "name": "chimes",
+      "vol": 0.45
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Host thaali bajakar Ulta bole, toh gola peeche wapas jaata hai.",
+      "say": "होस्ट थाली बजाकर उल्टा बोले, तो गोला पीछे वापस जाता हे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       60,
+       1330,
+       340,
+       130
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       420,
+       1520,
+       110,
+       110
+      ],
+      "ring": {
+       "at": 0.4
+      }
+     },
+     {
+      "need": 2,
+      "box": [
+       380,
+       1150,
+       140,
+       140
+      ]
+     }
+    ],
+    "focus": {
+     "x": 480,
+     "y": 1450,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "prop": "phone"
+     },
+     {
+      "name": "Tanya",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "shrug",
+      "mouth": "o",
+      "poseAt": {
+       "at": 0.6,
+       "pose": "facepalm",
+       "mouth": "flat"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Gola gira!",
+      "x": 520,
+      "y": 1300,
+      "at": 0.4,
+      "color": "red"
+     },
+     {
+      "text": "Phir lapeto!",
+      "x": 560,
+      "y": 1200,
+      "at": 1.2,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 900,
+      "y": 1080,
+      "at": 0.9
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.35,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 0.8,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.4,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Sabse bada gola, wahi jeeti"
+    },
+    "confetti": 0.3,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       60,
+       1330,
+       340,
+       130
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       560,
+       1340,
+       170,
+       170
+      ],
+      "ring": {
+       "at": 0.6
+      }
+     },
+     {
+      "need": 3,
+      "box": [
+       760,
+       1150,
+       110,
+       150
+      ]
+     }
+    ],
+    "chip": "TANYA KI TEAM JEETI",
+    "chipY": 640,
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Tanya",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Aditi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Teen minute baad sabse bada aur kasa gola, wahi team jeetegi.",
+      "say": "तीन मिनट बाद सबसे बड़ा और कसा गोला, वही टीम जीतेगी।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Myra",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Ruhi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Myra",
+      "text": "Wah, mummy yaad aa gayi! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "वाह, मम्मी याद आ गई! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
