@@ -19885,6 +19885,155 @@
       "idea": "Theme of the day reel: Kohra, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
       "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-08.json",
       "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/kohra/v1/call_03.m4a"
+    },
+    {
+      "id": "KG-2026-12-08-a",
+      "created": "2026-12-08",
+      "title": "Chhutti ka homework, 4 type!",
+      "format": "Types-of: Shruti names the 4 types of mummy the day the winter holiday homework lands on the school app, a TYPE n/4 chip that moves every shot, each type a small exchange with a reaction, and the host is type 4",
+      "hook": "",
+      "cast": [
+        "Shruti",
+        "Tina",
+        "Megha",
+        "Tanya"
+      ],
+      "caption": "Chhuttiyon ka homework aate hi har kitty mein yeh 4 mummy pakka milti hain. Aap kaunsi ho? 1, 2, 3 ya 4? Tag the one painting Saturn at 11 baje raat!",
+      "status": "queued",
+      "idea": "At Tanya's Housie kitty the school app sends the winter holiday homework: Tina has already printed and laminated it, Megha has handed the solar system model to the stationery shop uncle, Shruti admits she will remember on 14 January at night, and the host Tanya has stopped the Housie cage to paint Saturn herself before even telling her son.",
+      "beats": "hook: homework ping, Tina \"Mera toh ho bhi gaya\" / esc: type 1 Tina printed and laminated on day one; type 2 Megha's stationery uncle, who got an A plus last year; type 3 Shruti, 14 January ki raat / turn: the cage has stopped, Tanya is painting Saturn on a Housie ball / button: her son does not know yet, \"Mera toh ho bhi gaya!\" flipped from smug to mummy-did-it",
+      "experiment": {
+        "type": "types-of",
+        "hook": "Housie cage on the table, Shruti's phone pings with the school app: \"Lo! Chhuttiyon ka homework aa gaya!\" and Tina, already holding a laminated file, cuts in: \"Mera toh ho bhi gaya.\" chip CHHUTTI KA HOMEWORK: 4 TYPE MUMMY",
+        "variable": "a types-of on the very day a real worry lands (school holiday homework notice), with the host as type 4 and the button throwing type 1's smug opening line back in a new meaning (\"Mera toh ho bhi gaya\")",
+        "hypothesis": "types-of tied to what mothers are living this week gave our best shares (pre-boards: 11) and saves (winter: 5); the holiday homework day plus \"Aap kaunsi mummy ho?\" should keep skip under 33%, watched above 38% at about 40 s, and bring 6+ shares as mothers tag the friend who paints the model herself"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Lo! Chhuttiyon ka homework aa gaya!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Mera toh ho bhi gaya.",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aaj hi toh aaya!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Darling, print bhi, laminate bhi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Megha, solar system model?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Stationery wale uncle bana rahe hain.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Haaw, sach?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Pichhle saal unhe A plus mila tha!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Aur Shruti, tum?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Main? 14 January ki raat ko.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Tanya! Number bolo na, cage kyun ruka?",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ek minute! Saturn ki ring sookh rahi hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Bete ko pata hai?",
+          "beat": "button"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Abhi bataya hi nahi. Mera toh ho bhi gaya!",
+          "beat": "button"
+        }
+      ],
+      "duration": 36.39,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 4,
+        "shareable": 5,
+        "total": 53,
+        "notes": "Type types-of: the last 4 gang reels were countdown (12-07-b), sitcom (12-07-a), door-arrivals (12-06-b) and meme-format (12-06-a); LEARNINGS asks for types-of tied to the week every 2nd or 3rd reel (last one 12-05-b) and it holds our shares record. Lead Shruti (last reel's lead was Tanya), in 6 of 8 shots; 4 characters in all, max 2 a shot. Bank idea 2026-12-08 (holiday homework mummies) adapted: Shruti narrates and is honestly type 3, Tanya the host is type 4 because the host type won before, and the gag lands on a Housie ball painted as Saturn so the twist is see-it and stays on the kitty table. Human pass: every line answers the one before (aa gaya / ho bhi gaya; Aaj hi toh aaya / print bhi, laminate bhi; Haaw, sach? / A plus mila tha; Aur Shruti, tum? / Main?), real details (school app, laminate, stationery wale uncle, 14 January ki raat, cage ruka). Endings tried: Tanya's son walks in and says the model is wrong (needs a 5th character, explains), Megha asks Tanya's uncle's number (side joke), Tanya has not told her son and throws Tina's line back (kept: mirrors the opening, the loop lands on \"ho bhi gaya\"). Three punchlines. About 76 words, 8 shots, no silenceBefore, about 40 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-08-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-08-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-08-a-board.jpg",
+      "queue_id": "533bd56c-453d-485c-94af-2940de755056",
+      "scheduled_ist": "2026-12-08 13:22",
+      "yt_id": "4nd3L0JA4-Q",
+      "yt_url": "https://youtube.com/shorts/4nd3L0JA4-Q",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
