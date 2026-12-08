@@ -20034,6 +20034,162 @@
       "idea": "Theme of the day reel: Kohra, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
       "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-08.json",
       "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/kohra/v1/call_03.m4a"
+    },
+    {
+      "id": "KG-2026-12-08-b",
+      "created": "2026-12-08",
+      "title": "Perfect photo, host gayab!",
+      "format": "Photo attempts: Christmas kitty group photo on a real phone camera screen, a TAKE chip that jumps 1, 2, 9, 10, one friend ruins each take, and the perfect take has everyone except the host who set the timer",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Myra",
+        "Megha",
+        "Tanya"
+      ],
+      "caption": "Das retake ke baad perfect photo aati hai, aur usme wahi nahi hoti jisne timer lagaya tha. Aapki kitty ki group photo kitne retake mein aati hai? Tag your Tanya!",
+      "status": "queued",
+      "idea": "Tanya wants one Christmas group photo on a 10 second timer; Ruhi blinks, Myra checks her lipstick, Megha is mid-samosa, and when take 10 is finally perfect, Tanya is still running back from the phone.",
+      "beats": "hook: take 1 flash, Ruhi blinks, Tanya shouts from the phone / setup: last one, 10 second timer; Myra: aap bhi aana; Tanya: daud ke aaungi / esc: take 2 Myra checks lipstick; take 9 Megha mid-samosa; Tanya: nau photo, koi nahi hilega / turn: take 10 perfect, Tanya half out of frame, focus box: Tanya kahan hai? / button: Tanya: ek aur, last wali (mirrors her setup line) / ALL: Nahi!",
+      "experiment": {
+        "type": "photo-attempts",
+        "hook": "Mid-action: a phone camera screen flashes on take 1, Ruhi's eyes are shut, chip GROUP PHOTO: TAKE 1, and Tanya's voice from behind the phone: 'Ruhi! Phir aankh band?'",
+        "variable": "photo-attempts (last tried on KG-2026-10-28-b, before the chip, dressed-set and length rules) rebuilt with the door-reel winners' tools: a TAKE chip that moves every shot, a host with one want, one ruin per take, and a see-it twist (the host half out of the perfect frame); Christmas group photo season, 66 words, 9 shots",
+        "hypothesis": "every group has a photo that takes 10 retakes and a friend who sets the timer and misses it, so skip under 32%, watched above 45% and 2+ shares from women tagging the friend who always holds the phone"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ruhi! Phir aankh band?",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Flash se jhapak gayi!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Last wali, sach mein. Das second ka timer!",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Didi, aap bhi aana!",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haan, daud ke aaungi!",
+          "beat": "setup"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Myra! Camera idhar hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Lipstick dekh rahi thi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Megha, samosa abhi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Bas ek, cheat day hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Nau photo ho gayi! Ab koi nahi hilega.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Wah! Sab ki aankh khuli!",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Sabse best photo!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aur Tanya kahan hai?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Achha, ek aur. Last wali!",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "ALL",
+          "line": "Nahi!",
+          "beat": "button"
+        }
+      ],
+      "duration": 33.07,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type photo-attempts: the last four gang reels were types-of (12-08-a), countdown (12-07-b), sitcom (12-07-a) and door-arrivals (12-06-b), so door is out this run. photo-attempts was only tried once, in October before the chip and length rules, so it gets a fair re-test with the winning tools. Bank idea used: the Christmas group photo retakes on a timer (score 8, added 2026-12-06), adapted: Santa caps and the dabba stack cannot be drawn yet (wishlist), so red fairy lights and the CHRISTMAS KITTY banner carry the season; Shruti's slipping cap became Megha mid-samosa, which uses her catchphrase and reads in one frame. Lead Tanya (last reel was Shruti-led); 4 characters, max 3 a shot. Game: ordinary (Ruhi blinks at the flash), ordinary (Myra checks her lipstick in her own phone), absurd (take 9, Megha with a samosa mid-photo, 'bas ek, cheat day'). The twist is a see-it reveal on the camera screen: the perfect take has the host half out of frame, and the focus box lands on her. Lines react to each other (aankh band / flash se jhapak gayi; aap bhi aana / daud ke aaungi; camera idhar / lipstick dekh rahi thi). Endings tried: (1) Tanya says she will crop herself in later, funny but needs the viewer to know cropping; (2) Ruhi grabs the phone to set the timer herself, so the joke would loop onto her, but it needs reasoning; (3) kept: Tanya repeats her own 'last wali' from shot 2 and the whole gang shouts NAHI, a mirror the viewer hears. Two-line shots at 8 words or fewer with hold 0.1, the silenceBefore line alone in its shot, no ellipses. 66 spoken words, 9 shots, about 38 s. Kind humour: the joke is retakes and the host, nobody's looks."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-08-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-08-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-08-b-board.jpg",
+      "queue_id": "ad1ecefb-e276-4589-a277-90918548518c",
+      "scheduled_ist": "2026-12-08 21:00",
+      "yt_id": "kluVkvj3oXY",
+      "yt_url": "https://youtube.com/shorts/kluVkvj3oXY",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
