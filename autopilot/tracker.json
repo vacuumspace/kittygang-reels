@@ -19872,21 +19872,6 @@
       }
     },
     {
-      "id": "TH-2026-12-08",
-      "created": "2026-12-08",
-      "title": "Kohra Housie night",
-      "format": "Theme Housie",
-      "theme": "kohra",
-      "story": "pov",
-      "variant": "pov-ek-number",
-      "hook": "POV: bas ek number door",
-      "cast": [],
-      "status": "failed",
-      "idea": "Theme of the day reel: Kohra, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
-      "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-08.json",
-      "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/kohra/v1/call_03.m4a"
-    },
-    {
       "id": "KG-2026-12-08-a",
       "created": "2026-12-08",
       "title": "Chhutti ka homework, 4 type!",
@@ -20034,6 +20019,21 @@
       "yt_id": "4nd3L0JA4-Q",
       "yt_url": "https://youtube.com/shorts/4nd3L0JA4-Q",
       "yt_privacy": "private"
+    },
+    {
+      "id": "TH-2026-12-08",
+      "created": "2026-12-08",
+      "title": "Kohra Housie night",
+      "format": "Theme Housie",
+      "theme": "kohra",
+      "story": "pov",
+      "variant": "pov-ek-number",
+      "hook": "POV: bas ek number door",
+      "cast": [],
+      "status": "failed",
+      "idea": "Theme of the day reel: Kohra, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
+      "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-08.json",
+      "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/kohra/v1/call_03.m4a"
     }
   ],
   "ideas": [
