@@ -1,0 +1,176 @@
+{
+ "title": "Manali ka raasta, Myra ki awaaz",
+ "format": "Kitty Gang navigation-voice on the Manali Ki Barf game: Myra reads the gang's Manali trip in the flat car navigation voice, every stop is a prize group, and Avika, lost as always, takes a wrong turn and wins the Maggi group",
+ "experiment": {
+  "format": "navigation-voice",
+  "hook": "Myra holding her phone up like a car navigation screen on the Manali Ki Barf home art, heartbeat and a ding at 0 s, mascot ball spinning above, chip 'MANALI TRIP: 3 STOP' pinned from the first frame, she says in a flat machine voice '500 meter baad, Manali ki barf.'",
+  "variable": "a machine voice viewers hear every day in the car (the navigation lady's 'meter baad' and 'recalculating') as the known voice, instead of a human host (TV, radio, railway, mummy), with 'STOP x/3' chips on a trip",
+  "hypothesis": "the navigation cadence is known word for word by every woman who sits in a car, and a hill trip is what they plan in December, so skip under 52% (best 45.2) and watched % above 22 (best 26) at about 17 s, with at least 1 share or tag from 'jo hamesha raasta bhool jaati hai'"
+ },
+ "idea": "Myra plays the car navigation voice on the gang's Manali trip: Tina finds the cable car too short, Megha asks the snowman's calories, Avika takes a wrong turn and the voice recalculates; on the game the call comes and Avika, lost at the Maggi point, wins the Maggi group.",
+ "beats": "hook: 500 meter baad, Manali ki barf / stop 1/3: Tina, Swiss wali lambi thi / stop 2/3: Megha, snowman ki calories / stop 3/3: Avika lost, recalculating / the call on the game / reveal: Maggi group is Avika's / turn: raasta bhooli, Maggi mil gayi / button: aapki manzil aa gayi hai",
+ "logline": "Myra narrates the gang's Manali trip like a car navigation voice, and Avika, who always gets lost, takes a wrong turn and wins the Maggi group.",
+ "game": "the flat navigation voice announces each stop and each friend ruins it in her own way",
+ "mute": [
+  "Myra holds her phone like a car screen on snowy Manali art, chip says Manali trip with 3 stops",
+  "Tina posing with her handbag, chip STOP 1/3 CABLE CAR",
+  "Megha with green juice staring at a snowman stop, chip STOP 2/3 SNOWMAN",
+  "Avika with car keys and a question mark, chip RECALCULATING",
+  "the Manali game calls a number, Maggi group 1 number left",
+  "the ticket marks it, chip says Maggi is Avika's, 50 points",
+  "Avika hops happily, she got lost into the win",
+  "Myra closes in the machine voice with Avika beside her, chip MANZIL: MAGGI POINT"
+ ],
+ "caption": "Har trip pe ek dost raasta bhoolti hai. Usko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": [
+  "#kittyparty",
+  "#housie",
+  "#tambola",
+  "#kittygang",
+  "#manali",
+  "#snowfall",
+  "#maggi",
+  "#kittypartygames"
+ ],
+ "ambience": {
+  "name": "crowd",
+  "vol": 0.06
+ },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "MANALI TRIP: 3 STOP",
+   "chipY": 1560,
+   "camera": "push",
+   "ball": { "n": 47, "x": 540, "y": 700, "size": 340, "revealAt": 99 },
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "phone", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "500 meter baad, Manali ki barf.", "say": "पाँच सौ मीटर बाद, मनाली की बर्फ़।", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "STOP 1/3: CABLE CAR",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tina", "x": 540, "y": 1780, "s": 2.2, "pose": "hips", "eyes": "side", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Darling, Swiss wali isse lambi thi.", "say": "डार्लिंग, स्विस वाली इससे लंबी थी।", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "STOP 2/3: SNOWMAN",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Megha", "x": 540, "y": 1780, "s": 2.2, "pose": "hold", "prop": "bottle", "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Snowman mein kitni calories hain?", "say": "स्नोमैन में कितनी कैलोरीज़ हैं?", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.4 },
+    { "at": 0.4, "name": "boing", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "STOP 3/3: RECALCULATING...",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Avika", "x": 330, "y": 1780, "s": 2.0, "pose": "hold", "prop": "keys", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Myra", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "stickers": [
+    { "kind": "question", "x": 330, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Avika", "text": "Main kahan hoon? Sab safed hai!", "say": "मैं कहाँ हूँ? सब सफ़ेद है!", "beat": "escalation" },
+    { "who": "Myra", "text": "Galat mod. Recalculating.", "say": "गलत मोड़। रीकैलकुलेटिंग।", "gap": 0.3, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "scratch", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 47,
+   "dab": true,
+   "dur": 1.6,
+   "music": false,
+   "chip": "MAGGI GROUP: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "MAGGI: AVIKA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "GALAT MOD, SAHI MAGGI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Avika", "x": 540, "y": 1780, "s": 2.3, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "spark", "x": 800, "y": 960, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Avika", "text": "Raasta bhooli, Maggi point mil gaya!", "say": "रास्ता भूली, मैगी पॉइंट मिल गया!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MANZIL: MAGGI POINT",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Avika", "x": 330, "y": 1780, "s": 2.0, "pose": "laughs", "eyes": "laugh", "mouth": "smile", "turn": 0.5 },
+    { "name": "Myra", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Aapki manzil aa gayi hai.", "say": "आपकी मंज़िल आ गई है।", "punch": true, "silenceBefore": true, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "ding", "vol": 0.5 },
+    { "at": 1.6, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
