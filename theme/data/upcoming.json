@@ -1,81 +1,6 @@
 {
- "updated": "2026-12-08T14:43:50.145Z",
+ "updated": "2026-12-08T21:28:56.467Z",
  "days": [
-  {
-   "date": "2026-12-08",
-   "day": "Tue, 8 Dec",
-   "times": [
-    "12:30 AM",
-    "12 PM",
-    "3 PM",
-    "4 PM",
-    "7 PM",
-    "9 PM",
-    "11 PM"
-   ],
-   "theme": {
-    "id": "kohra",
-    "name": "Kohra",
-    "pack": "themes/kohra/v1",
-    "sounds": "sounds/kohra/v1",
-    "colors": {
-     "accent": "#C8402E",
-     "accentDeep": "#8A2414",
-     "gameInk": "#FFFFFF"
-    },
-    "reactions": [
-     "fire",
-     "crazy",
-     "ghost",
-     "crying",
-     "love"
-    ],
-    "ticketGroups": [
-     {
-      "name": "Muffler",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Thermos",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Kulhad",
-      "points": 50,
-      "numbers": 3
-     },
-     {
-      "name": "Rajai",
-      "points": 50,
-      "numbers": 4
-     }
-    ],
-    "art": {
-     "home": [
-      "gh_3",
-      "gh_4",
-      "gh_0",
-      "gh_1",
-      "gh_2"
-     ],
-     "housie": [
-      "gs_1",
-      "gs_2",
-      "gs_0"
-     ],
-     "mascotBall": [
-      "sc_4",
-      "sc_0",
-      "sc_1",
-      "sc_2",
-      "sc_3"
-     ],
-     "particles": []
-    }
-   }
-  },
   {
    "date": "2026-12-09",
    "day": "Wed, 9 Dec",
@@ -223,6 +148,83 @@
       "gh_4",
       "gh_5",
       "gh_6"
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "day": "Fri, 11 Dec",
+   "times": [
+    "12:30 AM",
+    "12 PM",
+    "3 PM",
+    "4 PM",
+    "7 PM",
+    "9 PM",
+    "11 PM"
+   ],
+   "theme": {
+    "id": "alaavnight",
+    "name": "Alaav Night",
+    "pack": "themes/alaavnight/v1",
+    "sounds": "sounds/alaavnight/v2",
+    "colors": {
+     "accent": "#D9480F",
+     "accentDeep": "#8A2A06",
+     "gameInk": "#FFF6EE"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Alaav",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Moongfali",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Rewri",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Shakarkandi",
+      "points": 50,
+      "numbers": 3
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_2",
+      "gh_3",
+      "gh_0",
+      "gh_1"
+     ],
+     "housie": [
+      "gs_1",
+      "gs_2",
+      "gs_0"
+     ],
+     "mascotBall": [
+      "sc_0",
+      "sc_1",
+      "sc_2"
+     ],
+     "particles": [
+      "gh_4",
+      "gh_5",
+      "gh_6",
+      "fx_6"
      ]
     }
    }
