@@ -1,0 +1,745 @@
+{
+  "id": "KG-2026-12-08-b",
+  "title": "Perfect photo, host gayab!",
+  "format": "Photo attempts: Christmas kitty group photo on a real phone camera screen, a TAKE chip that jumps 1, 2, 9, 10, one friend ruins each take, and the perfect take has everyone except the host who set the timer",
+  "idea": "Tanya wants one Christmas group photo on a 10 second timer; Ruhi blinks, Myra checks her lipstick, Megha is mid-samosa, and when take 10 is finally perfect, Tanya is still running back from the phone.",
+  "logline": "Tanya keeps retaking the Christmas kitty group photo because a friend ruins every take, and the one perfect photo has everyone in it except Tanya.",
+  "game": "every take one friend ruins the photo, and Tanya shouts at her from behind the phone",
+  "experiment": {
+    "type": "photo-attempts",
+    "hook": "Mid-action: a phone camera screen flashes on take 1, Ruhi's eyes are shut, chip GROUP PHOTO: TAKE 1, and Tanya's voice from behind the phone: 'Ruhi! Phir aankh band?'",
+    "variable": "photo-attempts (last tried on KG-2026-10-28-b, before the chip, dressed-set and length rules) rebuilt with the door-reel winners' tools: a TAKE chip that moves every shot, a host with one want, one ruin per take, and a see-it twist (the host half out of the perfect frame); Christmas group photo season, 66 words, 9 shots",
+    "hypothesis": "every group has a photo that takes 10 retakes and a friend who sets the timer and misses it, so skip under 32%, watched above 45% and 2+ shares from women tagging the friend who always holds the phone"
+  },
+  "mute": [
+    "chip GROUP PHOTO: TAKE 1: a phone camera flashes on Ruhi, Myra and Megha; Ruhi's eyes are shut; caption Ruhi! Phir aankh band?",
+    "chip TAKE 1: Tanya at the phone in the Christmas living room says last one, 10 second timer",
+    "chip TAKE 1: Myra asks her to come too, Tanya says she will run",
+    "chip TAKE 2: camera flash, Myra is looking at her own phone; she was checking her lipstick",
+    "chip TAKE 9: camera flash, Megha has a samosa in hand; bas ek, cheat day",
+    "chip TAKE 9: Tanya at the phone, hands on hips: nine photos, nobody moves now",
+    "chip TAKE 10: camera flash, Myra and Megha smiling perfectly, Tanya only half in the frame on the right, running; caption best photo",
+    "chip TAKE 10: the yellow focus box lands on half of Tanya at the edge; caption: and where is Tanya?",
+    "chip TAKE 11?: Tanya at the phone says one more, last one; everyone shouts NAHI and laughs"
+  ],
+  "beats": "hook: take 1 flash, Ruhi blinks, Tanya shouts from the phone / setup: last one, 10 second timer; Myra: aap bhi aana; Tanya: daud ke aaungi / esc: take 2 Myra checks lipstick; take 9 Megha mid-samosa; Tanya: nau photo, koi nahi hilega / turn: take 10 perfect, Tanya half out of frame, focus box: Tanya kahan hai? / button: Tanya: ek aur, last wali (mirrors her setup line) / ALL: Nahi!",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type photo-attempts: the last four gang reels were types-of (12-08-a), countdown (12-07-b), sitcom (12-07-a) and door-arrivals (12-06-b), so door is out this run. photo-attempts was only tried once, in October before the chip and length rules, so it gets a fair re-test with the winning tools. Bank idea used: the Christmas group photo retakes on a timer (score 8, added 2026-12-06), adapted: Santa caps and the dabba stack cannot be drawn yet (wishlist), so red fairy lights and the CHRISTMAS KITTY banner carry the season; Shruti's slipping cap became Megha mid-samosa, which uses her catchphrase and reads in one frame. Lead Tanya (last reel was Shruti-led); 4 characters, max 3 a shot. Game: ordinary (Ruhi blinks at the flash), ordinary (Myra checks her lipstick in her own phone), absurd (take 9, Megha with a samosa mid-photo, 'bas ek, cheat day'). The twist is a see-it reveal on the camera screen: the perfect take has the host half out of frame, and the focus box lands on her. Lines react to each other (aankh band / flash se jhapak gayi; aap bhi aana / daud ke aaungi; camera idhar / lipstick dekh rahi thi). Endings tried: (1) Tanya says she will crop herself in later, funny but needs the viewer to know cropping; (2) Ruhi grabs the phone to set the timer herself, so the joke would loop onto her, but it needs reasoning; (3) kept: Tanya repeats her own 'last wali' from shot 2 and the whole gang shouts NAHI, a mirror the viewer hears. Two-line shots at 8 words or fewer with hold 0.1, the silenceBefore line alone in its shot, no ellipses. 66 spoken words, 9 shots, about 38 s. Kind humour: the joke is retakes and the host, nobody's looks."
+  },
+  "cover": {
+    "shot": 6,
+    "at": 1,
+    "title": [
+      "Perfect photo aayi!",
+      "Bas host gayab"
+    ]
+  },
+  "caption": "Das retake ke baad perfect photo aati hai, aur usme wahi nahi hoti jisne timer lagaya tha. Aapki kitty ki group photo kitne retake mein aati hai? Tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#christmaskitty",
+    "#groupphoto",
+    "#decemberkitty"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "camera",
+      "banner": "CHRISTMAS KITTY",
+      "flash": true,
+      "chip": "GROUP PHOTO: TAKE 1",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 230,
+          "y": 1500,
+          "s": 1.55,
+          "turn": 0.3,
+          "pose": "relaxed",
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1500,
+          "s": 1.6,
+          "turn": 0,
+          "pose": "wave",
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Megha",
+          "x": 850,
+          "y": 1500,
+          "s": 1.55,
+          "turn": -0.3,
+          "pose": "hips",
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 3
+        },
+        {
+          "name": "Indoor plant",
+          "x": 980,
+          "y": 1700,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Ruhi! Phir aankh band?",
+          "say": "रूही! फिर आँख बंद?",
+          "beat": "hook"
+        },
+        {
+          "who": "Ruhi",
+          "text": "Flash se jhapak gayi!",
+          "say": "फ़्लैश से झपक गई!",
+          "beat": "hook",
+          "gap": 0.05
+        }
+      ],
+      "focus": [
+        230,
+        1150
+      ],
+      "hold": 0.1
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chip": "GROUP PHOTO: TAKE 1",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 30
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1740,
+          "s": 2.1,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 430,
+          "s": 2.6
+        },
+        {
+          "name": "Tea table",
+          "x": 540,
+          "y": 1880,
+          "s": 1.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Last wali, sach mein. Das second ka timer!",
+          "say": "लास्ट वाली, सच में। दस सेकंड का टाइमर!",
+          "beat": "setup"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.6,
+          "name": "tick",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chip": "GROUP PHOTO: TAKE 1",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 30
+      },
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 290,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "talkR",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 430,
+          "s": 2.6
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Didi, aap bhi aana!",
+          "say": "दीदी, आप भी आना!",
+          "beat": "setup"
+        },
+        {
+          "who": "Tanya",
+          "text": "Haan, daud ke aaungi!",
+          "say": "हाँ, दौड़ के आऊँगी!",
+          "beat": "setup",
+          "gap": 0.05
+        }
+      ],
+      "hold": 0.1
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "banner": "CHRISTMAS KITTY",
+      "flash": true,
+      "chip": "GROUP PHOTO: TAKE 2",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 230,
+          "y": 1500,
+          "s": 1.55,
+          "turn": 0.3,
+          "pose": "wave",
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1500,
+          "s": 1.6,
+          "turn": -0.6,
+          "pose": "hold",
+          "prop": "phone",
+          "eyes": "side",
+          "mouth": "o"
+        },
+        {
+          "name": "Megha",
+          "x": 850,
+          "y": 1500,
+          "s": 1.55,
+          "turn": -0.3,
+          "pose": "hips",
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 3
+        },
+        {
+          "name": "Indoor plant",
+          "x": 980,
+          "y": 1700,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Myra! Camera idhar hai!",
+          "say": "मायरा! कैमरा इधर है!",
+          "beat": "escalation"
+        },
+        {
+          "who": "Myra",
+          "text": "Lipstick dekh rahi thi!",
+          "say": "लिपस्टिक देख रही थी!",
+          "beat": "escalation",
+          "gap": 0.05
+        }
+      ],
+      "focus": [
+        540,
+        1150
+      ],
+      "hold": 0.1,
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 640,
+          "y": 900,
+          "at": 0.4,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "banner": "CHRISTMAS KITTY",
+      "flash": true,
+      "chip": "GROUP PHOTO: TAKE 9",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 230,
+          "y": 1500,
+          "s": 1.55,
+          "turn": 0.7,
+          "pose": "relaxed",
+          "eyes": "side",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1500,
+          "s": 1.6,
+          "turn": 0,
+          "pose": "wave",
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Megha",
+          "x": 850,
+          "y": 1500,
+          "s": 1.55,
+          "turn": -0.3,
+          "pose": "hold",
+          "prop": "bottle",
+          "eyes": "laugh",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 3
+        },
+        {
+          "name": "Indoor plant",
+          "x": 980,
+          "y": 1700,
+          "s": 1
+        },
+        {
+          "name": "Samosa plate",
+          "x": 850,
+          "y": 1560,
+          "s": 1.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Megha, samosa abhi?",
+          "say": "मेघा, समोसा अभी?",
+          "beat": "escalation"
+        },
+        {
+          "who": "Megha",
+          "text": "Bas ek, cheat day hai!",
+          "say": "बस एक, चीट डे है!",
+          "beat": "escalation",
+          "gap": 0.05,
+          "punch": true
+        }
+      ],
+      "focus": [
+        850,
+        1150
+      ],
+      "hold": 0.1,
+      "sfx": [
+        {
+          "at": 1.6,
+          "name": "laughv",
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chip": "GROUP PHOTO: TAKE 9",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 50
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1740,
+          "s": 2.1,
+          "pose": "hips",
+          "turn": 0,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 430,
+          "s": 2.6
+        },
+        {
+          "name": "Tea table",
+          "x": 540,
+          "y": 1880,
+          "s": 1.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Nau photo ho gayi! Ab koi nahi hilega.",
+          "say": "नौ फ़ोटो हो गई! अब कोई नहीं हिलेगा।",
+          "beat": "escalation"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 700,
+          "y": 860,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.8,
+          "name": "tick",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "banner": "CHRISTMAS KITTY",
+      "flash": true,
+      "chip": "GROUP PHOTO: TAKE 10",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 520,
+          "y": 1500,
+          "s": 1.6,
+          "turn": 0,
+          "pose": "wave",
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Megha",
+          "x": 800,
+          "y": 1500,
+          "s": 1.55,
+          "turn": -0.3,
+          "pose": "hips",
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Tanya",
+          "x": 1060,
+          "y": 1500,
+          "s": 1.55,
+          "pose": "wave",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "from": [
+            1300,
+            1500
+          ],
+          "moveAt": 0,
+          "moveDur": 0.5
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 3
+        },
+        {
+          "name": "Indoor plant",
+          "x": 980,
+          "y": 1700,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Wah! Sab ki aankh khuli!",
+          "say": "वाह! सब की आँख खुली!",
+          "beat": "turn"
+        },
+        {
+          "who": "Myra",
+          "text": "Sabse best photo!",
+          "say": "सबसे बेस्ट फ़ोटो!",
+          "beat": "turn",
+          "gap": 0.05
+        }
+      ],
+      "hold": 0.1,
+      "focus": [
+        520,
+        1150
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "footsteps",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "banner": "CHRISTMAS KITTY",
+      "flash": false,
+      "chip": "GROUP PHOTO: TAKE 10",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 420,
+          "y": 1500,
+          "s": 1.6,
+          "turn": 0,
+          "pose": "wave",
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Megha",
+          "x": 720,
+          "y": 1500,
+          "s": 1.55,
+          "turn": -0.3,
+          "pose": "hips",
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Tanya",
+          "x": 1060,
+          "y": 1500,
+          "s": 1.55,
+          "pose": "wave",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 3
+        },
+        {
+          "name": "Indoor plant",
+          "x": 980,
+          "y": 1700,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Aur Tanya kahan hai?",
+          "say": "और तान्या कहाँ है?",
+          "beat": "turn",
+          "silenceBefore": true,
+          "punch": true
+        }
+      ],
+      "focus": [
+        1000,
+        1150
+      ],
+      "music": false,
+      "sfx": [
+        {
+          "at": 0.9,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 960,
+          "y": 960,
+          "at": 0.6,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chip": "GROUP PHOTO: TAKE 11?",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 52
+      },
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 240,
+          "y": 1730,
+          "s": 1.95,
+          "pose": "hips",
+          "turn": 0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Megha",
+          "x": 840,
+          "y": 1730,
+          "s": 1.95,
+          "pose": "hips",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 430,
+          "s": 2.6
+        },
+        {
+          "name": "Tea table",
+          "x": 540,
+          "y": 1880,
+          "s": 1.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Achha, ek aur. Last wali!",
+          "say": "अच्छा, एक और। लास्ट वाली!",
+          "beat": "button"
+        },
+        {
+          "who": "ALL",
+          "text": "Nahi!",
+          "say": "नहीं!",
+          "beat": "button",
+          "gap": 0.05,
+          "punch": true
+        }
+      ],
+      "camera": "punch",
+      "hold": 0.8,
+      "sfx": [
+        {
+          "at": 1.9,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
