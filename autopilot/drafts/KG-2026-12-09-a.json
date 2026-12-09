@@ -1,0 +1,794 @@
+{
+ "id": "KG-2026-12-09-a",
+ "title": "Chamak nahi, entry nahi!",
+ "format": "Door arrivals: New Year kitty sparkle rule at Tina's door, an ENTRY chip that only moves for gajar ka halwa, and a person-in-the-door reveal: Aditi in full gold sequins blocks the host in her own black co-ord",
+ "idea": "Tina's New Year kitty: only sparkly outfits get in. Ruhi's sequins hide under a winter sweater, Shruti offers her gold glasses frame and a Vim-shined cooker (in goes the halwa), then Aditi arrives in full gold sequins, looks at Tina's plain black co-ord and turns her own rule on her.",
+ "logline": "Tina lets nobody into her New Year kitty without sparkle, until Aditi arrives in full gold sequins and turns the rule on Tina's own plain black outfit.",
+ "game": "every guest has a loophole for the sparkle rule and Tina rejects it, except the one with halwa",
+ "experiment": {
+  "type": "door-arrivals",
+  "hook": "Doorbell at night, Tina blocks her own door in her black co-ord: 'Darling, New Year kitty! Chamak nahi, toh entry nahi!' while Ruhi stands in the doorway in a brown winter sweater, chip ENTRY: 0/3",
+  "variable": "a new host (Tina instead of Tanya, who has hosted every door winner) and a person-in-the-door reveal with a flipped blocking image as the button, instead of a camera or phone reveal; 63 words, 10 shots",
+  "hypothesis": "the door shape with a New Year rule every group is planning right now should keep skip under 28% and watched above 55% even with a new host; the caption asking who wears a sweater over her sequins should bring 3+ shares"
+ },
+ "mute": [
+  "chip ENTRY: 0/3: night, Tina in black blocks her door, Ruhi in a brown sweater; caption: no sparkle, no entry",
+  "Ruhi says the sequins are under her sweater",
+  "Tina asks to see a bit, Ruhi shivers: it's cold",
+  "doorbell, Shruti points at her gold glasses frame",
+  "Tina says clothes, not frames; a shiny cooker pops up, Shruti says it is Vim shined",
+  "Tina asks what is inside; Shruti: gajar ka halwa",
+  "chip ENTRY: 1/3 (HALWA): Tina waves Shruti and the cooker in, Ruhi left in the door: what about me?",
+  "doorbell, sparkle: Aditi in full gold sequins, chip CHAMAK: 100%; she says Tina is all black",
+  "chip HOST: CHAMAK 0: Tina says it's limited edition black; Aditi uses Tina's own rule on her",
+  "flipped opening image: Aditi stands where the host stood, Tina stuck in the doorway, Ruhi laughs"
+ ],
+ "beats": "hook: Tina blocks Ruhi, chamak nahi toh entry nahi / setup: sequins under the sweater, thoda dikhao, thand hai / esc: Shruti's gold frame; frame nahi kapde; Vim wala cooker; andar kya hai, gajar ka halwa; aaiye Shruti ji, aur main? / turn: Aditi in full gold sequins: Tina tum toh poori black ho / button: limited edition black; Aditi repeats Tina's rule, Tina stuck in her own doorway",
+ "review": {
+  "clarity": 5,
+  "human": 4,
+  "hook": 5,
+  "relatable": 5,
+  "conflict": 5,
+  "escalation": 5,
+  "laughs": 4,
+  "twist": 5,
+  "ending": 5,
+  "tight": 5,
+  "character": 5,
+  "shareable": 5,
+  "total": 58,
+  "notes": "Type door-arrivals: the last four gang reels were sitcom (12-07-a), countdown (12-07-b), types-of (12-08-a) and photo-attempts (12-08-b), and door is the clear winner (12-06-b: 9377 views, skip 26%, watched 78%), last used three reels ago, so every 2nd-3rd reel holds. Bank idea used: the score-10 New Year 'Chamak nahi, toh entry nahi!' door idea, adapted: the last reel was Tanya-led, so the host is Tina, whose black co-ord and 'limited edition' line make her the natural rule-breaker; the saas cannot be drawn, so the see-it twist is Aditi in a full gold sequin saree in the doorway. 4 characters, max 3 a shot. Game: ordinary (sequins under a winter sweater, a real December problem), ordinary (Shruti's gold glasses frame), absurd (a Vim-shined cooker, and the gajar ka halwa inside is the only thing that gets in). Every line answers the last (sweater mein chhup gaya / thoda dikhao / thand hai; frame nahi kapde / cooker dekho; andar kya hai / gajar ka halwa; aaiye / aur main?). Endings tried: (1) Tina's saas in gold, cannot be drawn; (2) Tina wraps herself in her fairy lights, no such action; (3) kept: Aditi, deadpan, repeats the host's own rule and the last frame flips the opening image (Aditi at the host spot, Tina in the doorway). Two-line shots at 8 words or fewer, the silenceBefore line alone in its shot, no ellipses. 63 spoken words, 10 shots, about 37 s. Kind humour: the joke is the loopholes and the host, nobody's body or money."
+ },
+ "cover": {
+  "shot": 7,
+  "at": 1.0,
+  "title": [
+   "Chamak nahi, entry nahi!",
+   "Host khud poori black!"
+  ]
+ },
+ "caption": "Har New Year kitty mein ek friend sequin saree ke upar sweater pehen ke aati hai. Aur ek host jo khud black mein hoti hai. Tag your Tina!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittygang",
+  "#ladieskitty",
+  "#kittypartyfun",
+  "#newyearkitty",
+  "#dresscode",
+  "#decemberkitty"
+ ],
+ "ambience": {
+  "name": "crowd",
+  "vol": 0.08
+ },
+ "shots": [
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "ENTRY: 0/3",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 5
+   },
+   "camera": "punch",
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "hips",
+     "turn": 0.6,
+     "eyes": "half",
+     "mouth": "smirk"
+    },
+    {
+     "name": "Ruhi",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "relaxed",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "o",
+     "main": "#6B4A3A",
+     "mainSh": "#4A3226"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "doorbell",
+     "vol": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tina",
+     "text": "Darling, New Year kitty! Chamak nahi, toh entry nahi!",
+     "say": "डार्लिंग, न्यू ईयर किटी! चमक नहीं, तो एंट्री नहीं!",
+     "beat": "hook"
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "ENTRY: 0/3",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 5
+   },
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "hips",
+     "turn": 0.6,
+     "eyes": "half",
+     "mouth": "flat"
+    },
+    {
+     "name": "Ruhi",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "talkL",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "smile",
+     "main": "#6B4A3A",
+     "mainSh": "#4A3226"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruhi",
+     "text": "Arre, andar sequin hai! Sweater mein chhup gaya.",
+     "say": "अरे, अंदर सीक्विन है! स्वेटर में छुप गया।",
+     "beat": "setup"
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "ENTRY: 0/3",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 6
+   },
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "talkR",
+     "turn": 0.6,
+     "eyes": "half",
+     "mouth": "smirk"
+    },
+    {
+     "name": "Ruhi",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "relaxed",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "o",
+     "main": "#6B4A3A",
+     "mainSh": "#4A3226"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    }
+   ],
+   "stickers": [
+    {
+     "kind": "sweat",
+     "x": 880,
+     "y": 880,
+     "at": 1.0,
+     "s": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tina",
+     "text": "Thoda sa dikhao, darling.",
+     "say": "थोड़ा सा दिखाओ, डार्लिंग।",
+     "beat": "setup"
+    },
+    {
+     "who": "Ruhi",
+     "text": "Thand hai, Tina!",
+     "say": "ठंड है, टीना!",
+     "beat": "setup",
+     "gap": 0.05
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "ENTRY: 0/3",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 15
+   },
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "hips",
+     "turn": 0.6,
+     "eyes": "half",
+     "mouth": "flat"
+    },
+    {
+     "name": "Shruti",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "talkL",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "smile",
+     "from": [
+      1150,
+      1460
+     ],
+     "moveAt": 0,
+     "moveDur": 0.4
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "doorbell",
+     "vol": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "Shruti",
+     "text": "Chashma dekho. Gold frame hai!",
+     "say": "चश्मा देखो। गोल्ड फ्रेम है!",
+     "beat": "escalation"
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "ENTRY: 0/3",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 15
+   },
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "talkR",
+     "turn": 0.6,
+     "eyes": "half",
+     "mouth": "smirk"
+    },
+    {
+     "name": "Shruti",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "hold",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    },
+    {
+     "name": "Pressure cooker",
+     "x": 800,
+     "y": 1300,
+     "s": 0.9,
+     "at": 0.9
+    }
+   ],
+   "stickers": [
+    {
+     "kind": "spark",
+     "x": 800,
+     "y": 1120,
+     "at": 1.3,
+     "s": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tina",
+     "text": "Frame nahi, kapde.",
+     "say": "फ्रेम नहीं, कपड़े।",
+     "beat": "escalation"
+    },
+    {
+     "who": "Shruti",
+     "text": "Yeh cooker dekho, Vim wala!",
+     "say": "ये कुकर देखो, विम वाला!",
+     "beat": "escalation",
+     "gap": 0.05
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "ENTRY: 0/3",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 16
+   },
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "relaxed",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Shruti",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "hold",
+     "turn": -0.5,
+     "eyes": "half",
+     "mouth": "smirk"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    },
+    {
+     "name": "Pressure cooker",
+     "x": 800,
+     "y": 1300,
+     "s": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tina",
+     "text": "Andar kya hai?",
+     "say": "अंदर क्या है?",
+     "beat": "escalation",
+     "gap": 0.3
+    },
+    {
+     "who": "Shruti",
+     "text": "Gajar ka halwa.",
+     "say": "गाजर का हलवा।",
+     "beat": "escalation"
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "ENTRY: 1/3 (HALWA)",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 16
+   },
+   "camera": "punch",
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "wave",
+     "turn": 0.6,
+     "eyes": "laugh",
+     "mouth": "smile"
+    },
+    {
+     "name": "Shruti",
+     "x": 560,
+     "y": 1720,
+     "s": 2.05,
+     "pose": "hold",
+     "turn": -0.3,
+     "eyes": "half",
+     "mouth": "smirk",
+     "from": [
+      790,
+      1460
+     ],
+     "moveAt": 0,
+     "moveDur": 0.5
+    },
+    {
+     "name": "Ruhi",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "talkL",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "o",
+     "main": "#6B4A3A",
+     "mainSh": "#4A3226",
+     "from": [
+      1150,
+      1460
+     ],
+     "moveAt": 0.6,
+     "moveDur": 0.4
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    },
+    {
+     "name": "Pressure cooker",
+     "x": 560,
+     "y": 1560,
+     "s": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tina",
+     "text": "Aaiye, Shruti ji!",
+     "say": "आइए, श्रुति जी!",
+     "beat": "escalation"
+    },
+    {
+     "who": "Ruhi",
+     "text": "Haaw! Aur main?",
+     "say": "हाव! और मैं?",
+     "beat": "escalation",
+     "gap": 0.05,
+     "punch": true
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "CHAMAK: 100%",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 30
+   },
+   "music": false,
+   "camera": "still",
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "relaxed",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Aditi",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "cup",
+     "turn": -0.5,
+     "eyes": "half",
+     "mouth": "flat",
+     "main": "#D4A017",
+     "mainSh": "#A67C00"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    }
+   ],
+   "stickers": [
+    {
+     "kind": "spark",
+     "x": 700,
+     "y": 900,
+     "at": 0.2,
+     "s": 1.1
+    },
+    {
+     "kind": "spark",
+     "x": 900,
+     "y": 1150,
+     "at": 0.4,
+     "s": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "doorbell",
+     "vol": 0.5
+    },
+    {
+     "at": 0.3,
+     "name": "sparkle",
+     "vol": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "Aditi",
+     "text": "Tina, tum toh poori black ho.",
+     "say": "टीना, तुम तो पूरी ब्लैक हो।",
+     "beat": "turn",
+     "silenceBefore": true
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "HOST: CHAMAK 0",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 30
+   },
+   "camera": "punch",
+   "chars": [
+    {
+     "name": "Tina",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "talkR",
+     "turn": 0.6,
+     "eyes": "side",
+     "mouth": "smile"
+    },
+    {
+     "name": "Aditi",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "cup",
+     "turn": -0.5,
+     "eyes": "half",
+     "mouth": "flat",
+     "main": "#D4A017",
+     "mainSh": "#A67C00"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tina",
+     "text": "Limited edition black hai!",
+     "say": "लिमिटेड एडिशन ब्लैक है!",
+     "beat": "button"
+    },
+    {
+     "who": "Aditi",
+     "text": "Chamak nahi, entry nahi.",
+     "say": "चमक नहीं, एंट्री नहीं।",
+     "beat": "button",
+     "gap": 0.05,
+     "punch": true
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "ENTRY: TINA 0",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 31
+   },
+   "camera": "still",
+   "dur": 1.4,
+   "chars": [
+    {
+     "name": "Aditi",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "cup",
+     "turn": 0.6,
+     "eyes": "half",
+     "mouth": "smirk",
+     "main": "#D4A017",
+     "mainSh": "#A67C00"
+    },
+    {
+     "name": "Ruhi",
+     "x": 560,
+     "y": 1720,
+     "s": 2.0,
+     "pose": "laughs",
+     "turn": 0.3,
+     "eyes": "laugh",
+     "mouth": "laugh",
+     "main": "#6B4A3A",
+     "mainSh": "#4A3226"
+    },
+    {
+     "name": "Tina",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "pose": "relaxed",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "o"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "laughv",
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
