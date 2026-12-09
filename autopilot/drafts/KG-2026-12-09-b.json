@@ -1,0 +1,698 @@
+{
+ "id": "KG-2026-12-09-b",
+ "title": "Kashmir wali shawl kiski?",
+ "format": "News bulletin: Ruhi reports live with a dabber mic from the sofa after a winter kitty, three identical shawls, a chip that moves every shot, a group chat reveal and the reporter caught by her own story",
+ "idea": "Winter kitty over, three look-alike shawls on the sofa. Ruhi reports the claims live and grabs the 'Kashmir wali' first; every proof (haldi daag, Lajpat Nagar sale) fits every shawl, until Aditi messages that Ruhi's Kashmir shawl went home with her, and the one in Ruhi's hands is Shruti's Rs 450 one.",
+ "logline": "After the winter kitty Ruhi reports live on three identical shawls and keeps the 'Kashmir wali' for herself, until the group chat shows her Kashmir shawl went home with Aditi.",
+ "game": "every proof of ownership fits all three shawls",
+ "experiment": {
+  "type": "news-bulletin",
+  "hook": "Ruhi with a dabber as a mic in front of a sofa piled with shawls: 'Breaking news! Kitty khatam, teen shawl, teeno ek jaisi!' chip LIVE · SHAWL 3 · LADIES 3",
+  "variable": "news-bulletin on a small after-party mix-up every group has had (look-alike shawls going home with the wrong person), with a group chat see-it reveal and the reporter's own opening line flipped as the button; 3 on-screen characters, 62 words, 10 shots",
+  "hypothesis": "the earlier news-bulletins got skip 33-38% and 2 shares each; a winter problem every viewer had this month should bring skip under 33%, watched above 40% at about 36 s, and 3+ shares from friends tagging the one who still has their shawl"
+ },
+ "mute": [
+  "chip LIVE · SHAWL 3 · LADIES 3: night, sofa piled with shawls, Ruhi with a dabber mic: three identical shawls after the kitty",
+  "chip SHAWL 1: RUHI (KASHMIR): Ruhi grabs one and calls it her Kashmir shawl, Myra surprised",
+  "chip SHAWL 2: MYRA (HALDI DAAG): Myra claims hers by a haldi stain",
+  "chip HALDI DAAG: 3/3: Ruhi says all three have the stain",
+  "chip LAJPAT NAGAR SALE: 2/3, shopping bags: Shruti and Myra bought theirs at the same sale",
+  "chip KASHMIR WALI: ?: Shruti asks about Ruhi's Kashmir shawl, Ruhi insists",
+  "group chat on a phone, chip KASHMIR WALI: ADITI KE GHAR: Aditi has Ruhi's Kashmir shawl at home",
+  "chip SHAWL 1: ?, question mark: Ruhi looks at the shawl in her hands",
+  "chip SHAWL 1: SHRUTI (Rs 450): Shruti takes it back, her Rs 450 one",
+  "chip LIVE · REPORTER: 0 SHAWL: Ruhi back on the mic, flat, Myra laughing: the reporter lost hers too"
+ ],
+ "beats": "hook: breaking news, three identical shawls / setup: Ruhi grabs the Kashmir wali; itni jaldi? / esc: Myra's haldi daag; teeno pe daag; Lajpat Nagar sale, meri bhi; aur aapki Kashmir wali? / turn: Aditi in the group chat has Ruhi's Kashmir shawl; toh yeh kiski? meri, chaar sau pachaas / button: breaking news, reporter ki shawl bhi gayi",
+ "review": {
+  "clarity": 5,
+  "human": 4,
+  "hook": 5,
+  "relatable": 5,
+  "conflict": 4,
+  "escalation": 4,
+  "laughs": 4,
+  "twist": 5,
+  "ending": 5,
+  "tight": 5,
+  "character": 5,
+  "shareable": 5,
+  "total": 56,
+  "notes": "Type news-bulletin: the last four gang reels were countdown (12-07-b), types-of (12-08-a), photo-attempts (12-08-b) and door-arrivals (12-09-a); news-bulletin last ran 12-03-b (2 shares, the best of the non-door types on shares with countdown). Bank idea used: the 2026-12-05 shawl mix-up (score 8), adapted to the bulletin shape: Ruhi is the reporter and the lead (the last reel was Tina-led), cast cut to Ruhi, Myra, Shruti on screen plus Aditi in the chat, and the muffler ending (cannot be drawn) became a group chat see-it reveal. Game: ordinary (haldi daag, all three have it), ordinary (Lajpat Nagar sale, two of three), absurd (the reporter's own 'Kashmir wali' is the Rs 450 sale one). Lines react to the one before: itni jaldi, di? / meri wali pe daag / teeno pe daag; Lajpat Nagar / meri bhi; aur aapki Kashmir wali? / Kashmir wali hi hai; toh yeh kiski? / meri. Endings tried: (1) Sharma ji's muffler left over, no prop; (2) Ruhi wearing her own shawl all along, no shawl layer; (3) kept: Aditi's message, then Shruti claims it, and Ruhi repeats her opening 'Breaking news!' about herself. Two-line shots at 8 words or fewer, the silenceBefore line alone in its shot, no ellipses. 62 spoken words, 10 shots, about 36 s. Kind humour: the joke is the reporter's claim, nobody's body or money (Rs 450 is a sale price, said proudly)."
+ },
+ "cover": {
+  "shot": 8,
+  "at": 0.8,
+  "title": [
+   "Kashmir wali shawl",
+   "Aditi ke ghar!"
+  ]
+ },
+ "caption": "Kitty ke baad shawl hamesha kisi aur ke ghar jaati hai. Tag the friend jiske paas abhi bhi aapki shawl hai!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittygang",
+  "#ladieskitty",
+  "#kittypartyfun",
+  "#winterkitty",
+  "#decemberkitty",
+  "#breakingnews"
+ ],
+ "ambience": {
+  "name": "crowd",
+  "vol": 0.06
+ },
+ "shots": [
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "LIVE · SHAWL 3 · LADIES 3",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Ruhi",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "hold",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Myra",
+     "x": 790,
+     "y": 1740,
+     "s": 1.95,
+     "pose": "relaxed",
+     "turn": -0.6,
+     "eyes": "open",
+     "mouth": "o"
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Dabber marker",
+     "x": 380,
+     "y": 1310,
+     "s": 1.3,
+     "rot": -20
+    },
+    {
+     "name": "Cutting chai",
+     "x": 960,
+     "y": 1840,
+     "s": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruhi",
+     "text": "Breaking news! Kitty khatam, teen shawl, teeno ek jaisi!",
+     "say": "ब्रेकिंग न्यूज़! किटी ख़तम, तीन शॉल, तीनों एक जैसी!",
+     "beat": "hook"
+    }
+   ],
+   "camera": "punch",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "sting",
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "SHAWL 1: RUHI (KASHMIR)",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Ruhi",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "hold",
+     "turn": 0.6,
+     "eyes": "half",
+     "mouth": "smirk"
+    },
+    {
+     "name": "Myra",
+     "x": 790,
+     "y": 1740,
+     "s": 1.95,
+     "pose": "relaxed",
+     "turn": -0.6,
+     "eyes": "open",
+     "mouth": "o"
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Clothes pile",
+     "x": 400,
+     "y": 1340,
+     "s": 0.65
+    },
+    {
+     "name": "Cutting chai",
+     "x": 960,
+     "y": 1840,
+     "s": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruhi",
+     "text": "Yeh meri, Kashmir wali.",
+     "say": "ये मेरी, कश्मीर वाली।",
+     "beat": "setup"
+    },
+    {
+     "who": "Myra",
+     "text": "Itni jaldi, di?",
+     "say": "इतनी जल्दी, दी?",
+     "beat": "setup",
+     "gap": 0.05
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "SHAWL 2: MYRA (HALDI DAAG)",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Ruhi",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "hold",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "flat"
+    },
+    {
+     "name": "Myra",
+     "x": 790,
+     "y": 1740,
+     "s": 1.95,
+     "pose": "hold",
+     "turn": -0.6,
+     "eyes": "open",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Clothes pile",
+     "x": 860,
+     "y": 1340,
+     "s": 0.65
+    },
+    {
+     "name": "Cutting chai",
+     "x": 960,
+     "y": 1840,
+     "s": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "Myra",
+     "text": "Meri wali pe haldi ka daag hai.",
+     "say": "मेरी वाली पे हल्दी का दाग है।",
+     "beat": "escalation"
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "HALDI DAAG: 3/3",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Ruhi",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "talkR",
+     "turn": 0.6,
+     "eyes": "side",
+     "mouth": "smirk"
+    },
+    {
+     "name": "Myra",
+     "x": 790,
+     "y": 1740,
+     "s": 1.95,
+     "pose": "relaxed",
+     "turn": -0.6,
+     "eyes": "open",
+     "mouth": "o"
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Dabber marker",
+     "x": 380,
+     "y": 1310,
+     "s": 1.3,
+     "rot": -20
+    },
+    {
+     "name": "Cutting chai",
+     "x": 960,
+     "y": 1840,
+     "s": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruhi",
+     "text": "Myra, teeno pe haldi ka daag hai!",
+     "say": "मायरा, तीनों पे हल्दी का दाग है!",
+     "beat": "escalation",
+     "punch": true
+    }
+   ],
+   "camera": "punch"
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "LAJPAT NAGAR SALE: 2/3",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Shruti",
+     "x": 300,
+     "y": 1740,
+     "s": 2,
+     "pose": "talkL",
+     "turn": 0.6,
+     "eyes": "half",
+     "mouth": "smile"
+    },
+    {
+     "name": "Myra",
+     "x": 790,
+     "y": 1740,
+     "s": 1.95,
+     "pose": "clapL",
+     "turn": -0.6,
+     "eyes": "laugh",
+     "mouth": "laugh"
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Shopping bags",
+     "x": 160,
+     "y": 1840,
+     "s": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "Shruti",
+     "text": "Meri wali Lajpat Nagar ki, sale se.",
+     "say": "मेरी वाली लाजपत नगर की, सेल से।",
+     "beat": "escalation"
+    },
+    {
+     "who": "Myra",
+     "text": "Meri bhi!",
+     "say": "मेरी भी!",
+     "beat": "escalation",
+     "gap": 0.05
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "KASHMIR WALI: ?",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Ruhi",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "hold",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "smile"
+    },
+    {
+     "name": "Shruti",
+     "x": 790,
+     "y": 1740,
+     "s": 2,
+     "pose": "talkL",
+     "turn": -0.6,
+     "eyes": "side",
+     "mouth": "smirk"
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Clothes pile",
+     "x": 400,
+     "y": 1340,
+     "s": 0.65
+    },
+    {
+     "name": "Cutting chai",
+     "x": 960,
+     "y": 1840,
+     "s": 1
+    }
+   ],
+   "lines": [
+    {
+     "who": "Shruti",
+     "text": "Aur aapki Kashmir wali?",
+     "say": "और आपकी कश्मीर वाली?",
+     "beat": "escalation",
+     "gap": 0.05
+    },
+    {
+     "who": "Ruhi",
+     "text": "Kashmir wali hi hai!",
+     "say": "कश्मीर वाली ही है!",
+     "beat": "escalation"
+    }
+   ]
+  },
+  {
+   "kit": "phone",
+   "title": "Kitty Gang B-Block",
+   "camera": "still",
+   "chip": "KASHMIR WALI: ADITI KE GHAR",
+   "chipY": 200,
+   "music": false,
+   "chat": [
+    [
+     "Aditi",
+     "Ruhi, tumhari Kashmir wali shawl galti se mere ghar aa gayi.",
+     0,
+     "8:12 PM",
+     0.1
+    ],
+    [
+     "Aditi",
+     "Bahut garam hai. Kal deti hun.",
+     0,
+     "8:12 PM",
+     1.3
+    ]
+   ],
+   "hold": 0.3,
+   "dur": 3.2
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "SHAWL 1: ?",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Ruhi",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "hold",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Shruti",
+     "x": 790,
+     "y": 1740,
+     "s": 2,
+     "pose": "relaxed",
+     "turn": -0.6,
+     "eyes": "half",
+     "mouth": "flat"
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Clothes pile",
+     "x": 400,
+     "y": 1340,
+     "s": 0.65
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruhi",
+     "text": "Toh yeh kiski hai?",
+     "say": "तो ये किसकी है?",
+     "beat": "turn",
+     "silenceBefore": true
+    }
+   ],
+   "camera": "still",
+   "stickers": [
+    {
+     "kind": "question",
+     "x": 330,
+     "y": 880,
+     "at": 0.3,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "SHAWL 1: SHRUTI (Rs 450)",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Ruhi",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "relaxed",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Shruti",
+     "x": 790,
+     "y": 1740,
+     "s": 2,
+     "pose": "hold",
+     "turn": -0.6,
+     "eyes": "half",
+     "mouth": "smirk",
+     "from": [
+      1150,
+      1740
+     ],
+     "moveAt": 0,
+     "moveDur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Clothes pile",
+     "x": 860,
+     "y": 1340,
+     "s": 0.65,
+     "at": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "Shruti",
+     "text": "Meri. Chaar sau pachaas.",
+     "say": "मेरी। चार सौ पचास।",
+     "beat": "turn",
+     "punch": true
+    }
+   ],
+   "camera": "punch"
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "night": true,
+   "chip": "LIVE · REPORTER: 0 SHAWL",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 10
+   },
+   "chars": [
+    {
+     "name": "Myra",
+     "x": 220,
+     "y": 1730,
+     "s": 1.85,
+     "pose": "laughs",
+     "turn": 0.4,
+     "eyes": "laugh",
+     "mouth": "laugh"
+    },
+    {
+     "name": "Ruhi",
+     "x": 540,
+     "y": 1740,
+     "s": 1.95,
+     "pose": "hold",
+     "turn": 0,
+     "eyes": "half",
+     "mouth": "flat"
+    },
+    {
+     "name": "Shruti",
+     "x": 860,
+     "y": 1740,
+     "s": 1.85,
+     "pose": "hold",
+     "turn": -0.4,
+     "eyes": "half",
+     "mouth": "smirk"
+    }
+   ],
+   "props": [
+    {
+     "name": "Clothes pile",
+     "x": 540,
+     "y": 1390,
+     "s": 1.3
+    },
+    {
+     "name": "Dabber marker",
+     "x": 600,
+     "y": 1310,
+     "s": 1.3,
+     "rot": -20
+    },
+    {
+     "name": "Clothes pile",
+     "x": 930,
+     "y": 1340,
+     "s": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruhi",
+     "text": "Breaking news! Reporter ki shawl bhi gayi.",
+     "say": "ब्रेकिंग न्यूज़! रिपोर्टर की शॉल भी गई।",
+     "beat": "button",
+     "punch": true
+    }
+   ],
+   "camera": "still",
+   "hold": 1,
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "laughv",
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
