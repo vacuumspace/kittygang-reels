@@ -1,0 +1,171 @@
+{
+ "title": "Antakshari mein 'ड़' aa gaya!",
+ "format": "Kitty Gang antakshari-chain on the Antakshari Raat game: every line starts with the last letter of the line before, Tina hands Myra the dreaded 'ड़', Myra is stuck, then the call comes and Myra wins the Mic group",
+ "experiment": {
+  "format": "antakshari-chain",
+  "hook": "Tanya holding her phone like a mic on the Antakshari Raat home art, heartbeat and tabla at 0 s, mascot ball spinning above, chip 'AKSHAR: M' pinned from the first frame, she says 'Antakshari shuru! Akshar hai M!'",
+  "variable": "a turn-taking game rule viewers know by heart (antakshari: start with the last letter) drives the cuts, with an 'AGLA AKSHAR' chip so the viewer can predict the next letter, instead of a known voice (TV host, announcer, navigation, mummy) carrying the reel",
+  "hypothesis": "viewers play the letter chain in their head and wait for who gets stuck, so the middle holds: skip under 52% (best 45.2) and watched % above 24 (best 26) at about 17 s, with at least 2 comments answering the 'ड़ se gaana' question and 1 share or tag from 'jo antakshari mein hamesha atak jaati hai'"
+ },
+ "idea": "Antakshari night: Tanya sets the letter M, Ruhi's gossip line ends on 'ya', Tina's show-off line ends on 'ड़' and Myra is stuck; on the game the call comes and Myra, who could not sing, wins the Mic group; Aditi closes.",
+ "beats": "hook: akshar hai M / chain 1: Ruhi M se, ends ya / chain 2: Tina ya se, ends ड़ / stuck: Myra, yeh rule kab bana / the call on the game / reveal: Mic group is Myra's / turn: gaana nahi aaya, Mic aa gaya / button: Aditi, antakshari mein haari, Housie mein jeeti",
+ "logline": "In the gang's antakshari, Tina leaves Myra the impossible letter 'ड़', Myra gets stuck, and then wins the Mic group on the Antakshari Raat Housie.",
+ "game": "every line must start with the last letter of the line before, and each friend uses her turn to be herself until someone gets stuck",
+ "mute": [
+  "Tanya holds her phone like a mic on the Antakshari art, chip says the letter is M",
+  "Ruhi leans in with gossip, chip shows the next letter YA",
+  "Tina poses and show-offs, chip shows the next letter is the hard ड़",
+  "Myra frozen with a question mark, chip says she is stuck on ड़",
+  "the Antakshari game calls a number, Mic group 1 number left",
+  "the ticket marks it, chip says Mic is Myra's, 50 points",
+  "Myra hops happily, she lost the song but won the mic",
+  "Aditi sips chai beside Myra and closes, chip ANTAKSHARI 0, HOUSIE 1"
+ ],
+ "caption": "'ड़' se gaana yaad hai? Comment karo, Myra ki madad karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": [
+  "#kittyparty",
+  "#housie",
+  "#tambola",
+  "#kittygang",
+  "#antakshari",
+  "#puranegaane",
+  "#kittypartygames"
+ ],
+ "ambience": { "name": "crowd", "vol": 0.07 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "AKSHAR: M",
+   "chipY": 1560,
+   "camera": "push",
+   "ball": { "n": 63, "x": 540, "y": 700, "size": 340, "revealAt": 99 },
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "laugh" }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Antakshari shuru! Akshar hai M!", "say": "अंताक्षरी शुरू! अक्षर है म!", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.1, "name": "tabla", "vol": 0.5 },
+    { "at": 0.8, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "AGLA AKSHAR: YA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Ruhi", "x": 540, "y": 1780, "s": 2.2, "pose": "talkR", "eyes": "side", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Ruhi", "text": "Maine suna, Tina ne riyaaz kiya!", "say": "मैंने सुना, टीना ने रियाज़ किया!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "tabla", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.6,
+   "chip": "AGLA AKSHAR: ड़ (RHA)",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tina", "x": 540, "y": 1780, "s": 2.2, "pose": "hips", "eyes": "half", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Yaar, Dubai mein mere peeche bheed!", "say": "यार, दुबई में मेरे पीछे भीड़!", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "tabla", "vol": 0.4 },
+    { "at": 1.6, "name": "ohho", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MYRA: ड़ PE ATKI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 330, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Tina", "x": 760, "y": 1780, "s": 2.0, "pose": "hips", "eyes": "side", "mouth": "smirk", "turn": -0.5 }
+   ],
+   "stickers": [
+    { "kind": "question", "x": 330, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "ड़ se? Yeh rule kab bana?", "say": "ड़ से? यह रूल कब बना?", "silenceBefore": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "scratch", "vol": 0.4 },
+    { "at": 1.2, "name": "tick", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 63,
+   "dab": true,
+   "dur": 1.6,
+   "music": false,
+   "chip": "MIC GROUP: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "MIC: MYRA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "GAANA NAHI, MIC MILA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.3, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "spark", "x": 800, "y": 960, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Gaana nahi aaya, Mic aa gaya!", "say": "गाना नहीं आया, माइक आ गया!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "ANTAKSHARI 0, HOUSIE 1",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Myra", "x": 330, "y": 1780, "s": 2.0, "pose": "laughs", "eyes": "laugh", "mouth": "smile", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Antakshari mein haari, Housie mein jeeti.", "say": "अंताक्षरी में हारी, हाउज़ी में जीती।", "gap": 0.3, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 1.8, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
