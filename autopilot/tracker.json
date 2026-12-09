@@ -26008,6 +26008,102 @@
       "yt_id": "Y_T4hvDMuFs",
       "yt_url": "https://youtube.com/shorts/Y_T4hvDMuFs",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-050",
+      "n": 50,
+      "created": "2026-12-09",
+      "game": "Sardi Wali Housie",
+      "tagline": "Line kati? Ab moze pehno!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "sardi-wali-housie-winter-socks-tambola-kitty-party-game",
+      "caption": "Line jeeti? Shabash! Ab haathon pe moze pehen ke agla number kaato, host rukegi nahi. Aapki kitty mein moze pehen ke bhi full house kaun maar legi? Naam likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-050/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/sardi-wali-housie-winter-socks-tambola-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/manalikibarf/v1/music.m4a",
+      "experiment": {
+        "hook": "question hook like KGI-041, 043 and 048 (our lowest skip %), about a picture the viewer can see in her head: \"Ishita moze pehen ke Housie kyun khel rahi thi?\"",
+        "variable": "the leader is punished with a VISIBLE handicap that grows across the reel (socks on hands, then topi, then shawl), plus a winter (sardi) tie-in, instead of a sound or a guess",
+        "hypothesis": "viewers stay to see how bundled up the winning lady gets, so watched % beats Maun Housie and Razai Mein Kya Hai, and the caption question \"moze pehen ke bhi full house kaun maar legi?\" pulls name comments"
+      },
+      "hook": "",
+      "duration": 52.22,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 50: Sardi Wali Housie!"
+        },
+        {
+          "shot": 2,
+          "who": "Zoya",
+          "line": "Tanya, kal kitty mein Ishita moze pehen ke Housie kyun khel rahi thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Tanya",
+          "line": "Sardi Wali Housie! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Tanya",
+          "line": "Ticket, pen, aur tokri mein moze, topi, shawl."
+        },
+        {
+          "shot": 4,
+          "who": "Tanya",
+          "line": "Sabko ticket aur pen, tokri beech mein."
+        },
+        {
+          "shot": 5,
+          "who": "Tanya",
+          "line": "Host har paanch second mein number bolegi, chhoota number dobara nahi milega."
+        },
+        {
+          "shot": 7,
+          "who": "Tanya",
+          "line": "Jaldi five ya line jeeti? Ab moze haathon pe pehen ke khelo."
+        },
+        {
+          "shot": 9,
+          "who": "Tanya",
+          "line": "Agli jeet pe topi, phir shawl, par game chalta rahega."
+        },
+        {
+          "shot": 10,
+          "who": "Tanya",
+          "line": "Pehle full house wali jeetegi, moze mein jeeti toh double inaam."
+        },
+        {
+          "shot": 11,
+          "who": "Zoya",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-050-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-050-reel-r1-cover.jpg",
+      "queue_id": "9e9d0faa-fa82-4ccb-87b6-d2cc59624878",
+      "scheduled_ist": "2026-12-11 16:21",
+      "yt_id": "QBxjgU-S508",
+      "yt_url": "https://youtube.com/shorts/QBxjgU-S508",
+      "yt_privacy": "private"
     }
   ],
   "research": [
