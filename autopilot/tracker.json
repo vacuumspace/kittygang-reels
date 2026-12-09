@@ -20235,6 +20235,155 @@
       "idea": "Theme of the day reel: Manali Ki Barf, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
       "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-09.json",
       "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/manalikibarf/v1/call_14.m4a"
+    },
+    {
+      "id": "KG-2026-12-09-a",
+      "created": "2026-12-09",
+      "title": "Chamak nahi, entry nahi!",
+      "format": "Door arrivals: New Year kitty sparkle rule at Tina's door, an ENTRY chip that only moves for gajar ka halwa, and a person-in-the-door reveal: Aditi in full gold sequins blocks the host in her own black co-ord",
+      "hook": "",
+      "cast": [
+        "Tina",
+        "Ruhi",
+        "Shruti",
+        "Aditi"
+      ],
+      "caption": "Har New Year kitty mein ek friend sequin saree ke upar sweater pehen ke aati hai. Aur ek host jo khud black mein hoti hai. Tag your Tina!",
+      "status": "queued",
+      "idea": "Tina's New Year kitty: only sparkly outfits get in. Ruhi's sequins hide under a winter sweater, Shruti offers her gold glasses frame and a Vim-shined cooker (in goes the halwa), then Aditi arrives in full gold sequins, looks at Tina's plain black co-ord and turns her own rule on her.",
+      "beats": "hook: Tina blocks Ruhi, chamak nahi toh entry nahi / setup: sequins under the sweater, thoda dikhao, thand hai / esc: Shruti's gold frame; frame nahi kapde; Vim wala cooker; andar kya hai, gajar ka halwa; aaiye Shruti ji, aur main? / turn: Aditi in full gold sequins: Tina tum toh poori black ho / button: limited edition black; Aditi repeats Tina's rule, Tina stuck in her own doorway",
+      "experiment": {
+        "type": "door-arrivals",
+        "hook": "Doorbell at night, Tina blocks her own door in her black co-ord: 'Darling, New Year kitty! Chamak nahi, toh entry nahi!' while Ruhi stands in the doorway in a brown winter sweater, chip ENTRY: 0/3",
+        "variable": "a new host (Tina instead of Tanya, who has hosted every door winner) and a person-in-the-door reveal with a flipped blocking image as the button, instead of a camera or phone reveal; 63 words, 10 shots",
+        "hypothesis": "the door shape with a New Year rule every group is planning right now should keep skip under 28% and watched above 55% even with a new host; the caption asking who wears a sweater over her sequins should bring 3+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Darling, New Year kitty! Chamak nahi, toh entry nahi!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Arre, andar sequin hai! Sweater mein chhup gaya.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Thoda sa dikhao, darling.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Thand hai, Tina!",
+          "beat": "setup"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Chashma dekho. Gold frame hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Frame nahi, kapde.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Yeh cooker dekho, Vim wala!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Andar kya hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Gajar ka halwa.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Aaiye, Shruti ji!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Haaw! Aur main?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Tina, tum toh poori black ho.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Limited edition black hai!",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Chamak nahi, entry nahi.",
+          "beat": "button"
+        }
+      ],
+      "duration": 38.29,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 58,
+        "notes": "Type door-arrivals: the last four gang reels were sitcom (12-07-a), countdown (12-07-b), types-of (12-08-a) and photo-attempts (12-08-b), and door is the clear winner (12-06-b: 9377 views, skip 26%, watched 78%), last used three reels ago, so every 2nd-3rd reel holds. Bank idea used: the score-10 New Year 'Chamak nahi, toh entry nahi!' door idea, adapted: the last reel was Tanya-led, so the host is Tina, whose black co-ord and 'limited edition' line make her the natural rule-breaker; the saas cannot be drawn, so the see-it twist is Aditi in a full gold sequin saree in the doorway. 4 characters, max 3 a shot. Game: ordinary (sequins under a winter sweater, a real December problem), ordinary (Shruti's gold glasses frame), absurd (a Vim-shined cooker, and the gajar ka halwa inside is the only thing that gets in). Every line answers the last (sweater mein chhup gaya / thoda dikhao / thand hai; frame nahi kapde / cooker dekho; andar kya hai / gajar ka halwa; aaiye / aur main?). Endings tried: (1) Tina's saas in gold, cannot be drawn; (2) Tina wraps herself in her fairy lights, no such action; (3) kept: Aditi, deadpan, repeats the host's own rule and the last frame flips the opening image (Aditi at the host spot, Tina in the doorway). Two-line shots at 8 words or fewer, the silenceBefore line alone in its shot, no ellipses. 63 spoken words, 10 shots, about 37 s. Kind humour: the joke is the loopholes and the host, nobody's body or money."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-09-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-09-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-09-a-board.jpg",
+      "queue_id": "5c62f436-dc0f-4693-89f6-c1a369fa187c",
+      "scheduled_ist": "2026-12-09 12:35",
+      "yt_id": "HOj55G4PJ1c",
+      "yt_url": "https://youtube.com/shorts/HOj55G4PJ1c",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
