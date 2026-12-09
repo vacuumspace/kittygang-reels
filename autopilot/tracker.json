@@ -20222,21 +20222,6 @@
       }
     },
     {
-      "id": "TH-2026-12-09",
-      "created": "2026-12-09",
-      "title": "Manali Ki Barf Housie night",
-      "format": "Theme Housie",
-      "theme": "manalikibarf",
-      "story": "pov",
-      "variant": "pov-ek-number",
-      "hook": "POV: bas ek number door",
-      "cast": [],
-      "status": "failed",
-      "idea": "Theme of the day reel: Manali Ki Barf, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
-      "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-09.json",
-      "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/manalikibarf/v1/call_14.m4a"
-    },
-    {
       "id": "KG-2026-12-09-a",
       "created": "2026-12-09",
       "title": "Chamak nahi, entry nahi!",
@@ -20384,6 +20369,21 @@
       "yt_id": "HOj55G4PJ1c",
       "yt_url": "https://youtube.com/shorts/HOj55G4PJ1c",
       "yt_privacy": "private"
+    },
+    {
+      "id": "TH-2026-12-09",
+      "created": "2026-12-09",
+      "title": "Manali Ki Barf Housie night",
+      "format": "Theme Housie",
+      "theme": "manalikibarf",
+      "story": "pov",
+      "variant": "pov-ek-number",
+      "hook": "POV: bas ek number door",
+      "cast": [],
+      "status": "failed",
+      "idea": "Theme of the day reel: Manali Ki Barf, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
+      "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-09.json",
+      "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/manalikibarf/v1/call_14.m4a"
     }
   ],
   "ideas": [
