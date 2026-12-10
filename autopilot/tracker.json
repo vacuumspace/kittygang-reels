@@ -20897,6 +20897,41 @@
         "watched_pct": 27,
         "as_of": "2026-12-10"
       }
+    },
+    {
+      "id": "TH-2026-12-11",
+      "created": "2026-12-11",
+      "title": "Alaav ka bhoot, moongfali chor",
+      "format": "Theme Housie",
+      "theme": "alaavnight",
+      "story": "ai",
+      "variant": "bonfire-ghost-story",
+      "hook": "",
+      "cast": [],
+      "status": "posted",
+      "idea": "Alaav night: Ruhi tells a ghost story about a bhoot who steals moongfali, the plate count falls every cut, Myra is terrified, the ghost turns out to be Megha on her cheat day; on the game Myra wins the Moongfali group; Aditi closes.",
+      "beats": "hook: is alaav pe bhoot aata hai / setup: woh moongfali churata hai / escalation: plate khaali ho rahi, Myra darri / turn: bhoot is Megha, cheat day / the call on the game / reveal: Moongfali group is Myra's / button: Aditi, har saal yahi bhoot aata hai",
+      "experiment": {
+        "format": "bonfire-ghost-story",
+        "hook": "Ruhi whispering by the fire on the Alaav Night home art, music off, heartbeat and a creak at 0 s, mascot ball spinning above, chip 'ALAAV KI BHOOT KAHANI' pinned from the first frame, she says 'Shhh. Is alaav pe bhoot aata hai.'",
+        "variable": "mood: a spooky whisper with the music cut, ticks and the theme's ghost reaction carry the reel, with a 'MOONGFALI: 20, 8, 0' chip that drops each cut so the viewer watches the plate, instead of a known voice (TV host, announcer, navigation, narrator) or a word game (antakshari)",
+        "hypothesis": "every viewer has heard a bhoot ki kahani around a winter fire, and suspense plus a visibly falling count gives a reason to stay for the reveal: skip under 52% (best 45.2) and watched % above 24 (best 26) at about 17 s, with at least 1 share or tag from 'jo alaav pe saari moongfali kha jaati hai'"
+      },
+      "duration": 32.1,
+      "lufs": null,
+      "caption": "Har alaav pe ek moongfali chor hota hai. Tag karo usko! Aaj ki Alaav Night Housie mein milte hain.\n\nPublic Housie aaj 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM.\n\nDownload \"Kitty Party\" app from Play Store or App Store.\n\n#kittyparty #housie #tambola #kittygang #alaav #sardi #moongfali #kittypartygames",
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-11.mp4",
+      "story_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-11-story.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-11-cover.jpg",
+      "ig_type": "story",
+      "job_id": "628bf08c-5888-4376-bf49-919145bf0e65",
+      "permalink": "https://www.instagram.com/stories/kittyparty.app/4049254848766755108",
+      "media_id": "18029991977945529",
+      "fb_status": "posted",
+      "fb_post_id": "1002119369204028",
+      "yt_id": "xOxfioaBE48",
+      "yt_url": "https://youtube.com/shorts/xOxfioaBE48",
+      "yt_privacy": "public"
     }
   ],
   "ideas": [
