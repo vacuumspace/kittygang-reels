@@ -1,0 +1,179 @@
+{
+ "title": "Alaav ka bhoot, moongfali chor",
+ "format": "Kitty Gang bonfire ghost story on the Alaav Night game: Ruhi whispers a ghost story by the fire, the moongfali keeps vanishing, Myra panics, the ghost is Megha, then Myra wins the Moongfali group",
+ "experiment": {
+  "format": "bonfire-ghost-story",
+  "hook": "Ruhi whispering by the fire on the Alaav Night home art, music off, heartbeat and a creak at 0 s, mascot ball spinning above, chip 'ALAAV KI BHOOT KAHANI' pinned from the first frame, she says 'Shhh. Is alaav pe bhoot aata hai.'",
+  "variable": "mood: a spooky whisper with the music cut, ticks and the theme's ghost reaction carry the reel, with a 'MOONGFALI: 20, 8, 0' chip that drops each cut so the viewer watches the plate, instead of a known voice (TV host, announcer, navigation, narrator) or a word game (antakshari)",
+  "hypothesis": "every viewer has heard a bhoot ki kahani around a winter fire, and suspense plus a visibly falling count gives a reason to stay for the reveal: skip under 52% (best 45.2) and watched % above 24 (best 26) at about 17 s, with at least 1 share or tag from 'jo alaav pe saari moongfali kha jaati hai'"
+ },
+ "idea": "Alaav night: Ruhi tells a ghost story about a bhoot who steals moongfali, the plate count falls every cut, Myra is terrified, the ghost turns out to be Megha on her cheat day; on the game Myra wins the Moongfali group; Aditi closes.",
+ "beats": "hook: is alaav pe bhoot aata hai / setup: woh moongfali churata hai / escalation: plate khaali ho rahi, Myra darri / turn: bhoot is Megha, cheat day / the call on the game / reveal: Moongfali group is Myra's / button: Aditi, har saal yahi bhoot aata hai",
+ "logline": "While Ruhi tells a ghost story at the bonfire, the moongfali keeps vanishing, Myra panics, the thief is Megha, and Myra wins the Moongfali group on the Alaav Night Housie.",
+ "game": "the moongfali count drops every cut while everyone blames the ghost",
+ "mute": [
+  "Ruhi whispers by the fire, chip says it is a bonfire ghost story",
+  "Myra listens with an O mouth, chip shows 20 moongfali left",
+  "Myra alone and scared, ghost stickers fly, chip shows only 8 left",
+  "Megha caught hopping with a guilty laugh, chip says ghost found and 0 left",
+  "the Alaav Night game calls a number, Moongfali group 1 number left",
+  "the ticket marks it, chip says Moongfali is Myra's, 50 points",
+  "Myra hops happily, she lost the snack but won the group",
+  "Aditi beside Megha closes deadpan, chip says the same ghost every year"
+ ],
+ "caption": "Har alaav pe ek moongfali chor hota hai. Tag karo usko! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": [
+  "#kittyparty",
+  "#housie",
+  "#tambola",
+  "#kittygang",
+  "#alaav",
+  "#sardi",
+  "#moongfali",
+  "#kittypartygames"
+ ],
+ "ambience": { "name": "crowd", "vol": 0.05 },
+ "pace": 18,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "ALAAV KI BHOOT KAHANI",
+   "chipY": 1560,
+   "camera": "push",
+   "music": false,
+   "ball": { "n": 42, "x": 540, "y": 700, "size": 340, "revealAt": 99 },
+   "chars": [
+    { "name": "Ruhi", "x": 540, "y": 1780, "s": 2.3, "pose": "talkR", "eyes": "side", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Ruhi", "text": "Shhh. Is alaav pe bhoot aata hai.", "say": "श्श्श। इस अलाव पे भूत आता है।", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.2, "name": "creak", "vol": 0.5 },
+    { "at": 0.9, "name": "heartbeat", "vol": 0.8 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MOONGFALI: 20",
+   "chipY": 1560,
+   "camera": "punch",
+   "music": false,
+   "chars": [
+    { "name": "Myra", "x": 330, "y": 1780, "s": 2.0, "pose": "relaxed", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Ruhi", "x": 760, "y": 1780, "s": 2.0, "pose": "talkL", "eyes": "side", "mouth": "smirk", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Ruhi", "text": "Aur woh sirf moongfali churata hai.", "say": "और वो सिर्फ़ मूंगफली चुराता है।", "beat": "setup" },
+    { "who": "Myra", "text": "Sirf moongfali? Yeh kaisa bhoot?", "say": "सिर्फ़ मूंगफली? यह कैसा भूत?", "gap": 0.3, "beat": "setup" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "tick", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.5,
+   "chip": "MOONGFALI: 8",
+   "chipY": 1560,
+   "camera": "punch",
+   "music": false,
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o" }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 700, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Didi, plate sach mein khaali ho rahi!", "say": "दीदी, प्लेट सच में खाली हो रही!", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sting", "vol": 0.5 },
+    { "at": 0.6, "name": "heartbeat", "vol": 0.8 },
+    { "at": 1.4, "name": "gasp", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "BHOOT MIL GAYA. MOONGFALI: 0",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 540, "y": 1780, "s": 2.3, "pose": "laughs", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "exclaim", "x": 780, "y": 960, "at": 0.2, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Bas ek mutthi, cheat day hai!", "say": "बस एक मुट्ठी, चीट डे है!", "silenceBefore": true, "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "scratch", "vol": 0.4 },
+    { "at": 1.8, "name": "haww", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 42,
+   "dab": true,
+   "dur": 1.6,
+   "music": false,
+   "chip": "MOONGFALI GROUP: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "MOONGFALI: MYRA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "PLATE KHAALI, GROUP POORA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.3, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "spark", "x": 800, "y": 960, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Moongfali gayi, Moongfali group aaya!", "say": "मूंगफली गई, मूंगफली ग्रुप आया!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "HAR SAAL WAHI BHOOT",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Megha", "x": 330, "y": 1780, "s": 2.0, "pose": "laughs", "eyes": "laugh", "mouth": "smile", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Har saal yahi bhoot aata hai.", "say": "हर साल यही भूत आता है।", "gap": 0.3, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 1.8, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
