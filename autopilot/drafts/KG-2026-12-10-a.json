@@ -1,0 +1,275 @@
+{
+  "id": "KG-2026-12-10-a",
+  "title": "Full House, 11:59 pe!",
+  "format": "Sitcom: New Year's Eve Housie at Tanya's, a running clock chip races to midnight while Myra's Full House claim is drowned out by the countdown, the hugs and a call from home; a video proves her claim and she beats Shruti's 'agle saal' loophole",
+  "idea": "New Year's Eve kitty: the last number of 2026 completes Myra's Full House, but the countdown, the hugs and a call from home drown her claim; Shruti calls it invalid, Tanya's countdown video shows Myra shouting it at 11:59:55, Shruti says the prize comes next year, and Myra points out next year started two minutes ago.",
+  "logline": "Myra gets a Full House on the last number of the year, but nobody hears her over the New Year countdown, until a video proves it and she wins the prize anyway.",
+  "game": "every time Myra shouts her claim, something New Year louder drowns her out",
+  "experiment": {
+    "type": "sitcom",
+    "hook": "Tanya at the Housie cage, wall clock at 11:59, chip 11:59:50: 'Saal ka aakhri number, 31!' while Myra beside her stares at her ticket, one number from Full House",
+    "variable": "a live clock chip racing to midnight as the stake (seconds ticking every shot), and a Housie claim, the most real kitty moment, as the want; the last four reels were types-of, photo-attempts, door-arrivals and news-bulletin",
+    "hypothesis": "a ticking deadline every viewer feels plus the 'nobody hears my claim' friend should keep skip under 33% and watched above 42%; the caption naming that friend should bring 3+ shares (sitcom best so far: 2 on KG-2026-12-07-a)"
+  },
+  "mute": [
+    "chip 11:59:50 MYRA: 1 NUMBER BAAKI: Tanya calls the last number at the Housie cage, clock at 11:59, Myra stares at her ticket",
+    "chip 11:59:55 MYRA: FULL HOUSE!: Myra hops with her ticket high, shouting Full House",
+    "chip 11:59:58 CLAIM: KISI NE SUNA?: Tanya and Shruti face the TV counting down, Myra behind them waving the ticket",
+    "chip 12:00:00: everyone yells Happy New Year and hugs, sparkles, Myra still waving her ticket",
+    "chip 12:00:40: Tanya on a phone call from home, Myra tugging at her with the ticket",
+    "chip 12:01 CLAIM: INVALID?: Shruti with the register says nobody heard any claim, Myra's face drops",
+    "chip VIDEO PROOF: Tanya holds up her phone, she filmed the countdown",
+    "phone camera screen, chip VIDEO 11:59:55: in the video Myra is at the back shouting Full House; Shruti nods",
+    "chip PRIZE: AGLE SAAL?: Shruti holds the prize envelope and says the prize comes next year",
+    "chip 2027, PRIZE: MYRA: Myra points at the clock showing 12:02, grabs the envelope, ticket high like the start"
+  ],
+  "beats": "hook: Tanya, 'saal ka aakhri number, 31!' / setup: Myra, 'Full House!' / esc: countdown drowns her, 'teen, do, ek'; hugs drown her, 'Happy New Year!'; call from home drowns her, 'Tanya, ticket dekho!' / turn: Shruti 'kisi ne suna hi nahi', Tanya's countdown video shows Myra's claim at 11:59:55 / button: Shruti 'prize agle saal', Myra 'agla saal toh do minute pehle aa gaya', the last number of the year flipped into the first prize of the new one",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 4,
+    "ending": 5,
+    "tight": 4,
+    "character": 4,
+    "shareable": 5,
+    "total": 53,
+    "notes": "Type sitcom: the last four reels were types-of (12-08-a), photo-attempts (12-08-b), door-arrivals (12-09-a) and news-bulletin (12-09-b). Bank idea used: the New Year's Eve missed claim (score 9). Lead Myra (the last reel was Ruhi-led). Three talking characters (Myra, Tanya, Shruti), max 3 a shot. Game: Myra's claim is drowned by something louder (countdown, hugs, a call from home), ordinary, ordinary, absurd. The see-it twist is Tanya's countdown video on a phone camera screen, Myra shouting at the back. Endings tried: (1) Myra gets the prize and Shruti deducts a late claim fine, mean and off-game; (2) the prize is postponed and Myra sulks, a flat loss; (3) kept: Shruti's 'agle saal' loophole and Myra flips it, the year's last number mirrored as the new year's first prize. Lines react to each other: 'Full House!' / 'teen, do, ek' / 'kaunsa claim?' / 'ruko, video hai'. Two-line shots at 8 words or fewer, no ellipses, the silenceBefore line alone in its shot. About 60 spoken words, 10 shots, about 36 s. Kind humour: the joke is on the noise, and Myra wins."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.6,
+    "title": [
+      "Full House 11:59 pe,",
+      "suna kisi ne nahi!"
+    ]
+  },
+  "caption": "11:59 pe Full House, aur poori kitty 'Happy New Year' mein busy. Har group mein ek Myra hoti hai jiska claim koi nahi sunta. Tag your Myra!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#housie",
+    "#tambola",
+    "#newyearkitty",
+    "#newyeareve"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "front": true,
+      "chip": "11:59:50 · MYRA: 1 NUMBER BAAKI",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 59 },
+      "camera": "push",
+      "chars": [
+        { "name": "Myra", "x": 240, "y": 1730, "s": 1.9, "pose": "relaxed", "turn": 0.5, "eyes": "open", "mouth": "o" },
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.2, "eyes": "open", "mouth": "smile" },
+        { "name": "Shruti", "x": 840, "y": 1730, "s": 1.95, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 540, "y": 1820, "s": 0.9 },
+        { "name": "Housie ticket", "x": 330, "y": 1820, "s": 0.9 },
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 1 }
+      ],
+      "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.35 } ],
+      "lines": [
+        { "who": "Tanya", "text": "Saal ka aakhri number, 31!", "say": "साल का आख़िरी नंबर, इकत्तीस!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "chip": "11:59:55 · MYRA: FULL HOUSE!",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 59 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.15, "pose": "wave", "turn": 0, "eyes": "laugh", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 780, "y": 1450, "s": 1.1, "rot": -8 }
+      ],
+      "stickers": [ { "kind": "spark", "x": 760, "y": 900, "at": 0.2, "s": 1 } ],
+      "lines": [
+        { "who": "Myra", "text": "Mera hai! Full House! Full House!", "say": "मेरा है! फुल हाउस! फुल हाउस!", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "chip": "11:59:58 · CLAIM: KISI NE SUNA?",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 59 },
+      "chars": [
+        { "name": "Tanya", "x": 260, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": 1, "eyes": "open", "mouth": "laugh" },
+        { "name": "Myra", "x": 540, "y": 1700, "s": 1.8, "pose": "wave", "turn": -0.4, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 820, "y": 1740, "s": 2.0, "pose": "clapR", "turn": 1, "eyes": "open", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "TV unit", "x": 960, "y": 1500, "s": 0.9 }
+      ],
+      "sfx": [ { "at": 0.0, "name": "tick", "vol": 0.45 } ],
+      "lines": [
+        { "who": "Myra", "text": "Suno na! Full House!", "say": "सुनो ना! फुल हाउस!", "beat": "escalation", "gap": 0.05 },
+        { "who": "ALL", "text": "Teen, do, ek!", "say": "तीन, दो, एक!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "front": true,
+      "chip": "12:00:00 · CLAIM: KISI NE SUNA?",
+      "chipY": 600,
+      "clock": { "h": 12, "m": 0 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "laughs", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Shruti", "x": 520, "y": 1740, "s": 2.0, "pose": "laughs", "turn": -0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 820, "y": 1720, "s": 1.85, "pose": "wave", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Celebration cake", "x": 420, "y": 1820, "s": 0.9 },
+        { "name": "Party hat", "x": 700, "y": 1820, "s": 0.8 }
+      ],
+      "stickers": [ { "kind": "spark", "x": 300, "y": 800, "at": 0.1, "s": 1.1 } ],
+      "sfx": [
+        { "at": 0.0, "name": "boom", "vol": 0.4 },
+        { "at": 0.1, "name": "sparkle", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "ALL", "text": "Happy New Year!", "say": "हैप्पी न्यू ईयर!", "beat": "escalation", "gap": 0.05 },
+        { "who": "Myra", "text": "Arre, mera claim!", "say": "अरे, मेरा क्लेम!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "chip": "12:00:40 · CLAIM: KISI NE SUNA?",
+      "chipY": 600,
+      "clock": { "h": 12, "m": 0 },
+      "chars": [
+        { "name": "Tanya", "x": 320, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.3, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Myra", "x": 760, "y": 1740, "s": 1.95, "pose": "talkL", "turn": -0.7, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 600, "y": 1500, "s": 1 }
+      ],
+      "sfx": [ { "at": 0.0, "name": "ding", "vol": 0.5 } ],
+      "lines": [
+        { "who": "Tanya", "text": "Haan ji, Happy New Year!", "say": "हाँ जी, हैप्पी न्यू ईयर!", "beat": "escalation", "gap": 0.05 },
+        { "who": "Myra", "text": "Tanya, ticket dekho!", "say": "तान्या, टिकट देखो!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "chip": "12:01 · CLAIM: INVALID?",
+      "chipY": 600,
+      "clock": { "h": 12, "m": 1 },
+      "camera": "still",
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 1.95, "pose": "relaxed", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 780, "y": 1740, "s": 2.0, "pose": "hold", "prop": "calc", "turn": -0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 540, "y": 1600, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Kaunsa claim? Kisi ne suna hi nahi.", "say": "कौन सा क्लेम? किसी ने सुना ही नहीं।", "beat": "turn", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "chip": "12:01 · VIDEO PROOF",
+      "chipY": 600,
+      "clock": { "h": 12, "m": 1 },
+      "camera": "push",
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "phone2", "turn": 0, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Phone + notification", "x": 800, "y": 1450, "s": 0.9, "at": 0.3 }
+      ],
+      "stickers": [ { "kind": "bulb", "x": 760, "y": 880, "at": 0.2, "s": 1 } ],
+      "lines": [
+        { "who": "Tanya", "text": "Ruko! Countdown ki video maine banayi thi!", "say": "रुको! काउंटडाउन की वीडियो मैंने बनाई थी!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "flash": false,
+      "focus": [540, 1100],
+      "chip": "VIDEO 11:59:55 · CLAIM: VALID",
+      "chipY": 600,
+      "music": false,
+      "chars": [
+        { "name": "Myra", "x": 540, "y": 1500, "s": 1.6, "pose": "wave", "turn": 0, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Shruti", "x": 830, "y": 1760, "s": 1.9, "pose": "clapR", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Tanya", "x": 250, "y": 1760, "s": 1.9, "pose": "clapL", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Full House! Full House!", "say": "फुल हाउस! फुल हाउस!", "beat": "turn", "gap": 0.3 },
+        { "who": "Shruti", "text": "Achha. Valid hai.", "say": "अच्छा। वैलिड है।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "chip": "PRIZE: AGLE SAAL?",
+      "chipY": 600,
+      "clock": { "h": 12, "m": 2 },
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "calc", "turn": -0.3, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 800, "y": 1500, "s": 1, "at": 0.2 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Par prize milega agle saal.", "say": "पर प्राइज़ मिलेगा अगले साल।", "beat": "button" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "NEW YEAR KITTY",
+      "front": true,
+      "chip": "2027 · PRIZE: MYRA",
+      "chipY": 600,
+      "clock": { "h": 12, "m": 2 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 240, "y": 1730, "s": 1.9, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.05, "pose": "wave", "turn": 0.4, "eyes": "open", "mouth": "smirk" },
+        { "name": "Shruti", "x": 840, "y": 1730, "s": 1.95, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 660, "y": 1460, "s": 1 },
+        { "name": "Housie ticket", "x": 420, "y": 1460, "s": 1, "rot": -8 }
+      ],
+      "sfx": [ { "at": 2.6, "name": "laughv", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Myra", "text": "Agla saal toh do minute pehle aa gaya!", "say": "अगला साल तो दो मिनट पहले आ गया!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
