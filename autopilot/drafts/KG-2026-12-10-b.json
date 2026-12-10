@@ -1,0 +1,270 @@
+{
+  "id": "KG-2026-12-10-b",
+  "title": "Khoya-paaya: chashma kiska?",
+  "format": "Quiz: Ruhi empties the lost and found baalti from a year of kitties at Tanya's, one item per shot with a KISKA? chip so viewers guess before each owner claims it, and the last item (a reading chashma) nobody claims until the host squints at it",
+  "idea": "Last kitty of 2026: Ruhi holds up a year of things left at Tanya's (one jhumka, a steel dabba lid, her own charger). Each gets claimed with a small story, then a reading chashma that nobody claims. Tanya squints over: she cannot see a thing. Ruhi slides it on her face and suddenly everything is clear: it was the host's all year, which is why her Housie numbers were always wrong.",
+  "logline": "Ruhi empties the lost and found from a year of kitties at Tanya's, everyone claims their things, and the last item, a chashma nobody claims, turns out to be the host's own.",
+  "game": "every lost thing has an owner who lost it in a silly way, and viewers guess whose it is before the claim",
+  "experiment": {
+    "type": "quiz",
+    "hook": "Ruhi at the Housie table holding up a baalti full of odds and ends: \"Saal ki aakhri kitty, aur yeh baalti bhari padi hai!\" with the banner \"Saal bhar ka khoya-paaya / Kiska hai? Guess karo!\" and the chip KHOYA-PAAYA: KISKA HAI?",
+    "variable": "a quiz built into the story (KISKA? chip on each item, a silent 3, 2, 1 guess beat before the last reveal, \"Comment karo\" caption) instead of the old quiz-card opening that flopped in October",
+    "hypothesis": "the only quiz so far (10-27-a) had a cold quiz-card opening and skipped 73%; a real end-of-year scene with a guess on every item should hold skip under 35% and watched above 38% at about 33 s, and the comment question should bring 5+ comments (we get 0 on almost every reel)"
+  },
+  "mute": [
+    "Banner: a year of lost things, guess whose; Ruhi at the Housie table holds up a full baalti",
+    "Shruti asks what is in it; Ruhi says it is everything left at Tanya's",
+    "chip 1: EK JHUMKA, KISKA?: Ruhi holds a jhumka, Myra grabs it happily, lost since Holi",
+    "chip 2: STEEL KA DHAKKAN, KISKA?: Ruhi holds a lid, Shruti claims it, her dabba is at home alone",
+    "chip 3: CHARGER, KISKA?: Ruhi holds a charger and realises it is her own, Myra teases her about her 2% phone",
+    "chip 4: CHASHMA, KISKA?: Ruhi holds up a pair of reading glasses",
+    "chip GUESS KARO: 3, 2, 1: Shruti and Myra shake their heads, nobody claims it",
+    "Tanya, squinting, says she cannot see anything",
+    "chip 4: TANYA KA!: the glasses go on Tanya's face, she can see clearly",
+    "chip KHOYA-PAAYA: TANYA KA: Ruhi asks about a whole year without them, Tanya says that is why every number she marked was wrong"
+  ],
+  "beats": "hook: the full baalti, kiska hai? / setup: everything left at Tanya's this year / esc: Myra's jhumka since Holi; Shruti's dabba lid; Ruhi's own charger / turn: the chashma nobody claims, guess 3-2-1, Tanya cannot see / button: the chashma on Tanya, every Housie number was wrong all year, the chip flips from KISKA HAI? to TANYA KA",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 4,
+    "shareable": 4,
+    "total": 52,
+    "notes": "Type quiz: the last 4 gang reels were sitcom (12-10-a), news-bulletin (12-09-b), door-arrivals (12-09-a) and photo-attempts (12-08-b); quiz has been tested only once (10-27-a, cold quiz-card opening, before any gang reel cleared 400 views), and types-of has run 15 times, so quiz is the real experiment. Bank idea 2026-12-10 (lost and found basket, score 9) adapted from news-bulletin to quiz, since a news-bulletin posted yesterday: KISKA? chip on every item so the viewer guesses first. Lead Ruhi (last reel's lead was Tanya), in 8 of 10 shots; 4 characters, max 3 a shot. Human pass: every line answers the last (Kya kya hai? / khoya-paaya; Kiska? / Mera!; Mera hai / Tabhi 2% pe; Kiska? / silence / Dikhao, dikh hi nahi raha), true details (Holi wali kitty, steel ka dhakkan without its dabba, phone hamesha 2% pe, reading chashma). Endings tried: Tanya says the chashma is Aditi's (needs a 5th face, no see-it), Shruti puts it on and reads the year's dues (side joke), the chashma goes on Tanya and explains her wrong Housie marks all year (kept: see-it reveal, kind, on the kitty table, chip mirrors the opening KISKA HAI? to TANYA KA). Three punchlines, one silent 1.4 s guess shot, about 60 words in 10 shots, two-line shots 9 words or fewer, about 33 s."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 0.6,
+    "title": [
+      "Saal bhar ka khoya-paaya",
+      "Chashma kiska?"
+    ]
+  },
+  "caption": "Saal ki aakhri kitty mein khoya-paaya khula, aur chashma nikla host ka! Aapne pehle hi guess kar liya tha? Comment karo! Tag the friend jiske ghar aapki cheez abhi bhi padi hai.",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#housie",
+    "#yearend",
+    "#guessthis"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "hook": ["Saal bhar ka khoya-paaya", "Kiska hai? Guess karo!"],
+      "chip": "KHOYA-PAAYA: KISKA HAI?",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "turn": 0, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Bucket", "x": 720, "y": 1560, "s": 1.3 },
+        { "name": "Housie cage", "x": 240, "y": 1820, "s": 1.0 },
+        { "name": "Cutting chai", "x": 920, "y": 1840, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Saal ki aakhri kitty, aur yeh baalti bhari padi hai!", "say": "साल की आख़िरी किटी, और ये बाल्टी भरी पड़ी है!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "KHOYA-PAAYA: KISKA HAI?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "cup", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Bucket", "x": 950, "y": 1820, "s": 1.1 },
+        { "name": "Housie cage", "x": 560, "y": 1820, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Kya kya hai usme?", "say": "क्या क्या है उसमें?", "beat": "setup", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Tanya ke ghar ka khoya-paaya!", "say": "तान्या के घर का खोया पाया!", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "1: EK JHUMKA · KISKA?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2.0, "pose": "wave", "turn": -0.5, "eyes": "laugh", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Jewellery box", "x": 420, "y": 1300, "s": 1.0, "at": 0.1 },
+        { "name": "Bucket", "x": 160, "y": 1830, "s": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "heart", "x": 880, "y": 1000, "at": 1.2, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Ek jhumka. Kiska?", "say": "एक झुमका। किसका?", "beat": "escalation", "gap": 0.05 },
+        { "who": "Myra", "text": "Mera! Holi se dhoondh rahi thi!", "say": "मेरा! होली से ढूँढ रही थी!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "2: STEEL KA DHAKKAN · KISKA?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Thali", "x": 420, "y": 1300, "s": 0.8, "at": 0.1 },
+        { "name": "Bucket", "x": 160, "y": 1830, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Steel ka dhakkan?", "say": "स्टील का ढक्कन?", "beat": "escalation", "gap": 0.2 },
+        { "who": "Shruti", "text": "Mera. Dabba ghar pe akela pada hai.", "say": "मेरा। डब्बा घर पे अकेला पड़ा है।", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "3: CHARGER · KISKA?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2.0, "pose": "talkL", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Phone + notification", "x": 420, "y": 1300, "s": 0.9, "at": 0.1 },
+        { "name": "Bucket", "x": 160, "y": 1830, "s": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "bolt", "x": 520, "y": 1100, "at": 0.6, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Charger? Arre, yeh toh mera hai!", "say": "चार्जर? अरे, ये तो मेरा है!", "beat": "escalation", "gap": 0.05 },
+        { "who": "Myra", "text": "Tabhi phone hamesha 2% pe!", "say": "तभी फ़ोन हमेशा दो परसेंट पे!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "4: CHASHMA · KISKA?",
+      "chipY": 600,
+      "music": false,
+      "camera": "push",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "turn": 0, "eyes": "open", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Sunglasses", "x": 640, "y": 1280, "s": 1.1, "at": 0.1 },
+        { "name": "Bucket", "x": 880, "y": 1830, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Aakhri cheez. Chashma. Kiska?", "say": "आख़िरी चीज़। चश्मा। किसका?", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GUESS KARO: 3, 2, 1",
+      "chipY": 600,
+      "music": false,
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "cup", "turn": 0.6, "eyes": "side", "mouth": "flat" },
+        { "name": "Myra", "x": 790, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1820, "s": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "question", "x": 540, "y": 900, "at": 0.2, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.1, "name": "tick", "vol": 0.5 },
+        { "at": 0.55, "name": "tick", "vol": 0.5 },
+        { "at": 1.0, "name": "tick", "vol": 0.5 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "4: CHASHMA · KISKA?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.1, "pose": "talkL", "turn": -0.6, "eyes": "half", "mouth": "o", "from": [1100, 1740], "moveAt": 0, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Sunglasses", "x": 420, "y": 1300, "s": 1.0 },
+        { "name": "Housie ticket", "x": 960, "y": 1840, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Dikhao. Mujhe toh kuch dikh hi nahi raha.", "say": "दिखाओ। मुझे तो कुछ दिख ही नहीं रहा।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "4: TANYA KA!",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.15, "pose": "laughs", "turn": 0, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Sunglasses", "x": 540, "y": 1120, "s": 0.9 },
+        { "name": "Housie ticket", "x": 820, "y": 1830, "s": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "spark", "x": 800, "y": 900, "at": 0.3, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "sparkle", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Arre! Ab sab saaf dikh raha hai!", "say": "अरे! अब सब साफ़ दिख रहा है!", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "KHOYA-PAAYA: TANYA KA",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.1, "pose": "hips", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Sunglasses", "x": 790, "y": 1130, "s": 0.8 },
+        { "name": "Housie ticket", "x": 560, "y": 1830, "s": 1.1 },
+        { "name": "Dabber marker", "x": 660, "y": 1840, "s": 0.9, "rot": -30 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Saal bhar bina chashme ke?", "say": "साल भर बिना चश्मे के?", "beat": "button", "gap": 0.3 },
+        { "who": "Tanya", "text": "Tabhi har number galat kaata!", "say": "तभी हर नंबर ग़लत काटा!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
