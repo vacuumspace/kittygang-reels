@@ -20570,6 +20570,154 @@
       "yt_id": "lE_i_WXxzqc",
       "yt_url": "https://youtube.com/shorts/lE_i_WXxzqc",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-10-a",
+      "created": "2026-12-10",
+      "title": "Full House, 11:59 pe!",
+      "format": "Sitcom: New Year's Eve Housie at Tanya's, a running clock chip races to midnight while Myra's Full House claim is drowned out by the countdown, the hugs and a call from home; a video proves her claim and she beats Shruti's 'agle saal' loophole",
+      "hook": "",
+      "cast": [
+        "Myra",
+        "Tanya",
+        "Shruti"
+      ],
+      "caption": "11:59 pe Full House, aur poori kitty 'Happy New Year' mein busy. Har group mein ek Myra hoti hai jiska claim koi nahi sunta. Tag your Myra!",
+      "status": "queued",
+      "idea": "New Year's Eve kitty: the last number of 2026 completes Myra's Full House, but the countdown, the hugs and a call from home drown her claim; Shruti calls it invalid, Tanya's countdown video shows Myra shouting it at 11:59:55, Shruti says the prize comes next year, and Myra points out next year started two minutes ago.",
+      "beats": "hook: Tanya, 'saal ka aakhri number, 31!' / setup: Myra, 'Full House!' / esc: countdown drowns her, 'teen, do, ek'; hugs drown her, 'Happy New Year!'; call from home drowns her, 'Tanya, ticket dekho!' / turn: Shruti 'kisi ne suna hi nahi', Tanya's countdown video shows Myra's claim at 11:59:55 / button: Shruti 'prize agle saal', Myra 'agla saal toh do minute pehle aa gaya', the last number of the year flipped into the first prize of the new one",
+      "experiment": {
+        "type": "sitcom",
+        "hook": "Tanya at the Housie cage, wall clock at 11:59, chip 11:59:50: 'Saal ka aakhri number, 31!' while Myra beside her stares at her ticket, one number from Full House",
+        "variable": "a live clock chip racing to midnight as the stake (seconds ticking every shot), and a Housie claim, the most real kitty moment, as the want; the last four reels were types-of, photo-attempts, door-arrivals and news-bulletin",
+        "hypothesis": "a ticking deadline every viewer feels plus the 'nobody hears my claim' friend should keep skip under 33% and watched above 42%; the caption naming that friend should bring 3+ shares (sitcom best so far: 2 on KG-2026-12-07-a)"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Saal ka aakhri number, 31!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Mera hai! Full House! Full House!",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Suno na! Full House!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "ALL",
+          "line": "Teen, do, ek!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "ALL",
+          "line": "Happy New Year!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Arre, mera claim!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haan ji, Happy New Year!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Tanya, ticket dekho!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Kaunsa claim? Kisi ne suna hi nahi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ruko! Countdown ki video maine banayi thi!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Full House! Full House!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Achha. Valid hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Par prize milega agle saal.",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Agla saal toh do minute pehle aa gaya!",
+          "beat": "button"
+        }
+      ],
+      "duration": 37.52,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 4,
+        "ending": 5,
+        "tight": 4,
+        "character": 4,
+        "shareable": 5,
+        "total": 53,
+        "notes": "Type sitcom: the last four reels were types-of (12-08-a), photo-attempts (12-08-b), door-arrivals (12-09-a) and news-bulletin (12-09-b). Bank idea used: the New Year's Eve missed claim (score 9). Lead Myra (the last reel was Ruhi-led). Three talking characters (Myra, Tanya, Shruti), max 3 a shot. Game: Myra's claim is drowned by something louder (countdown, hugs, a call from home), ordinary, ordinary, absurd. The see-it twist is Tanya's countdown video on a phone camera screen, Myra shouting at the back. Endings tried: (1) Myra gets the prize and Shruti deducts a late claim fine, mean and off-game; (2) the prize is postponed and Myra sulks, a flat loss; (3) kept: Shruti's 'agle saal' loophole and Myra flips it, the year's last number mirrored as the new year's first prize. Lines react to each other: 'Full House!' / 'teen, do, ek' / 'kaunsa claim?' / 'ruko, video hai'. Two-line shots at 8 words or fewer, no ellipses, the silenceBefore line alone in its shot. About 60 spoken words, 10 shots, about 36 s. Kind humour: the joke is on the noise, and Myra wins."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-10-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-10-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-10-a-board.jpg",
+      "queue_id": "71c17298-f403-434c-bee5-b6a08b6c331e",
+      "scheduled_ist": "2026-12-10 13:03",
+      "yt_id": "xRSfYom43VI",
+      "yt_url": "https://youtube.com/shorts/xRSfYom43VI",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
