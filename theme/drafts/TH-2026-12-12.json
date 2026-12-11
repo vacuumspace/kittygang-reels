@@ -1,0 +1,166 @@
+{
+ "title": "Wishlist vs mila: Secret Santa edition",
+ "format": "Kitty Gang Secret Santa unwrapping on the Secret Santa Kitty game: three friends say what they wished for, then show what their Santa actually gave, a WISHLIST counter climbs each cut, and Myra's last gift turns into the Surprise group win",
+ "experiment": {
+  "format": "wishlist-vs-mila",
+  "hook": "Tina on the Secret Santa home art holding up her wishlist, heartbeat plus a rip of gift paper at 0 s, mascot ball spinning above, chip 'WISHLIST vs MILA 0/3' pinned from the first frame, she says 'Meri wishlist: limited edition bag.'",
+  "variable": "a two-beat set-up and reveal inside every cut (what she wished, then what she got) using the 'what I ordered vs what I got' pattern viewers know from online shopping, with a 'WISHLIST vs MILA x/3' counter built on the theme's real Wishlist and Surprise prize groups, instead of a known voice (TV host, announcer) or a mood piece (bonfire ghost story)",
+  "hypothesis": "every viewer has unwrapped a Secret Santa gift that was not on her list, and a reveal every 2 to 3 s gives a reason to stay: skip under 52% (best 45.2) and watched % above 24 (best 26) at about 17 s, with at least 1 share or tag from 'apne Secret Santa ko tag karo'"
+ },
+ "idea": "Secret Santa night: Tina wished for a limited edition bag and gets Shruti's handmade jute thaila, Megha wished for a juicer and gets a samosa box, Myra wished for anything and gets 'next kitty tumhare ghar'; on the game Myra wins the Surprise group; Aditi closes.",
+ "beats": "hook: Tina's wishlist / reveal 1: jute thaila, handmade limited edition / reveal 2: Megha's samosa box / reveal 3: Myra gets hosting duty / the call on the game / reveal: Surprise group is Myra's / button: Aditi, Santa ne host bhi chun liya",
+ "logline": "At the Secret Santa kitty every gift misses the wishlist, Myra gets stuck hosting the next kitty, and then wins the Surprise group on the Secret Santa Kitty Housie.",
+ "game": "each friend's wish versus what her Santa gave, counted 1/3 to 3/3",
+ "mute": [
+  "Tina holds up her wishlist, chip says wishlist vs mila 0/3",
+  "Tina gets a jute thaila from Shruti, chip 1/3",
+  "Megha wished for a juicer, gets a samosa box and laughs, chip 2/3",
+  "Myra gets a chit saying next kitty at her house, chip 3/3",
+  "the Secret Santa game calls a number, Surprise group 1 number left",
+  "the ticket marks it, chip says Surprise is Myra's, 50 points",
+  "Myra hops happily, this surprise she likes",
+  "Aditi beside Myra closes deadpan"
+ ],
+ "caption": "Wishlist kuch aur, gift kuch aur. Apne Secret Santa ko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#secretsanta", "#christmas", "#giftexchange", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.06 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "WISHLIST vs MILA 0/3",
+   "chipY": 1560,
+   "camera": "push",
+   "ball": { "n": 61, "x": 540, "y": 700, "size": 340, "revealAt": 99 },
+   "chars": [
+    { "name": "Tina", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Meri wishlist: limited edition bag.", "say": "मेरी विशलिस्ट: लिमिटेड एडिशन बैग।", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.2, "name": "rip", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "WISHLIST vs MILA 1/3",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tina", "x": 330, "y": 1780, "s": 2.0, "pose": "hips", "eyes": "half", "mouth": "o", "turn": 0.5 },
+    { "name": "Shruti", "x": 760, "y": 1780, "s": 2.0, "pose": "talkL", "eyes": "open", "mouth": "smile", "turn": -0.5 }
+   ],
+   "stickers": [
+    { "kind": "question", "x": 330, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Haath se bana thaila. Limited edition!", "say": "हाथ से बना थैला। लिमिटेड एडिशन!", "punch": true, "beat": "reveal" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "rip", "vol": 0.5 },
+    { "at": 1.9, "name": "rimshot", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "WISHLIST vs MILA 2/3",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 540, "y": 1780, "s": 2.3, "pose": "laughs", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "heart", "x": 780, "y": 960, "at": 0.4, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Maanga juicer, mila samose ka dabba!", "say": "माँगा जूसर, मिला समोसे का डब्बा!", "beat": "reveal" },
+    { "who": "Megha", "text": "Chalo, cheat day sponsored.", "say": "चलो, चीट डे स्पॉन्सर्ड।", "gap": 0.2, "punch": true, "beat": "reveal" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "zip", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "WISHLIST vs MILA 3/3",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o" }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 700, "y": 1000, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Chit pe likha: next kitty tumhare ghar?", "say": "चिट पे लिखा: नेक्स्ट किटी तुम्हारे घर?", "silenceBefore": true, "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "rip", "vol": 0.5 },
+    { "at": 1.9, "name": "haww", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 61,
+   "dab": true,
+   "dur": 1.6,
+   "chip": "SURPRISE GROUP: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "SURPRISE: MYRA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "YEH SURPRISE PASAND AAYA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.3, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "spark", "x": 800, "y": 960, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Asli surprise toh ab mila!", "say": "असली सरप्राइज़ तो अब मिला!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "SANTA KA ASLI GIFT",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Myra", "x": 330, "y": 1780, "s": 2.0, "pose": "relaxed", "eyes": "laugh", "mouth": "smile", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Points tumhare. Samose bhi tumhare ghar.", "say": "पॉइंट्स तुम्हारे। समोसे भी तुम्हारे घर।", "gap": 0.3, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 2.0, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
