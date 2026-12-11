@@ -27035,6 +27035,102 @@
       "yt_id": "C1Awp0Ig6d4",
       "yt_url": "https://youtube.com/shorts/C1Awp0Ig6d4",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-052",
+      "n": 52,
+      "created": "2026-12-11",
+      "game": "Chupke Chupke Bindi",
+      "tagline": "Peeth pe bindi? Pakdi gayi!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "chupke-chupke-bindi-sneaky-sticker-kitty-party-game",
+      "caption": "Kitty chalti rahi, gossip chalti rahi... aur peeth pe chupke se bindiyan lagti rahi! \"Happy New Year!\" pe chakkar ghoome toh pata chala kiski peeth pe paanch. Aapki kitty mein sabse chupke se kaam kaun karti hai? Uska ek kissa likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-052/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/chupke-chupke-bindi-sneaky-sticker-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/alaavnight/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see: \"kal kitty mein sabki peeth pe bindiyan kyun thi?\"",
+        "variable": "game type: a secret mission game that runs quietly through the whole kitty (sneaking bindis on backs), with a twirl reveal of a back covered in bindis as the payoff, instead of a forbidden word or a Housie",
+        "hypothesis": "a sneaky caught-in-the-act moment and a visible back full of bindis keep viewers past 10 s (better watched % than 048 and 049), and the caption asks for a story about the sneakiest lady in their kitty"
+      },
+      "hook": "",
+      "duration": 60.8,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 52: Chupke Chupke Bindi!"
+        },
+        {
+          "shot": 2,
+          "who": "Myra",
+          "line": "Aditi, kal kitty mein sabki peeth pe bindiyan kyun thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Aditi",
+          "line": "Woh Chupke Chupke Bindi game tha! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Aditi",
+          "line": "Har lady ko das bindi ka patta, aur ek timer."
+        },
+        {
+          "shot": 4,
+          "who": "Aditi",
+          "line": "Pandrah minute ka timer lagao, kitty normal chalne do."
+        },
+        {
+          "shot": 5,
+          "who": "Aditi",
+          "line": "Baaton baaton mein chupke se doosron ki peeth pe bindi chipkao."
+        },
+        {
+          "shot": 7,
+          "who": "Aditi",
+          "line": "Koi dekh le, toh wahi bindi tumhare apne dupatte pe."
+        },
+        {
+          "shot": 8,
+          "who": "Aditi",
+          "line": "Host Happy New Year bole, toh sab ek chakkar ghoomo."
+        },
+        {
+          "shot": 10,
+          "who": "Aditi",
+          "line": "Timer baje toh saari bindi gino, sabse kam wali jeeti."
+        },
+        {
+          "shot": 11,
+          "who": "Myra",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-052-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-052-reel-r1-cover.jpg",
+      "queue_id": "38d4d850-4484-424e-8925-c4c08072b357",
+      "scheduled_ist": "2026-12-13 11:50",
+      "yt_id": "i_9-aOKJiUs",
+      "yt_url": "https://youtube.com/shorts/i_9-aOKJiUs",
+      "yt_privacy": "private"
     }
   ],
   "research": [
