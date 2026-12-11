@@ -1,0 +1,1546 @@
+{
+ "id": "KGI-052",
+ "n": 52,
+ "slug": "chupke-chupke-bindi-sneaky-sticker-kitty-party-game",
+ "game": "Chupke Chupke Bindi",
+ "tagline": "Peeth pe bindi? Pakdi gayi!",
+ "candidates": [
+  {
+   "game": "Chupke Chupke Bindi (bank 2026-12-11, Bindi chor)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 5,
+    "fits": 5
+   },
+   "total": 24,
+   "note": "a secret mission that runs through the whole kitty; the caught-in-the-act moment and a back full of bindis are both visible on video; sticker bindis are in every home; new game type for us"
+  },
+  {
+   "game": "Phoot Gaya Resolution (bank 2026-12-09)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 20,
+   "note": "loud and visible, but yesterday was a New Year resolution game too and a stomping game is best posted closer to 31 Dec"
+  },
+  {
+   "game": "Raja Mantri Chor Santa (bank 2026-12-11)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 20,
+   "note": "strong childhood nostalgia, but the guess happens on folded chits, nothing to see"
+  },
+  {
+   "game": "Baarah Baje Ka Lota (bank 2026-11-30)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 3,
+    "easy": 5,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 19,
+   "note": "pass-the-parcel shape plus acting chits; LEARNINGS says less acting"
+  },
+  {
+   "game": "Thand Mat Bolna (bank 2026-12-11)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 2,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "dropped: a near-copy of yesterday's forbidden word game (Kal Se Pakka)"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M60 340 L1020 340\" stroke=\"#E6D3DC\" stroke-width=\"6\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "k": "person",
+   "x": 160,
+   "y": 220,
+   "s": 1.5,
+   "color": "green"
+  },
+  {
+   "k": "person",
+   "x": 420,
+   "y": 220,
+   "s": 1.5,
+   "color": "blue"
+  },
+  {
+   "k": "person",
+   "x": 700,
+   "y": 220,
+   "s": 1.5,
+   "color": "yel"
+  },
+  {
+   "k": "person",
+   "x": 940,
+   "y": 220,
+   "s": 1.5,
+   "color": "pink"
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M345 325 Q345 226 420 229 Q495 226 495 325 L471 325 Q465 253 420 253 Q375 253 369 325 Z\" fill=\"#9FD3F5\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M625 325 Q625 226 700 229 Q775 226 775 325 L751 325 Q745 253 700 253 Q655 253 649 325 Z\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"395\" cy=\"262\" r=\"11\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle cx=\"440\" cy=\"280\" r=\"11\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle cx=\"720\" cy=\"266\" r=\"11\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/>"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(250 205) rotate(-10) scale(0.55)\"><rect x=\"-70\" y=\"-95\" width=\"140\" height=\"190\" rx=\"14\" fill=\"#7A1F3D\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-80\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#F2C94C\"/><circle cx=\"-24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"22\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"22\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"48\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"48\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"74\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"74\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/></g><circle cx=\"560\" cy=\"260\" r=\"12\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><g transform=\"translate(1040 205) rotate(12) scale(0.5)\"><rect x=\"-70\" y=\"-95\" width=\"140\" height=\"190\" rx=\"14\" fill=\"#7A1F3D\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-80\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#F2C94C\"/><circle cx=\"-24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"22\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"22\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"48\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"48\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"74\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"74\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/></g>"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 3 cheezein",
+  "body": "Ek host, baaki sab khiladi.",
+  "items": [
+   {
+    "label": "Sticker bindi patta",
+    "sub": "har lady ka 1, 10 bindi",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) rotate(-6) scale(1.05)\"><rect x=\"-70\" y=\"-95\" width=\"140\" height=\"190\" rx=\"14\" fill=\"#7A1F3D\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-80\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#F2C94C\"/><circle cx=\"-24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"22\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"22\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"48\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"48\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"74\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"74\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Shawl ya dupatta",
+    "sub": "jo sab pehne hain",
+    "draw": [
+     {
+      "k": "text",
+      "x": 20,
+      "y": 40,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 280,
+      "y": 180,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<path d=\"M30 100 Q150 130 270 100\" stroke=\"#F7B6CF\" stroke-width=\"40\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M30 116 Q150 146 270 116\" stroke=\"#E8458B\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/><circle cx=\"95\" cy=\"108\" r=\"11\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"116\" r=\"11\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle cx=\"230\" cy=\"106\" r=\"11\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/>"
+     }
+    ]
+   },
+   {
+    "label": "Phone timer",
+    "sub": "15 minute",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "timer",
+      "x": 150,
+      "y": 110,
+      "s": 0.85,
+      "text": "15:00"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Sabko ek bindi patta",
+   "body": "Har lady ko 10 bindi ka patta, 15 minute ka timer lagao.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 900,
+     "y": 660,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 200,
+     "y": 470,
+     "s": 2,
+     "color": "green",
+     "label": "Myra"
+    },
+    {
+     "k": "person",
+     "x": 470,
+     "y": 470,
+     "s": 2,
+     "color": "blue",
+     "label": "Ruhi"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(285 470) rotate(8) scale(0.75)\"><rect x=\"-70\" y=\"-95\" width=\"140\" height=\"190\" rx=\"14\" fill=\"#7A1F3D\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-80\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#F2C94C\"/><circle cx=\"-24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"22\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"22\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"48\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"48\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"74\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"74\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/></g><g transform=\"translate(555 470) rotate(8) scale(0.75)\"><rect x=\"-70\" y=\"-95\" width=\"140\" height=\"190\" rx=\"14\" fill=\"#7A1F3D\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-80\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#F2C94C\"/><circle cx=\"-24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"22\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"22\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"48\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"48\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"74\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"74\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/></g>"
+    },
+    {
+     "k": "timer",
+     "x": 780,
+     "y": 430,
+     "s": 1,
+     "text": "15:00"
+    }
+   ]
+  },
+  {
+   "title": "Chupke se bindi chipkao",
+   "body": "Kisi ke dupatte, shawl ya peeth pe, bina dikhe.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 900,
+     "y": 660,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 600,
+     "y": 440,
+     "s": 2.2,
+     "color": "blue",
+     "label": "Ishita"
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M490 594 Q490 448.8 600 453.2 Q710 448.8 710 594 L674.8 594 Q666 488.4 600 488.4 Q534 488.4 525.2 594 Z\" fill=\"#9FD3F5\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"650\" cy=\"520\" r=\"14\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/>"
+    },
+    {
+     "k": "person",
+     "x": 280,
+     "y": 470,
+     "s": 1.9,
+     "color": "green",
+     "label": "Ruhi"
+    },
+    {
+     "k": "hand",
+     "x": 520,
+     "y": 520,
+     "rot": -90,
+     "s": 1
+    },
+    {
+     "k": "arrow",
+     "x1": 370,
+     "y1": 520,
+     "x2": 470,
+     "y2": 520,
+     "color": "pink",
+     "w": 10
+    },
+    {
+     "k": "text",
+     "x": 250,
+     "y": 250,
+     "text": "Shh...",
+     "size": 56,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 820,
+     "y": 280,
+     "text": "Pata hi nahi!",
+     "size": 40,
+     "color": "mute"
+    }
+   ]
+  },
+  {
+   "title": "Dekh liya? Pakdi gayi!",
+   "body": "Jo pakdi gayi, wahi bindi uske apne dupatte pe.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 900,
+     "y": 660,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 250,
+     "y": 450,
+     "s": 2,
+     "color": "green",
+     "label": "Ruhi"
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M150 590 Q150 458 250 462 Q350 458 350 590 L318 590 Q310 494 250 494 Q190 494 182 590 Z\" fill=\"#C8F0B0\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"290\" cy=\"530\" r=\"14\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/>"
+    },
+    {
+     "k": "person",
+     "x": 720,
+     "y": 450,
+     "s": 2,
+     "color": "yel",
+     "label": "Megha"
+    },
+    {
+     "k": "hand",
+     "x": 560,
+     "y": 470,
+     "rot": 90,
+     "s": 1
+    },
+    {
+     "k": "arrow",
+     "x1": 520,
+     "y1": 470,
+     "x2": 370,
+     "y2": 470,
+     "color": "pink",
+     "w": 10
+    },
+    {
+     "k": "text",
+     "x": 720,
+     "y": 250,
+     "text": "Pakdi gayi!",
+     "size": 54,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 280,
+     "y": 250,
+     "text": "+1 bindi",
+     "size": 48,
+     "color": "#D7263D"
+    }
+   ]
+  },
+  {
+   "title": "Happy New Year? Ek chakkar!",
+   "body": "Host bole Happy New Year, sab khade hoke ek chakkar ghoomo.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 900,
+     "y": 660,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M250 420 A230 110 0 1 1 526 527.8\" stroke=\"#E8458B\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M522 505.79999999999995 L492 531.8 L532 549.8 Z\" fill=\"#E8458B\"/>"
+    },
+    {
+     "k": "person",
+     "x": 480,
+     "y": 430,
+     "s": 2.1,
+     "color": "pink",
+     "label": "Ruhi"
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M375 577 Q375 438.4 480 442.6 Q585 438.4 585 577 L551.4 577 Q543 476.2 480 476.2 Q417 476.2 408.6 577 Z\" fill=\"#FFE08A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"430\" cy=\"500\" r=\"13\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle cx=\"530\" cy=\"510\" r=\"13\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/><circle cx=\"470\" cy=\"560\" r=\"13\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"3\"/>"
+    },
+    {
+     "k": "text",
+     "x": 480,
+     "y": 170,
+     "text": "Happy New Year!",
+     "size": 56,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 800,
+     "y": 470,
+     "text": "3 bindi!",
+     "size": 46,
+     "color": "#D7263D"
+    },
+    {
+     "k": "text",
+     "x": 160,
+     "y": 470,
+     "text": "Haww!",
+     "size": 46,
+     "color": "mute"
+    }
+   ]
+  },
+  {
+   "title": "Gino: sabse kam jeeti",
+   "body": "Patte pe bachi plus apne upar lagi bindi, sabse kam jeeti.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 100,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 900,
+     "y": 660,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 640 L900 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/><g transform=\"translate(260 330) rotate(0) scale(1)\"><rect x=\"-70\" y=\"-95\" width=\"140\" height=\"190\" rx=\"14\" fill=\"#7A1F3D\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-80\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#F2C94C\"/><circle cx=\"-24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-30\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"-4\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"-4\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"22\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"22\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"48\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"48\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"74\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"74\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/></g><g transform=\"translate(700 330) rotate(0) scale(1)\"><rect x=\"-70\" y=\"-95\" width=\"140\" height=\"190\" rx=\"14\" fill=\"#7A1F3D\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-80\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#F2C94C\"/><circle cx=\"-24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-30\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"24\" cy=\"-4\" r=\"10\" fill=\"#D7263D\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><circle cx=\"-24\" cy=\"22\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"22\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"48\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"48\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"-24\" cy=\"74\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><circle cx=\"24\" cy=\"74\" r=\"10\" fill=\"none\" stroke=\"#C98AA3\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 260,
+     "y": 520,
+     "text": "1 + 1 = 2",
+     "size": 56,
+     "color": "green"
+    },
+    {
+     "k": "tick",
+     "x": 260,
+     "y": 600,
+     "s": 0.9
+    },
+    {
+     "k": "text",
+     "x": 700,
+     "y": 520,
+     "text": "4 + 5 = 9",
+     "size": 56,
+     "color": "#D7263D"
+    },
+    {
+     "k": "cross",
+     "x": 700,
+     "y": 600,
+     "s": 0.9
+    },
+    {
+     "k": "text",
+     "x": 480,
+     "y": 330,
+     "text": "vs",
+     "size": 50,
+     "color": "mute"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Sabse kam bindi, woh jeeti",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Chipkate hue pakdi gayi?",
+     "Wahi bindi tumhare dupatte pe."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Skin, baal ya silk saree pe?",
+     "Mana hai, sirf kapda ya kursi."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Apni peeth se bindi utaari?",
+     "Do bindi ki saza."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Timer baja? Patta plus upar gino,",
+     "sabse kam wali kitty queen!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Chakkar mein sabse zyada bindi?",
+    "Naam batao kisne lagayi, sahi toh wapas."
+   ],
+   [
+    "Host ki kursi bhi target,",
+    "uski bindi double ginegi."
+   ],
+   [
+    "Pairs mein khelo: ek baatein kare,",
+    "doosri chupke se chipkaye."
+   ]
+  ],
+  "tip": "Saste plastic bindi patte lo, kapde pe nishaan nahi."
+ },
+ "comment_hint": "sabse chupke kaun?",
+ "caption": "Kitty chalti rahi, gossip chalti rahi... aur peeth pe chupke se bindiyan lagti rahi! \"Happy New Year!\" pe chakkar ghoome toh pata chala kiski peeth pe paanch. Aapki kitty mein sabse chupke se kaam kaun karti hai? Uska ek kissa likho!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#newyearparty",
+  "#bindi",
+  "#chupkechupkebindi"
+ ],
+ "web": {
+  "title": "Chupke Chupke Bindi: Sneaky Kitty Party Game Rules and Twists",
+  "description": "Chupke Chupke Bindi is a sneaky kitty party game: stick sticker bindis on other ladies' backs without getting caught. Rules, scoring, twists and FAQ.",
+  "intro": "Chupke Chupke Bindi is a secret mission kitty party game where every lady gets a card of 10 sticker bindis and must quietly stick them on the other ladies' shawls, dupattas and backs while the kitty carries on as normal. To win, you need the lowest total when the timer rings: the bindis still left on your card plus the bindis other ladies managed to stick on you. If someone catches you in the act, that bindi goes on your own dupatta, and whenever the host shouts \"Happy New Year!\" everyone stands up and spins once so the whole room sees whose back is covered. It runs alongside chatting, snacks or even Housie, which makes it a perfect December or New Year kitty game.",
+  "players": "8 to 20",
+  "time": "15 to 20 minutes",
+  "materials": [
+   "One card of 10 sticker bindis per lady (cheap plastic bindi packets work best)",
+   "A shawl, dupatta or stole that everyone is wearing",
+   "A phone timer set to 15 minutes",
+   "A small prize or a paper crown for the winner"
+  ],
+  "steps": [
+   "Choose one host. Give every lady one card of 10 sticker bindis and set a phone timer for 15 minutes.",
+   "Let the kitty carry on as normal: chatting, snacks, even a round of Housie. The game runs quietly in the background.",
+   "While talking, each lady tries to stick her bindis on other ladies' shawls, dupattas, kurta backs or chair covers without being seen.",
+   "If anyone sees a lady sticking a bindi, she says \"Pakdi gayi!\" and that bindi is peeled off and stuck on the sneaker's own dupatta instead.",
+   "Twist: whenever the host shouts \"Happy New Year!\", everyone stands up and turns round once on the spot, so the room can see every back. Nobody may peel off bindis found on herself.",
+   "When the timer rings, every lady counts the bindis left on her card plus the bindis stuck on her. The lowest total wins."
+  ],
+  "rules": [
+   "A lady caught in the act gets that bindi stuck on her own dupatta.",
+   "Stick bindis only on clothes, shawls, dupattas, cushions or chair covers, never on skin or hair, and never on a silk or delicate saree.",
+   "You may not remove bindis from yourself; doing so costs two extra bindis.",
+   "Only the lady who actually saw the sticking can call \"Pakdi gayi!\".",
+   "Final score is bindis left on your card plus bindis on you. Lowest total wins, and the host decides any tie."
+  ],
+  "variations": [
+   "Naam batao: in the \"Happy New Year!\" spin, the lady with the most bindis on her back can name who stuck one; if she is right, that bindi goes back to the sticker's card.",
+   "Host ki kursi: bindis stuck on the host's chair count double for the lady who stuck them.",
+   "Pairs version: one partner keeps a lady busy with gossip while the other sneaks the bindi on.",
+   "Christmas version: use small star or heart stickers and have the host shout \"Merry Christmas!\" for the spin."
+  ],
+  "tips": [
+   "Buy cheap plastic sticker bindis so they peel off cleanly and leave no mark.",
+   "Tell everyone the play area before you start: clothes, shawls and chair covers only.",
+   "Play it in the first half of the kitty, when everyone is moving around and chatting.",
+   "The host can shout \"Happy New Year!\" two or three times to keep the laughs coming.",
+   "Take a photo of the back with the most bindis; it becomes the best picture of the kitty."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Chupke Chupke Bindi?",
+    "a": "It works for 8 to 20 ladies plus one host. The more ladies there are, the easier it is to sneak a bindi on someone."
+   },
+   {
+    "q": "What do you need to play Chupke Chupke Bindi?",
+    "a": "Only one card of sticker bindis per lady, the shawls or dupattas everyone is already wearing, and a phone timer."
+   },
+   {
+    "q": "Will sticker bindis damage clothes?",
+    "a": "Ordinary plastic sticker bindis peel off cleanly from cotton, wool and synthetic fabric. Keep them off silk and delicate sarees, and never stick them on skin or hair."
+   },
+   {
+    "q": "Is Chupke Chupke Bindi good for a New Year kitty party?",
+    "a": "Yes. The host shouts \"Happy New Year!\" for the spin twist, so it fits a December or New Year kitty, and it can run in the background while you play Housie."
+   },
+   {
+    "q": "How do you decide the winner?",
+    "a": "When the timer rings, each lady adds the bindis left on her card and the bindis stuck on her clothes. The lady with the lowest total wins."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Chupke Chupke Bindi",
+  "gameSay": "चुपके चुपके बिंदी",
+  "logline": "Aditi explains Chupke Chupke Bindi step by step while the gang plays it: everyone gets a card of 10 sticker bindis and secretly sticks them on the others' backs and dupattas during the kitty; caught in the act, the bindi goes on your own dupatta; on \"Happy New Year!\" everyone spins round and the backs full of bindis are revealed.",
+  "experiment": {
+   "hook": "question hook about a picture the viewer can see: \"kal kitty mein sabki peeth pe bindiyan kyun thi?\"",
+   "variable": "game type: a secret mission game that runs quietly through the whole kitty (sneaking bindis on backs), with a twirl reveal of a back covered in bindis as the payoff, instead of a forbidden word or a Housie",
+   "hypothesis": "a sneaky caught-in-the-act moment and a visible back full of bindis keep viewers past 10 s (better watched % than 048 and 049), and the caption asks for a story about the sneakiest lady in their kitty"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Myra",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Aditi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Myra",
+      "text": "Aditi, kal kitty mein sabki peeth pe bindiyan kyun thi?",
+      "say": "अदिति, कल किटी में सबकी पीठ पे बिंदियाँ क्यों थीं?"
+     },
+     {
+      "who": "Aditi",
+      "text": "Woh Chupke Chupke Bindi game tha! Main step by step batati hun.",
+      "say": "वो चुपके चुपके बिंदी गेम था! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Bindi patta aur timer"
+    },
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1230,
+       200,
+       230
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.2
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       600,
+       1270,
+       180,
+       150
+      ],
+      "at": 0.9
+     },
+     {
+      "need": 2,
+      "box": [
+       480,
+       1470,
+       150,
+       180
+      ],
+      "at": 1.4
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.15,
+      "name": "thud",
+      "vol": 0.4
+     },
+     {
+      "at": 1.65,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 2.2,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Har lady ko das bindi ka patta, aur ek timer.",
+      "say": "हर लेडी को दस बिंदी का पत्ता, और एक टाइमर।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Sabko ek bindi patta"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1250,
+       170,
+       190
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1270,
+       160,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       470,
+       1450,
+       140,
+       170
+      ],
+      "ring": {
+       "at": 1.2
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "half",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "hold": 0.4,
+    "sfx": [
+     {
+      "at": 1.2,
+      "name": "tick",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Pandrah minute ka timer lagao, kitty normal chalne do.",
+      "say": "पंद्रह मिनट का टाइमर लगाओ, किटी नॉर्मल चलने दो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Chupke se bindi chipkao"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1250,
+       170,
+       190
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1270,
+       160,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       470,
+       1450,
+       140,
+       170
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "talkR",
+      "mouth": "smile",
+      "eyes": "open"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "smirk",
+      "eyes": "half"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "talkL",
+      "mouth": "smile"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "exclaim",
+      "x": 700,
+      "y": 1060,
+      "at": 1.2
+     }
+    ],
+    "pops": [
+     {
+      "text": "Shh...",
+      "x": 300,
+      "y": 1040,
+      "at": 0.5,
+      "color": "blue"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "whoosh",
+      "vol": 0.3
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Baaton baaton mein chupke se doosron ki peeth pe bindi chipkao.",
+      "say": "बातों बातों में चुपके से दूसरों की पीठ पे बिंदी चिपकाओ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1250,
+       170,
+       190
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 1.1
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1270,
+       160,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       470,
+       1450,
+       140,
+       170
+      ]
+     }
+    ],
+    "focus": {
+     "x": 480,
+     "y": 1300,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "smirk",
+      "eyes": "half",
+      "poseAt": {
+       "at": 1.1,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "talkL",
+      "mouth": "smile",
+      "poseAt": {
+       "at": 0.9,
+       "pose": "wave",
+       "mouth": "laugh"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Pakdi gayi!",
+      "x": 760,
+      "y": 1020,
+      "at": 0.8,
+      "color": "blue"
+     },
+     {
+      "text": "+1",
+      "x": 300,
+      "y": 1120,
+      "at": 1.3,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "exclaim",
+      "x": 380,
+      "y": 1060,
+      "at": 1.1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.8,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.1,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 1.6,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Pakdi gayi? Bindi tumhe"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1250,
+       170,
+       190
+      ],
+      "ring": {
+       "at": 0.4
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1270,
+       160,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       470,
+       1450,
+       140,
+       170
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "half",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "flat"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "pointUp",
+      "mouth": "smirk",
+      "eyes": "open"
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Koi dekh le, toh wahi bindi tumhare apne dupatte pe.",
+      "say": "कोई देख ले, तो वही बिंदी तुम्हारे अपने दुपट्टे पे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Happy New Year? Chakkar!"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1250,
+       170,
+       190
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1270,
+       160,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       470,
+       1450,
+       140,
+       170
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "open"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "o"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "smile"
+     }
+    ],
+    "pops": [
+     {
+      "text": "Happy New Year!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.4,
+      "color": "blue"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Host Happy New Year bole, toh sab ek chakkar ghoomo.",
+      "say": "होस्ट हैप्पी न्यू ईयर बोले, तो सब एक चक्कर घूमो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1250,
+       170,
+       190
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1270,
+       160,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       470,
+       1450,
+       140,
+       170
+      ]
+     }
+    ],
+    "focus": {
+     "x": 300,
+     "y": 1450,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "twirl",
+      "mouth": "smile",
+      "hop": true,
+      "poseAt": {
+       "at": 1.3,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "poseAt": {
+       "at": 1,
+       "pose": "pointUp",
+       "mouth": "laugh"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "5 bindi!",
+      "x": 300,
+      "y": 1060,
+      "at": 1,
+      "color": "red"
+     },
+     {
+      "text": "+5",
+      "x": 320,
+      "y": 1160,
+      "at": 1.4,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 360,
+      "y": 1080,
+      "at": 1.3
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 1,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.5,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Sabse kam bindi, woh jeeti"
+    },
+    "confetti": 0.3,
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1250,
+       170,
+       190
+      ],
+      "ring": {
+       "at": 0.6
+      },
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01,
+       "pose": "cheer"
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       560,
+       1270,
+       160,
+       150
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       470,
+       1450,
+       140,
+       170
+      ]
+     }
+    ],
+    "chip": "ISHITA: SIRF 2 BINDI",
+    "chipY": 640,
+    "chars": [
+     {
+      "name": "Megha",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "clapR",
+      "mouth": "smirk"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Timer baje toh saari bindi gino, sabse kam wali jeeti.",
+      "say": "टाइमर बजे तो सारी बिंदी गिनो, सबसे कम वाली जीती।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Myra",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Aditi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Myra",
+      "text": "Wah! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "वाह! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
