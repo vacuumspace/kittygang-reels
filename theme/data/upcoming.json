@@ -1,83 +1,6 @@
 {
- "updated": "2026-12-11T09:21:35.651Z",
+ "updated": "2026-12-11T19:55:55.591Z",
  "days": [
-  {
-   "date": "2026-12-11",
-   "day": "Fri, 11 Dec",
-   "times": [
-    "12:30 AM",
-    "12 PM",
-    "3 PM",
-    "4 PM",
-    "7 PM",
-    "9 PM",
-    "11 PM"
-   ],
-   "theme": {
-    "id": "alaavnight",
-    "name": "Alaav Night",
-    "pack": "themes/alaavnight/v1",
-    "sounds": "sounds/alaavnight/v2",
-    "colors": {
-     "accent": "#D9480F",
-     "accentDeep": "#8A2A06",
-     "gameInk": "#FFF6EE"
-    },
-    "reactions": [
-     "fire",
-     "crazy",
-     "ghost",
-     "crying",
-     "love"
-    ],
-    "ticketGroups": [
-     {
-      "name": "Alaav",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Moongfali",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Rewri",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Shakarkandi",
-      "points": 50,
-      "numbers": 3
-     }
-    ],
-    "art": {
-     "home": [
-      "gh_2",
-      "gh_3",
-      "gh_0",
-      "gh_1"
-     ],
-     "housie": [
-      "gs_1",
-      "gs_2",
-      "gs_0"
-     ],
-     "mascotBall": [
-      "sc_0",
-      "sc_1",
-      "sc_2"
-     ],
-     "particles": [
-      "gh_4",
-      "gh_5",
-      "gh_6",
-      "fx_6"
-     ]
-    }
-   }
-  },
   {
    "date": "2026-12-12",
    "day": "Sat, 12 Dec",
@@ -223,6 +146,88 @@
       "sc_0"
      ],
      "particles": []
+    }
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "day": "Mon, 14 Dec",
+   "times": [
+    "12:30 AM",
+    "12 PM",
+    "3 PM",
+    "4 PM",
+    "7 PM",
+    "9 PM",
+    "11 PM"
+   ],
+   "theme": {
+    "id": "annualparty",
+    "name": "Kitty Ki Annual Party",
+    "pack": "themes/annualparty/v1",
+    "sounds": "sounds/annualparty/v1",
+    "colors": {
+     "accent": "#8E2DE2",
+     "accentDeep": "#4A0E7A",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Selfie",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Tambola",
+      "points": 50,
+      "numbers": 3
+     },
+     {
+      "name": "Cake",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Trophy",
+      "points": 50,
+      "numbers": 4
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_7",
+      "gh_8",
+      "gh_0",
+      "gh_1",
+      "gh_2",
+      "gh_3",
+      "gh_4",
+      "gh_5",
+      "gh_6"
+     ],
+     "housie": [
+      "gs_1",
+      "gs_2",
+      "gs_0"
+     ],
+     "mascotBall": [
+      "sc_2",
+      "sc_0",
+      "sc_1"
+     ],
+     "particles": [
+      "gh_9",
+      "gh_10",
+      "gh_11",
+      "gh_12"
+     ]
     }
    }
   }
