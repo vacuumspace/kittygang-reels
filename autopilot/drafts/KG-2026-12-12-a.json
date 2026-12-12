@@ -1,0 +1,646 @@
+{
+  "id": "KG-2026-12-12-a",
+  "title": "2027 host chart, chai pe!",
+  "format": "Countdown: last kitty of 2026, Shruti fills the 2027 host register and a KHALI MAHINE chip falls 12, 11, 2, 0 while everyone dodges March (boards) and October (Diwali safai); the host is in the kitchen making chai and walks in to both months",
+  "idea": "At the last kitty of the year Shruti opens the 2027 host chart. Ruhi grabs February, Myra grabs December, and soon only March and October are left. Ruhi has Pinku's boards, Myra has Diwali ki safai. Then they notice Tanya is in the kitchen making chai, and when she walks in with the tray her name is on both months.",
+  "logline": "Everyone grabs the easy months on the 2027 kitty host chart, and Tanya, who was in the kitchen making chai, walks back in to find her name on both March and October.",
+  "game": "every lady grabs a nice month or dodges a hard one, and the chip of empty months falls until only the absent host is left",
+  "experiment": {
+    "type": "countdown",
+    "hook": "Shruti slaps open the 2027 host register at the snack table: '2027 ka host chart! Apna mahina chuno!' and Ruhi jumps in mid-line 'February mera!', chip 2027 HOST CHART · KHALI MAHINE: 12",
+    "variable": "a countdown driven by one falling number (empty months 12 to 0) instead of numbered list items, with the twist decided while the protagonist's victim is off screen (Tanya in the kitchen) and revealed as a register plus a person in the door; 62 words, 9 shots",
+    "hypothesis": "the December ritual every kitty group does right now (picking next year's host months, everybody dodging exam and Diwali months) should keep skip under 35% and watched above 40% at about 30 s; the caption asking which month you never take should bring 5+ comments and 3+ shares"
+  },
+  "mute": [
+    "last kitty of 2026, Shruti with the register and chip 2027 HOST CHART · KHALI MAHINE: 12; Ruhi jumps: February is hers",
+    "chip KHALI MAHINE: 11: Myra takes December for Christmas, Shruti writes it",
+    "chip KHALI MAHINE: 2 · MARCH, OCTOBER: Shruti asks who takes the last two, Ruhi looks away",
+    "chip MARCH: BOARD EXAM: Ruhi sweats, her son has boards",
+    "chip OCTOBER: DIWALI KI SAFAI, a jhaadu pops up: Myra dodges too, Shruti asks who then",
+    "all three slowly smirk; chip TANYA: KITCHEN MEIN: she is making chai",
+    "Tanya walks in happy with chai: what did I miss?",
+    "chip MARCH: TANYA · OCTOBER: TANYA: the gang claps Welcome, host! and Tanya gapes: both?!",
+    "chip KHALI MAHINE: 0: Shruti sips chai, the chai girl gets double; Tanya wants the chai back"
+  ],
+  "beats": "hook: Apna mahina chuno! / February mera! / setup: December mera, likh diya / esc: only March and October left; March boards; October Diwali safai, toh kaun lega? / turn: Tanya kahan hai? Chai bana rahi hai. Tanya walks in: maine kya miss kiya? / twist: Welcome, host! both months / button: chai wali ko double, Chai wapas do! (the grab for months flips into Tanya grabbing her chai back)",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 4,
+    "shareable": 5,
+    "total": 53,
+    "notes": "Type countdown: the last 4 gang reels were types-of (12-11-b, 12-11-a fix), quiz (12-10-b) and sitcom (12-10-a); countdown is our rising non-door type (Tanya ke toote rules: skip 34.9%, watched 42%; Myra ne kuch kiya hi nahi: 6 shares). Bank idea 2026-12-12 (2027 host chart, score 9) used as written, with the chip as the countdown. Lead: Shruti runs the chart in 8 of 9 shots (last lead was Myra); 4 characters, max 3 a shot. Human pass: every line answers the one before (Apna mahina chuno / February mera; koi? / March? Pinku ke boards; Toh kaun lega? / Tanya kahan hai? / Chai bana rahi hai), real details (Pinku ke boards, Diwali ki safai, Christmas theme, chai in the kitchen). Endings tried: Tanya writes Shruti in both months while they sip (needs a rule viewers must reason out), Tanya says she will host March with a board exam theme (explains itself), Tanya takes the chai back (kept: see-it, kind, the grab mirrors the opening grab for months). Three punchlines. 62 words, 9 shots, no silenceBefore, one 0.3 s thinking gap, about 30 s. Twist is see-it: chip and register with her name, and the gang clapping at her."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.6,
+    "title": [
+      "2027 ka host chart",
+      "Tanya chai bana rahi thi"
+    ]
+  },
+  "caption": "Chai banane gayi aur do mahine ki host ban gayi! Aapke group mein March aur October kaun leti hai? Comment apna mahina! Tag your Tanya.",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#kittypartyideas",
+    "#newyear2027",
+    "#housie"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "front": true,
+      "banner": "SAAL KI AAKHRI KITTY",
+      "chip": "2027 HOST CHART · KHALI MAHINE: 12",
+      "camera": "push",
+      "clock": {
+        "h": 4,
+        "m": 30
+      },
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "wave",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Calendar page",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        },
+        {
+          "name": "Cutting chai",
+          "x": 940,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 820,
+          "y": 880,
+          "at": 0.9,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "2027 ka host chart! Apna mahina chuno!",
+          "say": "2027 का होस्ट चार्ट! अपना महीना चुनो!",
+          "beat": "hook",
+          "gap": 0.05
+        },
+        {
+          "who": "Ruhi",
+          "text": "February mera!",
+          "say": "फ़रवरी मेरा!",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "chip": "FEB: RUHI · KHALI MAHINE: 11",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Calendar page",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        },
+        {
+          "name": "Samosa plate",
+          "x": 950,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Aur December mera. Christmas theme!",
+          "say": "और दिसंबर मेरा। क्रिसमस थीम!",
+          "beat": "setup",
+          "gap": 0.05
+        },
+        {
+          "who": "Shruti",
+          "text": "Likh diya.",
+          "say": "लिख दिया।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "chip": "KHALI MAHINE: 2 · MARCH, OCTOBER",
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Calendar page",
+          "x": 560,
+          "y": 1820,
+          "s": 1.3
+        },
+        {
+          "name": "Housie ticket",
+          "x": 930,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "calc",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Bas March aur October bache hain... koi?",
+          "say": "बस मार्च और अक्टूबर बचे हैं... कोई?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "chip": "MARCH: BOARD EXAM",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Calendar page",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 900,
+          "y": 900,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "March? Pinku ke boards hain, yaar.",
+          "say": "मार्च? पिंकू के बोर्ड्स हैं, यार।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "chip": "OCTOBER: DIWALI KI SAFAI",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Calendar page",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        },
+        {
+          "name": "Jhaadu",
+          "x": 960,
+          "y": 1830,
+          "s": 1,
+          "at": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Aur October mein Diwali ki safai!",
+          "say": "और अक्टूबर में दिवाली की सफ़ाई!",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Shruti",
+          "text": "Toh kaun lega?",
+          "say": "तो कौन लेगा?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "chip": "KHALI MAHINE: 2 · TANYA: KITCHEN MEIN",
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 220,
+          "y": 1760,
+          "s": 1.9,
+          "pose": "relaxed",
+          "turn": 0.5,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 540,
+          "y": 1750,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 860,
+          "y": 1760,
+          "s": 1.9,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Chai kettle",
+          "x": 1000,
+          "y": 1300,
+          "s": 0.9
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "bulb",
+          "x": 540,
+          "y": 820,
+          "at": 1,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Tanya kahan hai?",
+          "say": "तान्या कहाँ है?",
+          "beat": "turn",
+          "gap": 0.3
+        },
+        {
+          "who": "Ruhi",
+          "text": "Chai bana rahi hai.",
+          "say": "चाय बना रही है।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "front": true,
+      "chip": "KHALI MAHINE: 2",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 780,
+          "y": 1740,
+          "s": 2.05,
+          "pose": "cup",
+          "turn": -0.4,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "from": [
+            1250,
+            1740
+          ],
+          "moveAt": 0,
+          "moveDur": 0.6
+        },
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Cutting chai",
+          "x": 900,
+          "y": 1300,
+          "s": 1,
+          "at": 0.5
+        },
+        {
+          "name": "Calendar page",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "footsteps",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Chai aa gayi! Maine kya miss kiya?",
+          "say": "चाय आ गई! मैंने क्या मिस किया?",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "chip": "MARCH: TANYA · OCTOBER: TANYA",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 780,
+          "y": 1740,
+          "s": 2.1,
+          "pose": "cup",
+          "turn": -0.4,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Ruhi",
+          "x": 260,
+          "y": 1760,
+          "s": 1.9,
+          "pose": "clapR",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Myra",
+          "x": 500,
+          "y": 1770,
+          "s": 1.85,
+          "pose": "clapR",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Calendar page",
+          "x": 560,
+          "y": 1830,
+          "s": 1.3,
+          "at": 0.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 820,
+          "y": 860,
+          "at": 0.8,
+          "s": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "clap",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "ALL",
+          "text": "Welcome, host!",
+          "say": "वेलकम, होस्ट!",
+          "beat": "turn",
+          "punch": true,
+          "gap": 0.2
+        },
+        {
+          "who": "Tanya",
+          "text": "Dono?!",
+          "say": "दोनों?!",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chipY": 600,
+      "front": true,
+      "chip": "KHALI MAHINE: 0",
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 760,
+          "y": 1740,
+          "s": 2.1,
+          "pose": "hips",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "cup",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Cutting chai",
+          "x": 330,
+          "y": 1300,
+          "s": 1
+        },
+        {
+          "name": "Calendar page",
+          "x": 560,
+          "y": 1830,
+          "s": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Chai wali ko double!",
+          "say": "चाय वाली को डबल!",
+          "beat": "button",
+          "gap": 0.25
+        },
+        {
+          "who": "Tanya",
+          "text": "Chai wapas do!",
+          "say": "चाय वापस दो!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    }
+  ]
+}
