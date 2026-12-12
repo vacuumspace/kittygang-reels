@@ -27492,6 +27492,102 @@
       "yt_id": "i_9-aOKJiUs",
       "yt_url": "https://youtube.com/shorts/i_9-aOKJiUs",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-053",
+      "n": 53,
+      "created": "2026-12-12",
+      "game": "Aandhi Housie",
+      "tagline": "Aandhi aayi, rui udi!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "aandhi-housie-cotton-ball-blowing-tambola-kitty-party-game",
+      "caption": "Aandhi aayi aur Shruti ki aadhi ticket udd gayi! Aapki kitty mein sabse zor ki phoonk kaun maaregi? Naam likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/aandhi-housie-cotton-ball-blowing-tambola-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/secretsanta/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook like KGI-041, 043 and 052 (our lowest skip %), about a picture the viewer can see: \"kal kitty mein sab plate pe phoonk kyun maar rahe the?\"",
+        "variable": "sabotage: the fail is caused by another player (Tanya blows Shruti's cotton off) instead of a handicap on the leader (KGI-050) or a secret mission (KGI-052)",
+        "hypothesis": "a friend wrecking a winning ticket in one visible puff keeps viewers past the twist, so watched % beats Sardi Wali Housie, and the caption question \"sabse zor ki phoonk kaun maaregi?\" pulls name comments"
+      },
+      "hook": "",
+      "duration": 52.44,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 53: Aandhi Housie!"
+        },
+        {
+          "shot": 2,
+          "who": "Megha",
+          "line": "Ruhi, kal kitty mein sab plate pe phoonk kyun maar rahe the?"
+        },
+        {
+          "shot": 2,
+          "who": "Ruhi",
+          "line": "Woh Aandhi Housie thi! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Ruhi",
+          "line": "Ticket, steel plate, rui ke gole aur number ki katori."
+        },
+        {
+          "shot": 4,
+          "who": "Ruhi",
+          "line": "Har lady ticket plate pe rakhe, host chit se number bole."
+        },
+        {
+          "shot": 5,
+          "who": "Ruhi",
+          "line": "Number mila? Pen nahi, us number pe rui ka gola rakho."
+        },
+        {
+          "shot": 7,
+          "who": "Ruhi",
+          "line": "Host Aandhi bole, toh right wali ki plate pe phoonk maaro."
+        },
+        {
+          "shot": 9,
+          "who": "Ruhi",
+          "line": "Jo rui udi, woh number gaya. Haath lagana mana hai."
+        },
+        {
+          "shot": 10,
+          "who": "Ruhi",
+          "line": "Rui bachakar pehle full house karne wali jeetegi."
+        },
+        {
+          "shot": 11,
+          "who": "Megha",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-053-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-053-reel-r1-cover.jpg",
+      "queue_id": "329695cd-2e6d-4db1-8621-d52628d5684c",
+      "scheduled_ist": "2026-12-14 11:17",
+      "yt_id": "L5TNI9HljCA",
+      "yt_url": "https://youtube.com/shorts/L5TNI9HljCA",
+      "yt_privacy": "private"
     }
   ],
   "research": [
