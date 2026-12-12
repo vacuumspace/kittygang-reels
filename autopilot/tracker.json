@@ -21228,6 +21228,162 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/Dg0ErKnoCPc/",
       "media_id": "18437343859148829"
+    },
+    {
+      "id": "KG-2026-12-12-a",
+      "created": "2026-12-12",
+      "title": "2027 host chart, chai pe!",
+      "format": "Countdown: last kitty of 2026, Shruti fills the 2027 host register and a KHALI MAHINE chip falls 12, 11, 2, 0 while everyone dodges March (boards) and October (Diwali safai); the host is in the kitchen making chai and walks in to both months",
+      "hook": "",
+      "cast": [
+        "Shruti",
+        "Ruhi",
+        "Myra",
+        "Tanya"
+      ],
+      "caption": "Chai banane gayi aur do mahine ki host ban gayi! Aapke group mein March aur October kaun leti hai? Comment apna mahina! Tag your Tanya.",
+      "status": "queued",
+      "idea": "At the last kitty of the year Shruti opens the 2027 host chart. Ruhi grabs February, Myra grabs December, and soon only March and October are left. Ruhi has Pinku's boards, Myra has Diwali ki safai. Then they notice Tanya is in the kitchen making chai, and when she walks in with the tray her name is on both months.",
+      "beats": "hook: Apna mahina chuno! / February mera! / setup: December mera, likh diya / esc: only March and October left; March boards; October Diwali safai, toh kaun lega? / turn: Tanya kahan hai? Chai bana rahi hai. Tanya walks in: maine kya miss kiya? / twist: Welcome, host! both months / button: chai wali ko double, Chai wapas do! (the grab for months flips into Tanya grabbing her chai back)",
+      "experiment": {
+        "type": "countdown",
+        "hook": "Shruti slaps open the 2027 host register at the snack table: '2027 ka host chart! Apna mahina chuno!' and Ruhi jumps in mid-line 'February mera!', chip 2027 HOST CHART · KHALI MAHINE: 12",
+        "variable": "a countdown driven by one falling number (empty months 12 to 0) instead of numbered list items, with the twist decided while the protagonist's victim is off screen (Tanya in the kitchen) and revealed as a register plus a person in the door; 62 words, 9 shots",
+        "hypothesis": "the December ritual every kitty group does right now (picking next year's host months, everybody dodging exam and Diwali months) should keep skip under 35% and watched above 40% at about 30 s; the caption asking which month you never take should bring 5+ comments and 3+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "2027 ka host chart! Apna mahina chuno!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "February mera!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Aur December mera. Christmas theme!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Likh diya.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Bas March aur October bache hain... koi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "March? Pinku ke boards hain, yaar.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Aur October mein Diwali ki safai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Toh kaun lega?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Tanya kahan hai?",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Chai bana rahi hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Chai aa gayi! Maine kya miss kiya?",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "ALL",
+          "line": "Welcome, host!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dono?!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Chai wali ko double!",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Chai wapas do!",
+          "beat": "button"
+        }
+      ],
+      "duration": 32.93,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 5,
+        "character": 4,
+        "shareable": 5,
+        "total": 53,
+        "notes": "Type countdown: the last 4 gang reels were types-of (12-11-b, 12-11-a fix), quiz (12-10-b) and sitcom (12-10-a); countdown is our rising non-door type (Tanya ke toote rules: skip 34.9%, watched 42%; Myra ne kuch kiya hi nahi: 6 shares). Bank idea 2026-12-12 (2027 host chart, score 9) used as written, with the chip as the countdown. Lead: Shruti runs the chart in 8 of 9 shots (last lead was Myra); 4 characters, max 3 a shot. Human pass: every line answers the one before (Apna mahina chuno / February mera; koi? / March? Pinku ke boards; Toh kaun lega? / Tanya kahan hai? / Chai bana rahi hai), real details (Pinku ke boards, Diwali ki safai, Christmas theme, chai in the kitchen). Endings tried: Tanya writes Shruti in both months while they sip (needs a rule viewers must reason out), Tanya says she will host March with a board exam theme (explains itself), Tanya takes the chai back (kept: see-it, kind, the grab mirrors the opening grab for months). Three punchlines. 62 words, 9 shots, no silenceBefore, one 0.3 s thinking gap, about 30 s. Twist is see-it: chip and register with her name, and the gang clapping at her."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-12-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-12-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-12-a-board.jpg",
+      "queue_id": "bafa7e64-68e4-49d9-a8f9-ce1d9265931e",
+      "scheduled_ist": "2026-12-12 13:56",
+      "yt_id": "dHMSE3b2uvo",
+      "yt_url": "https://youtube.com/shorts/dHMSE3b2uvo",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
