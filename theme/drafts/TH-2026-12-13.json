@@ -1,0 +1,176 @@
+{
+ "title": "Sunday ka sawaal: kitne paranthe?",
+ "format": "Kitty Gang street-interview on the Parantha Sunday game: Zoya holds her phone like a reporter's mic and asks each friend one question, how many paranthe today; every answer is a number that gets busted or bigger, the cook ends on zero, and the Aloo Parantha group on the game pays her back",
+ "experiment": {
+  "format": "vox-pop",
+  "hook": "Zoya pushing her phone like a reporter's mic straight at the viewer on the Parantha Sunday home art, heartbeat plus a tawa sizzle at 0 s, mascot ball spinning above, chip 'SAWAAL: AAJ KITNE PARANTHE?' pinned from the first frame, she says 'Sunday special sawaal! Kitne paranthe khaaye?'",
+  "variable": "one open question the viewer can answer herself (how many paranthe did you eat) asked to a new face every cut in the street-interview pattern, with each answer shown as a number chip ('JAWAB: 1, nahi 4'), instead of a known TV or real-life voice narrating, a counter of tasks, or a story; the caption asks viewers to comment their own number",
+  "hypothesis": "a question every viewer already has a number for on a parantha Sunday turns watching into answering, and a new face plus a new number every 2 to 3 s holds the middle: skip under 52% (best 45.2) and watched % above 24 (best 26) at about 17 s, with at least 3 comments giving a number and 1 share or tag from 'jo sabko khila ke khud last mein khaati hai'"
+ },
+ "idea": "Zoya asks the gang how many paranthe today: Megha says one, then admits four; Shruti says three and a half because half was Myra's; Tanya, who made all of them, says zero; on the game Tanya wins the Aloo Parantha group; Aditi gets the last word.",
+ "beats": "hook: Zoya's mic question / answer 1: Megha, ek, nahi chaar / answer 2: Shruti, saadhe teen / turn: Tanya the cook, zero / the call on the game / Aloo Parantha group is Tanya's / button: Aditi, main ginti nahi karti",
+ "logline": "On Parantha Sunday Zoya asks each friend how many paranthe she ate, everyone has a number except Tanya who made them all, and Tanya wins the Aloo Parantha group on the Housie game.",
+ "game": "one question, a new friend and a new number every cut, and the cook's answer is zero",
+ "mute": [
+  "Zoya holds her phone out like a mic, chip asks how many paranthe today",
+  "Megha says one, then the chip changes to four and she laughs",
+  "Shruti answers three and a half, half went to Myra",
+  "Tanya with a tired face says zero, she made them all",
+  "the Parantha Sunday game calls a number, Aloo Parantha 1 number left",
+  "the ticket marks it, chip says Aloo Parantha is Tanya's, 50 points",
+  "Tanya cheers with the theme reactions flying up",
+  "Zoya turns the mic to Aditi, who answers flat with her chai"
+ ],
+ "caption": "Sach sach batao, aaj kitne paranthe? Comment mein number likho! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#paranthasunday", "#alooparantha", "#sundaybreakfast", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.06 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "SAWAAL: AAJ KITNE PARANTHE?",
+   "chipY": 1560,
+   "camera": "push",
+   "ball": { "n": 27, "x": 540, "y": 700, "size": 340, "revealAt": 99 },
+   "chars": [
+    { "name": "Zoya", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "smile" }
+   ],
+   "lines": [
+    { "who": "Zoya", "text": "Sunday special sawaal! Kitne paranthe khaaye?", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.15, "name": "drip", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "JAWAB 1: MEGHA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Zoya", "x": 300, "y": 1780, "s": 1.9, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "smile", "turn": 0.5 },
+    { "name": "Megha", "x": 760, "y": 1780, "s": 2.1, "pose": "hold", "prop": "bottle", "eyes": "open", "mouth": "smile", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Bas ek. Diet pe hoon.", "say": "बस एक। डाइट पे हूँ।", "beat": "setup" },
+    { "who": "Zoya", "text": "Sach batao?", "gap": 0.2, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "swish", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "JAWAB 1: EK... NAHI, CHAAR!",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 540, "y": 1780, "s": 2.3, "pose": "laughs", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 760, "y": 980, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Achha... chaar. Makkhan wale.", "say": "अच्छा... चार। मक्खन वाले।", "silenceBefore": true, "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 1.6, "name": "rimshot", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "JAWAB 2: SHRUTI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Shruti", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Saadhe teen.", "say": "साढ़े तीन।", "beat": "escalation" },
+    { "who": "Shruti", "text": "Aadha Myra ne cheen liya.", "say": "आधा मायरा ने छीन लिया।", "gap": 0.2, "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "calc", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "JAWAB 3: TANYA",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Zoya", "x": 300, "y": 1780, "s": 1.9, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "smile", "turn": 0.5 },
+    { "name": "Tanya", "x": 760, "y": 1780, "s": 2.1, "pose": "hips", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 820, "y": 980, "at": 0.4, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Zoya", "text": "Aur aap, Tanya ji?", "beat": "turn" },
+    { "who": "Tanya", "text": "Zero. Sab maine hi banaye!", "say": "ज़ीरो। सब मैंने ही बनाए!", "silenceBefore": true, "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 2.2, "name": "haww", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 27,
+   "dab": true,
+   "dur": 1.6,
+   "chip": "ALOO PARANTHA: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 5,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "ALOO PARANTHA: TANYA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "JAWAB 3: ZERO... PAR 50 POINTS",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.3, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Ab agla parantha tum log banao!", "say": "अब अगला परांठा तुम लोग बनाओ!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "JAWAB 4: ADITI",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Zoya", "x": 300, "y": 1780, "s": 1.9, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "smile", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Main ginti nahi karti.", "say": "मैं गिनती नहीं करती।", "gap": 0.3, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 1.6, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
