@@ -21421,6 +21421,169 @@
       "yt_id": "7uXBvoiz5j8",
       "yt_url": "https://youtube.com/shorts/7uXBvoiz5j8",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-12-b",
+      "created": "2026-12-12",
+      "title": "Best dressed: sabko khud ka vote!",
+      "format": "Door arrivals: New Year sequin kitty at Tanya's door, each guest slips a best-dressed vote chit into the kitty pot with a wink, a VOTES chip climbing every shot, then the count in the living room: every chit is a self-vote, the host's too",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Ruhi",
+        "Myra",
+        "Shruti"
+      ],
+      "caption": "Har kitty mein secret vote hota hai, aur har chit pe apna hi naam. Sach batao, vote kisko diya tha? Comment KHUD aur tag your Tanya!",
+      "status": "queued",
+      "idea": "Tanya's New Year sequin kitty has a best-dressed trophy by secret vote. Ruhi, Myra (in her didi's dress) and Shruti (sequins too costly, so fairy lights) each drop a chit with a wink. Shruti counts: every guest voted for herself, Tanya scolds them, and the last chit is in Tanya's own handwriting.",
+      "beats": "hook: Tanya at the door, best dressed ko trophy, vote chit pe / setup: Ruhi decided, kisko, secret / esc: Myra didi ki dress vote; Shruti fairy lights instead of sequins; count: Ruhi ki chit Ruhi ki handwriting; Myra se Myra; Tanya sharam karo, Shruti teesri meri / turn: aakhri chit Tanya ki likhi / button: host ka vote double, Tanya at her door hugging the trophy",
+      "experiment": {
+        "type": "door-arrivals",
+        "hook": "Doorbell at night, Tanya at her door with a trophy and the kitty pot: 'Sequin theme! Best dressed ko trophy, vote chit pe!' while Ruhi stands in gold sequins in the doorway, chip BEST DRESSED · VOTES: 0/4",
+        "variable": "the door shape split in two halves: arrivals at the door (votes in) then a count in the living room (votes out), with the host caught by a see-it chit instead of a person in the door; 69 words, 10 shots",
+        "hypothesis": "a New Year sequin party every group is planning this month plus the self-vote every friend recognises should keep skip under 30% and watched above 45% at about 32 s; the caption asking 'vote kisko diya tha? comment KHUD' should bring 10+ comments and 3+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Sequin theme! Best dressed ko trophy, vote chit pe!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Maine decide kar liya.",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Kisko?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Secret hai na!",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Didi ki dress hai. Vote daal diya!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Shruti, yeh lights?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sequin mehenga tha. Lights ghar ki.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Pehli chit: Ruhi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Dekha?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ruhi ki handwriting mein.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Doosri: Myra se Myra.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Didi ki dress thi na!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Khud ko vote? Sharam karo!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Teesri meri. Mujhe.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aakhri: Tanya. Tanya ki likhi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Host ka vote double hota hai!",
+          "beat": "turn"
+        }
+      ],
+      "duration": 39.2,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 57,
+        "notes": "Type door-arrivals: the last four gang reels were countdown (12-12-a), types-of (12-11-b and 12-11-a) and quiz (12-10-b); door is our proven winner and was last used at 12-09-a, so every 2nd-3rd reel holds. Bank idea used: the score-9 New Year sequin best-dressed vote at the door, adapted: a trophy instead of a paper crown (we have the prop), and the ending sharpened from 'crown on the kitty pot' to claim before reveal: Tanya scolds the self-voters, then her own chit comes out. Last reel was Shruti-led, so Tanya leads; 4 characters, max 3 a shot. Game: ordinary (Ruhi's chit in her own handwriting), ordinary (Myra se Myra, didi ki dress), absurd (Shruti flatly admits hers), then the host. Every line answers the last (decide kar liya / kisko / secret; sharam karo / teesri meri; aakhri Tanya / host ka vote double). Endings tried: (1) Shruti cancels the trophy and saves Rs 300, flat; (2) Tanya puts the trophy on the kitty pot (bank), soft; (3) kept: the host's own self-vote plus 'host ka vote double', and the last frame mirrors the opening (Tanya at the door, now hugging the trophy). Two-line shots at 8 words or fewer, the silenceBefore line alone in its shot, no ellipses. Kind humour: everyone is guilty, nobody's body or money."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-12-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-12-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-12-b-board.jpg",
+      "queue_id": "26064a50-1b13-4f51-9b87-74bc8071c9a3",
+      "scheduled_ist": "2026-12-12 20:05",
+      "yt_id": "mlNtCMWjG4Q",
+      "yt_url": "https://youtube.com/shorts/mlNtCMWjG4Q",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
