@@ -1,0 +1,882 @@
+{
+ "id": "KG-2026-12-12-b",
+ "title": "Best dressed: sabko khud ka vote!",
+ "format": "Door arrivals: New Year sequin kitty at Tanya's door, each guest slips a best-dressed vote chit into the kitty pot with a wink, a VOTES chip climbing every shot, then the count in the living room: every chit is a self-vote, the host's too",
+ "idea": "Tanya's New Year sequin kitty has a best-dressed trophy by secret vote. Ruhi, Myra (in her didi's dress) and Shruti (sequins too costly, so fairy lights) each drop a chit with a wink. Shruti counts: every guest voted for herself, Tanya scolds them, and the last chit is in Tanya's own handwriting.",
+ "logline": "Tanya runs a secret best-dressed vote at her New Year kitty, every guest votes for herself, and Tanya scolds them until the last chit turns out to be her own vote for herself.",
+ "game": "every chit is a self-vote, and each owner has a reason it was fair",
+ "experiment": {
+  "type": "door-arrivals",
+  "hook": "Doorbell at night, Tanya at her door with a trophy and the kitty pot: 'Sequin theme! Best dressed ko trophy, vote chit pe!' while Ruhi stands in gold sequins in the doorway, chip BEST DRESSED · VOTES: 0/4",
+  "variable": "the door shape split in two halves: arrivals at the door (votes in) then a count in the living room (votes out), with the host caught by a see-it chit instead of a person in the door; 69 words, 10 shots",
+  "hypothesis": "a New Year sequin party every group is planning this month plus the self-vote every friend recognises should keep skip under 30% and watched above 45% at about 32 s; the caption asking 'vote kisko diya tha? comment KHUD' should bring 10+ comments and 3+ shares"
+ },
+ "mute": [
+  "chip BEST DRESSED · VOTES: 0/4: night, Tanya with a trophy and the kitty pot at her door, Ruhi in gold sequins; caption: best dressed gets the trophy, vote on a chit",
+  "Ruhi says she has decided, winks, 'secret', a heart pops, chip VOTES: 1/4",
+  "doorbell: Myra in a long silver dress, her didi's; she votes, chip VOTES: 2/4",
+  "doorbell: Shruti with fairy lights wrapped on her saree, sequins were too costly; chip VOTES: 3/4",
+  "living room, chip VOTES: 4/4: Shruti opens the kitty pot, first chit Ruhi, Ruhi proud, then: in Ruhi's own handwriting",
+  "chip KHUD KO VOTE: 2: Myra voted for Myra, says it was her didi's dress",
+  "chip KHUD KO VOTE: 3: Tanya scolds them, Shruti calmly says the third was hers, for herself",
+  "music stops, chip AAKHRI CHIT: last chit, Tanya, in Tanya's handwriting; Tanya's mouth drops",
+  "chip KHUD KO VOTE: 4/4: Tanya on her hips: the host's vote counts double",
+  "flipped opening image: Tanya at her door again, now hugging the trophy herself, chip BEST DRESSED: TANYA (2 VOTE), Ruhi and Shruti flat-faced"
+ ],
+ "beats": "hook: Tanya at the door, best dressed ko trophy, vote chit pe / setup: Ruhi decided, kisko, secret / esc: Myra didi ki dress vote; Shruti fairy lights instead of sequins; count: Ruhi ki chit Ruhi ki handwriting; Myra se Myra; Tanya sharam karo, Shruti teesri meri / turn: aakhri chit Tanya ki likhi / button: host ka vote double, Tanya at her door hugging the trophy",
+ "review": {
+  "clarity": 5,
+  "human": 4,
+  "hook": 5,
+  "relatable": 5,
+  "conflict": 4,
+  "escalation": 5,
+  "laughs": 4,
+  "twist": 5,
+  "ending": 5,
+  "tight": 5,
+  "character": 5,
+  "shareable": 5,
+  "total": 57,
+  "notes": "Type door-arrivals: the last four gang reels were countdown (12-12-a), types-of (12-11-b and 12-11-a) and quiz (12-10-b); door is our proven winner and was last used at 12-09-a, so every 2nd-3rd reel holds. Bank idea used: the score-9 New Year sequin best-dressed vote at the door, adapted: a trophy instead of a paper crown (we have the prop), and the ending sharpened from 'crown on the kitty pot' to claim before reveal: Tanya scolds the self-voters, then her own chit comes out. Last reel was Shruti-led, so Tanya leads; 4 characters, max 3 a shot. Game: ordinary (Ruhi's chit in her own handwriting), ordinary (Myra se Myra, didi ki dress), absurd (Shruti flatly admits hers), then the host. Every line answers the last (decide kar liya / kisko / secret; sharam karo / teesri meri; aakhri Tanya / host ka vote double). Endings tried: (1) Shruti cancels the trophy and saves Rs 300, flat; (2) Tanya puts the trophy on the kitty pot (bank), soft; (3) kept: the host's own self-vote plus 'host ka vote double', and the last frame mirrors the opening (Tanya at the door, now hugging the trophy). Two-line shots at 8 words or fewer, the silenceBefore line alone in its shot, no ellipses. Kind humour: everyone is guilty, nobody's body or money."
+ },
+ "cover": {
+  "shot": 7,
+  "at": 1.5,
+  "title": [
+   "Best dressed vote!",
+   "Sabne khud ko diya"
+  ]
+ },
+ "caption": "Har kitty mein secret vote hota hai, aur har chit pe apna hi naam. Sach batao, vote kisko diya tha? Comment KHUD aur tag your Tanya!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittygang",
+  "#ladieskitty",
+  "#kittypartyfun",
+  "#newyearkitty",
+  "#sequintheme",
+  "#decemberkitty"
+ ],
+ "ambience": {
+  "name": "crowd",
+  "vol": 0.08
+ },
+ "shots": [
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "BEST DRESSED · VOTES: 0/4",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 5
+   },
+   "camera": "punch",
+   "chars": [
+    {
+     "name": "Tanya",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "talkR",
+     "prop": "phone",
+     "turn": 0.6,
+     "eyes": "laugh",
+     "mouth": "laugh"
+    },
+    {
+     "name": "Ruhi",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "o",
+     "main": "#C9A227",
+     "mainSh": "#9C7C14",
+     "pose": "relaxed",
+     "from": [
+      1150,
+      1460
+     ],
+     "moveAt": 0,
+     "moveDur": 0.4
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    },
+    {
+     "name": "Trophy",
+     "x": 150,
+     "y": 1560,
+     "s": 0.9
+    },
+    {
+     "name": "Kitty pot",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "doorbell",
+     "vol": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tanya",
+     "text": "Sequin theme! Best dressed ko trophy, vote chit pe!",
+     "say": "सीक्विन थीम! बेस्ट ड्रेस्ड को ट्रॉफी, वोट चिट पे!",
+     "beat": "hook"
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "BEST DRESSED · VOTES: 1/4",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 6
+   },
+   "chars": [
+    {
+     "name": "Tanya",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "hips",
+     "prop": "phone",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Ruhi",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "turn": -0.5,
+     "eyes": "half",
+     "mouth": "smirk",
+     "main": "#C9A227",
+     "mainSh": "#9C7C14",
+     "pose": "talkL"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    },
+    {
+     "name": "Trophy",
+     "x": 150,
+     "y": 1560,
+     "s": 0.9
+    },
+    {
+     "name": "Kitty pot",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8
+    }
+   ],
+   "stickers": [
+    {
+     "kind": "heart",
+     "x": 820,
+     "y": 760,
+     "at": 1.6,
+     "s": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "swish",
+     "vol": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "Ruhi",
+     "text": "Maine decide kar liya.",
+     "say": "मैंने डिसाइड कर लिया।",
+     "beat": "setup"
+    },
+    {
+     "who": "Tanya",
+     "text": "Kisko?",
+     "say": "किसको?",
+     "beat": "setup",
+     "gap": 0.05
+    },
+    {
+     "who": "Ruhi",
+     "text": "Secret hai na!",
+     "say": "सीक्रेट है ना!",
+     "beat": "setup",
+     "gap": 0.05
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "BEST DRESSED · VOTES: 2/4",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 20
+   },
+   "chars": [
+    {
+     "name": "Tanya",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "hips",
+     "prop": "phone",
+     "turn": 0.6,
+     "eyes": "side",
+     "mouth": "smirk"
+    },
+    {
+     "name": "Myra",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "smile",
+     "main": "#BFC5CF",
+     "mainSh": "#8E96A3",
+     "pose": "talkL",
+     "from": [
+      1150,
+      1460
+     ],
+     "moveAt": 0,
+     "moveDur": 0.4
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    },
+    {
+     "name": "Trophy",
+     "x": 150,
+     "y": 1560,
+     "s": 0.9
+    },
+    {
+     "name": "Kitty pot",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "doorbell",
+     "vol": 0.5
+    },
+    {
+     "at": 1.8,
+     "name": "swish",
+     "vol": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "Myra",
+     "text": "Didi ki dress hai. Vote daal diya!",
+     "say": "दीदी की ड्रेस है। वोट डाल दिया!",
+     "beat": "escalation"
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "BEST DRESSED · VOTES: 3/4",
+   "chipY": 600,
+   "clock": {
+    "h": 7,
+    "m": 35
+   },
+   "chars": [
+    {
+     "name": "Tanya",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "talkR",
+     "prop": "phone",
+     "turn": 0.6,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Shruti",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "turn": -0.5,
+     "eyes": "half",
+     "mouth": "flat",
+     "pose": "hold",
+     "prop": "calc",
+     "from": [
+      1150,
+      1460
+     ],
+     "moveAt": 0,
+     "moveDur": 0.4
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    },
+    {
+     "name": "Trophy",
+     "x": 150,
+     "y": 1560,
+     "s": 0.9
+    },
+    {
+     "name": "Kitty pot",
+     "x": 470,
+     "y": 1560,
+     "s": 0.8
+    },
+    {
+     "name": "Fairy lights",
+     "x": 790,
+     "y": 1250,
+     "s": 1.2,
+     "at": 0.4
+    }
+   ],
+   "stickers": [
+    {
+     "kind": "spark",
+     "x": 880,
+     "y": 1180,
+     "at": 0.5,
+     "s": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "doorbell",
+     "vol": 0.5
+    },
+    {
+     "at": 0.5,
+     "name": "sparkle",
+     "vol": 0.4
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tanya",
+     "text": "Shruti, yeh lights?",
+     "say": "श्रुति, ये लाइट्स?",
+     "beat": "escalation"
+    },
+    {
+     "who": "Shruti",
+     "text": "Sequin mehenga tha. Lights ghar ki.",
+     "say": "सीक्विन महंगा था। लाइट्स घर की।",
+     "beat": "escalation",
+     "gap": 0.05,
+     "punch": true
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "banner": "NEW YEAR KITTY",
+   "front": true,
+   "chip": "VOTES: 4/4 · GINTI SHURU",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 30
+   },
+   "chars": [
+    {
+     "name": "Shruti",
+     "x": 540,
+     "y": 1740,
+     "s": 2.1,
+     "pose": "talkL",
+     "turn": -0.4,
+     "eyes": "half",
+     "mouth": "flat"
+    },
+    {
+     "name": "Ruhi",
+     "x": 250,
+     "y": 1330,
+     "s": 1.25,
+     "pose": "laughs",
+     "turn": 0.5,
+     "eyes": "laugh",
+     "mouth": "laugh",
+     "main": "#C9A227",
+     "mainSh": "#9C7C14"
+    },
+    {
+     "name": "Tanya",
+     "x": 820,
+     "y": 1330,
+     "s": 1.25,
+     "pose": "relaxed",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "smile"
+    }
+   ],
+   "props": [
+    {
+     "name": "Kitty pot",
+     "x": 640,
+     "y": 1640,
+     "s": 0.8
+    },
+    {
+     "name": "Trophy",
+     "x": 150,
+     "y": 1560,
+     "s": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "Shruti",
+     "text": "Pehli chit: Ruhi!",
+     "say": "पहली चिट: रूही!",
+     "beat": "escalation"
+    },
+    {
+     "who": "Ruhi",
+     "text": "Dekha?",
+     "say": "देखा?",
+     "beat": "escalation",
+     "gap": 0.05
+    },
+    {
+     "who": "Shruti",
+     "text": "Ruhi ki handwriting mein.",
+     "say": "रूही की हैंडराइटिंग में।",
+     "beat": "escalation",
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "banner": "NEW YEAR KITTY",
+   "front": true,
+   "chip": "KHUD KO VOTE: 2",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 31
+   },
+   "chars": [
+    {
+     "name": "Shruti",
+     "x": 540,
+     "y": 1740,
+     "s": 2.1,
+     "pose": "talkL",
+     "turn": -0.4,
+     "eyes": "half",
+     "mouth": "flat"
+    },
+    {
+     "name": "Myra",
+     "x": 250,
+     "y": 1330,
+     "s": 1.25,
+     "pose": "talkR",
+     "turn": 0.5,
+     "eyes": "open",
+     "mouth": "o",
+     "main": "#BFC5CF",
+     "mainSh": "#8E96A3"
+    },
+    {
+     "name": "Ruhi",
+     "x": 820,
+     "y": 1330,
+     "s": 1.25,
+     "pose": "relaxed",
+     "turn": -0.5,
+     "eyes": "side",
+     "mouth": "smirk",
+     "main": "#C9A227",
+     "mainSh": "#9C7C14"
+    }
+   ],
+   "props": [
+    {
+     "name": "Kitty pot",
+     "x": 640,
+     "y": 1640,
+     "s": 0.8
+    }
+   ],
+   "stickers": [
+    {
+     "kind": "sweat",
+     "x": 330,
+     "y": 980,
+     "at": 1,
+     "s": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "Shruti",
+     "text": "Doosri: Myra se Myra.",
+     "say": "दूसरी: मायरा से मायरा।",
+     "beat": "escalation"
+    },
+    {
+     "who": "Myra",
+     "text": "Didi ki dress thi na!",
+     "say": "दीदी की ड्रेस थी ना!",
+     "beat": "escalation",
+     "gap": 0.05
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "banner": "NEW YEAR KITTY",
+   "front": true,
+   "chip": "KHUD KO VOTE: 3",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 32
+   },
+   "camera": "punch",
+   "chars": [
+    {
+     "name": "Tanya",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "talkR",
+     "turn": 0.5,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Shruti",
+     "x": 780,
+     "y": 1740,
+     "s": 2.1,
+     "pose": "cup",
+     "turn": -0.5,
+     "eyes": "half",
+     "mouth": "flat"
+    }
+   ],
+   "props": [
+    {
+     "name": "Kitty pot",
+     "x": 640,
+     "y": 1640,
+     "s": 0.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tanya",
+     "text": "Khud ko vote? Sharam karo!",
+     "say": "खुद को वोट? शर्म करो!",
+     "beat": "escalation"
+    },
+    {
+     "who": "Shruti",
+     "text": "Teesri meri. Mujhe.",
+     "say": "तीसरी मेरी। मुझे।",
+     "beat": "escalation",
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "banner": "NEW YEAR KITTY",
+   "front": true,
+   "chip": "AAKHRI CHIT",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 33
+   },
+   "music": false,
+   "camera": "still",
+   "chars": [
+    {
+     "name": "Shruti",
+     "x": 540,
+     "y": 1740,
+     "s": 2.1,
+     "pose": "hold",
+     "prop": "phone",
+     "turn": 0.4,
+     "eyes": "half",
+     "mouth": "smirk"
+    },
+    {
+     "name": "Tanya",
+     "x": 820,
+     "y": 1330,
+     "s": 1.25,
+     "pose": "relaxed",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "o"
+    },
+    {
+     "name": "Ruhi",
+     "x": 250,
+     "y": 1330,
+     "s": 1.25,
+     "pose": "relaxed",
+     "turn": 0.5,
+     "eyes": "open",
+     "mouth": "o",
+     "main": "#C9A227",
+     "mainSh": "#9C7C14"
+    }
+   ],
+   "props": [
+    {
+     "name": "Kitty pot",
+     "x": 640,
+     "y": 1640,
+     "s": 0.8
+    }
+   ],
+   "stickers": [
+    {
+     "kind": "exclaim",
+     "x": 860,
+     "y": 980,
+     "at": 1.4,
+     "s": 1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "sting",
+     "vol": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "who": "Shruti",
+     "text": "Aakhri: Tanya. Tanya ki likhi.",
+     "say": "आखिरी: तान्या। तान्या की लिखी।",
+     "beat": "turn",
+     "silenceBefore": true
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "living",
+   "banner": "NEW YEAR KITTY",
+   "front": true,
+   "chip": "KHUD KO VOTE: 4/4",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 33
+   },
+   "camera": "punch",
+   "chars": [
+    {
+     "name": "Tanya",
+     "x": 300,
+     "y": 1740,
+     "s": 2.05,
+     "pose": "hips",
+     "turn": 0.5,
+     "eyes": "side",
+     "mouth": "smile"
+    },
+    {
+     "name": "Myra",
+     "x": 780,
+     "y": 1740,
+     "s": 2,
+     "pose": "relaxed",
+     "turn": -0.5,
+     "eyes": "open",
+     "mouth": "o",
+     "main": "#BFC5CF",
+     "mainSh": "#8E96A3"
+    }
+   ],
+   "props": [
+    {
+     "name": "Trophy",
+     "x": 150,
+     "y": 1560,
+     "s": 0.9
+    }
+   ],
+   "lines": [
+    {
+     "who": "Tanya",
+     "text": "Host ka vote double hota hai!",
+     "say": "होस्ट का वोट डबल होता है!",
+     "beat": "turn",
+     "punch": true
+    }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "night": true,
+   "chip": "BEST DRESSED: TANYA (2 VOTE)",
+   "chipY": 600,
+   "clock": {
+    "h": 8,
+    "m": 40
+   },
+   "camera": "still",
+   "dur": 1.4,
+   "chars": [
+    {
+     "name": "Tanya",
+     "x": 290,
+     "y": 1800,
+     "s": 2,
+     "pose": "hold",
+     "prop": "phone",
+     "turn": 0.6,
+     "eyes": "laugh",
+     "mouth": "laugh",
+     "hop": true
+    },
+    {
+     "name": "Ruhi",
+     "x": 560,
+     "y": 1720,
+     "s": 2,
+     "pose": "relaxed",
+     "turn": -0.3,
+     "eyes": "half",
+     "mouth": "flat",
+     "main": "#C9A227",
+     "mainSh": "#9C7C14"
+    },
+    {
+     "name": "Shruti",
+     "x": 790,
+     "y": 1460,
+     "s": 2.15,
+     "turn": -0.5,
+     "eyes": "half",
+     "mouth": "flat",
+     "pose": "cup"
+    }
+   ],
+   "props": [
+    {
+     "name": "Shoe rack",
+     "x": 960,
+     "y": 1830,
+     "s": 1.4
+    },
+    {
+     "name": "Fairy lights",
+     "x": 540,
+     "y": 430,
+     "s": 2.6
+    },
+    {
+     "name": "Trophy",
+     "x": 300,
+     "y": 1240,
+     "s": 1.1
+    }
+   ],
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "laughv",
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
