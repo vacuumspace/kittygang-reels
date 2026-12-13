@@ -1,0 +1,604 @@
+{
+  "id": "KG-2026-12-13-b",
+  "title": "Eggless sirf group ke saamne!",
+  "format": "News bulletin: Christmas kitty at Tanya's, Megha reports live with a dabber mic on Tina's plum cake crisis",
+  "idea": "Tina brings a Dubai plum cake to the Christmas kitty, Megha reports live that it has egg, and Shruti, Myra and Megha herself push their plates back. One hour later the eggless cake is untouched, the plum cake plate is empty and Shruti holds the last slice.",
+  "logline": "At the Christmas kitty everyone refuses Tina's plum cake because it has egg, but an hour later the eggless cake is untouched and the plum cake is gone, the last slice in Shruti's hand.",
+  "game": "every lady pushes Tina's plum cake away in front of the group (eggless, saas, calories)",
+  "experiment": {
+    "type": "news-bulletin",
+    "hook": "Megha holds a dabber like a mic beside a plum cake on the snack table, chip LIVE · EGGLESS WALE: 0: 'Breaking news! Tina ka plum cake, aur isme anda hai!'",
+    "variable": "news-bulletin on a food moment every group has at a Christmas kitty (the friend who is eggless only in front of the group), with a see-it reveal (empty plate, untouched eggless cake, slice in hand) and a chip that counts up to 3 and then flips back to 0; the last four reels were types-of, countdown, door-arrivals and sitcom",
+    "hypothesis": "the shawl news-bulletin (KG-2026-12-09-b) got skip 37.1% and 0 shares with a lost-item mix-up; a food double standard everyone recognises should bring skip under 34%, watched above 38% at about 35 s, and 2+ shares from 'tag the friend who is eggless only in front of the group'"
+  },
+  "mute": [
+    "chip LIVE · EGGLESS WALE: 0: Megha with a dabber mic next to a plum cake at a Christmas kitty, caption says the cake has egg",
+    "chip EGGLESS WALE: 1: Tina proudly says it is from Dubai, Shruti pushes her plate away, eggless",
+    "chip EGGLESS WALE: 2: Megha holds the mic to Myra, who refuses too, her saas would find out",
+    "chip EGGLESS WALE: 3: Tina begs someone to eat it, Megha the reporter refuses too, 400 calories",
+    "chip 1 GHANTA BAAD: Megha live again, a full eggless cake still on the table",
+    "chip PLUM CAKE: KHATAM: Tina smirks holding an empty plate, not one piece left",
+    "chip EGGLESS WALE: ?: Megha turns the mic to Shruti",
+    "chip EGGLESS WALE: ?: Shruti caught with a plum cake slice in hand: Christmas pe allowed hai",
+    "chip LIVE · EGGLESS WALE: 0: Megha reports the count is zero, Tina smug, loops to the opening chip"
+  ],
+  "beats": "hook: Megha live, 'isme anda hai!' / esc: Shruti eggless; Myra 'saas ko pata chalega'; Megha herself, '400 calories' / turn: one hour later the eggless cake is full and the plum cake plate empty / reveal: Shruti with the last slice, 'Christmas pe allowed hai!' / button: 'Breaking news! Eggless wale: zero!', chip back to 0",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 5,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type news-bulletin: the last four reels were types-of (12-11-b), countdown (12-12-a), door-arrivals (12-12-b) and sitcom (12-13-a). Bank idea used: eggless only in front of the group (score 9), adapted into a live bulletin. Lead Megha as reporter with Tina as the cake owner (the last reel was Ruhi-led). Four characters in all, max 3 a shot. Game: every lady pushes the plum cake away, ordinary (Shruti, eggless), ordinary (Myra, saas), absurd (the reporter herself, the samosa queen, counting calories). See-it twist: empty plum cake plate beside a full eggless cake, then the slice in Shruti's hand; the strict budget queen is the one caught. Endings tried: (1) all three with crumbs, busier and less clear; (2) Shruti splits the cost of the plum cake, off-game; (3) kept: the reporter's 'Breaking news!' returns and the chip drops from 3 to 0, looping to the opening. Lines answer each other: 'Dubai se laayi, darling!' / 'Main toh eggless hun'; 'Toh koi toh khao!' / '400 calories'. Two-line shots at 8 words or fewer, no ellipses, the silenceBefore line alone in its shot. About 71 spoken words, 9 shots, about 37 s. Kind humour: a gentle food double standard, no reason given beyond preference, Tina wins in the end."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.6,
+    "title": [
+      "Eggless sirf",
+      "group ke saamne!"
+    ]
+  },
+  "caption": "Plum cake mein anda tha, toh teeno eggless ho gayi. Ek ghante baad plate khaali, aur eggless cake poora bacha. Tag the friend jo sirf group ke saamne eggless hoti hai! Comment CAKE agar aapki kitty mein bhi hua.",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#christmaskitty",
+    "#plumcake",
+    "#christmasparty",
+    "#kittypartygames"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chip": "LIVE · EGGLESS WALE: 0",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Tina",
+          "x": 790,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Celebration cake",
+          "x": 560,
+          "y": 1500,
+          "s": 1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "sting",
+          "vol": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Breaking news! Tina ka plum cake, aur isme anda hai!",
+          "say": "ब्रेकिंग न्यूज़! टीना का प्लम केक, और इसमें अंडा है!",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chip": "EGGLESS WALE: 1",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "talkL",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Celebration cake",
+          "x": 560,
+          "y": 1500,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Dubai se laayi hun, darling!",
+          "say": "दुबई से लाई हूँ, डार्लिंग!",
+          "beat": "setup",
+          "gap": 0.1
+        },
+        {
+          "who": "Shruti",
+          "text": "Main toh eggless hun.",
+          "say": "मैं तो एगलेस हूँ।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chip": "EGGLESS WALE: 2",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1740,
+          "s": 1.9,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Aur Myra?",
+          "say": "और मायरा?",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Myra",
+          "text": "Main bhi! Saas ko pata chalega.",
+          "say": "मैं भी! सास को पता चलेगा।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chip": "EGGLESS WALE: 3",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Megha",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 870,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Celebration cake",
+          "x": 560,
+          "y": 1500,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 320,
+          "y": 820,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Toh koi toh khao!",
+          "say": "तो कोई तो खाओ!",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Megha",
+          "text": "Ek slice, 400 calories!",
+          "say": "एक स्लाइस, चार सौ कैलोरीज़!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chip": "1 GHANTA BAAD",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 10
+      },
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Celebration cake",
+          "x": 700,
+          "y": 1500,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "tick",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Live update: eggless cake aaya, aur poora bacha hai.",
+          "say": "लाइव अपडेट: एगलेस केक आया, और पूरा बचा है।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chip": "PLUM CAKE: KHATAM",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Tina",
+          "x": 790,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Thali",
+          "x": 720,
+          "y": 1320,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "scratch",
+          "vol": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Aur plum cake?",
+          "say": "और प्लम केक?",
+          "beat": "turn",
+          "gap": 0.1
+        },
+        {
+          "who": "Tina",
+          "text": "Ek tukda nahi bacha, darling!",
+          "say": "एक टुकड़ा नहीं बचा, डार्लिंग!",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chip": "EGGLESS WALE: ?",
+      "chipY": 600,
+      "music": false,
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Shruti ji, aap toh eggless thi?",
+          "say": "श्रुति जी, आप तो एगलेस थीं?",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chip": "EGGLESS WALE: ?",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 540,
+          "y": 1750,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Cake slice",
+          "x": 690,
+          "y": 1330,
+          "s": 1.1,
+          "at": 0.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 820,
+          "y": 760,
+          "at": 0.2,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Christmas pe allowed hai!",
+          "say": "क्रिसमस पे अलाउड है!",
+          "beat": "turn",
+          "punch": true,
+          "silenceBefore": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chip": "LIVE · EGGLESS WALE: 0",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Tina",
+          "x": 790,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Celebration cake",
+          "x": 560,
+          "y": 1500,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.4,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Breaking news! Eggless wale: zero!",
+          "say": "ब्रेकिंग न्यूज़! एगलेस वाले: ज़ीरो!",
+          "beat": "button",
+          "gap": 0.1
+        },
+        {
+          "who": "Tina",
+          "text": "Dubai ka tha, darling.",
+          "say": "दुबई का था, डार्लिंग।",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    }
+  ]
+}
