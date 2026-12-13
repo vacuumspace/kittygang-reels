@@ -1,0 +1,263 @@
+{
+  "id": "KG-2026-12-13-a",
+  "title": "Secret Santa: apna hi naam!",
+  "format": "Sitcom: Christmas kitty at Tanya's, Secret Santa chits from a party hat; everyone blurts out whose name she got except Ruhi, the gossip queen, who keeps hers secret, and on gift day hands the box to herself",
+  "idea": "Secret Santa chits at the Christmas kitty: Shruti says nobody tells whose name she got, then Myra, Tanya and even Shruti herself blurt theirs; only Ruhi stays quiet. Gift day: Ruhi's gift is for Ruhi, the saree she wanted all year, and she quotes Shruti's own rule back.",
+  "logline": "At the Secret Santa kitty everyone blurts out whose name she picked except Ruhi, who keeps quiet because she picked her own name, and buys herself the saree she wanted all year.",
+  "game": "the rule is 'naam kisi ko mat batana' and every lady breaks it the second she opens her chit, except the gossip queen",
+  "experiment": {
+    "type": "sitcom",
+    "hook": "Shruti holds out a party hat full of folded chits under the fairy lights, chip SECRET SANTA · CHITS: 4: 'Chit uthao, naam kisi ko mat batana!'",
+    "variable": "a festival game every group plays this month (Secret Santa) with a SECRET counter chip that breaks every shot, and a role flip (the gossip queen is the only one who keeps a secret); the last four reels were types-of, types-of, countdown and door-arrivals",
+    "hypothesis": "Secret Santa is happening in most groups this fortnight, so skip should stay under 33% and the 'friend who picked her own name' caption with a one-word comment ask (SANTA) should bring 3+ shares and 5+ comments (sitcom best so far: 2 shares)"
+  },
+  "mute": [
+    "chip SECRET SANTA · CHITS: 4: Shruti holds a party hat of chits under fairy lights, caption says do not tell anyone the name",
+    "chip SECRET: TOOTA 1: Myra opens her chit and shouts 'Tanya aayi!' right in front of Tanya",
+    "chip SECRET: TOOTA 2: Tanya reads hers out loud, 'Shruti aayi', Shruti with her calculator says GST ke saath",
+    "chip SECRET: TOOTA 3: Shruti, who made the rule, asks Myra what gift she wants; Myra stares",
+    "chip RUHI KI CHIT: ???: Tanya turns to Ruhi, who holds her chit close and says nothing",
+    "chip RUHI KI CHIT: ???: Ruhi smirks, folds the chit away: 'Secret hai, rule hai na'",
+    "chip 24 DEC · GIFT DAY: gift boxes on the table, Tanya asks Ruhi who her gift is for",
+    "chip RUHI KI CHIT: RUHI: Ruhi opens her own gift box, a saree on a hanger, and beams",
+    "chip RUHI KI CHIT: RUHI: Shruti with her calculator, shocked: apna naam, bataya kyun nahi",
+    "chip SECRET: SIRF RUHI NE RAKHA: Ruhi holds the saree and quotes the opening rule back, Shruti and Tanya gape"
+  ],
+  "beats": "hook: Shruti, 'naam kisi ko mat batana!' / esc: Myra blurts 'Tanya aayi!' in front of Tanya; Tanya blurts 'Shruti aayi', Shruti 'GST ke saath'; Shruti the rule-maker asks Myra what she wants / setup of the turn: Ruhi, the gossip queen, says nothing: 'Secret hai' / twist: gift day, Ruhi's gift is for herself, the saree / button: Shruti 'bataya kyun nahi?', Ruhi repeats Shruti's opening rule",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 5,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type sitcom: the last four reels were types-of (12-11-a, 12-11-b), countdown (12-12-a) and door-arrivals (12-12-b). Bank idea used: Secret Santa, Ruhi picks her own name (score 9). Lead Ruhi (the last reel was Tanya-led). Four characters in all, max 3 a shot. Game: the 'do not tell' rule breaks on every chit, ordinary (Myra), ordinary (Tanya), absurd (Shruti, the rule-maker, asks her own pick what she wants). The role flip is the character joke: the gossip queen is the only one who keeps a secret, because it is her own name. See-it twist: the chip flips to RUHI KI CHIT: RUHI as she opens her own box. Endings tried: (1) the gang makes her redraw, flat; (2) Ruhi gives herself the saree and offers a toffee to the rest, mean-ish; (3) kept: she quotes Shruti's opening rule back, so the last line mirrors the first and loops. Lines answer each other: 'Tanya aayi!' / 'Sun liya!'; 'Bill bhi maangegi' / 'GST ke saath'; 'Kya chahiye, Myra?' / 'Mujhse hi poochogi?'. Two-line shots at 8 words or fewer, no ellipses, the silenceBefore line alone in its shot. About 63 spoken words, 10 shots, about 36 s. Kind humour: everyone is caught, and Ruhi wins."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.8,
+    "title": [
+      "Secret Santa mein",
+      "apna hi naam nikla!"
+    ]
+  },
+  "caption": "Secret Santa ka ek hi rule tha, naam mat batana. Sabne bata diya, bas Ruhi chup rahi, kyunki chit pe naam uska khud ka tha. Tag the friend jo apna hi naam nikaal ke chup rehti! Comment SANTA agar aapke group mein bhi hua.",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#secretsanta",
+    "#christmaskitty",
+    "#christmasparty",
+    "#kittypartygames"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "front": true,
+      "chip": "SECRET SANTA · CHITS: 4",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Myra", "x": 240, "y": 1730, "s": 1.9, "pose": "relaxed", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 840, "y": 1730, "s": 1.9, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Party hat", "x": 680, "y": 1480, "s": 1.1 },
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 1 },
+        { "name": "Gift box", "x": 360, "y": 1830, "s": 0.8 }
+      ],
+      "sfx": [ { "at": 0.0, "name": "chimes", "vol": 0.35 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Chit uthao, naam kisi ko mat batana!", "say": "चिट उठाओ, नाम किसी को मत बताना!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "chip": "SECRET: TOOTA 1",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Myra", "x": 320, "y": 1740, "s": 2.05, "pose": "wave", "turn": 0.6, "eyes": "open", "mouth": "o", "hop": true },
+        { "name": "Tanya", "x": 780, "y": 1740, "s": 2.0, "pose": "hips", "turn": -0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Tanya aayi! Uske paas sab hai!", "say": "तान्या आई! उसके पास सब है!", "beat": "escalation", "gap": 0.05 },
+        { "who": "Tanya", "text": "Sun liya!", "say": "सुन लिया!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "chip": "SECRET: TOOTA 2",
+      "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Shruti", "x": 780, "y": 1740, "s": 2.0, "pose": "hold", "prop": "calc", "turn": -0.6, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 1 }
+      ],
+      "sfx": [ { "at": 1.6, "name": "calc", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Tanya", "text": "Shruti aayi! Bill bhi maangegi.", "say": "श्रुति आई! बिल भी माँगेगी।", "beat": "escalation", "gap": 0.1 },
+        { "who": "Shruti", "text": "GST ke saath.", "say": "जीएसटी के साथ।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "chip": "SECRET: TOOTA 3",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Myra", "x": 780, "y": 1740, "s": 1.95, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Gift box", "x": 540, "y": 1830, "s": 0.8 }
+      ],
+      "stickers": [ { "kind": "question", "x": 820, "y": 900, "at": 1.8, "s": 1 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Mujhe Myra aayi. Kya chahiye, Myra?", "say": "मुझे मायरा आई। क्या चाहिए, मायरा?", "beat": "escalation", "gap": 0.25 },
+        { "who": "Myra", "text": "Mujhse hi poochogi?", "say": "मुझसे ही पूछोगी?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "chip": "RUHI KI CHIT: ???",
+      "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Ruhi", "x": 780, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.4, "eyes": "side", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Ruhi, tu chup? Kaun aayi?", "say": "रूही, तू चुप? कौन आई?", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "chip": "RUHI KI CHIT: ???",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.15, "pose": "relaxed", "turn": 0, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Indoor plant", "x": 900, "y": 1700, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Secret hai. Rule hai na.", "say": "सीक्रेट है। रूल है ना।", "beat": "turn", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "front": true,
+      "chip": "24 DEC · GIFT DAY",
+      "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 260, "y": 1740, "s": 2.0, "pose": "clapR", "turn": 0.6, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Ruhi", "x": 560, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": -0.3, "eyes": "open", "mouth": "smile" },
+        { "name": "Shruti", "x": 850, "y": 1730, "s": 1.95, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "open", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Gift box", "x": 420, "y": 1830, "s": 0.9 },
+        { "name": "Gift box", "x": 700, "y": 1840, "s": 0.75 },
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 1 }
+      ],
+      "sfx": [ { "at": 0.0, "name": "sparkle", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Tanya", "text": "Gift time! Ruhi, tera kiske liye?", "say": "गिफ्ट टाइम! रूही, तेरा किसके लिए?", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "chip": "RUHI KI CHIT: RUHI",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 420, "y": 1740, "s": 2.15, "pose": "twirl", "turn": 0.3, "eyes": "laugh", "mouth": "laugh", "twirl": true }
+      ],
+      "props": [
+        { "name": "Saree on hanger", "x": 800, "y": 1500, "s": 1.2, "at": 0.3 },
+        { "name": "Gift box", "x": 760, "y": 1830, "s": 0.9 }
+      ],
+      "stickers": [ { "kind": "heart", "x": 820, "y": 900, "at": 0.5, "s": 1 } ],
+      "sfx": [ { "at": 0.2, "name": "sparkle", "vol": 0.5 } ],
+      "lines": [
+        { "who": "Ruhi", "text": "Mere liye! Wahi saree, saal bhar se!", "say": "मेरे लिए! वही साड़ी, साल भर से!", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "chip": "RUHI KI CHIT: RUHI",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Ruhi", "x": 780, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Saree on hanger", "x": 960, "y": 1500, "s": 1 }
+      ],
+      "stickers": [ { "kind": "exclaim", "x": 300, "y": 880, "at": 0.1, "s": 1 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Apna naam nikla? Bataya kyun nahi?", "say": "अपना नाम निकला? बताया क्यों नहीं?", "beat": "button" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SECRET SANTA KITTY",
+      "front": true,
+      "chip": "SECRET: SIRF RUHI NE RAKHA",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 240, "y": 1730, "s": 1.9, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.4, "eyes": "side", "mouth": "smirk" },
+        { "name": "Shruti", "x": 840, "y": 1730, "s": 1.95, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Saree on hanger", "x": 400, "y": 1480, "s": 1 },
+        { "name": "Party hat", "x": 700, "y": 1830, "s": 0.8 }
+      ],
+      "sfx": [ { "at": 2.4, "name": "laughv", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Ruhi", "text": "Aapne hi bola tha, naam mat batana!", "say": "आपने ही बोला था, नाम मत बताना!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
