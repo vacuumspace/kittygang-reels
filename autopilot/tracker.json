@@ -21660,6 +21660,148 @@
       "yt_id": "vY5zwUN9zM8",
       "yt_url": "https://youtube.com/shorts/vY5zwUN9zM8",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-13-a",
+      "created": "2026-12-13",
+      "title": "Secret Santa: apna hi naam!",
+      "format": "Sitcom: Christmas kitty at Tanya's, Secret Santa chits from a party hat; everyone blurts out whose name she got except Ruhi, the gossip queen, who keeps hers secret, and on gift day hands the box to herself",
+      "hook": "",
+      "cast": [
+        "Myra",
+        "Shruti",
+        "Ruhi",
+        "Tanya"
+      ],
+      "caption": "Secret Santa ka ek hi rule tha, naam mat batana. Sabne bata diya, bas Ruhi chup rahi, kyunki chit pe naam uska khud ka tha. Tag the friend jo apna hi naam nikaal ke chup rehti! Comment SANTA agar aapke group mein bhi hua.",
+      "status": "queued",
+      "idea": "Secret Santa chits at the Christmas kitty: Shruti says nobody tells whose name she got, then Myra, Tanya and even Shruti herself blurt theirs; only Ruhi stays quiet. Gift day: Ruhi's gift is for Ruhi, the saree she wanted all year, and she quotes Shruti's own rule back.",
+      "beats": "hook: Shruti, 'naam kisi ko mat batana!' / esc: Myra blurts 'Tanya aayi!' in front of Tanya; Tanya blurts 'Shruti aayi', Shruti 'GST ke saath'; Shruti the rule-maker asks Myra what she wants / setup of the turn: Ruhi, the gossip queen, says nothing: 'Secret hai' / twist: gift day, Ruhi's gift is for herself, the saree / button: Shruti 'bataya kyun nahi?', Ruhi repeats Shruti's opening rule",
+      "experiment": {
+        "type": "sitcom",
+        "hook": "Shruti holds out a party hat full of folded chits under the fairy lights, chip SECRET SANTA · CHITS: 4: 'Chit uthao, naam kisi ko mat batana!'",
+        "variable": "a festival game every group plays this month (Secret Santa) with a SECRET counter chip that breaks every shot, and a role flip (the gossip queen is the only one who keeps a secret); the last four reels were types-of, types-of, countdown and door-arrivals",
+        "hypothesis": "Secret Santa is happening in most groups this fortnight, so skip should stay under 33% and the 'friend who picked her own name' caption with a one-word comment ask (SANTA) should bring 3+ shares and 5+ comments (sitcom best so far: 2 shares)"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Chit uthao, naam kisi ko mat batana!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Tanya aayi! Uske paas sab hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Sun liya!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Shruti aayi! Bill bhi maangegi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "GST ke saath.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Mujhe Myra aayi. Kya chahiye, Myra?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Mujhse hi poochogi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ruhi, tu chup? Kaun aayi?",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Secret hai. Rule hai na.",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Gift time! Ruhi, tera kiske liye?",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Mere liye! Wahi saree, saal bhar se!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Apna naam nikla? Bataya kyun nahi?",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aapne hi bola tha, naam mat batana!",
+          "beat": "button"
+        }
+      ],
+      "duration": 39.01,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 5,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type sitcom: the last four reels were types-of (12-11-a, 12-11-b), countdown (12-12-a) and door-arrivals (12-12-b). Bank idea used: Secret Santa, Ruhi picks her own name (score 9). Lead Ruhi (the last reel was Tanya-led). Four characters in all, max 3 a shot. Game: the 'do not tell' rule breaks on every chit, ordinary (Myra), ordinary (Tanya), absurd (Shruti, the rule-maker, asks her own pick what she wants). The role flip is the character joke: the gossip queen is the only one who keeps a secret, because it is her own name. See-it twist: the chip flips to RUHI KI CHIT: RUHI as she opens her own box. Endings tried: (1) the gang makes her redraw, flat; (2) Ruhi gives herself the saree and offers a toffee to the rest, mean-ish; (3) kept: she quotes Shruti's opening rule back, so the last line mirrors the first and loops. Lines answer each other: 'Tanya aayi!' / 'Sun liya!'; 'Bill bhi maangegi' / 'GST ke saath'; 'Kya chahiye, Myra?' / 'Mujhse hi poochogi?'. Two-line shots at 8 words or fewer, no ellipses, the silenceBefore line alone in its shot. About 63 spoken words, 10 shots, about 36 s. Kind humour: everyone is caught, and Ruhi wins."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-13-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-13-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-13-a-board.jpg",
+      "queue_id": "b8ad1caf-29e7-4c7c-9a6d-a653d503707f",
+      "scheduled_ist": "2026-12-13 13:10",
+      "yt_id": "ENM-zxEzZzU",
+      "yt_url": "https://youtube.com/shorts/ENM-zxEzZzU",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
