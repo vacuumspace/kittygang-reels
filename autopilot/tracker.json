@@ -28102,6 +28102,107 @@
       "yt_id": "L5TNI9HljCA",
       "yt_url": "https://youtube.com/shorts/L5TNI9HljCA",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-054",
+      "n": 54,
+      "created": "2026-12-13",
+      "game": "Santa Ki Potli",
+      "tagline": "Potli bharo, Ho ho ho bolo!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "santa-ki-potli-christmas-purse-hunt-kitty-party-game",
+      "caption": "Kuch laal, kuch gol, kuch meetha... sab potli mein! Phir peeth pe potli aur Ho ho ho! Aapke purse se sabse ajeeb cheez kya niklegi? Comment mein batao!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-054/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/santa-ki-potli-christmas-purse-hunt-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/paranthasunday/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a sound the viewer can hear in her head (like KGI-043 and 053): \"kal kitty mein sab Ho ho ho kyun bol rahe the?\"",
+        "variable": "fail type: a carry-and-spill fail (things tumble out of the sack mid-walk) after two Housies and a blow-off sabotage, plus a Christmas tie-in 12 days out and a caption that asks what is in the viewer's own purse",
+        "hypothesis": "a full sack spilling on the floor is a bigger, clearer fail than a cotton ball flying, so watched % beats Aandhi Housie, and \"purse se sabse ajeeb cheez kya niklegi?\" pulls story comments instead of names"
+      },
+      "hook": "",
+      "duration": 49.57,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 54: Santa Ki Potli!"
+        },
+        {
+          "shot": 2,
+          "who": "Zoya",
+          "line": "Tanya, kal kitty mein sab Ho ho ho kyun bol rahe the?"
+        },
+        {
+          "shot": 2,
+          "who": "Tanya",
+          "line": "Woh Santa Ki Potli thi! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Tanya",
+          "line": "Ek dupatta, apna purse, host ki list aur timer."
+        },
+        {
+          "shot": 4,
+          "who": "Tanya",
+          "line": "Sab dupatte ke kone baandh ke potli banao."
+        },
+        {
+          "shot": 5,
+          "who": "Tanya",
+          "line": "Host bolegi kuch laal, kuch gol, kuch steel ka."
+        },
+        {
+          "shot": 6,
+          "who": "Tanya",
+          "line": "Nabbe second mein purse aur kamre se cheezein daalo."
+        },
+        {
+          "shot": 8,
+          "who": "Tanya",
+          "line": "Phir potli peeth pe, Ho ho ho bolke ek chakkar lagao."
+        },
+        {
+          "shot": 10,
+          "who": "Tanya",
+          "line": "Jo cheez giri, uska ek point gaya."
+        },
+        {
+          "shot": 11,
+          "who": "Tanya",
+          "line": "Sabse zyada points wali lady jeetegi."
+        },
+        {
+          "shot": 12,
+          "who": "Zoya",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-054-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-054-reel-r1-cover.jpg",
+      "queue_id": "7836afd6-836a-4a54-bfe6-84224637f74d",
+      "scheduled_ist": "2026-12-15 11:40",
+      "yt_id": "50y2glqLJ60",
+      "yt_url": "https://youtube.com/shorts/50y2glqLJ60",
+      "yt_privacy": "private"
     }
   ],
   "research": [
