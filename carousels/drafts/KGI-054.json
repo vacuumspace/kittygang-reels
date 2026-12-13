@@ -1,0 +1,1757 @@
+{
+ "id": "KGI-054",
+ "n": 54,
+ "slug": "santa-ki-potli-christmas-purse-hunt-kitty-party-game",
+ "game": "Santa Ki Potli",
+ "tagline": "Potli bharo, Ho ho ho bolo!",
+ "candidates": [
+  {
+   "game": "Santa Ki Potli (bank 2026-12-13)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 22,
+   "note": "Christmas is 12 days away and two Housies came before it. A purse hunt every kitty knows, then the full dupatta sack on the back once round the circle: things falling out mid-walk is a loud, visible fail in one second of video"
+  },
+  {
+   "game": "Katori Pithoo (bank 2026-12-12)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 3,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "visible crash and a childhood throwback, but restacking katoris is close to Katori Minar (KGI-032, a flop) and throwing socks needs space"
+  },
+  {
+   "game": "Saal Ki Potli (bank 2026-12-13)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 20,
+   "note": "lovely New Year recap pass-the-parcel; keep it for the week before 31 Dec so the tie-in is fresh"
+  },
+  {
+   "game": "Nani Ki Sui (bank 2026-12-12)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 3,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "sweet nani memory, but threading a needle is too small to see on a phone screen"
+  },
+  {
+   "game": "Barah Angoor (bank 2026-12-12)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 3,
+    "easy": 3,
+    "fresh": 5,
+    "fits": 3
+   },
+   "total": 17,
+   "note": "dropped again: eating grapes at speed while talking is a choking worry; better as a slow wish game on 31 Dec"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "person",
+   "x": 300,
+   "y": 220,
+   "s": 1.3,
+   "color": "yel"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(400 170) rotate(15) scale(0.75)\"><path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+  },
+  {
+   "k": "text",
+   "x": 360,
+   "y": 70,
+   "text": "HO HO HO!",
+   "size": 56,
+   "color": "white",
+   "a": "middle"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(760 300) rotate(0) scale(0.85)\"><g transform=\"translate(-120 0) rotate(-80) scale(0.6)\"><path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(10 20) rotate(70) scale(1)\"><rect x=\"-14\" y=\"-10\" width=\"28\" height=\"56\" rx=\"4\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-10 -10 L-10 -40 Q0 -56 10 -46 L10 -10 Z\" fill=\"#E23B4E\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g transform=\"translate(95 26) rotate(0) scale(1)\"><path d=\"M-48 -14 L48 -14 Q44 30 0 34 Q-44 30 -48 -14 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"48\" ry=\"10\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(175 32) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#E23B4E\" stroke-width=\"9\"/><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"2\"/></g><g transform=\"translate(240 22) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#F2A93B\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"-7\" cy=\"-6\" r=\"3\" fill=\"#FFD98A\"/><circle cx=\"6\" cy=\"4\" r=\"3\" fill=\"#FFD98A\"/></g></g>"
+  },
+  {
+   "k": "text",
+   "x": 800,
+   "y": 200,
+   "text": "-1",
+   "size": 70,
+   "color": "white",
+   "a": "middle"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 4 cheezein",
+  "body": "Ek host chuno, baaki sab khelenge.",
+  "items": [
+   {
+    "label": "Dupatta",
+    "sub": "har lady ka apna",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) rotate(0) scale(1.1)\"><path d=\"M-110 -70 L110 -70 L110 70 L-110 70 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-96 -56 L96 -56 L96 56 L-96 56 Z\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"7\"/><circle cx=\"-40\" cy=\"-10\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"30\" cy=\"15\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"0\" cy=\"-25\" r=\"6\" fill=\"#F2C14E\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Apna purse",
+    "sub": "jo saath laayi ho",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 130) rotate(0) scale(1.1)\"><path d=\"M-50 -40 Q0 -110 50 -40\" stroke=\"#2B1B2E\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-90 -42 L90 -42 L78 70 L-78 70 Z\" fill=\"#9A5A34\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-90 -42 L90 -42 L84 6 L-84 6 Z\" fill=\"#B06B40\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><rect x=\"-14\" y=\"-6\" width=\"28\" height=\"22\" rx=\"4\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Host ki list",
+    "sub": "5 cheezon ke naam",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) rotate(0) scale(0.95)\"><rect x=\"-95\" y=\"-105\" width=\"190\" height=\"210\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"-80\" y=\"-62\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#D9365F\">1. Kuch laal</text><text x=\"-80\" y=\"-24\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#2B1B2E\">2. Kuch gol</text><text x=\"-80\" y=\"14\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#2B1B2E\">3. Steel ka</text><text x=\"-80\" y=\"52\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#2B1B2E\">4. Kuch meetha</text><text x=\"-80\" y=\"90\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#2B1B2E\">5. Saas ka diya</text></g>"
+     }
+    ]
+   },
+   {
+    "label": "Phone timer",
+    "sub": "90 second",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "timer",
+      "x": 150,
+      "y": 110,
+      "s": 0.75,
+      "text": "1:30"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Dupatta ki potli banao",
+   "body": "Dupatte ke chaaron kone beech mein laao aur do gaanth baandho.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(260 400) rotate(0) scale(1.3)\"><path d=\"M-110 -70 L110 -70 L110 70 L-110 70 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-96 -56 L96 -56 L96 56 L-96 56 Z\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"7\"/><circle cx=\"-40\" cy=\"-10\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"30\" cy=\"15\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"0\" cy=\"-25\" r=\"6\" fill=\"#F2C14E\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 330,
+     "y1": 260,
+     "x2": 260,
+     "y2": 340,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "arrow",
+     "x1": 190,
+     "y1": 260,
+     "x2": 245,
+     "y2": 340,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "arrow",
+     "x1": 440,
+     "y1": 420,
+     "x2": 560,
+     "y2": 420,
+     "color": "ink",
+     "w": 8
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(720 470) rotate(0) scale(1.4)\"><path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 720,
+     "y": 250,
+     "text": "2 gaanth",
+     "size": 44,
+     "color": "pink",
+     "a": "middle"
+    },
+    {
+     "k": "text",
+     "x": 260,
+     "y": 230,
+     "text": "4 kone",
+     "size": 44,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Host list bolegi",
+   "body": "Host paanch cheezein bole: kuch laal, kuch gol, steel ka, meetha.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 260,
+     "y": 520,
+     "s": 1.3,
+     "color": "yel",
+     "label": "Host"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(430 430) rotate(0) scale(0.9)\"><rect x=\"-95\" y=\"-105\" width=\"190\" height=\"210\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"-80\" y=\"-62\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#D9365F\">1. Kuch laal</text><text x=\"-80\" y=\"-24\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#2B1B2E\">2. Kuch gol</text><text x=\"-80\" y=\"14\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#2B1B2E\">3. Steel ka</text><text x=\"-80\" y=\"52\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#2B1B2E\">4. Kuch meetha</text><text x=\"-80\" y=\"90\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"21\" fill=\"#2B1B2E\">5. Saas ka diya</text></g>"
+    },
+    {
+     "k": "chit",
+     "x": 700,
+     "y": 230,
+     "s": 1,
+     "text": "Kuch laal!",
+     "rot": -6
+    },
+    {
+     "k": "chit",
+     "x": 760,
+     "y": 380,
+     "s": 1,
+     "text": "Kuch gol!",
+     "rot": 5
+    },
+    {
+     "k": "chit",
+     "x": 700,
+     "y": 530,
+     "s": 1,
+     "text": "Steel ka!",
+     "rot": -4
+    }
+   ]
+  },
+  {
+   "title": "90 second, potli bharo",
+   "body": "Purse aur kamre se har call ki ek cheez potli mein daalo.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(220 540) rotate(0) scale(1.1)\"><path d=\"M-50 -40 Q0 -110 50 -40\" stroke=\"#2B1B2E\" stroke-width=\"9\" fill=\"none\"/><path d=\"M-90 -42 L90 -42 L78 70 L-78 70 Z\" fill=\"#9A5A34\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-90 -42 L90 -42 L84 6 L-84 6 Z\" fill=\"#B06B40\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><rect x=\"-14\" y=\"-6\" width=\"28\" height=\"22\" rx=\"4\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(470 300) rotate(30) scale(1.2)\"><rect x=\"-14\" y=\"-10\" width=\"28\" height=\"56\" rx=\"4\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-10 -10 L-10 -40 Q0 -56 10 -46 L10 -10 Z\" fill=\"#E23B4E\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(400 470) rotate(0) scale(1.2)\"><path d=\"M-48 -14 L48 -14 Q44 30 0 34 Q-44 30 -48 -14 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"48\" ry=\"10\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 300,
+     "y1": 440,
+     "x2": 600,
+     "y2": 440,
+     "color": "pink",
+     "w": 8
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(720 520) rotate(0) scale(1.3)\"><path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "timer",
+     "x": 820,
+     "y": 230,
+     "s": 0.7,
+     "text": "1:30"
+    }
+   ]
+  },
+  {
+   "title": "Ho ho ho wala chakkar",
+   "body": "Potli kandhe pe, Ho ho ho bolte hue circle ka ek chakkar.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<ellipse cx=\"500\" cy=\"450\" rx=\"330\" ry=\"150\" fill=\"none\" stroke=\"#E6D3DC\" stroke-width=\"10\" stroke-dasharray=\"24 18\"/>"
+    },
+    {
+     "k": "person",
+     "x": 230,
+     "y": 380,
+     "s": 0.6,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 400,
+     "y": 300,
+     "s": 0.6,
+     "color": "blue"
+    },
+    {
+     "k": "person",
+     "x": 600,
+     "y": 300,
+     "s": 0.6,
+     "color": "green"
+    },
+    {
+     "k": "person",
+     "x": 770,
+     "y": 380,
+     "s": 0.6,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 700,
+     "y": 520,
+     "s": 0.6,
+     "color": "blue"
+    },
+    {
+     "k": "person",
+     "x": 300,
+     "y": 520,
+     "s": 0.6,
+     "color": "green"
+    },
+    {
+     "k": "person",
+     "x": 500,
+     "y": 560,
+     "s": 0.9,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(555 500) rotate(20) scale(0.42)\"><path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 640,
+     "y1": 610,
+     "x2": 840,
+     "y2": 500,
+     "color": "pink",
+     "w": 7
+    },
+    {
+     "k": "text",
+     "x": 500,
+     "y": 200,
+     "text": "HO HO HO!",
+     "size": 64,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Cheez giri? Point kata",
+   "body": "Har sahi cheez ek point. Raaste mein giri cheez ka ek point kata.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(560 590) rotate(0) scale(1.6)\"><g transform=\"translate(-120 0) rotate(-80) scale(0.6)\"><path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(10 20) rotate(70) scale(1)\"><rect x=\"-14\" y=\"-10\" width=\"28\" height=\"56\" rx=\"4\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-10 -10 L-10 -40 Q0 -56 10 -46 L10 -10 Z\" fill=\"#E23B4E\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g transform=\"translate(95 26) rotate(0) scale(1)\"><path d=\"M-48 -14 L48 -14 Q44 30 0 34 Q-44 30 -48 -14 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"48\" ry=\"10\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(175 32) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#E23B4E\" stroke-width=\"9\"/><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"2\"/></g><g transform=\"translate(240 22) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#F2A93B\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"-7\" cy=\"-6\" r=\"3\" fill=\"#FFD98A\"/><circle cx=\"6\" cy=\"4\" r=\"3\" fill=\"#FFD98A\"/></g></g>"
+    },
+    {
+     "k": "text",
+     "x": 640,
+     "y": 420,
+     "text": "-1",
+     "size": 90,
+     "color": "#E23B4E",
+     "a": "middle"
+    },
+    {
+     "k": "tick",
+     "x": 220,
+     "y": 300,
+     "s": 1
+    },
+    {
+     "k": "text",
+     "x": 290,
+     "y": 315,
+     "text": "+1 har sahi cheez",
+     "size": 40,
+     "color": "green",
+     "a": "start"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Sabse zyada points jeete",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Doosre ki potli se",
+     "cheez nikaali? Out."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Kaanch ya phone",
+     "potli mein mana."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Chakkar mein haath se",
+     "potli pakdi? Ek point kata."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Sabse zyada points?",
+     "Kitty ki Santa tum!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "\"Saas ka diya\" cheez",
+    "ke do point."
+   ],
+   [
+    "Chakkar mein Jingle Bells",
+    "gaate hue chalo."
+   ],
+   [
+    "Final mein potli",
+    "sir pe rakh ke chakkar."
+   ]
+  ],
+  "tip": "Dheere chalo, raasta khaali rakho, bas halki cheezein daalo."
+ },
+ "comment_hint": "purse mein kya?",
+ "caption": "Kuch laal, kuch gol, kuch meetha... sab potli mein! Phir peeth pe potli aur Ho ho ho! Aapke purse se sabse ajeeb cheez kya niklegi? Comment mein batao!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#christmasgames",
+  "#santakipotli"
+ ],
+ "web": {
+  "title": "Santa Ki Potli: Christmas Kitty Party Game Rules and Twists",
+  "description": "Santa Ki Potli is a Christmas kitty party game: fill a dupatta sack from your purse, then carry it round the circle saying Ho ho ho. Rules, tips and FAQ.",
+  "intro": "Santa Ki Potli is a Christmas kitty party game where every lady ties her dupatta into a Santa sack (potli) and has 90 seconds to fill it from her purse and the room with things that match the host's list. Each matching item is one point, but then she must carry the full potli on her back once round the circle saying \"Ho ho ho!\", and every item that falls out costs a point. The lady with the most points at the end is the kitty's Santa and wins.",
+  "players": "8 to 20",
+  "time": "15 to 20 minutes",
+  "materials": [
+   "One dupatta (or stole) per lady to tie into a potli",
+   "Each lady's own handbag or purse",
+   "A host list of 5 things to find, written on a paper or a phone",
+   "A phone timer set to 90 seconds",
+   "A small prize for the winner (a Christmas chocolate, a mug, a candle)"
+  ],
+  "steps": [
+   "Choose one host. Every other lady lays her dupatta flat, brings the four corners to the middle and ties two knots so it becomes a small sack, the potli.",
+   "The host reads a list of 5 calls, for example \"kuch laal, kuch gol, kuch steel ka, kuch meetha, kuch jo saas ne diya ho\". Keep the list on paper so everyone can check it later.",
+   "Start a 90 second timer. Each lady fills her potli with one thing for each call, taken from her own purse or the room: a red lipstick, a round coin, a steel katori, a toffee.",
+   "When the timer ends, each lady in turn puts the potli on her back over one shoulder and walks once round the circle saying \"Ho ho ho!\", without holding the sack shut with her other hand.",
+   "Back in her seat, the host opens her potli. Each item that matches a call is one point; each item that fell out on the walk loses one point. The highest score wins."
+  ],
+  "rules": [
+   "Only one item counts for each call, so the best score is 5.",
+   "Items must come from your own purse or the open room, never from another lady's potli or purse.",
+   "No glass, phones or anything breakable or sharp goes in the potli.",
+   "During the walk you hold the potli by the knot with one hand only; holding it shut with the second hand costs one point.",
+   "Every item that falls out during the walk is minus one point, even if it matched a call.",
+   "Ties are broken by a second, faster walk."
+  ],
+  "variations": [
+   "Saas ka diya: anything a mother-in-law gave you scores two points, and the lady must say when she got it.",
+   "Jingle walk: the lady sings one line of \"Jingle Bells\" while she walks; stopping the song costs a point.",
+   "Sir pe potli: in a final between the top two, the potli is carried on the head instead of the back.",
+   "Team potli: pairs share one dupatta and both carry it round the circle together."
+  ],
+  "tips": [
+   "Use cotton or chiffon dupattas that tie easily; heavy silk slips open.",
+   "Clear a wide path round the circle and walk slowly; this is a balance game, not a race.",
+   "Ask everyone to keep only light, unbreakable things in the potli.",
+   "Read the list twice before starting the timer so nobody misses a call.",
+   "Open each potli in front of the group for the biggest laughs about what comes out of the purses."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Santa Ki Potli?",
+    "a": "It works for 8 to 20 ladies plus one host. Everyone can fill her potli at the same time, then the walks go one by one."
+   },
+   {
+    "q": "What do you need to play Santa Ki Potli?",
+    "a": "One dupatta per lady, each lady's own purse, a list of 5 things written by the host and a phone timer. Nothing needs to be bought."
+   },
+   {
+    "q": "What is the twist in Santa Ki Potli?",
+    "a": "After filling the sack you must carry it on your back round the circle saying \"Ho ho ho!\". Anything that falls out costs a point, so a full potli is not always a winning potli."
+   },
+   {
+    "q": "Is Santa Ki Potli a good Christmas kitty party game?",
+    "a": "Yes. It needs no props beyond what ladies already carry, takes about 15 minutes and fits a Christmas or New Year theme kitty perfectly."
+   },
+   {
+    "q": "Is Santa Ki Potli safe for all ages?",
+    "a": "Yes, if the walk is slow, the path is clear and only light, unbreakable items go in the potli. Older ladies can carry it in their hand instead of on the back."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Santa Ki Potli",
+  "gameSay": "सांता की पोटली",
+  "logline": "Tanya explains Santa Ki Potli step by step while the gang plays it: fill a dupatta sack from your purse in 90 seconds, then carry it round the circle saying Ho ho ho, and lose a point for everything that falls out.",
+  "experiment": {
+   "hook": "question hook about a sound the viewer can hear in her head (like KGI-043 and 053): \"kal kitty mein sab Ho ho ho kyun bol rahe the?\"",
+   "variable": "fail type: a carry-and-spill fail (things tumble out of the sack mid-walk) after two Housies and a blow-off sabotage, plus a Christmas tie-in 12 days out and a caption that asks what is in the viewer's own purse",
+   "hypothesis": "a full sack spilling on the floor is a bigger, clearer fail than a cotton ball flying, so watched % beats Aandhi Housie, and \"purse se sabse ajeeb cheez kya niklegi?\" pulls story comments instead of names"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Tanya",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Tanya, kal kitty mein sab Ho ho ho kyun bol rahe the?",
+      "say": "तान्या, कल किटी में सब हो हो हो क्यों बोल रहे थे?"
+     },
+     {
+      "who": "Tanya",
+      "text": "Woh Santa Ki Potli thi! Main step by step batati hun.",
+      "say": "वो सांता की पोटली थी! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Dupatta, purse, list, timer"
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1420,
+       350,
+       200
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.5
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       365,
+       1230,
+       170,
+       170
+      ],
+      "at": 0.9
+     },
+     {
+      "need": 2,
+      "box": [
+       545,
+       1210,
+       170,
+       200
+      ],
+      "at": 1.4
+     },
+     {
+      "need": 3,
+      "box": [
+       470,
+       1040,
+       140,
+       160
+      ],
+      "at": 1.9
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "thud",
+      "vol": 0.4
+     },
+     {
+      "at": 1.15,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.15,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 2.5,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Ek dupatta, apna purse, host ki list aur timer.",
+      "say": "एक दुपट्टा, अपना पर्स, होस्ट की लिस्ट और टाइमर।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Dupatta ki potli banao"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1440,
+       170,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/>"
+       }
+      ],
+      "box": [
+       560,
+       1430,
+       150,
+       170
+      ],
+      "at": 1.4,
+      "ring": {
+       "at": 1.8
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Myra",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2,
+      "poseAt": {
+       "at": 1.3,
+       "pose": "clapR",
+       "mouth": "smirk"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.5,
+      "name": "pop",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Sab dupatte ke kone baandh ke potli banao.",
+      "say": "सब दुपट्टे के कोने बाँध के पोटली बनाओ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Host list bolegi"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/>"
+       }
+      ],
+      "box": [
+       380,
+       1440,
+       170,
+       170
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       545,
+       1450,
+       170,
+       160
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone",
+      "poseAt": [
+       {
+        "at": 1.2,
+        "pose": "wave"
+       },
+       {
+        "at": 2,
+        "pose": "pointUp"
+       }
+      ]
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "smirk"
+     },
+     {
+      "name": "Myra",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "flat"
+     }
+    ],
+    "pops": [
+     {
+      "text": "Kuch laal!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.4,
+      "color": "pink"
+     },
+     {
+      "text": "Kuch gol!",
+      "x": 540,
+      "y": 1000,
+      "at": 1.6,
+      "color": "blue"
+     },
+     {
+      "text": "Steel ka!",
+      "x": 540,
+      "y": 1000,
+      "at": 2.6,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 1.6,
+      "name": "ding",
+      "vol": 0.4
+     },
+     {
+      "at": 2.6,
+      "name": "ding",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Host bolegi kuch laal, kuch gol, kuch steel ka.",
+      "say": "होस्ट बोलेगी कुछ लाल, कुछ गोल, कुछ स्टील का।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "90 second, potli bharo"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/>"
+       }
+      ],
+      "box": [
+       380,
+       1440,
+       170,
+       170
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       545,
+       1450,
+       170,
+       160
+      ]
+     },
+     {
+      "need": 3,
+      "box": [
+       470,
+       1060,
+       140,
+       160
+      ],
+      "at": 0.2,
+      "ring": {
+       "at": 0.5
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o"
+     },
+     {
+      "name": "Myra",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "smirk"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "chimes",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Nabbe second mein purse aur kamre se cheezein daalo.",
+      "say": "नब्बे सेकंड में पर्स और कमरे से चीज़ें डालो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/>"
+       }
+      ],
+      "box": [
+       380,
+       1440,
+       170,
+       170
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       545,
+       1450,
+       170,
+       160
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<rect x=\"-14\" y=\"-10\" width=\"28\" height=\"56\" rx=\"4\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-10 -10 L-10 -40 Q0 -56 10 -46 L10 -10 Z\" fill=\"#E23B4E\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/>"
+       }
+      ],
+      "box": [
+       430,
+       1300,
+       90,
+       120
+      ],
+      "grab": {
+       "who": "Ruhi",
+       "at": 0.5
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<path d=\"M-48 -14 L48 -14 Q44 30 0 34 Q-44 30 -48 -14 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"48\" ry=\"10\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"4\"/>"
+       }
+      ],
+      "box": [
+       560,
+       1330,
+       130,
+       90
+      ]
+     }
+    ],
+    "focus": {
+     "x": 420,
+     "y": 1350,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 0.3,
+       "pose": "wave",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Myra",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "flat"
+     }
+    ],
+    "pops": [
+     {
+      "text": "Laal lipstick!",
+      "x": 420,
+      "y": 1120,
+      "at": 0.7,
+      "color": "pink"
+     },
+     {
+      "text": "+1",
+      "x": 300,
+      "y": 1220,
+      "at": 1.1,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "whoosh",
+      "vol": 0.5
+     },
+     {
+      "at": 1.1,
+      "name": "chimes",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Potli peeth pe, Ho ho ho!"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       545,
+       1450,
+       170,
+       160
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/>"
+       }
+      ],
+      "box": [
+       380,
+       1440,
+       170,
+       170
+      ],
+      "grab": {
+       "who": "Myra",
+       "at": 0.6
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "clapR",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Myra",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 0.4,
+       "pose": "wave",
+       "mouth": "laugh"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "HO HO HO!",
+      "x": 700,
+      "y": 1000,
+      "at": 1,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.6,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 1,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Phir potli peeth pe, Ho ho ho bolke ek chakkar lagao.",
+      "say": "फिर पोटली पीठ पे, हो हो हो बोलके एक चक्कर लगाओ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       545,
+       1450,
+       170,
+       160
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/>"
+       }
+      ],
+      "box": [
+       380,
+       1440,
+       170,
+       170
+      ],
+      "grab": {
+       "who": "Myra",
+       "at": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(-120 0) rotate(-80) scale(0.6)\"><path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(10 20) rotate(70) scale(1)\"><rect x=\"-14\" y=\"-10\" width=\"28\" height=\"56\" rx=\"4\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-10 -10 L-10 -40 Q0 -56 10 -46 L10 -10 Z\" fill=\"#E23B4E\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g transform=\"translate(95 26) rotate(0) scale(1)\"><path d=\"M-48 -14 L48 -14 Q44 30 0 34 Q-44 30 -48 -14 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"48\" ry=\"10\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(175 32) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#E23B4E\" stroke-width=\"9\"/><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"2\"/></g><g transform=\"translate(240 22) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#F2A93B\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"-7\" cy=\"-6\" r=\"3\" fill=\"#FFD98A\"/><circle cx=\"6\" cy=\"4\" r=\"3\" fill=\"#FFD98A\"/></g>"
+       }
+      ],
+      "box": [
+       560,
+       1640,
+       320,
+       90
+      ],
+      "at": 1.1
+     }
+    ],
+    "focus": {
+     "x": 760,
+     "y": 1450,
+     "z": 1.2,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "o",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "clapR",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 1.4,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Myra",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "wave",
+      "mouth": "laugh",
+      "poseAt": {
+       "at": 1.1,
+       "pose": "wave",
+       "mouth": "o",
+       "eyes": "open"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Ho ho...",
+      "x": 760,
+      "y": 1050,
+      "at": 0.3,
+      "color": "pink"
+     },
+     {
+      "text": "Dhadaam!",
+      "x": 700,
+      "y": 1180,
+      "at": 1.1,
+      "color": "red"
+     },
+     {
+      "text": "-3",
+      "x": 880,
+      "y": 1280,
+      "at": 1.6,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 900,
+      "y": 1080,
+      "at": 1.3
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.1,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 1.4,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.9,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 4",
+     "text": "Cheez giri? Point kata"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       545,
+       1450,
+       170,
+       160
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(-120 0) rotate(-80) scale(0.6)\"><path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(10 20) rotate(70) scale(1)\"><rect x=\"-14\" y=\"-10\" width=\"28\" height=\"56\" rx=\"4\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-10 -10 L-10 -40 Q0 -56 10 -46 L10 -10 Z\" fill=\"#E23B4E\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g><g transform=\"translate(95 26) rotate(0) scale(1)\"><path d=\"M-48 -14 L48 -14 Q44 30 0 34 Q-44 30 -48 -14 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"-14\" rx=\"48\" ry=\"10\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(175 32) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#E23B4E\" stroke-width=\"9\"/><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"14\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"2\"/></g><g transform=\"translate(240 22) rotate(0) scale(1)\"><circle cx=\"0\" cy=\"0\" r=\"22\" fill=\"#F2A93B\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"-7\" cy=\"-6\" r=\"3\" fill=\"#FFD98A\"/><circle cx=\"6\" cy=\"4\" r=\"3\" fill=\"#FFD98A\"/></g>"
+       }
+      ],
+      "box": [
+       560,
+       1640,
+       320,
+       90
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Myra",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "facepalm",
+      "mouth": "o",
+      "eyes": "half",
+      "poseAt": {
+       "at": 1.4,
+       "pose": "shrug",
+       "mouth": "flat"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "-1, -1, -1",
+      "x": 760,
+      "y": 1150,
+      "at": 0.8,
+      "color": "red"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.8,
+      "name": "waah",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Jo cheez giri, uska ek point gaya.",
+      "say": "जो चीज़ गिरी, उसका एक पॉइंट गया।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Sabse zyada points jeete"
+    },
+    "confetti": 0.3,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "svg",
+        "markup": "<path d=\"M-92 72 Q-118 -6 -52 -42 L52 -42 Q118 -6 92 72 Q0 98 -92 72 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-86 52 Q0 80 86 52\" stroke=\"#F2C14E\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"-40\" cy=\"5\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"10\" cy=\"-12\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"45\" cy=\"20\" r=\"6\" fill=\"#F2C14E\"/><circle cx=\"-10\" cy=\"32\" r=\"6\" fill=\"#F2C14E\"/><path d=\"M-12 -46 L-52 -96 L-22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><path d=\"M12 -46 L52 -96 L22 -58 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-48\" rx=\"24\" ry=\"14\" fill=\"#B02A4E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/>"
+       }
+      ],
+      "box": [
+       380,
+       1440,
+       170,
+       170
+      ],
+      "ring": {
+       "at": 0.6
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       545,
+       1450,
+       170,
+       160
+      ]
+     }
+    ],
+    "chip": "RUHI: 5 POINTS",
+    "chipY": 640,
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "prop": "phone"
+     },
+     {
+      "name": "Ruhi",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Myra",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "clapR",
+      "mouth": "smirk"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Sabse zyada points wali lady jeetegi.",
+      "say": "सबसे ज़्यादा पॉइंट्स वाली लेडी जीतेगी।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Tanya",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Wah! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "वाह! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
