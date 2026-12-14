@@ -1,0 +1,202 @@
+{
+  "id": "KG-2026-12-14-b",
+  "title": "Late fine ka number 1: Tanya!",
+  "format": "Countdown: last kitty of 2026, Shruti opens the steel late-fine dabba and counts down the year's top 3 late-comers (#3, #2, #1) with a FINE chip that climbs every shot; everyone expects Avika at number 1, but it is Tanya, who wanted the fine doubled",
+  "idea": "At the last kitty of the year Shruti opens the late-fine dabba. Tanya, the host, proudly says the fine should be doubled next year. Shruti counts down: #3 Ruhi Rs 300 (saas ka call), #2 Avika only Rs 600. So who is #1? Rs 900, Tanya, late every time for the parlour, a saree pin, a lipstick match. Avika throws her own excuse back, and Tanya cancels her double-fine rule.",
+  "logline": "Tanya wants the kitty late fine doubled, until Shruti opens the year's fine dabba and the biggest late-comer is Tanya herself.",
+  "game": "the fine countdown climbs, the expected late-comer keeps not being number 1, and the rule-maker's own chits bust her",
+  "experiment": {
+    "type": "countdown",
+    "hook": "Shruti shakes the steel late-fine dabba at the snack table: 'Saal bhar ka late fine! Aaj dabba khulega.' and Tanya jumps in 'Aur agle saal se fine double!', chip LATE FINE DABBA: Rs ?",
+    "variable": "a countdown (#3, #2, #1) built on the fine every group really charges (the door-arrivals winner's topic) with a misdirect: the always-late friend is NOT number 1, the host who wanted stricter rules is; see-it reveal with chit props",
+    "hypothesis": "the late fine brought our two best reels (8690 and 9531 views); a countdown with a money chip and the rule-maker caught should keep skip under 30% and watched above 50% at about 35 s, and 'Tag your Tanya' should bring 4+ shares"
+  },
+  "mute": [
+    "last kitty of 2026, Shruti holds up a dabba, chip LATE FINE DABBA: Rs ?; Tanya wants the fine doubled",
+    "chip #3 RUHI: Rs 300: Ruhi blames her saas's call",
+    "chip #2 AVIKA: Rs 600: Avika (the late one) is surprised it is so little",
+    "chip #1: ?: Tanya asks who could be later than Avika, everyone leans in",
+    "Shruti holds the fattest envelope, chip #1: Rs 900, everyone waits",
+    "chip #1 TANYA: Rs 900: Tanya gapes, she is the host",
+    "lipstick, hand mirror and saree pop in as Shruti reads the chits: parlour, saree pin, lipstick; Tanya says it was for the dress code",
+    "Avika smirks and throws her own excuse back: traffic?",
+    "chip FINE 2027: DOUBLE? Shruti asks about the double fine; Tanya cancels her own rule"
+  ],
+  "beats": "hook: dabba khulega / Tanya: fine double! / esc 1: #3 Ruhi, saas ka call / esc 2: #2 Avika, bas chhe sau? / claim: Avika se zyada late kaun? / turn: #1 Rs 900... Tanya / chits: parlour, saree pin, lipstick; dress code ke liye tha / Avika: Traffic tha, yaar? / button: agle saal double? Double wala rule cancel! (her opening demand flipped)",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type countdown: last 4 gang reels were door-arrivals (12-12-b), sitcom (13-a), news-bulletin (13-b), day-in-life (14-a). Bank idea 2026-12-13 (late-fine dabba, score 8) adapted: the late fine is the topic of our two best reels, so this tests whether it carries outside the door shape. Lead Shruti (last lead was Tanya), in 8 of 9 shots; 4 characters, max 3 a shot. Misdirect added: Avika, the always-late one, is only #2 and Tanya claims nobody can beat her, so the reveal lands as claim-before-reveal. Tanya's chits are character-true (dress code obsessed: parlour, saree pin, lipstick match) and shown as props popping in. Human pass: every line answers the last (fine double / pehle dekho; chhe sau / bas?; Avika se zyada late kaun? / batao; Main?! Main toh host hoon). Endings tried: Tanya pays for the samosas with the fine (no callback), Tanya blames traffic herself (Avika saying it is funnier), Tanya cancels her own double-fine rule (kept: mirrors the opening line flipped). Three punchlines. About 72 words, 9 shots, one 0.4 s thinking gap, no silenceBefore, about 35 s."
+  },
+  "cover": {
+    "shot": 5,
+    "at": 0.5,
+    "title": [
+      "Saal ka late fine",
+      "Number 1: Tanya!"
+    ]
+  },
+  "caption": "Rule banaya Tanya ne, fine bhara bhi Tanya ne! Aapke group mein sabse zyada late fine kaun bharti hai? Tag your Tanya.",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#latefine",
+    "#housie",
+    "#newyear2027"
+  ],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene", "set": "living", "front": true, "banner": "SAAL KI AAKHRI KITTY",
+      "chip": "LATE FINE DABBA: Rs ?", "chipY": 600, "camera": "push",
+      "clock": { "h": 4, "m": 15 },
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "hips", "turn": -0.5, "eyes": "laugh", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 420, "y": 1830, "s": 1.2 },
+        { "name": "Samosa plate", "x": 950, "y": 1830, "s": 1 }
+      ],
+      "sfx": [{ "at": 0.05, "name": "ding", "vol": 0.4 }],
+      "lines": [
+        { "who": "Shruti", "text": "Saal bhar ka late fine! Aaj dabba khulega.", "say": "साल भर का लेट फ़ाइन! आज डब्बा खुलेगा।", "beat": "hook", "gap": 0.05 },
+        { "who": "Tanya", "text": "Aur agle saal se fine double!", "say": "और अगले साल से फ़ाइन डबल!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#3 RUHI: Rs 300", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 560, "y": 1830, "s": 1, "at": 0.2 },
+        { "name": "Cutting chai", "x": 950, "y": 1830, "s": 1 }
+      ],
+      "sfx": [{ "at": 0.1, "name": "calc", "vol": 0.4 }],
+      "lines": [
+        { "who": "Shruti", "text": "Number teen... Ruhi. Teen sau rupaye.", "say": "नंबर तीन... रूही। तीन सौ रुपये।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Saas ka call aa gaya tha, yaar!", "say": "सास का कॉल आ गया था, यार!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#2 AVIKA: Rs 600", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "open", "mouth": "flat" },
+        { "name": "Avika", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 560, "y": 1830, "s": 1.1, "at": 0.2 }
+      ],
+      "stickers": [{ "kind": "question", "x": 880, "y": 880, "at": 1.4, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Number do, Avika. Chhe sau.", "say": "नंबर दो, अविका। छह सौ।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Avika", "text": "Bas? Mujhe laga hazaar hoga!", "say": "बस? मुझे लगा हज़ार होगा!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1: ?", "chipY": 600,
+      "chars": [
+        { "name": "Avika", "x": 220, "y": 1760, "s": 1.9, "pose": "relaxed", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+        { "name": "Tanya", "x": 540, "y": 1750, "s": 1.95, "pose": "talkL", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Shruti", "x": 860, "y": 1760, "s": 1.9, "pose": "hold", "prop": "calc", "turn": -0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 860, "y": 1300, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Avika se zyada late? Kaun hai woh?", "say": "अविका से ज़्यादा लेट? कौन है वो?", "beat": "escalation", "gap": 0.05 },
+        { "who": "Avika", "text": "Haan, batao batao!", "say": "हाँ, बताओ बताओ!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1: Rs 900", "chipY": 600, "camera": "still", "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.1, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 560, "y": 1830, "s": 1.4, "at": 0.1 }
+      ],
+      "sfx": [{ "at": 0, "name": "heartbeat", "vol": 0.4 }],
+      "lines": [
+        { "who": "Shruti", "text": "Number ek. Nau sau rupaye.", "say": "नंबर एक। नौ सौ रुपये।", "beat": "turn", "gap": 0.4 }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1 TANYA: Rs 900", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.1, "pose": "talkR", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.1, "pose": "hips", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 560, "y": 1830, "s": 1.4 }
+      ],
+      "stickers": [{ "kind": "exclaim", "x": 850, "y": 860, "at": 0.4, "s": 1.1 }],
+      "sfx": [{ "at": 0.05, "name": "sting", "vol": 0.5 }],
+      "lines": [
+        { "who": "Shruti", "text": "Tanya.", "say": "तान्या।", "beat": "turn", "punch": true, "gap": 0.2 },
+        { "who": "Tanya", "text": "Main?! Main toh host hoon!", "say": "मैं?! मैं तो होस्ट हूँ!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "TANYA KE CHITS: 9", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Hand mirror", "x": 430, "y": 1840, "s": 1, "at": 0.2 },
+        { "name": "Saree on hanger", "x": 980, "y": 1300, "s": 0.9, "at": 0.9 },
+        { "name": "Lipstick", "x": 620, "y": 1840, "s": 1, "at": 1.6 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Parlour. Saree ki pin. Lipstick match.", "say": "पार्लर। साड़ी की पिन। लिपस्टिक मैच।", "beat": "turn", "gap": 0.05 },
+        { "who": "Tanya", "text": "Dress code ke liye tha, yaar!", "say": "ड्रेस कोड के लिए था, यार!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1 TANYA: Rs 900", "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": 0.6, "eyes": "side", "mouth": "flat" },
+        { "name": "Avika", "x": 790, "y": 1740, "s": 2.05, "pose": "hips", "turn": -0.5, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 560, "y": 1830, "s": 1 }
+      ],
+      "sfx": [{ "at": 0.9, "name": "laughv", "vol": 0.4 }],
+      "lines": [
+        { "who": "Avika", "text": "Traffic tha, yaar?", "say": "ट्रैफ़िक था, यार?", "beat": "button", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "chip": "FINE 2027: DOUBLE?", "chipY": 600, "camera": "still",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "laugh", "mouth": "smirk" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.1, "pose": "talkL", "turn": -0.5, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 420, "y": 1830, "s": 1.2 },
+        { "name": "Samosa plate", "x": 950, "y": 1830, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Toh agle saal se fine double?", "say": "तो अगले साल से फ़ाइन डबल?", "beat": "button", "gap": 0.25 },
+        { "who": "Tanya", "text": "Double wala rule... cancel!", "say": "डबल वाला रूल... कैंसल!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
