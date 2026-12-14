@@ -1,5 +1,14 @@
 # Learnings (newest first). Only real learnings from team feedback or post data.
 
+## 2026-12-14 · Monday review (stats as of 2026-12-12)
+- DOOR-ARRIVALS IS THE BREAKOUT: "Laal ya hara, warna fine!" (KG-2026-12-06-b, 34 s) 9531 views, skip 26.6%, watched 76%, 6 saves; "Late fine, sau rupaye!" (12-01-b, 41 s) 8690 views, skip 25.7%, watched 66%. Both: a fine every group really charges (dress code, late fine), a Rs chip that climbs each ring, the host caught by her own rule. Weaker rules sink it: "Best dressed: sabko khud ka vote!" 1361 views, "Mehmaan ki entry, paanch sau!" 3613.
+- Most shares this fortnight: countdown "Myra ne kuch kiya hi nahi?" (12-04-b) 6 shares despite skip 47.2%: the friend who does all the work and gets no credit is a tag-a-friend trigger. Quiz "chashma kiska?" and news "Secret Santa, sirf Rs 200!" got 3 saves each.
+- The plateau: sitcom, types-of, news-bulletin, map-journey, meme-format and countdown all sit at 1900-2600 views, skip 33-42%, watched 30-44%, 0-2 shares. types-of (6 reels, avg 2074 views) has stopped climbing: the season tie alone is not enough now.
+- Flops: group-chat "Kitty cancel bola" 482 views, skip 65.9% (phone screen hook); photo-attempts 1525, skip 50.8%.
+- Length: the two door winners ran 34 and 41 s, so length is not the limit when the chip moves every shot.
+- Do more: door-arrivals every 2nd reel with a fine every group charges; a host or helper who does everything and gets no credit (tag trigger); new types to break the plateau (day-in-life test on KG-2026-12-14-a).
+- Do less: group-chat openings, photo-attempts, types-of more than once a week.
+
 ## 2026-11-30 · Monday review (stats as of 2026-11-29)
 - NEW BEST SHARES: types-of "Pre-boards ki kitty, 4 type!" (KG-2026-11-28-a, 47.6 s): 2332 views, skip 34.5%, watched 34%, 11 shares (the old best was 5). Exam season every mother feels that week, 4 mum types, a caption asking which type you are. types-of now owns both the saves record (winter) and the shares record (pre-boards): tie it to what the viewer is living this week.
 - Door-arrivals still holds the hook: "Kitty mein bachche nahi!" (KG-2026-11-29-a) 2861 views, skip 26.1%, watched 43% even at 59 s, but 0 shares. "Cash nahi, entry nahi!" grew to 2501 views. "Order kiya toh entry nahi!" (419 views, skip 62.9%) flopped: ordering food is not a rule groups fight over.
@@ -30,16 +39,6 @@
 - Do less: pov, musical, quiz, photo-attempts, story-time; reels over 35 s.
 - Pipeline: two more pace fails (2.18 and 2.28 w/s, KG-2026-11-13-b and 11-15-a). Keep 7-8 words per two-line shot, pace 27-28, gaps 0.03-0.05, at most one silenceBefore and one silent shot (under 1.5 s).
 - Backlog: 9 reels are queued (KG-2026-11-11-a to 11-15-b) for one post a day, so new drafts post about 10 days later; avoid dates that will be stale by then.
-
-## 2026-11-09 · Monday review (stats as of 2026-11-08)
-- DOOR-ARRIVALS CONFIRMED: the second door reel "Phone nahi toh entry nahi!" (KG-2026-11-02-c, no colour gag) got 2716 views, skip 27.6%, watched 46%, 3 shares. The first, "Pink nahi toh entry nahi!", grew to 6031 views, skip 26.5%, watched 71%. So the SHAPE wins (host blocks her own door with one rule, a guest per ring, a chip that moves, the host breaks her own rule), not the pink colour.
-- Both door winners: Tanya as the rule-making host, a "Tag your Tanya!" caption about the host breaking her own rule. The no-phone one is the first gang reel with 3 shares: name the friend type AND a rule every group has.
-- Length: the 27.6 s door reel kept 71%, the 37.5 s one 46%. Aim for 25-30 s.
-- Everything else is still 270-380 views with skip 52-77%: types-of 52.6% (best of the rest), pov 53.5%, expectation-reality 64.9%, story-time 70.8%, quiz 73.4%, photo-attempts 76.7%. Countdown (Bhai Dooj Housie) only reached 49 people, no verdict.
-- Theme reels (TH) keep falling: 80-353 views, skip 57-80%, 0 shares. "Ek number, paanch reactions" (skip 57%, 1 save) is the only one near the gang reels.
-- Do more: door-arrivals every 2nd reel with a new rule (shaadi season, winter, Children's Day); types-of and pov as the next tests; Tanya as host-who-breaks-her-rule.
-- Do less: photo-attempts, story-time, quiz openings, 35 s+ reels.
-- Pipeline: 5 of the last 9 drafts failed QA on a shot over 5 s, a length over 45 s or pace under 2.3 w/s, and KG-2026-11-08-b failed the same 5.3 s shot twice because the fix split the wrong shot. Rule now: every two-line shot has 8 words or fewer with hold 0.1; split anything longer.
 
 ## 2026-10-22 · team feedback on the first reels
 - Scripts must flow like a real conversation: reactions, overlapping replies, claim-before-reveal, room tone. A list of call-and-punchline beats feels choppy. Reel length is not a constraint.
