@@ -1,0 +1,171 @@
+{
+ "title": "Goa plan pakka hai!",
+ "format": "Kitty Gang 'Goa plan kabhi nahi hota' meme on the Goa Trip Plan game: Tanya announces the Goa trip is pakka, one by one every friend drops out with her own excuse, and the only Goa that happens is the Housie game, where Ishita wins the Scooty group",
+ "experiment": {
+  "format": "meme-format",
+  "hook": "Tanya waving her phone in excitement on the Goa Trip Plan home art, heartbeat plus a riser at 0 s, mascot ball spinning above, chip 'GOA PLAN: 4/4 PAKKA' pinned from the first frame, she says 'Goa plan final! Sab pakka?'",
+  "variable": "a meme every viewer already knows the ending of (the friends' Goa plan that always gets cancelled), so the viewer predicts each dropout before it lands, with a 'GOA PLAN x/4 PAKKA' chip that drops with each excuse, instead of a known voice (awards host, reporter), a two-beat comparison or a mood piece",
+  "hypothesis": "knowing the ending makes the middle a game of 'ab kaun bhaagegi?', and every woman has a cancelled Goa plan in some group, so this earns the first share in weeks: skip under 50% (best 45.2), watched % above 24 (best 26) at about 20 s, with at least 1 share or tag from 'apne Goa plan wale group ko tag karo'"
+ },
+ "idea": "Tanya declares the Goa trip pakka; Shruti drops out over the flight price, Megha over her diet, Tina because she only does Maldives; Tanya is left alone, the gang plays the Goa Trip Plan Housie instead, Ishita claims Scooty, and Aditi says this is the only Goa that ever happens.",
+ "beats": "hook: Goa plan pakka / dropout 1: Shruti flight price / dropout 2: Megha diet / dropout 3: Tina Maldives / turn: Tanya alone, the game calls, Scooty group to Ishita / button: Aditi, yahi asli Goa hai",
+ "logline": "Tanya plans a Goa trip with the kitty gang, every friend drops out with an excuse, and the only Goa they get is the Goa Trip Plan Housie game, where Ishita wins the Scooty group.",
+ "game": "every friend who said pakka finds a new excuse to drop out, like every real Goa plan",
+ "mute": [
+  "Tanya excited with her phone, chip says Goa plan 4 of 4 pakka",
+  "Shruti with her calculator says the flight costs too much, chip 3 of 4",
+  "Megha says Goa means fried fish and her diet, chip 2 of 4",
+  "Tina in shades says she only does Maldives, chip 1 of 4",
+  "Tanya alone, sad, chip says only Tanya",
+  "the game calls a number, Scooty 1 number left",
+  "the ticket marks it, chip says Scooty is Ishita's, 50 points",
+  "Ishita smirks with the theme reactions flying up",
+  "Aditi with chai says this is the only Goa that happens"
+ ],
+ "caption": "Har group ka Goa plan aisa hi hota hai. Apne Goa wale group ko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#goaplan", "#goatrip", "#ladiesparty", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.07 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "GOA PLAN: 4/4 PAKKA",
+   "chipY": 1560,
+   "camera": "push",
+   "ball": { "n": 27, "x": 540, "y": 700, "size": 340, "revealAt": 99 },
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "phone", "eyes": "laugh", "mouth": "laugh", "hop": true }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Goa plan final! Sab pakka?", "say": "गोवा प्लान फ़ाइनल! सब पक्का?", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.2, "name": "riser", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "GOA PLAN: 3/4 PAKKA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 300, "y": 1780, "s": 1.9, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "smile", "turn": 0.5 },
+    { "name": "Shruti", "x": 760, "y": 1780, "s": 2.1, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Flight dekhi? Nau hazaar!", "say": "फ़्लाइट देखी? नौ हज़ार!", "beat": "escalation" },
+    { "who": "Shruti", "text": "Main toh out.", "say": "मैं तो आउट।", "gap": 0.2, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "calc", "vol": 0.5 },
+    { "at": 2.2, "name": "slidedown", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "GOA PLAN: 2/4 PAKKA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "bottle", "eyes": "open", "mouth": "o" }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 760, "y": 960, "at": 0.3, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Goa matlab fried fish. Diet ka kya?", "say": "गोवा मतलब फ़्राइड फ़िश। डाइट का क्या?", "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 1.8, "name": "slidedown", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "GOA PLAN: 1/4 PAKKA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tina", "x": 540, "y": 1780, "s": 2.3, "pose": "hips", "eyes": "half", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Tina", "text": "Darling, main sirf Maldives karti hoon.", "say": "डार्लिंग, मैं सिर्फ़ मालदीव्स करती हूँ।", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sitar", "vol": 0.3 },
+    { "at": 2.4, "name": "slidedown", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "GOA PLAN: SIRF TANYA",
+   "chipY": 1560,
+   "camera": "still",
+   "music": false,
+   "chars": [
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.3, "pose": "hold", "prop": "phone", "eyes": "half", "mouth": "flat" }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Toh... Goa main akeli?", "say": "तो... गोवा मैं अकेली?", "silenceBefore": true, "punch": true, "beat": "turn" }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 27,
+   "dab": true,
+   "dur": 1.6,
+   "chip": "SCOOTY: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "marked": 3,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.4,
+   "chip": "SCOOTY: ISHITA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.5 },
+    { "at": 0.8, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "chip": "GOA PAHUNCHI: ISHITA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Ishita", "x": 540, "y": 1780, "s": 2.3, "pose": "hips", "eyes": "open", "mouth": "smirk" }
+   ],
+   "lines": [
+    { "who": "Ishita", "text": "Scooty meri. Goa pahunch gayi.", "say": "स्कूटी मेरी। गोवा पहुँच गई।", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sparkle", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "ASLI GOA TRIP",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tanya", "x": 300, "y": 1780, "s": 1.9, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Har saal yahi Goa hota hai.", "say": "हर साल यही गोवा होता है।", "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 1.8, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
