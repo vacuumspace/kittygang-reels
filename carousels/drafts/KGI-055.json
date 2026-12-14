@@ -1,0 +1,1787 @@
+{
+ "id": "KGI-055",
+ "n": 55,
+ "slug": "raja-mantri-chor-sipahi-santa-christmas-kitty-party-game",
+ "game": "Raja Mantri Chor Santa",
+ "tagline": "Chor kaun? Sipahi batao!",
+ "candidates": [
+  {
+   "game": "Raja Mantri Chor Santa (bank 2026-12-11)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 23,
+   "note": "the chit game every lady played as a child, re-skinned for Christmas 11 days out. Recognised in the first second (Present Ma'am pattern), the wrong guess and the chor's grin are on screen, and the \"Jingle Bells\" pass turns the room upside down. Paper and a katori only"
+  },
+  {
+   "game": "Jingle Pehchano 90s (bank 2026-11-29)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 3,
+    "fits": 5
+   },
+   "total": 19,
+   "note": "strong 90s comment pull, but ring-the-plate-first is close to Ghanti Pakdo (KGI-037) and humming is hard to show"
+  },
+  {
+   "game": "Baarah Baje Ka Lota (bank 2026-11-30)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 20,
+   "note": "good for the 31 Dec week; pass-the-parcel plus acting chits, and acting payoffs have flopped for us"
+  },
+  {
+   "game": "Mummy Wali Sardi (bank 2026-12-14)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 2,
+    "fits": 5
+   },
+   "total": 20,
+   "note": "dressing in layers is too close to Sardi Wali Housie (KGI-050, skip 68%) and Thand Ka Parcel (KGI-017)"
+  },
+  {
+   "game": "Saal Ki Thaali (bank 2026-12-14)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 3,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 17,
+   "note": "a memory game: the payoff happens on paper, nothing to see on video; dropped"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "person",
+   "x": 170,
+   "y": 200,
+   "s": 1.9,
+   "color": "green"
+  },
+  {
+   "k": "arrow",
+   "x1": 280,
+   "y1": 180,
+   "x2": 420,
+   "y2": 180,
+   "color": "yel",
+   "w": 12
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(560 95) rotate(-8) scale(1.2)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#D9365F\">SANTA</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">1000</text></g><g transform=\"translate(790 105) rotate(7) scale(1.2)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#3B7DD8\">MANTRI</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">500</text></g><g transform=\"translate(560 265) rotate(5) scale(1.2)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#2E9E6A\">SIPAHI</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">300</text></g><g transform=\"translate(790 265) rotate(-6) scale(1.2)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E23B4E\">CHOR</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">0</text></g>"
+  },
+  {
+   "k": "text",
+   "x": 990,
+   "y": 230,
+   "text": "?",
+   "size": 180,
+   "color": "yel",
+   "a": "middle"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 3 cheezein",
+  "body": "Chaar chaar ladies ke group, ek host.",
+  "items": [
+   {
+    "label": "Chaar chit",
+    "sub": "har group ke liye",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 230,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(70 60) rotate(-8) scale(0.8)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#D9365F\">SANTA</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">1000</text></g><g transform=\"translate(230 60) rotate(6) scale(0.8)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#3B7DD8\">MANTRI</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">500</text></g><g transform=\"translate(70 170) rotate(5) scale(0.8)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#2E9E6A\">SIPAHI</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">300</text></g><g transform=\"translate(230 170) rotate(-5) scale(0.8)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E23B4E\">CHOR</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">0</text></g>"
+     }
+    ]
+   },
+   {
+    "label": "Katori",
+    "sub": "chit uchhalne ko",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 120) scale(1.5)\"><path d=\"M-70 -16 L70 -16 Q64 44 0 50 Q-64 44 -70 -16 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-16\" rx=\"70\" ry=\"16\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><g transform=\"translate(-30 -24) rotate(-12) scale(0.45)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(20 -26) rotate(10) scale(0.45)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g></g>"
+     }
+    ]
+   },
+   {
+    "label": "Copy aur pen",
+    "sub": "points likhne ko",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110)\"><rect x=\"-90\" y=\"-100\" width=\"170\" height=\"200\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-90 -100 L-90 100\" stroke=\"#D9365F\" stroke-width=\"10\"/><text x=\"-70\" y=\"-60\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#2B1B2E\">Avika 1300</text><text x=\"-70\" y=\"-20\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#2B1B2E\">Ruhi 800</text><text x=\"-70\" y=\"20\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#2B1B2E\">Neha 500</text><text x=\"-70\" y=\"60\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"24\" fill=\"#2B1B2E\">Pooja 300</text><g transform=\"translate(100 10) rotate(25)\"><rect x=\"-8\" y=\"-80\" width=\"16\" height=\"140\" rx=\"4\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-8 60 L0 82 L8 60 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Chit pe naam aur points",
+   "body": "Santa 1000, Mantri 500, Sipahi 300, Chor 0. Mod ke katori mein.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(220 250) rotate(-6) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#D9365F\">SANTA</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">1000</text></g><g transform=\"translate(430 250) rotate(5) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#3B7DD8\">MANTRI</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">500</text></g><g transform=\"translate(220 420) rotate(4) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#2E9E6A\">SIPAHI</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">300</text></g><g transform=\"translate(430 420) rotate(-5) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E23B4E\">CHOR</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">0</text></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 540,
+     "y1": 340,
+     "x2": 650,
+     "y2": 440,
+     "color": "ink",
+     "w": 8
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(760 540) scale(1.6)\"><path d=\"M-70 -16 L70 -16 Q64 44 0 50 Q-64 44 -70 -16 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-16\" rx=\"70\" ry=\"16\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><g transform=\"translate(-30 -24) rotate(-12) scale(0.45)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(20 -26) rotate(10) scale(0.45)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g></g>"
+    },
+    {
+     "k": "text",
+     "x": 760,
+     "y": 400,
+     "text": "Mod ke daalo",
+     "size": 40,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Uchhalo aur jhapto",
+   "body": "Chaar ladies gol baitho. Chit uchhalo, sab ek ek jhapto.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<ellipse cx=\"500\" cy=\"470\" rx=\"320\" ry=\"140\" fill=\"none\" stroke=\"#E6D3DC\" stroke-width=\"10\" stroke-dasharray=\"24 18\"/>"
+    },
+    {
+     "k": "person",
+     "x": 220,
+     "y": 440,
+     "s": 0.9,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 780,
+     "y": 440,
+     "s": 0.9,
+     "color": "blue"
+    },
+    {
+     "k": "person",
+     "x": 380,
+     "y": 560,
+     "s": 0.9,
+     "color": "green"
+    },
+    {
+     "k": "person",
+     "x": 620,
+     "y": 560,
+     "s": 0.9,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(420 240) rotate(-25) scale(0.8)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(520 190) rotate(15) scale(0.8)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(600 270) rotate(-10) scale(0.8)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(480 320) rotate(30) scale(0.8)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 300,
+     "y1": 380,
+     "x2": 400,
+     "y2": 280,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "arrow",
+     "x1": 700,
+     "y1": 380,
+     "x2": 610,
+     "y2": 300,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "text",
+     "x": 830,
+     "y": 230,
+     "text": "Jhapat lo!",
+     "size": 54,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Sipahi Chor pakdegi",
+   "body": "Santa bole: Sipahi, Chor pakdo! Sipahi ek hi naam bole.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M120 640 L880 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 230,
+     "y": 540,
+     "s": 1.3,
+     "color": "green",
+     "label": "Sipahi"
+    },
+    {
+     "k": "arrow",
+     "x1": 330,
+     "y1": 420,
+     "x2": 560,
+     "y2": 420,
+     "color": "pink",
+     "w": 8
+    },
+    {
+     "k": "person",
+     "x": 660,
+     "y": 540,
+     "s": 1.1,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 820,
+     "y": 540,
+     "s": 1.1,
+     "color": "blue"
+    },
+    {
+     "k": "text",
+     "x": 445,
+     "y": 360,
+     "text": "Tum Chor!",
+     "size": 46,
+     "color": "pink",
+     "a": "middle"
+    },
+    {
+     "k": "text",
+     "x": 740,
+     "y": 280,
+     "text": "?",
+     "size": 120,
+     "color": "ink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Galat? Points ulte",
+   "body": "Sahi pakda toh 300 tumhare. Galat toh Chor se points badlo.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(260 400) rotate(-6) scale(1.3)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#2E9E6A\">SIPAHI</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">300</text></g><g transform=\"translate(740 400) rotate(6) scale(1.3)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E23B4E\">CHOR</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">0</text></g><path d=\"M390 300 Q500 200 610 300\" stroke=\"#D9365F\" stroke-width=\"10\" fill=\"none\"/><path d=\"M600 278 L618 306 L588 308 Z\" fill=\"#D9365F\"/><path d=\"M610 500 Q500 600 390 500\" stroke=\"#D9365F\" stroke-width=\"10\" fill=\"none\"/><path d=\"M400 522 L382 494 L412 492 Z\" fill=\"#D9365F\"/>"
+    },
+    {
+     "k": "cross",
+     "x": 500,
+     "y": 410,
+     "s": 0.9
+    },
+    {
+     "k": "text",
+     "x": 500,
+     "y": 660,
+     "text": "Sipahi 0, Chor 300",
+     "size": 46,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Jingle Bells! Chit pass",
+   "body": "Host Jingle Bells bole, chit right mein pass. Naya Sipahi turant guess kare.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 110,
+     "y": 120,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 890,
+     "y": 690,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<ellipse cx=\"500\" cy=\"480\" rx=\"300\" ry=\"130\" fill=\"none\" stroke=\"#E6D3DC\" stroke-width=\"10\" stroke-dasharray=\"24 18\"/>"
+    },
+    {
+     "k": "person",
+     "x": 230,
+     "y": 470,
+     "s": 0.9,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 500,
+     "y": 360,
+     "s": 0.9,
+     "color": "blue"
+    },
+    {
+     "k": "person",
+     "x": 770,
+     "y": 470,
+     "s": 0.9,
+     "color": "green"
+    },
+    {
+     "k": "person",
+     "x": 500,
+     "y": 590,
+     "s": 0.9,
+     "color": "pink"
+    },
+    {
+     "k": "arrow",
+     "x1": 300,
+     "y1": 380,
+     "x2": 420,
+     "y2": 320,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "arrow",
+     "x1": 580,
+     "y1": 320,
+     "x2": 700,
+     "y2": 380,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "arrow",
+     "x1": 700,
+     "y1": 590,
+     "x2": 580,
+     "y2": 640,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "arrow",
+     "x1": 420,
+     "y1": 640,
+     "x2": 300,
+     "y2": 590,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "text",
+     "x": 500,
+     "y": 170,
+     "text": "JINGLE BELLS!",
+     "size": 60,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "5 round, sabse zyada jeete",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Chit dikhayi ya",
+     "ishaara kiya? 100 kata."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Sipahi ko sirf",
+     "ek guess milega."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Jingle Bells pe chit",
+     "pass nahi ki? 100 kata."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "5 round ke baad",
+     "sabse zyada points jeete!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Chor pakdi gayi?",
+    "Ek line gaake sorry bolo."
+   ],
+   [
+    "Santa topi pehne,",
+    "har round nayi Santa."
+   ],
+   [
+    "Final round mein do Chor,",
+    "Sipahi dono pakde!"
+   ]
+  ],
+  "tip": "Har group ki ek copy, har round ke baad points likho."
+ },
+ "comment_hint": "aap kya banti thi?",
+ "caption": "Santa, Mantri, Sipahi, Chor... bachpan wala chit game ab kitty mein, Jingle Bells twist ke saath! Bachpan mein aap hamesha kya banti thi? Comment mein batao!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#christmasgames",
+  "#rajamantrichorsipahi"
+ ],
+ "web": {
+  "title": "Raja Mantri Chor Santa: Christmas Kitty Party Chit Game Rules",
+  "description": "Raja Mantri Chor Santa is the childhood chit game redone for a Christmas kitty party: Santa, Mantri, Sipahi and Chor chits, a Jingle Bells twist, rules and FAQ.",
+  "intro": "Raja Mantri Chor Santa is a Christmas version of the classic Indian chit game Raja Mantri Chor Sipahi, played in groups of four at a kitty party: four folded chits say Santa (1000 points), Mantri (500), Sipahi (300) and Chor (0), everyone grabs one, and the Sipahi must guess who the Chor is. A right guess keeps her 300 points; a wrong guess hands her points to the Chor, and after 5 rounds the lady with the most points wins. The twist is the host's \"Jingle Bells!\" call: everyone passes her chit to the right and the new Sipahi must guess at once.",
+  "players": "8 to 20",
+  "time": "15 minutes",
+  "materials": [
+   "4 paper chits per group of four ladies",
+   "A katori or small bowl per group to shake the chits",
+   "A notebook (copy) and pen per group for the scores",
+   "One host who calls \"Jingle Bells!\"",
+   "Optional: a Santa cap for the lady who draws Santa"
+  ],
+  "steps": [
+   "Split the kitty into groups of four and choose one host who does not play. Each group writes four chits: Santa 1000, Mantri 500, Sipahi 300 and Chor 0, folds them and puts them in a katori.",
+   "The four ladies sit in a small circle. One of them shakes the katori and tosses the chits into the middle, and everyone grabs one chit and reads it secretly.",
+   "The Santa says \"Mera Sipahi kaun?\" and the Sipahi answers \"Main!\". The Santa then says \"Sipahi, Chor pakdo!\" and the Sipahi gets one guess to name the Chor among the other two ladies.",
+   "If the Sipahi is right she keeps her 300 points and the Chor gets 0. If she is wrong, the Sipahi and the Chor swap points: the Chor writes 300 and the Sipahi 0. Santa and Mantri always keep their points. Write the scores in the copy.",
+   "Twist: at any moment in any round, the host can shout \"Jingle Bells!\". Every lady passes her chit to the lady on her right, reads her new chit, and whoever now holds Sipahi must guess the Chor straight away.",
+   "Play 5 rounds. The lady with the highest total in each group wins, and group winners can play one final round together."
+  ],
+  "rules": [
+   "Never show your chit or hint at it; a peek or a signal costs 100 points.",
+   "The Sipahi gets exactly one guess per round.",
+   "Santa and Mantri never lose their points, only Sipahi and Chor can swap.",
+   "On \"Jingle Bells!\" every chit must move one seat to the right; a lady who does not pass loses 100 points.",
+   "Only the host may call \"Jingle Bells!\", at most once per round."
+  ],
+  "variations": [
+   "Sorry song: a Chor who is caught sings one line of any song as her sorry.",
+   "Santa cap: the Santa of each round wears a Santa cap or red dupatta so the room can see her.",
+   "Two thieves: in the final, use five chits with two Chors, and the Sipahi must name both.",
+   "Classic mode: write Raja instead of Santa for a non-Christmas kitty."
+  ],
+  "tips": [
+   "Use small, identical chits and fold them the same way so nobody can tell them apart.",
+   "Keep a straight face: the fun is in reading faces, so ask the Chor to look the Sipahi in the eye.",
+   "The host should call \"Jingle Bells!\" right after the Sipahi has picked a suspect, for the biggest laughs.",
+   "Groups of four play at the same time, so 16 ladies need only four katoris.",
+   "Give a small Christmas prize, a chocolate or a candle, to the top scorer."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Raja Mantri Chor Santa?",
+    "a": "You need groups of four, plus one host. It works well for 8 to 20 ladies; extra ladies can join the host or play in a group of five with two Mantris."
+   },
+   {
+    "q": "What do you need to play Raja Mantri Chor Santa?",
+    "a": "Four paper chits, a katori and a notebook with a pen for each group. Nothing needs to be bought."
+   },
+   {
+    "q": "How is it different from Raja Mantri Chor Sipahi?",
+    "a": "The Raja chit becomes Santa for Christmas, and the host can shout \"Jingle Bells!\" to make everyone pass her chit to the right, so a new Sipahi has to guess immediately."
+   },
+   {
+    "q": "What happens if the Sipahi guesses wrong?",
+    "a": "The Sipahi and the Chor swap points for that round, so the Chor gets 300 and the Sipahi gets 0."
+   },
+   {
+    "q": "Is Raja Mantri Chor Santa good for a Christmas kitty party?",
+    "a": "Yes. It is seated, safe for all ages, takes about 15 minutes and brings back childhood memories, so it suits a Christmas or New Year theme kitty."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Raja Mantri Chor Santa",
+  "gameSay": "राजा मंत्री चोर सांता",
+  "logline": "Shruti explains Raja Mantri Chor Santa step by step while the gang plays it: four chits, one katori, the Sipahi guesses the Chor, a wrong guess hands her points to the Chor, and on \"Jingle Bells!\" every chit moves to the right.",
+  "experiment": {
+   "hook": "question hook about a shout the viewer can hear (like KGI-043 and 054): \"kal kitty mein sab Chor kaun kyun chilla rahe the?\", answered with a childhood game name every viewer knows",
+   "variable": "topic: a classic childhood chit game (Raja Mantri Chor Sipahi) re-skinned for Christmas, after a week of new inventions, with a caption that asks which role the viewer always got as a child",
+   "hypothesis": "naming a game every 30 to 55 year old played in school stops the scroll like Present Ma'am (KGI-043, our best skip and watched %), and \"aap hamesha kya banti thi?\" is a one-word answer that pulls more comments than a story question"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Myra",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Shruti",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Myra",
+      "text": "Kal kitty mein sab Chor kaun kyun chilla rahe the?",
+      "say": "कल किटी में सब चोर कौन क्यों चिल्ला रहे थे?"
+     },
+     {
+      "who": "Shruti",
+      "text": "Santa wala Raja Mantri Chor Sipahi! Main step by step batati hun.",
+      "say": "सांता वाला राजा मंत्री चोर सिपाही! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Chit, katori, copy pen"
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1400,
+       350,
+       230
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.4
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       375,
+       1210,
+       170,
+       160
+      ],
+      "at": 0.9
+     },
+     {
+      "need": 2,
+      "box": [
+       555,
+       1190,
+       160,
+       190
+      ],
+      "at": 1.4
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.15,
+      "name": "thud",
+      "vol": 0.4
+     },
+     {
+      "at": 1.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.4,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Chaar chit, katori aur copy pen.",
+      "say": "चार चिट, कटोरी और कॉपी पेन।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Chit pe naam aur points"
+    },
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       365,
+       1360,
+       350,
+       230
+      ],
+      "at": 0.3,
+      "ring": {
+       "at": 1.6
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Avika",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Ruhi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2,
+      "poseAt": {
+       "at": 1.3,
+       "pose": "thinking",
+       "mouth": "smirk"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.6,
+      "name": "ding",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Likho Santa hazaar, Mantri paanch sau, Sipahi teen sau, Chor zero.",
+      "say": "लिखो सांता हज़ार, मंत्री पांच सौ, सिपाही तीन सौ, चोर ज़ीरो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Uchhalo aur jhapto"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       455,
+       1470,
+       170,
+       140
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 360,
+        "y": 220,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(50 150) rotate(-25) scale(0.8)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(140 60) rotate(15) scale(0.8)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(230 120) rotate(-10) scale(0.8)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(310 40) rotate(30) scale(0.8)\"><rect x=\"-50\" y=\"-32\" width=\"100\" height=\"64\" rx=\"6\" fill=\"#FFF7E0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 0 L50 0\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1170,
+       390,
+       240
+      ],
+      "at": 0.5,
+      "ring": {
+       "at": 0.7
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": -90,
+        "y": -60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 90,
+        "y": 60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(0 0) rotate(0) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#2E9E6A\">SIPAHI</text></g>"
+       }
+      ],
+      "box": [
+       430,
+       1300,
+       110,
+       80
+      ],
+      "at": 1.6,
+      "grab": {
+       "who": "Avika",
+       "at": 1.8
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": -90,
+        "y": -60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 90,
+        "y": 60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(0 0) rotate(0) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E23B4E\">CHOR</text></g>"
+       }
+      ],
+      "box": [
+       560,
+       1300,
+       110,
+       80
+      ],
+      "at": 1.6,
+      "grab": {
+       "who": "Ruhi",
+       "at": 2.1
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "prop": "phone"
+     },
+     {
+      "name": "Avika",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.6,
+       "pose": "wave",
+       "mouth": "laugh"
+      }
+     },
+     {
+      "name": "Ruhi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.9,
+       "pose": "wave",
+       "mouth": "smirk"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Sipahi!",
+      "x": 380,
+      "y": 1140,
+      "at": 2.2,
+      "color": "green"
+     },
+     {
+      "text": "Shh... Chor!",
+      "x": 860,
+      "y": 1140,
+      "at": 2.5,
+      "color": "red"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "whoosh",
+      "vol": 0.5
+     },
+     {
+      "at": 1.8,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 2.1,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 2.5,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Chit uchhalo, aur sab ek ek jhapat lo.",
+      "say": "चिट उछालो, और सब एक एक झपट लो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Sipahi Chor pakdegi"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       455,
+       1470,
+       170,
+       140
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "pointUp",
+      "mouth": "o",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Avika",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "flat",
+      "poseAt": {
+       "at": 1.4,
+       "pose": "hips",
+       "mouth": "smirk"
+      }
+     },
+     {
+      "name": "Ruhi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "eyes": "half"
+     }
+    ],
+    "pops": [
+     {
+      "text": "Sipahi, Chor pakdo!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.4,
+      "color": "pink"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 230,
+      "y": 1080,
+      "at": 1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "ding",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Sipahi ko ek guess mein Chor pakadna hai.",
+      "say": "सिपाही को एक गेस में चोर पकड़ना हे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.7,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       455,
+       1470,
+       170,
+       140
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": -90,
+        "y": -60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 90,
+        "y": 60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(0 0) rotate(0) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E23B4E\">CHOR</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">0</text></g>"
+       }
+      ],
+      "box": [
+       800,
+       1150,
+       190,
+       120
+      ],
+      "at": 1.2,
+      "ring": {
+       "at": 1.3
+      }
+     }
+    ],
+    "focus": {
+     "x": 540,
+     "y": 1400,
+     "z": 1.2,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "o",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Avika",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "talkR",
+      "mouth": "laugh",
+      "poseAt": {
+       "at": 1.4,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     },
+     {
+      "name": "Ruhi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Mantri hai Chor!",
+      "x": 330,
+      "y": 1100,
+      "at": 0.3,
+      "color": "pink"
+     },
+     {
+      "text": "Galat!",
+      "x": 540,
+      "y": 1000,
+      "at": 1.3,
+      "color": "red"
+     },
+     {
+      "text": "-300",
+      "x": 260,
+      "y": 1230,
+      "at": 1.8,
+      "color": "red"
+     },
+     {
+      "text": "+300",
+      "x": 820,
+      "y": 1300,
+      "at": 2,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.3,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 1.6,
+      "name": "waah",
+      "vol": 0.45
+     },
+     {
+      "at": 2,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 4",
+     "text": "Galat? Points ulte"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 420,
+        "y": 240,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 150) rotate(-6) scale(0.9)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#2E9E6A\">SIPAHI</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">300</text></g><g transform=\"translate(340 150) rotate(6) scale(0.9)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E23B4E\">CHOR</text><text x=\"0\" y=\"34\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"40\" fill=\"#2B1B2E\">0</text></g><path d=\"M150 70 Q210 10 270 70\" stroke=\"#D9365F\" stroke-width=\"9\" fill=\"none\"/><path d=\"M262 52 L276 76 L250 78 Z\" fill=\"#D9365F\"/><path d=\"M270 232 Q210 290 150 232\" stroke=\"#D9365F\" stroke-width=\"9\" fill=\"none\" transform=\"translate(0 -10)\"/><path d=\"M158 240 L144 216 L170 214 Z\" fill=\"#D9365F\"/>"
+       }
+      ],
+      "box": [
+       345,
+       1200,
+       390,
+       230
+      ],
+      "at": 0.3,
+      "ring": {
+       "at": 1.2
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone"
+     },
+     {
+      "name": "Avika",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "flat"
+     },
+     {
+      "name": "Ruhi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "chip": "AVIKA 0  RUHI 300",
+    "chipY": 620,
+    "sfx": [
+     {
+      "at": 1.2,
+      "name": "whoosh",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Galat pakda toh Sipahi ke points Chor ke.",
+      "say": "गलत पकड़ा तो सिपाही के पॉइंट्स चोर के।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Jingle Bells! Chit pass"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       455,
+       1470,
+       170,
+       140
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "mouth": "flat",
+      "eyes": "open",
+      "prop": "phone",
+      "poseAt": {
+       "at": 0.4,
+       "pose": "wave",
+       "mouth": "laugh"
+      }
+     },
+     {
+      "name": "Avika",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "o"
+     },
+     {
+      "name": "Ruhi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "o"
+     }
+    ],
+    "pops": [
+     {
+      "text": "JINGLE BELLS!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.5,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Host bole Jingle Bells, toh chit right pass, naya Sipahi guess kare.",
+      "say": "होस्ट बोले जिंगल बेल्स, तो चिट राइट पास, नया सिपाही गेस करे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       455,
+       1470,
+       170,
+       140
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": -90,
+        "y": -60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 90,
+        "y": 60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(0 0) rotate(0) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#2E9E6A\">SIPAHI</text></g>"
+       }
+      ],
+      "box": [
+       330,
+       1260,
+       110,
+       80
+      ],
+      "grab": {
+       "who": "Ruhi",
+       "at": 0.4,
+       "dur": 0.5
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": -90,
+        "y": -60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 90,
+        "y": 60,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(0 0) rotate(0) scale(1)\"><rect x=\"-85\" y=\"-55\" width=\"170\" height=\"110\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-85 -18 L85 -18\" stroke=\"#E6D3DC\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/><text x=\"0\" y=\"-26\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"30\" fill=\"#E23B4E\">CHOR</text></g>"
+       }
+      ],
+      "box": [
+       640,
+       1260,
+       110,
+       80
+      ],
+      "grab": {
+       "who": "Avika",
+       "at": 0.5,
+       "dur": 0.5
+      }
+     }
+    ],
+    "focus": {
+     "x": 540,
+     "y": 1350,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "prop": "phone"
+     },
+     {
+      "name": "Avika",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "wave",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ruhi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "wave",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "open"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "Ab main Sipahi?!",
+      "x": 800,
+      "y": 1080,
+      "at": 1,
+      "color": "pink"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 920,
+      "y": 1080,
+      "at": 1.3
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "whoosh",
+      "vol": 0.5
+     },
+     {
+      "at": 0.6,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 1.2,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.8,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "5 round, sabse zyada points"
+    },
+    "game": [
+     {
+      "need": 2,
+      "box": [
+       455,
+       1400,
+       170,
+       200
+      ],
+      "grab": {
+       "who": "Avika",
+       "at": 0.5
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "prop": "phone"
+     },
+     {
+      "name": "Avika",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "laugh",
+      "poseAt": {
+       "at": 0.3,
+       "pose": "wave",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ruhi",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "clapR",
+      "mouth": "smirk"
+     }
+    ],
+    "chip": "AVIKA: 1300",
+    "chipY": 640,
+    "confetti": 0.3,
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 0.8,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Shruti",
+      "text": "Paanch round baad sabse zyada points wali jeetegi.",
+      "say": "पांच राउंड बाद सबसे ज़्यादा पॉइंट्स वाली जीतेगी।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Myra",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Shruti",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Myra",
+      "text": "Wah! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "वाह! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}

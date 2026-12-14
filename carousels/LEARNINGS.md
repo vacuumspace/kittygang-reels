@@ -3,6 +3,19 @@
 Read this every run before picking a game. Update it every Monday (IST) from `autopilot/tracker.json` -> `carousels`
 (stats: views, reach, saves, shares, comments, skip %, watched %) and `autopilot/data/trends.json`. Newest first, under 60 lines.
 
+## 2026-12-14 (Monday review, game reels KGI-041..051, stats as of 12 Dec)
+- Top reach: Present Ma'am (043) now 1540 views, skip 55.1%, watched 23%; Rui Ki Dadhi (046) 1279 views, skip 58.6%.
+  School nostalgia and a visible face transformation with a festival tie-in still stop the scroll best.
+- Saves come from Housie twists: Maun Housie (047) 5 saves, watched 23%; Patti Wali (044) 5 saves + our only 2 comments;
+  Sardi Wali Housie (050) 4 saves, 3 shares but the worst skip (68.1%): a dressing-up opening does not hook.
+- Shares come from childhood memories: Unn Ka Gola (049) 6 shares on 943 views.
+- Flops: Kal Se Pakka (051, 313 views, watched 11%), Razai (048, skip 64.8%), Kiska Haath (045): forbidden words,
+  hidden hands and things under a razai have nothing to see. Comments are still near zero on every reel.
+- Do more: a game every viewer already knows from school or childhood, with a twist; Housie every 3rd game;
+  a caption question with a one-word answer (a role, a number) instead of a long story.
+- Do less: payoffs that are a word or a sound, things hidden under covers, dressing-up openings.
+- Watch next: 052 to 054 once posted; 055 (Raja Mantri Chor Santa) tests a childhood chit game + one-word comment ask.
+
 ## 2026-12-07 (Monday review, game reels KGI-036..045, stats as of 6 Dec)
 - Reels still win on reach (377-1408 views vs ~200-350 for carousels) but nobody stays: skip 54-70%, watched 13-23%
   (7-13 s of ~57 s). Comments: 2 in total (Patti Wali Housie). Jodi Pehchano carousel (score 11.4) is still our best post.
