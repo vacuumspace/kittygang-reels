@@ -28554,6 +28554,107 @@
       "yt_id": "50y2glqLJ60",
       "yt_url": "https://youtube.com/shorts/50y2glqLJ60",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-055",
+      "n": 55,
+      "created": "2026-12-14",
+      "game": "Raja Mantri Chor Santa",
+      "tagline": "Chor kaun? Sipahi batao!",
+      "players": "8 to 20",
+      "time": "15 minutes",
+      "slug": "raja-mantri-chor-sipahi-santa-christmas-kitty-party-game",
+      "caption": "Santa, Mantri, Sipahi, Chor... bachpan wala chit game ab kitty mein, Jingle Bells twist ke saath! Bachpan mein aap hamesha kya banti thi? Comment mein batao!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-055/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/raja-mantri-chor-sipahi-santa-christmas-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/annualparty/v1/music.m4a",
+      "experiment": {
+        "hook": "question hook about a shout the viewer can hear (like KGI-043 and 054): \"kal kitty mein sab Chor kaun kyun chilla rahe the?\", answered with a childhood game name every viewer knows",
+        "variable": "topic: a classic childhood chit game (Raja Mantri Chor Sipahi) re-skinned for Christmas, after a week of new inventions, with a caption that asks which role the viewer always got as a child",
+        "hypothesis": "naming a game every 30 to 55 year old played in school stops the scroll like Present Ma'am (KGI-043, our best skip and watched %), and \"aap hamesha kya banti thi?\" is a one-word answer that pulls more comments than a story question"
+      },
+      "hook": "",
+      "duration": 61.03,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 55: Raja Mantri Chor Santa!"
+        },
+        {
+          "shot": 2,
+          "who": "Myra",
+          "line": "Kal kitty mein sab Chor kaun kyun chilla rahe the?"
+        },
+        {
+          "shot": 2,
+          "who": "Shruti",
+          "line": "Santa wala Raja Mantri Chor Sipahi! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Shruti",
+          "line": "Chaar chit, katori aur copy pen."
+        },
+        {
+          "shot": 4,
+          "who": "Shruti",
+          "line": "Likho Santa hazaar, Mantri paanch sau, Sipahi teen sau, Chor zero."
+        },
+        {
+          "shot": 5,
+          "who": "Shruti",
+          "line": "Chit uchhalo, aur sab ek ek jhapat lo."
+        },
+        {
+          "shot": 6,
+          "who": "Shruti",
+          "line": "Sipahi ko ek guess mein Chor pakadna hai."
+        },
+        {
+          "shot": 8,
+          "who": "Shruti",
+          "line": "Galat pakda toh Sipahi ke points Chor ke."
+        },
+        {
+          "shot": 9,
+          "who": "Shruti",
+          "line": "Host bole Jingle Bells, toh chit right pass, naya Sipahi guess kare."
+        },
+        {
+          "shot": 11,
+          "who": "Shruti",
+          "line": "Paanch round baad sabse zyada points wali jeetegi."
+        },
+        {
+          "shot": 12,
+          "who": "Myra",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-055-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-055-reel-r1-cover.jpg",
+      "queue_id": "4e1b040b-d6f6-4b25-8d2f-01f47953c823",
+      "scheduled_ist": "2026-12-16 11:09",
+      "yt_id": "unOgHwDp3yI",
+      "yt_url": "https://youtube.com/shorts/unOgHwDp3yI",
+      "yt_privacy": "private"
     }
   ],
   "research": [
