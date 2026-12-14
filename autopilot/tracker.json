@@ -22091,6 +22091,21 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/Dg67iEJBcIb/",
       "media_id": "18223101202347608"
+    },
+    {
+      "id": "TH-2026-12-14",
+      "created": "2026-12-14",
+      "title": "Kitty Ki Annual Party Housie night",
+      "format": "Theme Housie",
+      "theme": "annualparty",
+      "story": "pov",
+      "variant": "pov-ek-number",
+      "hook": "POV: bas ek number door",
+      "cast": [],
+      "status": "failed",
+      "idea": "Theme of the day reel: Kitty Ki Annual Party, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
+      "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-14.json",
+      "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/annualparty/v1/call_22.m4a"
     }
   ],
   "ideas": [
