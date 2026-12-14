@@ -22106,6 +22106,169 @@
       "idea": "Theme of the day reel: Kitty Ki Annual Party, games 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM",
       "ai_error": "Command failed: node scripts/autopilot/build.js /home/runner/work/kittygang-reels/kittygang-reels/.remotion/TH-2026-12-14.json",
       "error": "404 https://kittyparty-themes.rahul-89e.workers.dev/sounds/annualparty/v1/call_22.m4a"
+    },
+    {
+      "id": "KG-2026-12-14-b",
+      "created": "2026-12-14",
+      "title": "Late fine ka number 1: Tanya!",
+      "format": "Countdown: last kitty of 2026, Shruti opens the steel late-fine dabba and counts down the year's top 3 late-comers (#3, #2, #1) with a FINE chip that climbs every shot; everyone expects Avika at number 1, but it is Tanya, who wanted the fine doubled",
+      "hook": "",
+      "cast": [
+        "Shruti",
+        "Tanya",
+        "Ruhi",
+        "Avika"
+      ],
+      "caption": "Rule banaya Tanya ne, fine bhara bhi Tanya ne! Aapke group mein sabse zyada late fine kaun bharti hai? Tag your Tanya.",
+      "status": "queued",
+      "idea": "At the last kitty of the year Shruti opens the late-fine dabba. Tanya, the host, proudly says the fine should be doubled next year. Shruti counts down: #3 Ruhi Rs 300 (saas ka call), #2 Avika only Rs 600. So who is #1? Rs 900, Tanya, late every time for the parlour, a saree pin, a lipstick match. Avika throws her own excuse back, and Tanya cancels her double-fine rule.",
+      "beats": "hook: dabba khulega / Tanya: fine double! / esc 1: #3 Ruhi, saas ka call / esc 2: #2 Avika, bas chhe sau? / claim: Avika se zyada late kaun? / turn: #1 Rs 900... Tanya / chits: parlour, saree pin, lipstick; dress code ke liye tha / Avika: Traffic tha, yaar? / button: agle saal double? Double wala rule cancel! (her opening demand flipped)",
+      "experiment": {
+        "type": "countdown",
+        "hook": "Shruti shakes the steel late-fine dabba at the snack table: 'Saal bhar ka late fine! Aaj dabba khulega.' and Tanya jumps in 'Aur agle saal se fine double!', chip LATE FINE DABBA: Rs ?",
+        "variable": "a countdown (#3, #2, #1) built on the fine every group really charges (the door-arrivals winner's topic) with a misdirect: the always-late friend is NOT number 1, the host who wanted stricter rules is; see-it reveal with chit props",
+        "hypothesis": "the late fine brought our two best reels (8690 and 9531 views); a countdown with a money chip and the rule-maker caught should keep skip under 30% and watched above 50% at about 35 s, and 'Tag your Tanya' should bring 4+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Saal bhar ka late fine! Aaj dabba khulega.",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Aur agle saal se fine double!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Number teen... Ruhi. Teen sau rupaye.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Saas ka call aa gaya tha, yaar!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Number do, Avika. Chhe sau.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Avika",
+          "line": "Bas? Mujhe laga hazaar hoga!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Avika se zyada late? Kaun hai woh?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Avika",
+          "line": "Haan, batao batao!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Number ek. Nau sau rupaye.",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Tanya.",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Main?! Main toh host hoon!",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Parlour. Saree ki pin. Lipstick match.",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dress code ke liye tha, yaar!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Avika",
+          "line": "Traffic tha, yaar?",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Toh agle saal se fine double?",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Double wala rule... cancel!",
+          "beat": "button"
+        }
+      ],
+      "duration": 45.32,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type countdown: last 4 gang reels were door-arrivals (12-12-b), sitcom (13-a), news-bulletin (13-b), day-in-life (14-a). Bank idea 2026-12-13 (late-fine dabba, score 8) adapted: the late fine is the topic of our two best reels, so this tests whether it carries outside the door shape. Lead Shruti (last lead was Tanya), in 8 of 9 shots; 4 characters, max 3 a shot. Misdirect added: Avika, the always-late one, is only #2 and Tanya claims nobody can beat her, so the reveal lands as claim-before-reveal. Tanya's chits are character-true (dress code obsessed: parlour, saree pin, lipstick match) and shown as props popping in. Human pass: every line answers the last (fine double / pehle dekho; chhe sau / bas?; Avika se zyada late kaun? / batao; Main?! Main toh host hoon). Endings tried: Tanya pays for the samosas with the fine (no callback), Tanya blames traffic herself (Avika saying it is funnier), Tanya cancels her own double-fine rule (kept: mirrors the opening line flipped). Three punchlines. About 72 words, 9 shots, one 0.4 s thinking gap, no silenceBefore, about 35 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-14-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-14-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-14-b-board.jpg",
+      "queue_id": "026ee7b6-d3ca-41e1-a70e-c5e6d5012a62",
+      "scheduled_ist": "2026-12-14 19:20",
+      "yt_id": "m2NcPA5sGtE",
+      "yt_url": "https://youtube.com/shorts/m2NcPA5sGtE",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
