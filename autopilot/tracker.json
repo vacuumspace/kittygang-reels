@@ -22413,6 +22413,146 @@
       "yt_id": "aQZ5lD_fda0",
       "yt_url": "https://youtube.com/shorts/aQZ5lD_fda0",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KG-2026-12-15-b",
+      "created": "2026-12-15",
+      "title": "Main kitty chhod rahi hoon!",
+      "format": "Living-room sitcom: the last kitty of the year, Myra stops the Housie to announce she is quitting in 2027, every friend gives one reason to stay, a status chip slides from CHHOD RAHI to RUK GAYI, and a see-it twist on Shruti's phone shows Myra posted the same message in December 2024 and 2025",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Myra",
+        "Shruti",
+        "Ruhi"
+      ],
+      "caption": "Har December ek hi announcement, har January wahi Myra Housie pe. Tag your Myra jo har saal kitty chhodti hai!",
+      "status": "queued",
+      "idea": "Myra announces she is leaving the kitty in 2027; Shruti reminds her of her committee money due in March, Ruhi of her April birthday kitty with the cake already booked, Tanya asks who they will gossip about, and Myra, flattered, tears up her chit; Shruti scrolls the group to show she said the same thing the last two Decembers, and Myra promises 2028.",
+      "beats": "hook: Myra stops the Housie, quitting in 2027 / setup: Tanya haaw, Myra loses a Sunday a month / esc: Shruti committee money due in March, March tak; Ruhi birthday kitty cake booked, April tak; Tanya gossip kiske baare mein, Myra flattered / turn: Myra tears the chit, Shruti's phone shows the same message Dec 2024 and Dec 2025 / button: teesra saal; suno sab, 2028 mein pakka",
+      "experiment": {
+        "type": "sitcom",
+        "hook": "Housie cage stops mid-spin as Myra stands up in the living room holding a folded chit: 'Suno sab! 2027 mein main kitty chhod rahi hoon.' Tanya freezes with a ball in her hand, chip MYRA: CHHOD RAHI",
+        "variable": "a status chip that moves on the protagonist's own decision (CHHOD RAHI, MARCH TAK, APRIL TAK, RUK GAYI) instead of a rupee chip, plus the 'friend who quits every December' as a tag-a-friend trigger in a year-end week",
+        "hypothesis": "the year-end 'I am leaving the group' moment every kitty has should beat the sitcom plateau: skip under 32%, watched above 45%, and the caption 'Tag your Myra' should bring 4+ shares (the credit-less helper reel got 6)"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Suno sab! 2027 mein main kitty chhod rahi hoon.",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haaw, sach? Beech Housie mein?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Haan didi. Har mahine ek Sunday chala jaata hai.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Tere teen hazaar committee mein hain. March mein number hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Achha, toh March tak.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aur April mein teri birthday kitty? Cake book hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Cake bhi? Achha, April tak.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Aur tu gayi, toh gossip kiske baare mein karenge?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Meri gossip hoti hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "ALL",
+          "line": "Har kitty mein!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Phir toh main kahin nahi ja rahi!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Teesra saal, Myra.",
+          "beat": "button"
+        },
+        {
+          "shot": 11,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Achha suno sab! 2028 mein pakka.",
+          "beat": "button"
+        }
+      ],
+      "duration": 45.66,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 56,
+        "notes": "Type sitcom: the last four gang reels were news-bulletin (12-13-b), day-in-life (12-14-a), countdown (12-14-b) and door-arrivals (12-15-a), so sitcom is allowed. Bank idea used: 'Myra 2027 mein kitty chhod rahi' (score 8). Picked over the 9-score resolution types-of because LEARNINGS 12-14 says types-of has stopped climbing and asks for a tag trigger; this is a year-end moment every group lives (the member who threatens to quit every December). Lead is Myra (last reel led by Ishita). 4 characters, max 3 a shot. Game played 3 times: ordinary (committee money, March tak), ordinary (birthday cake booked, April tak), absurd (who will we gossip about, and she is flattered, not hurt). The register in the bank idea became the group chat on Shruti's phone so the twist is a see-it screen. Button mirrors the hook word for word with 2028, so the loop lands on the opening line. Endings tried: (1) Myra leaves and is back at the door next month, needs a time jump; (2) Tanya reads a list of everyone who ever quit, too many names; (3) kept: the old messages plus 'suno sab, 2028 mein pakka'. Every line answers the one before; one silenceBefore alone in its shot, no ellipses, about 75 spoken words, 12 shots, about 38 s. Kind humour: Myra is loved, the gossip line is teasing and she takes it as a compliment."
+      },
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-15-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-15-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-15-b-board.jpg",
+      "scheduled_ist": "2026-12-15 20:15",
+      "yt_id": "Qjpl-nYFV9Y",
+      "yt_url": "https://youtube.com/shorts/Qjpl-nYFV9Y",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [

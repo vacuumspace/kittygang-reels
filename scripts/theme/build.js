@@ -10,7 +10,7 @@ const { execFileSync } = require('child_process');
 const R2 = 'https://kittyparty-themes.rahul-89e.workers.dev';
 const ROOT = path.join(__dirname, '..', '..');
 const run = (cmd, args) => execFileSync(cmd, args, { cwd: ROOT, stdio: 'inherit', shell: process.platform === 'win32' });
-const get = async (url) => { const r = await fetch(url); if (!r.ok) throw new Error(r.status + ' ' + url); return Buffer.from(await r.arrayBuffer()); };
+const get = async (url) => { const r = await fetch(url); if (!r.ok) throw Object.assign(new Error(r.status + ' ' + url), { status: r.status }); return Buffer.from(await r.arrayBuffer()); };
 
 // Storylines. Every night uses a different one (scripts/theme/daily.js), so two days never look alike.
 // Each has its own timeline (seconds); the engine draws it from spec.tl. All share the cover, times card and app card.
@@ -21,6 +21,21 @@ const STORIES = {
 };
 const AVATARS = ['av-005', 'av-022', 'av-031', 'av-047', 'av-063'];
 const call = (n) => 'call_' + String(n).padStart(2, '0') + '.m4a';
+// The theme's own number call. A theme whose calls are not uploaded yet (404) gets a plain Indian English call instead
+// ("One eight. 18."), like the app's default voice, so a missing clip never stops the day's reel.
+async function saveCall(sounds, file, dest) {
+  try { return fs.writeFileSync(dest, await get(`${R2}/${sounds}/${file}`)); } catch (e) { if (e.status !== 404) throw e; }
+  const n = Number(file.match(/\d+/)[0]);
+  const text = n > 9 ? String(n).split('').map((d) => ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine'][d]).join(' ') + '. ' + n + '.' : 'Number ' + n + '.';
+  const cmd = process.env.EDGE_TTS_BIN ? [process.env.EDGE_TTS_BIN] : ['uvx', 'edge-tts'], mp3 = dest + '.mp3';
+  for (let tries = 0; ; tries++) {
+    try { execFileSync(cmd[0], [...cmd.slice(1), '--voice', 'en-IN-NeerjaNeural', '--rate=+5%', '--text', text, '--write-media', mp3], { stdio: 'ignore' }); break; }
+    catch (e) { if (tries >= 3) throw e; await new Promise((r) => setTimeout(r, 3000 * (tries + 1))); }
+  }
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', mp3, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-15:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '128k', dest]);
+  fs.rmSync(mp3);
+  console.log('no theme call for', n, 'in', sounds + ', using the default voice');
+}
 // numbers change every day (seeded by the date), so the calls heard are different too
 const rng = (seed) => () => { seed = (seed + 0x6d2b79f5) | 0; let x = Math.imul(seed ^ (seed >>> 15), 1 | seed); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
 const shuffled = (r) => { const a = Array.from({ length: 89 }, (_, i) => i + 1); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -101,7 +116,8 @@ async function build({ id, pack, sounds, day, times, copy = {}, story = 'pov', s
   const P = plan(story, manifest, seed);
 
   const pub = path.join(ROOT, 'public', 'theme', id); fs.rmSync(pub, { recursive: true, force: true }); fs.mkdirSync(pub, { recursive: true });
-  for (const f of new Set(['music.m4a', ...P.calls.map((c) => c.file)])) fs.writeFileSync(path.join(pub, f), await get(`${R2}/${sounds}/${f}`));
+  fs.writeFileSync(path.join(pub, 'music.m4a'), await get(`${R2}/${sounds}/music.m4a`));
+  for (const f of new Set(P.calls.map((c) => c.file))) await saveCall(sounds, f, path.join(pub, f));
   const logo = 'data:image/png;base64,' + fs.readFileSync(path.join(ROOT, 'assets', 'brand', 'kp-logo.png')).toString('base64');
   const spec = { logo, theme: { id, name: manifest.name, manifest }, art, avatars, day, times, copy, story, tl: P.tl, ticket: P.ticket, numbers: P.numbers, total: P.tl.total, calls: P.calls, sfx: P.sfx };
   fs.mkdirSync(path.join(ROOT, 'autopilot', 'timed'), { recursive: true });
@@ -114,7 +130,7 @@ async function build({ id, pack, sounds, day, times, copy = {}, story = 'pov', s
   run('npx', ['remotion', 'still', 'ThemeCover', out.cover, `--props=${props}`, '--image-format=jpeg', '--log=error']);
   return out;
 }
-module.exports = { build, loadTheme, STORIES, R2, get, call };
+module.exports = { build, loadTheme, STORIES, R2, get, call, saveCall };
 
 if (require.main === module) {
   const arg = (k, d) => { const a = process.argv.find((x) => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : d; };

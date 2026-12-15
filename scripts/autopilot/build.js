@@ -64,7 +64,7 @@ function envelope(file) {
   const calls = [], callFiles = {};
   const callFile = async (n) => {
     const file = TH.call(n);
-    if (!callFiles[file]) { fs.writeFileSync(path.join(OUT, file), await TH.get(`${TH.R2}/${D.theme.sounds}/${file}`)); callFiles[file] = dur(path.join(OUT, file)); }
+    if (!callFiles[file]) { await TH.saveCall(D.theme.sounds, file, path.join(OUT, file)); callFiles[file] = dur(path.join(OUT, file)); }
     return { file, d: callFiles[file] };
   };
   // the first frame is the reel's first shot (Instagram picks covers from it), so no lead-in

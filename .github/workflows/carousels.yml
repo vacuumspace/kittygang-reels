@@ -44,7 +44,4 @@ jobs:
         run: node scripts/carousels/render-new.js
       - name: Save tracker
         run: |
-          git config user.name "kittygang-bot"
-          git config user.email "bot@kittyparty.club"
-          git add autopilot/tracker.json
-          git diff --cached --quiet || (git commit -m "tracker: game carousel rendered and queued" && git pull --rebase && git push)
+          bash scripts/save.sh "tracker: game carousel rendered and queued" autopilot/tracker.json
