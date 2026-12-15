@@ -28729,103 +28729,6 @@
       "media_id": "18655051021055074"
     },
     {
-      "id": "KGI-053",
-      "n": 53,
-      "created": "2026-12-12",
-      "game": "Aandhi Housie",
-      "tagline": "Aandhi aayi, rui udi!",
-      "players": "8 to 20",
-      "time": "15 to 20 minutes",
-      "slug": "aandhi-housie-cotton-ball-blowing-tambola-kitty-party-game",
-      "caption": "Aandhi aayi aur Shruti ki aadhi ticket udd gayi! Aapki kitty mein sabse zor ki phoonk kaun maaregi? Naam likho!",
-      "status": "failed",
-      "slides": 10,
-      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/board.jpg",
-      "image_urls": [
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s1.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s2.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s3.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s4.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s5.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s6.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s7.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s8.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s9.jpg",
-        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s10.jpg"
-      ],
-      "web_url": "https://www.kittyparty.club/kitty-game-ideas/aandhi-housie-cotton-ball-blowing-tambola-kitty-party-game",
-      "format": "reel",
-      "rev": 1,
-      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/secretsanta/v2/music.m4a",
-      "experiment": {
-        "hook": "question hook like KGI-041, 043 and 052 (our lowest skip %), about a picture the viewer can see: \"kal kitty mein sab plate pe phoonk kyun maar rahe the?\"",
-        "variable": "sabotage: the fail is caused by another player (Tanya blows Shruti's cotton off) instead of a handicap on the leader (KGI-050) or a secret mission (KGI-052)",
-        "hypothesis": "a friend wrecking a winning ticket in one visible puff keeps viewers past the twist, so watched % beats Sardi Wali Housie, and the caption question \"sabse zor ki phoonk kaun maaregi?\" pulls name comments"
-      },
-      "hook": "",
-      "duration": 52.44,
-      "script": [
-        {
-          "shot": 1,
-          "who": "Tanya",
-          "line": "Kitty Game Ideas number 53: Aandhi Housie!"
-        },
-        {
-          "shot": 2,
-          "who": "Megha",
-          "line": "Ruhi, kal kitty mein sab plate pe phoonk kyun maar rahe the?"
-        },
-        {
-          "shot": 2,
-          "who": "Ruhi",
-          "line": "Woh Aandhi Housie thi! Main step by step batati hun."
-        },
-        {
-          "shot": 3,
-          "who": "Ruhi",
-          "line": "Ticket, steel plate, rui ke gole aur number ki katori."
-        },
-        {
-          "shot": 4,
-          "who": "Ruhi",
-          "line": "Har lady ticket plate pe rakhe, host chit se number bole."
-        },
-        {
-          "shot": 5,
-          "who": "Ruhi",
-          "line": "Number mila? Pen nahi, us number pe rui ka gola rakho."
-        },
-        {
-          "shot": 7,
-          "who": "Ruhi",
-          "line": "Host Aandhi bole, toh right wali ki plate pe phoonk maaro."
-        },
-        {
-          "shot": 9,
-          "who": "Ruhi",
-          "line": "Jo rui udi, woh number gaya. Haath lagana mana hai."
-        },
-        {
-          "shot": 10,
-          "who": "Ruhi",
-          "line": "Rui bachakar pehle full house karne wali jeetegi."
-        },
-        {
-          "shot": 11,
-          "who": "Megha",
-          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
-        }
-      ],
-      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-053-reel-r1.mp4",
-      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-053-reel-r1-cover.jpg",
-      "queue_id": "329695cd-2e6d-4db1-8621-d52628d5684c",
-      "scheduled_ist": "2026-12-14 11:17",
-      "yt_id": "L5TNI9HljCA",
-      "yt_url": "https://youtube.com/shorts/L5TNI9HljCA",
-      "yt_privacy": "private",
-      "error": "An unknown error has occurred."
-    },
-    {
       "id": "KGI-054",
       "n": 54,
       "created": "2026-12-13",
@@ -29025,6 +28928,197 @@
       "scheduled_ist": "2026-12-16 11:09",
       "yt_id": "unOgHwDp3yI",
       "yt_url": "https://youtube.com/shorts/unOgHwDp3yI",
+      "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-053",
+      "n": 53,
+      "created": "2026-12-15",
+      "game": "Aandhi Housie",
+      "tagline": "Aandhi aayi, rui udi!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "aandhi-housie-cotton-ball-blowing-tambola-kitty-party-game",
+      "caption": "Aandhi aayi aur Shruti ki aadhi ticket udd gayi! Aapki kitty mein sabse zor ki phoonk kaun maaregi? Naam likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-053/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/aandhi-housie-cotton-ball-blowing-tambola-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/goatrip/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook like KGI-041, 043 and 052 (our lowest skip %), about a picture the viewer can see: \"kal kitty mein sab plate pe phoonk kyun maar rahe the?\"",
+        "variable": "sabotage: the fail is caused by another player (Tanya blows Shruti's cotton off) instead of a handicap on the leader (KGI-050) or a secret mission (KGI-052)",
+        "hypothesis": "a friend wrecking a winning ticket in one visible puff keeps viewers past the twist, so watched % beats Sardi Wali Housie, and the caption question \"sabse zor ki phoonk kaun maaregi?\" pulls name comments"
+      },
+      "hook": "",
+      "duration": 52.44,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 53: Aandhi Housie!"
+        },
+        {
+          "shot": 2,
+          "who": "Megha",
+          "line": "Ruhi, kal kitty mein sab plate pe phoonk kyun maar rahe the?"
+        },
+        {
+          "shot": 2,
+          "who": "Ruhi",
+          "line": "Woh Aandhi Housie thi! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Ruhi",
+          "line": "Ticket, steel plate, rui ke gole aur number ki katori."
+        },
+        {
+          "shot": 4,
+          "who": "Ruhi",
+          "line": "Har lady ticket plate pe rakhe, host chit se number bole."
+        },
+        {
+          "shot": 5,
+          "who": "Ruhi",
+          "line": "Number mila? Pen nahi, us number pe rui ka gola rakho."
+        },
+        {
+          "shot": 7,
+          "who": "Ruhi",
+          "line": "Host Aandhi bole, toh right wali ki plate pe phoonk maaro."
+        },
+        {
+          "shot": 9,
+          "who": "Ruhi",
+          "line": "Jo rui udi, woh number gaya. Haath lagana mana hai."
+        },
+        {
+          "shot": 10,
+          "who": "Ruhi",
+          "line": "Rui bachakar pehle full house karne wali jeetegi."
+        },
+        {
+          "shot": 11,
+          "who": "Megha",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-053-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-053-reel-r1-cover.jpg",
+      "queue_id": "e4ca4525-6b98-42b0-91fd-681def48b6dc",
+      "scheduled_ist": "2026-12-17 11:38",
+      "yt_id": "-gCAxaUZiK4",
+      "yt_url": "https://youtube.com/shorts/-gCAxaUZiK4",
+      "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-056",
+      "n": 56,
+      "created": "2026-12-15",
+      "game": "Bandhan Housie",
+      "tagline": "Haath bandhe, ticket badle!",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "bandhan-housie-tied-wrist-pairs-tambola-kitty-party-game",
+      "caption": "Megha aur Tanya ek dupatte se bandhi, aur Badlo! pe ticket hi badal gaya! Aap kitty mein kiske saath bandhogi? Ek naam comment karo!",
+      "status": "queued",
+      "slides": 9,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-056/s9.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/bandhan-housie-tied-wrist-pairs-tambola-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/goatrip/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (like KGI-041, 043, 052): \"kal kitty mein Megha aur Tanya bandhi hui kyun thi?\"",
+        "variable": "cast and staging: the two players stay tied together side by side in the middle of the frame for most shots (no host between them), so the restraint is on screen the whole time, in a pairs Housie twist",
+        "hypothesis": "a physical restraint you can see in every shot holds the middle better than Aandhi Housie and Sardi Wali Housie (watched % up), pairs + Housie keeps the saves, and \"kiske saath bandhogi?\" pulls one-name comments"
+      },
+      "hook": "",
+      "duration": 59.89,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 56: Bandhan Housie!"
+        },
+        {
+          "shot": 2,
+          "who": "Avika",
+          "line": "Kal kitty mein Megha aur Tanya bandhi hui kyun thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Aditi",
+          "line": "Woh Bandhan Housie tha! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Aditi",
+          "line": "Housie ticket, pen, har jodi ka ek dupatta aur number chits."
+        },
+        {
+          "shot": 4,
+          "who": "Aditi",
+          "line": "Do do ki jodi banao, aur dono ki kalaai dupatte se bandho."
+        },
+        {
+          "shot": 5,
+          "who": "Aditi",
+          "line": "Har paanch second ek number, bandhe haath se hi kaatna hai."
+        },
+        {
+          "shot": 7,
+          "who": "Aditi",
+          "line": "Host Badlo bole, toh jodi bandhe bandhe agli seat pe jaaye."
+        },
+        {
+          "shot": 7,
+          "who": "Aditi",
+          "line": "Wahan jo ticket pada hai, ab wahi khelna hai."
+        },
+        {
+          "shot": 9,
+          "who": "Aditi",
+          "line": "Pehle full house karne wali jodi jeetegi, inaam dono ka."
+        },
+        {
+          "shot": 10,
+          "who": "Avika",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-056-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-056-reel-r1-cover.jpg",
+      "queue_id": "dd390d08-cde1-4aaf-9b6c-d4c5e2750bd8",
+      "scheduled_ist": "2026-12-18 10:32",
+      "yt_id": "mmX6-lQX8Uo",
+      "yt_url": "https://youtube.com/shorts/mmX6-lQX8Uo",
       "yt_privacy": "private"
     }
   ],
