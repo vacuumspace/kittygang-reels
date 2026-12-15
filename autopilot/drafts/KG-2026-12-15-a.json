@@ -1,0 +1,294 @@
+{
+  "id": "KG-2026-12-15-a",
+  "title": "Kharmas se pehle, do sau fine!",
+  "format": "Door arrivals: the first kitty after shaadi season, host Ishita fines Rs 200 for leaving early for a wedding, every guest rings in with one last muhurat to run to, a FINE chip that climbs each ring, and a see-it twist when the host's own saas texts her about a wedding tonight",
+  "idea": "Ishita wants full attendance now that shaadi season is ending and fines Rs 200 for leaving early; Ruhi has a sangeet, Myra a reception, Shruti three weddings and pays Rs 600 in advance because Kharmas starts tomorrow; then Ishita's saas texts that Pinky's wedding is tonight at 8, and Ruhi fines the host at her own door.",
+  "logline": "Ishita fines every friend Rs 200 for leaving her kitty early for a wedding, until her own saas texts that she has a wedding tonight too.",
+  "game": "every guest arrives with one last shaadi to run to before Kharmas, and every early exit costs Rs 200",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "Doorbell, Ishita blocks her own door holding a Housie ticket like a fine book: 'Shaadi season khatam! Aaj jo jaldi bhaagi, do sau fine!' while Ruhi stands in the doorway dressed for a sangeet, chip FINE: Rs 0",
+    "variable": "an early-exit fine (a cousin of the late fine every group charges) tied to the real calendar moment this week, the last wedding muhurat before Kharmas starts; host is Ishita instead of Tanya, and the twist is a saas text on the phone screen",
+    "hypothesis": "the door shape with a fine every group knows plus the Kharmas wedding rush viewers are living this week should keep skip under 28% and watched above 55%; the caption 'Tag the friend jiski har kitty ke baad ek shaadi hoti hai' should bring 4+ shares"
+  },
+  "mute": [
+    "chip FINE: Rs 0: Ishita at her door blocks Ruhi in a party outfit; caption: leave early and it is Rs 200",
+    "chip Rs 0: Ruhi says only half an hour, cousin's sangeet; Ishita says Rs 200",
+    "chip Rs 200: doorbell, Myra in the doorway with a mithai box says she stays only till 7, reception",
+    "chip Rs 200: Ishita says Housie starts at 7; Myra sighs and pays Rs 200",
+    "chip Rs 400: doorbell, Shruti with a calculator and envelopes: three weddings today, Rs 600 in advance",
+    "chip Rs 1000: Ishita asks three in one day; Shruti: Kharmas starts tomorrow",
+    "chip Rs 1000: Ishita happy in the living room with the full kitty pot, Housie is starting",
+    "phone screen: a text from Saasu Maa: Pinky's wedding tonight at 8, last muhurat, are you coming?",
+    "chip HOST: Rs ?: now Ishita is in the doorway with car keys and Ruhi blocks her with the host's own line",
+    "chip FINE: Rs 1200: Ishita drops a note in the pot, everyone laughs"
+  ],
+  "beats": "hook: Ishita blocks Ruhi, jaldi bhaagi toh do sau / setup: aadha ghanta, sangeet hai; do sau / esc: Myra's reception at 7, Housie hi 7 baje, do sau le lo; Shruti three weddings, chhe sau advance, kal se Kharmas / turn: hazaar rupaye, Housie shuru; saas texts Pinky ki shaadi aaj 8 baje / button: Ishita in the doorway with keys, Ruhi blocks her: shaadi season khatam, haan? do sau",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 57,
+    "notes": "Type door-arrivals: the last four gang reels were sitcom (12-13-a), news-bulletin (12-13-b), day-in-life (12-14-a) and countdown (12-14-b), so door is allowed, and LEARNINGS 12-14 names it the breakout to use every 2nd reel with a fine every group charges. Bank idea adapted: the Kharmas full-attendance door idea (score 8, added 2026-12-14), turned into an early-exit fine so the chip climbs like the two door winners, and the host is Ishita, not Tanya (last reel was Shruti-led; Tanya hosted most door reels). 4 characters, max 3 a shot. Game: ordinary (Ruhi's sangeet, half an hour), ordinary (Myra's reception at 7, but Housie starts at 7, so she pays), absurd (Shruti has three weddings and pays Rs 600 in advance, the budget queen pre-paying her fines). Shruti's 'Kal se Kharmas hai na' plants the twist: everyone has one last muhurat today, including the host. Twist is a see-it phone text from Saasu Maa. Button mirrors shot 1: the doorway flips, Ishita is now the one leaving and Ruhi blocks her with the host's own words, then 'Do sau'. Endings tried: (1) Ishita cancels the kitty and everyone goes to Pinky's wedding together, too long; (2) the saas turns up at the door in wedding clothes, cannot be drawn; (3) kept: the host pays her own fine. Every line answers the last; one silenceBefore alone in its shot, no ellipses, about 70 spoken words, 10 shots, about 36 s. Kind humour: weddings and fines, nobody's body or money troubles."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 1.0,
+    "title": [
+      "Jaldi gayi? Do sau fine!",
+      "Aur host khud shaadi mein?"
+    ]
+  },
+  "caption": "Kharmas se pehle aakhri muhurat, aur har kitty ke baad ek shaadi. Rule host ka, fine bhi host ka! Tag the friend jiski har kitty ke baad ek shaadi hoti hai.",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#shaadiseason",
+    "#kharmas",
+    "#decemberkitty"
+  ],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 5 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ishita", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o", "main": "#B3264A", "mainSh": "#8A1C38" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Housie ticket", "x": 420, "y": 1500, "s": 0.8 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Ishita", "text": "Shaadi season khatam! Aaj jo jaldi bhaagi, do sau fine!", "say": "शादी सीज़न ख़त्म! आज जो जल्दी भागी, दो सौ फ़ाइन!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 0",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 5 },
+      "chars": [
+        { "name": "Ishita", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile", "main": "#B3264A", "mainSh": "#8A1C38" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "sfx": [
+        { "at": 2.2, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Bas aadha ghanta, yaar. Cousin ka sangeet hai.", "say": "बस आधा घंटा, यार। कज़िन का संगीत है।", "beat": "setup" },
+        { "who": "Ishita", "text": "Do sau.", "say": "दो सौ।", "beat": "setup", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 200",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 15 },
+      "chars": [
+        { "name": "Ishita", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile", "main": "#E8A33D", "mainSh": "#C4842A", "from": [1150, 1460], "moveAt": 0, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Mithai box", "x": 640, "y": 1480, "s": 0.9, "at": 0.3 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Didi, mithai! Bas saat baje tak, reception hai.", "say": "दीदी, मिठाई! बस सात बजे तक, रिसेप्शन है।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 200",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 15 },
+      "chars": [
+        { "name": "Ishita", "x": 290, "y": 1800, "s": 2, "pose": "talkR", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 790, "y": 1460, "s": 2.15, "pose": "relaxed", "turn": -0.5, "eyes": "half", "mouth": "flat", "main": "#E8A33D", "mainSh": "#C4842A" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Mithai box", "x": 640, "y": 1480, "s": 0.9 }
+      ],
+      "sfx": [
+        { "at": 2.4, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Ishita", "text": "Housie hi saat baje shuru hogi.", "say": "हाउज़ी ही सात बजे शुरू होगी।", "beat": "escalation", "gap": 0.35 },
+        { "who": "Myra", "text": "Achha, do sau le lo.", "say": "अच्छा, दो सौ ले लो।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 400",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 25 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ishita", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat", "from": [1150, 1460], "moveAt": 0, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Prize envelope", "x": 640, "y": 1500, "s": 0.8, "at": 0.4 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Aaj teen shaadiyan hain. Chhe sau, advance.", "say": "आज तीन शादियाँ हैं। छह सौ, एडवांस।", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 1000",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 25 },
+      "chars": [
+        { "name": "Ishita", "x": 290, "y": 1800, "s": 2, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Calendar page", "x": 560, "y": 1000, "s": 0.9, "at": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "question", "x": 330, "y": 820, "at": 0.2, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Ishita", "text": "Teen? Ek hi din mein?", "say": "तीन? एक ही दिन में?", "beat": "escalation" },
+        { "who": "Shruti", "text": "Kal se Kharmas hai na.", "say": "कल से खरमास है ना।", "beat": "escalation", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "FINE: Rs 1000",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 30 },
+      "chars": [
+        { "name": "Ishita", "x": 540, "y": 1740, "s": 2.1, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "laugh", "mouth": "smile", "hop": true }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 820, "y": 1840, "s": 1.2 },
+        { "name": "Housie cage", "x": 240, "y": 1840, "s": 1.1 }
+      ],
+      "stickers": [
+        { "kind": "spark", "x": 820, "y": 1250, "at": 0.4, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 1.6, "name": "cage", "vol": 0.35 }
+      ],
+      "lines": [
+        { "who": "Ishita", "text": "Hazaar rupaye! Chalo, Housie shuru.", "say": "हज़ार रुपये! चलो, हाउज़ी शुरू।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Saasu Maa",
+      "camera": "still",
+      "chip": "4:31 PM",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        ["Saasu Maa", "Ishita, Pinky ki shaadi aaj 8 baje.", 0, "4:31 PM", 0.1],
+        ["Saasu Maa", "Aakhri muhurat hai! Tu aa rahi hai na?", 0, "4:31 PM", 1.3]
+      ],
+      "sfx": [
+        { "at": 1.9, "name": "sting", "vol": 0.4 }
+      ],
+      "hold": 0.4,
+      "dur": 3
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "HOST: Rs ?",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 33 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "smirk", "main": "#B3264A", "mainSh": "#8A1C38" },
+        { "name": "Ishita", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 880, "y": 820, "at": 0.6, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Shaadi season khatam, haan?", "say": "शादी सीज़न ख़त्म, हाँ?", "beat": "button", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "HOST: Rs ?",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 33 },
+      "chars": [
+        { "name": "Ruhi", "x": 290, "y": 1800, "s": 2, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "smirk", "main": "#B3264A", "mainSh": "#8A1C38" },
+        { "name": "Ishita", "x": 790, "y": 1460, "s": 2.15, "pose": "talkL", "prop": "keys", "turn": -0.5, "eyes": "side", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "lines": [
+        { "who": "Ishita", "text": "Saasu maa ki bhaanji hai, yaar!", "say": "सासू माँ की भांजी है, यार!", "beat": "button" },
+        { "who": "Ruhi", "text": "Do sau.", "say": "दो सौ।", "beat": "button", "gap": 0.05, "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "FINE: Rs 1200",
+      "chipY": 600,
+      "clock": { "h": 4, "m": 34 },
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        { "name": "Myra", "x": 240, "y": 1730, "s": 1.95, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh", "main": "#E8A33D", "mainSh": "#C4842A" },
+        { "name": "Ishita", "x": 540, "y": 1740, "s": 1.95, "pose": "hold", "prop": "keys", "turn": 0, "eyes": "half", "mouth": "flat" },
+        { "name": "Shruti", "x": 840, "y": 1730, "s": 1.95, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1850, "s": 1.1 },
+        { "name": "Prize envelope", "x": 600, "y": 1700, "s": 0.8, "at": 0.2 }
+      ],
+      "sfx": [
+        { "at": 0.3, "name": "laughv", "vol": 0.4 }
+      ]
+    }
+  ]
+}
