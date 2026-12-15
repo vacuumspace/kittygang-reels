@@ -1,84 +1,6 @@
 {
- "updated": "2026-12-15T14:17:37.747Z",
+ "updated": "2026-12-15T23:33:19.921Z",
  "days": [
-  {
-   "date": "2026-12-15",
-   "day": "Tue, 15 Dec",
-   "times": [
-    "12:30 AM",
-    "12 PM",
-    "3 PM",
-    "4 PM",
-    "7 PM",
-    "9 PM",
-    "11 PM"
-   ],
-   "theme": {
-    "id": "goatrip",
-    "name": "Goa Trip Plan",
-    "pack": "themes/goatrip/v1",
-    "sounds": "sounds/goatrip/v2",
-    "colors": {
-     "accent": "#E8590C",
-     "accentDeep": "#8A3A06",
-     "gameInk": "#FFFFFF"
-    },
-    "reactions": [
-     "fire",
-     "crazy",
-     "ghost",
-     "crying",
-     "love"
-    ],
-    "ticketGroups": [
-     {
-      "name": "Sunset",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Shack",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Nariyal",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Scooty",
-      "points": 50,
-      "numbers": 3
-     }
-    ],
-    "art": {
-     "home": [
-      "gh_6",
-      "gh_7",
-      "gh_0",
-      "gh_1",
-      "gh_2",
-      "gh_3",
-      "gh_4",
-      "gh_5"
-     ],
-     "housie": [
-      "gs_0",
-      "gs_1"
-     ],
-     "mascotBall": [
-      "sc_1",
-      "sc_2",
-      "sc_0"
-     ],
-     "particles": [
-      "gh_8",
-      "fx_7"
-     ]
-    }
-   }
-  },
   {
    "date": "2026-12-16",
    "day": "Wed, 16 Dec",
@@ -231,6 +153,20 @@
      ]
     }
    }
+  },
+  {
+   "date": "2026-12-18",
+   "day": "Fri, 18 Dec",
+   "times": [
+    "12:30 AM",
+    "12 PM",
+    "3 PM",
+    "4 PM",
+    "7 PM",
+    "9 PM",
+    "11 PM"
+   ],
+   "theme": null
   }
  ]
 }
