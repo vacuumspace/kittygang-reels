@@ -1,0 +1,304 @@
+{
+  "id": "KG-2026-12-15-b",
+  "title": "Main kitty chhod rahi hoon!",
+  "format": "Living-room sitcom: the last kitty of the year, Myra stops the Housie to announce she is quitting in 2027, every friend gives one reason to stay, a status chip slides from CHHOD RAHI to RUK GAYI, and a see-it twist on Shruti's phone shows Myra posted the same message in December 2024 and 2025",
+  "idea": "Myra announces she is leaving the kitty in 2027; Shruti reminds her of her committee money due in March, Ruhi of her April birthday kitty with the cake already booked, Tanya asks who they will gossip about, and Myra, flattered, tears up her chit; Shruti scrolls the group to show she said the same thing the last two Decembers, and Myra promises 2028.",
+  "logline": "Myra announces she is quitting the kitty in 2027, her friends talk her out of it in a minute, and Shruti's phone shows she announced the same thing the last two Decembers.",
+  "game": "every reason to stay is a small kitty thing, and Myra gives in faster each time",
+  "experiment": {
+    "type": "sitcom",
+    "hook": "Housie cage stops mid-spin as Myra stands up in the living room holding a folded chit: 'Suno sab! 2027 mein main kitty chhod rahi hoon.' Tanya freezes with a ball in her hand, chip MYRA: CHHOD RAHI",
+    "variable": "a status chip that moves on the protagonist's own decision (CHHOD RAHI, MARCH TAK, APRIL TAK, RUK GAYI) instead of a rupee chip, plus the 'friend who quits every December' as a tag-a-friend trigger in a year-end week",
+    "hypothesis": "the year-end 'I am leaving the group' moment every kitty has should beat the sitcom plateau: skip under 32%, watched above 45%, and the caption 'Tag your Myra' should bring 4+ shares (the credit-less helper reel got 6)"
+  },
+  "mute": [
+    "chip MYRA: CHHOD RAHI: Myra stands with a chit, Housie stopped; caption says she is quitting the kitty in 2027",
+    "Tanya is shocked, Myra says she loses a Sunday every month",
+    "Shruti with a calculator: Myra's Rs 3000 is in the committee, her turn is in March",
+    "chip MYRA: MARCH TAK: Myra gives in till March; Ruhi says her April birthday kitty cake is booked",
+    "chip MYRA: APRIL TAK: Myra gives in till April",
+    "Tanya: if Myra leaves, who will we gossip about?",
+    "Myra surprised and pleased, the friends say: every kitty",
+    "chip MYRA: RUK GAYI: Myra tears her chit, happy",
+    "phone screen: the kitty group, Myra's own message from Dec 2024 and Dec 2025, the same quitting line",
+    "chip MYRA: 3RA SAAL: Shruti deadpan, third year",
+    "chip MYRA: 2028 MEIN PAKKA: Myra repeats her opening line with 2028",
+    "everyone laughs, Myra hides behind the Housie ticket"
+  ],
+  "beats": "hook: Myra stops the Housie, quitting in 2027 / setup: Tanya haaw, Myra loses a Sunday a month / esc: Shruti committee money due in March, March tak; Ruhi birthday kitty cake booked, April tak; Tanya gossip kiske baare mein, Myra flattered / turn: Myra tears the chit, Shruti's phone shows the same message Dec 2024 and Dec 2025 / button: teesra saal; suno sab, 2028 mein pakka",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type sitcom: the last four gang reels were news-bulletin (12-13-b), day-in-life (12-14-a), countdown (12-14-b) and door-arrivals (12-15-a), so sitcom is allowed. Bank idea used: 'Myra 2027 mein kitty chhod rahi' (score 8). Picked over the 9-score resolution types-of because LEARNINGS 12-14 says types-of has stopped climbing and asks for a tag trigger; this is a year-end moment every group lives (the member who threatens to quit every December). Lead is Myra (last reel led by Ishita). 4 characters, max 3 a shot. Game played 3 times: ordinary (committee money, March tak), ordinary (birthday cake booked, April tak), absurd (who will we gossip about, and she is flattered, not hurt). The register in the bank idea became the group chat on Shruti's phone so the twist is a see-it screen. Button mirrors the hook word for word with 2028, so the loop lands on the opening line. Endings tried: (1) Myra leaves and is back at the door next month, needs a time jump; (2) Tanya reads a list of everyone who ever quit, too many names; (3) kept: the old messages plus 'suno sab, 2028 mein pakka'. Every line answers the one before; one silenceBefore alone in its shot, no ellipses, about 75 spoken words, 12 shots, about 38 s. Kind humour: Myra is loved, the gossip line is teasing and she takes it as a compliment."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 2.0,
+    "title": [
+      "Main kitty chhod rahi!",
+      "Teesri baar, Myra?"
+    ]
+  },
+  "caption": "Har December ek hi announcement, har January wahi Myra Housie pe. Tag your Myra jo har saal kitty chhodti hai!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#decemberkitty",
+    "#newyear2027",
+    "#housie"
+  ],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "MYRA: CHHOD RAHI",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 10 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 280, "y": 1330, "s": 1.25, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Myra", "x": 700, "y": 1730, "s": 2.1, "pose": "hold", "prop": "phone", "turn": -0.4, "eyes": "open", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 420, "y": 1840, "s": 1.1 },
+        { "name": "Housie ticket", "x": 880, "y": 1480, "s": 0.8 },
+        { "name": "Ball 27", "x": 300, "y": 1200, "s": 0.8 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "cage", "vol": 0.35 },
+        { "at": 0.5, "name": "scratch", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Suno sab! 2027 mein main kitty chhod rahi hoon.", "say": "सुनो सब! दो हज़ार सत्ताईस में मैं किटी छोड़ रही हूँ।", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: CHHOD RAHI",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 10 },
+      "chars": [
+        { "name": "Tanya", "x": 280, "y": 1330, "s": 1.25, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Myra", "x": 700, "y": 1730, "s": 2.1, "pose": "relaxed", "turn": -0.4, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 420, "y": 1840, "s": 1.1 },
+        { "name": "Calendar page", "x": 880, "y": 1000, "s": 0.8, "at": 1.4 }
+      ],
+      "stickers": [
+        { "kind": "exclaim", "x": 300, "y": 820, "at": 0.1, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Haaw, sach? Beech Housie mein?", "say": "हाव, सच? बीच हाउज़ी में?", "beat": "setup", "gap": 0.3 },
+        { "who": "Myra", "text": "Haan didi. Har mahine ek Sunday chala jaata hai.", "say": "हाँ दीदी। हर महीने एक संडे चला जाता है।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: CHHOD RAHI",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 11 },
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.0, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Myra", "x": 780, "y": 1730, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1850, "s": 1.0 }
+      ],
+      "sfx": [
+        { "at": 0.2, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Tere teen hazaar committee mein hain. March mein number hai.", "say": "तेरे तीन हज़ार कमेटी में हैं। मार्च में नंबर है।", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: MARCH TAK",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 11 },
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1730, "s": 2.0, "pose": "talkR", "turn": 0.5, "eyes": "side", "mouth": "smile" },
+        { "name": "Ruhi", "x": 780, "y": 1730, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Celebration cake", "x": 900, "y": 1500, "s": 0.8, "at": 1.6 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Achha, toh March tak.", "say": "अच्छा, तो मार्च तक।", "beat": "escalation" },
+        { "who": "Ruhi", "text": "Aur April mein teri birthday kitty? Cake book hai!", "say": "और अप्रैल में तेरी बर्थडे किटी? केक बुक है!", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: APRIL TAK",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 12 },
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1730, "s": 2.0, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Ruhi", "x": 780, "y": 1730, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Celebration cake", "x": 900, "y": 1500, "s": 0.8 }
+      ],
+      "stickers": [
+        { "kind": "heart", "x": 300, "y": 800, "at": 0.3, "s": 0.8 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Cake bhi? Achha, April tak.", "say": "केक भी? अच्छा, अप्रैल तक।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: APRIL TAK",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 12 },
+      "camera": "push",
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1730, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 780, "y": 1730, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 540, "y": 1850, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Aur tu gayi, toh gossip kiske baare mein karenge?", "say": "और तू गई, तो गॉसिप किसके बारे में करेंगे?", "beat": "escalation", "gap": 0.35 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: APRIL TAK",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 12 },
+      "chars": [
+        { "name": "Tanya", "x": 240, "y": 1730, "s": 1.95, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 540, "y": 1740, "s": 1.95, "pose": "relaxed", "turn": 0, "eyes": "open", "mouth": "o" },
+        { "name": "Ruhi", "x": 840, "y": 1730, "s": 1.95, "pose": "laughs", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Meri gossip hoti hai?", "say": "मेरी गॉसिप होती है?", "beat": "escalation", "gap": 0.3 },
+        { "who": "ALL", "text": "Har kitty mein!", "say": "हर किटी में!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: RUK GAYI",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 13 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.1, "pose": "wave", "turn": 0, "eyes": "laugh", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 220, "y": 1840, "s": 1.0 },
+        { "name": "Kitty pot", "x": 860, "y": 1840, "s": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "spark", "x": 820, "y": 900, "at": 0.3, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.1, "name": "rip", "vol": 0.45 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Phir toh main kahin nahi ja rahi!", "say": "फिर तो मैं कहीं नहीं जा रही!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Kitty Gang",
+      "camera": "still",
+      "chip": "SHRUTI KA PHONE",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        ["Myra", "Main 2025 mein kitty chhod rahi hoon.", 0, "15 Dec 2024", 0.1],
+        ["Myra", "Main 2026 mein kitty chhod rahi hoon.", 0, "14 Dec 2025", 1.3]
+      ],
+      "sfx": [
+        { "at": 1.9, "name": "sting", "vol": 0.4 }
+      ],
+      "hold": 0.4,
+      "dur": 3
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: 3RA SAAL",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 13 },
+      "camera": "still",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.0, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Myra", "x": 780, "y": 1730, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 860, "y": 860, "at": 0.8, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Teesra saal, Myra.", "say": "तीसरा साल, मायरा।", "beat": "button", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "MYRA: 2028 MEIN PAKKA",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 14 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 280, "y": 1330, "s": 1.25, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 700, "y": 1730, "s": 2.1, "pose": "talkL", "turn": -0.4, "eyes": "side", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 420, "y": 1840, "s": 1.1 },
+        { "name": "Ball 27", "x": 300, "y": 1200, "s": 0.8 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Achha suno sab! 2028 mein pakka.", "say": "अच्छा सुनो सब! दो हज़ार अट्ठाईस में पक्का।", "beat": "button", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA: 2028 MEIN PAKKA",
+      "chipY": 600,
+      "clock": { "h": 5, "m": 14 },
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        { "name": "Shruti", "x": 240, "y": 1730, "s": 1.95, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 540, "y": 1740, "s": 1.95, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Ruhi", "x": 840, "y": 1730, "s": 1.95, "pose": "laughs", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 540, "y": 1500, "s": 0.9, "at": 0.2 }
+      ],
+      "sfx": [
+        { "at": 0.3, "name": "laughv", "vol": 0.4 }
+      ]
+    }
+  ]
+}
