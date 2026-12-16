@@ -22771,6 +22771,168 @@
       "yt_id": "fwOxI94-YNM",
       "yt_url": "https://youtube.com/shorts/fwOxI94-YNM",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-16-b",
+      "created": "2026-12-16",
+      "title": "Bas ek number, bus aa rahi!",
+      "format": "Map journey: the school bus on the live bus tracker, cut against Ruhi at the Housie table needing one number; the bus dot jumps one stop closer on every call, and its last stop turns out to be the host's own gate",
+      "hook": "Bas ek number... aur school bus aa rahi!",
+      "cast": [
+        "Ruhi",
+        "Tanya",
+        "Myra"
+      ],
+      "caption": "Full House ek number door, aur school bus do stop door. Har mummy ki dopahar ki race! Comment BUS agar aap bhi Housie beech mein chhod ke bhaagti ho. Tag your Ruhi!",
+      "status": "queued",
+      "idea": "Afternoon kitty, 2:20. Ruhi needs only 27 for Full House, but her son's school bus reaches the stop at 2:30. Tanya calls slowly, sips chai, the bus tracker jumps a stop every call, Myra offers to fetch the boy. At 2:29, 27 comes, Ruhi grabs her keys to run, and Tanya calmly says the bus stops at her gate too. 'Teen saal se?' 'Tum kabhi poori kitty ruki ho?' Ruhi waves down from the window: 'Beta, upar aa ja! Ek game aur!'",
+      "beats": "hook: bas ek number, 27 for Full House / setup: the bus at 2:30 / esc: map 2 stops, Tanya sips chai then 62; Myra offers to fetch the son; map 1 stop, 86, Ruhi leaves / turn: 27, Full House, Tanya points out the bus stops at her gate / button: Ruhi waves down 'Beta, upar aa ja! Ek game aur!' flips the opening 'Bas ek number!'",
+      "experiment": {
+        "type": "map-journey",
+        "hook": "Ruhi at the Housie table clutching her ticket, wall clock 2:20, banner 'Bas ek number... / aur school bus aa rahi!', chip RUHI: 1 NUMBER · BUS: 3 STOP, and her line 'Bas ek number! Sattais aaya toh Full House!'",
+        "variable": "a map journey where the moving dot is the school bus, not a friend on her way: a mother's daily race every viewer knows (Housie vs the 2:30 bus), with the map cut against the Housie table and a two-part chip (her number vs the bus stops) that moves every shot",
+        "hypothesis": "the two map reels with a real pain got 2718 and 2411 views at skip 34-36% but 0 shares; the school bus deadline is a mother's daily pain plus a host-knew-all-along twist, so skip under 33%, watched above 40% at about 34 s, and 3+ shares or comments on 'Comment BUS agar aap bhi Housie beech mein chhod ke bhaagti ho'"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Bas ek number! Sattais aaya toh Full House!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Toh tension kya hai?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Bus! Dhai baje stop pe hona hai.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "map",
+          "who": "Ruhi",
+          "line": "Do stop! Tanya, jaldi bolo na!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Pehle chai. Haan, baasath.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Nahi hai! Haaye!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Main le aaun tumhare bete ko?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Woh tumhe jaanta bhi nahi, Myra!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "map",
+          "who": "Tanya",
+          "line": "Chhiyaasi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "map",
+          "who": "Ruhi",
+          "line": "Bas! Main chali!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ruko! Sattais!",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Full House! Ab bhaagna padega!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Bus toh mere gate pe bhi rukti hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Teen saal se?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haan. Tum kabhi poori kitty ruki ho?",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Beta, upar aa ja! Ek game aur!",
+          "beat": "button"
+        }
+      ],
+      "duration": 42.28,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 4,
+        "ending": 5,
+        "tight": 4,
+        "character": 4,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type map-journey: the last 4 gang reels were countdown (12-14-b), door-arrivals (12-15-a), sitcom (12-15-b) and quiz (12-16-a); map-journey has the best views of the non-door types (2718, 2411) and has not run since 12-05. Bank idea 2026-12-11 (school bus Housie, score 8) adapted: the bus tracker map carries the journey and the ending is simplified to one see-it reveal (the bus stop is the host's gate) instead of an empty room plus a second bus line. Lead Ruhi (last reel led by Shruti), in 9 of 10 shots; 3 characters, max 2 a shot. Human pass: every line answers the last (Toh tension kya? / Bus!; Jaldi bolo na / Pehle chai; Main le aaun? / Woh tumhe jaanta bhi nahi; Teen saal se? / Tum kabhi poori kitty ruki ho?). Real details: 2:30 bus, the bus tracker, chai before the call, same society. Endings tried: (1) the bus group pings 'bus 20 min late' as she runs (no flip, she just loses time); (2) Myra claims Full House on Ruhi's ticket while she is gone (needs reasoning); (3) kept: Tanya knew all along the bus stops at her gate, which pays off Ruhi always leaving early and lets the button flip 'Bas ek number!' into 'Ek game aur!'. About 78 words in 10 shots, one silenceBefore line alone in its shot, no ellipses in spoken lines, about 34 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-16-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-16-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-16-b-board.jpg",
+      "queue_id": "07c752f6-3f9b-4732-a443-11981746d1da",
+      "scheduled_ist": "2026-12-16 21:15",
+      "yt_id": "kaYTRzBPe5o",
+      "yt_url": "https://youtube.com/shorts/kaYTRzBPe5o",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
