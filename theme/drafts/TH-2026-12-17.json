@@ -1,0 +1,218 @@
+{
+ "title": "Har saal lights ka gucchha!",
+ "format": "Kitty Gang cut-back gag on the Jingle Lights game: Myra gets stuck untangling the Christmas fairy lights while the gang plays, every time we cut back she is more tangled, and the lights finally come on the second Tanya wins the Fairy Lights group",
+ "experiment": {
+  "format": "growing-sight-gag",
+  "hook": "Myra on the Jingle Lights home art already holding a giant knot of fairy lights, heartbeat at 0 s and a boing on her line, chip 'LIGHTS SULJHAO: MYRA' pinned from the first frame, she says 'Har saal yeh gucchha mujhe hi?'",
+  "variable": "a picture-only running gag that grows every time we cut back to it (Myra wrapped in more fairy lights each visit: 1, 2, then 4 strings on her) as a B-story between game cuts, so the viewer keeps watching to check on her, instead of a known voice (TV host, announcer), a clock running out (oven timer) or a number counter in a chip",
+  "hypothesis": "every home has the one box of tangled Christmas or Diwali lights and the one person who always gets stuck with it; a gag you can see getting worse without reading should lift the middle: skip under 52% and watched % above 22 at about 18 s, with at least 1 share or tag from 'har group mein ek Myra hoti hai'"
+ },
+ "idea": "Tanya hands Myra the knot of fairy lights so the rest can play the Jingle Lights Housie; every cut back Myra is more tangled (Ruhi and Shruti only add advice), Tanya wins the Fairy Lights group, the lights wrapped round Myra switch on, and Aditi says next year it is Myra again.",
+ "beats": "hook: Myra and the gucchha / setup: Tanya gives her the job, Myra 'yeh rule kab bana?' / game: Fairy Lights 3 baaki / escalation: Ruhi, plug bhi andar hai / game: 1 baaki / escalation: Shruti, nayi lights 300 ki / race: ball spinning / turn: Fairy Lights claimed, Myra lights up / button: Aditi, agle saal bhi Myra",
+ "logline": "Myra gets stuck untangling the Christmas fairy lights while her friends play the Jingle Lights Housie, ends up wrapped in them, and the lights come on just as Tanya wins the Fairy Lights group.",
+ "game": "every time we cut back to Myra she is more tangled in the fairy lights while the others only play or give advice",
+ "mute": [
+  "Myra holding a big knot of fairy lights, chip says Myra has to untangle them",
+  "Tanya hands her the job and goes to play, Myra is confused",
+  "the game calls a number, chip says Fairy Lights 3 numbers left",
+  "Myra now has lights round her, Ruhi smirks and points",
+  "the game calls another number, chip says Fairy Lights 1 number left",
+  "Myra fully wrapped in lights, Shruti with her calculator",
+  "the ball is spinning, heartbeat",
+  "the ticket marks the last number, chip says Fairy Lights is Tanya's, 50 points",
+  "Tanya celebrates, Myra wrapped in lights cheers as reactions fly",
+  "Aditi with chai says next year Myra again"
+ ],
+ "caption": "Aapke ghar lights kaun suljhata hai? Us saheli ko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#christmaslights", "#fairylights", "#ladiesparty", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.07 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "LIGHTS SULJHAO: MYRA",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Myra", "x": 540, "y": 1780, "s": 2.3, "pose": "relaxed", "eyes": "open", "mouth": "o" }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 540, "y": 1560, "s": 2.4, "rot": -8 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Har saal yeh gucchha mujhe hi?", "say": "हर साल यह गुच्छा मुझे ही?", "beat": "hook" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.8, "name": "boing", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "JINGLE LIGHTS HOUSIE",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 300, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "eyes": "laugh", "mouth": "laugh", "turn": 0.5 },
+    { "name": "Myra", "x": 770, "y": 1780, "s": 2.0, "pose": "relaxed", "eyes": "open", "mouth": "o", "turn": -0.5 }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 770, "y": 1600, "s": 2.0, "rot": 6 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Tum suljhao, hum Housie khelte hain!", "say": "तुम सुलझाओ, हम हाउज़ी खेलते हैं!", "beat": "setup" },
+    { "who": "Myra", "text": "Yeh rule kab bana?", "say": "यह रूल कब बना?", "beat": "setup" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "swish", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 7,
+   "marked": 1,
+   "dab": true,
+   "dur": 1.8,
+   "chip": "FAIRY LIGHTS: 3 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MYRA: AUR ULJHI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Ruhi", "x": 300, "y": 1780, "s": 2.0, "pose": "talkR", "eyes": "side", "mouth": "smirk", "turn": 0.5 },
+    { "name": "Myra", "x": 770, "y": 1780, "s": 2.1, "pose": "relaxed", "eyes": "open", "mouth": "o", "turn": -0.5 }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 770, "y": 1560, "s": 2.2, "rot": -10 },
+    { "name": "Fairy lights", "x": 770, "y": 1420, "s": 2.0, "rot": 12 }
+   ],
+   "stickers": [
+    { "kind": "sweat", "x": 860, "y": 1000, "at": 0.4, "s": 1 }
+   ],
+   "lines": [
+    { "who": "Ruhi", "text": "Maine suna, plug bhi andar hai.", "say": "मैंने सुना, प्लग भी अंदर है।", "beat": "escalation" },
+    { "who": "Myra", "text": "Kaunsa plug?!", "say": "कौन सा प्लग?!", "gap": 0.05, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "zip", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 44,
+   "dab": true,
+   "dur": 1.8,
+   "chip": "FAIRY LIGHTS: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "cage", "vol": 0.5 },
+    { "at": 0.5, "name": "heartbeat", "vol": 0.6 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MYRA: PURI PACK",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Shruti", "x": 300, "y": 1780, "s": 2.0, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat", "turn": 0.5 },
+    { "name": "Myra", "x": 770, "y": 1780, "s": 2.1, "pose": "relaxed", "eyes": "open", "mouth": "o", "turn": -0.5 }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 770, "y": 1640, "s": 2.2, "rot": 8 },
+    { "name": "Fairy lights", "x": 770, "y": 1500, "s": 2.2, "rot": -12 },
+    { "name": "Fairy lights", "x": 770, "y": 1360, "s": 2.0, "rot": 10 },
+    { "name": "Fairy lights", "x": 770, "y": 1180, "s": 1.6, "rot": -6 }
+   ],
+   "lines": [
+    { "who": "Shruti", "text": "Nayi mat lena. Teen sau ki hain!", "say": "नई मत लेना। तीन सौ की हैं!", "beat": "escalation" },
+    { "who": "Myra", "text": "Main hi ab Christmas tree hoon!", "say": "मैं ही अब क्रिसमस ट्री हूँ!", "punch": true, "beat": "escalation" }
+   ],
+   "sfx": [
+    { "at": 0.1, "name": "calc", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "ball": "?",
+   "dur": 1.4,
+   "music": false,
+   "chip": "FAIRY LIGHTS: 1 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.8 },
+    { "at": 0.7, "name": "heartbeat", "vol": 0.9 }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 23,
+   "marked": 4,
+   "dab": true,
+   "reacts": true,
+   "dur": 1.8,
+   "chip": "FAIRY LIGHTS: TANYA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [
+    { "at": 0.1, "name": "ding", "vol": 0.6 },
+    { "at": 0.9, "name": "waah", "vol": 0.5 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": true,
+   "confetti": true,
+   "chip": "LIGHTS: ON!",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 300, "y": 1780, "s": 2.0, "pose": "clapR", "eyes": "laugh", "mouth": "laugh", "turn": 0.5 },
+    { "name": "Myra", "x": 770, "y": 1780, "s": 2.1, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "turn": -0.5, "hop": true }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 770, "y": 1640, "s": 2.2, "rot": 8 },
+    { "name": "Fairy lights", "x": 770, "y": 1500, "s": 2.2, "rot": -12 },
+    { "name": "Fairy lights", "x": 770, "y": 1360, "s": 2.0, "rot": 10 },
+    { "name": "Fairy lights", "x": 770, "y": 1180, "s": 1.6, "rot": -6 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Fairy Lights meri!", "say": "फ़ेयरी लाइट्स मेरी!", "beat": "turn" },
+    { "who": "Myra", "text": "Aur meri lights bhi jal gayi!", "say": "और मेरी लाइट्स भी जल गईं!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "sparkle", "vol": 0.5 },
+    { "at": 1.0, "name": "clap", "vol": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "AGLE SAAL BHI: MYRA",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Myra", "x": 300, "y": 1780, "s": 2.0, "pose": "relaxed", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Aditi", "x": 770, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 300, "y": 1600, "s": 2.0, "rot": 8 },
+    { "name": "Fairy lights", "x": 300, "y": 1440, "s": 1.8, "rot": -10 }
+   ],
+   "lines": [
+    { "who": "Aditi", "text": "Badhiya. Agle saal bhi Myra.", "say": "बढ़िया। अगले साल भी मायरा।", "silenceBefore": true, "punch": true, "beat": "button" }
+   ],
+   "sfx": [
+    { "at": 1.8, "name": "laughv", "vol": 0.5 }
+   ]
+  }
+ ]
+}
