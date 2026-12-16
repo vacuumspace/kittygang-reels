@@ -1,0 +1,257 @@
+{
+  "id": "KG-2026-12-16-a",
+  "title": "Resolution chit: kiski hai?",
+  "format": "Quiz: Shruti reads the gang's anonymous 2027 resolution chits from the kitty dabba at the Housie table, a KISKI? chip on each so viewers guess before the owner gives herself away, and the last chit is the budget queen's own",
+  "idea": "Last kitty of 2026: everyone dropped an unsigned 2027 resolution in the kitty dabba. Shruti reads them out one by one and each owner gets caught breaking hers on the spot (Megha's no-samosa chit while eating a samosa, Ruhi's no-gossip chit while begging to know whose it is, Tina's less-phone chit while she is live). The last chit says 'Hisaab mein round off karungi', Shruti tries to slip it into her own handbag, and when Megha asks the chai hisaab she says: 'Saintees. Round off kal se.'",
+  "logline": "Shruti reads the gang's anonymous 2027 resolution chits, every owner breaks hers on the spot, and the last chit, round off the hisaab, is Shruti's own.",
+  "game": "every resolution is broken by its owner the moment it is read out, and viewers guess whose it is first",
+  "experiment": {
+    "type": "quiz",
+    "hook": "Shruti at the Housie table shaking the steel kitty dabba full of folded chits: \"Saal ki aakhri kitty! Sab ke resolution aa gaye.\" with the banner \"2027 ke resolution / Kiski hai? Guess karo!\" and the chip RESOLUTION: KISKI?",
+    "variable": "a year-end resolution every viewer is writing this week as the quiz object (one chit per shot, the owner busted by her own action, a silent 3, 2, 1 guess beat before the last reveal) instead of found objects",
+    "hypothesis": "the khoya-paaya quiz (12-10-b) got 3 saves and 2 shares on 1624 views; resolutions are what every woman is joking about in the last two weeks of December, so this should beat it: skip under 34%, watched above 40% at about 35 s, 4+ shares and 5+ comments on 'Aapka resolution kitne din chalega?'"
+  },
+  "mute": [
+    "Banner: 2027 resolutions, guess whose; Shruti shakes a steel dabba of chits at the Housie table",
+    "Megha checks no names are written; Shruti says guess",
+    "chip 1: SAMOSA BAND · KISKI?: Shruti reads it, Megha is holding a samosa and says it starts tomorrow",
+    "chip 2: GOSSIP BAND · KISKI?: Ruhi begs to know whose it is, promising not to tell anyone",
+    "chip 3: PHONE KAM · KISKI?: Tina is holding her phone up, live, and shushes Shruti",
+    "chip 4: ROUND OFF · KISKI?: Shruti reads the last chit and goes quiet",
+    "chip GUESS KARO: 3, 2, 1: Ruhi and Megha look at each other, then at Shruti",
+    "chip 4: SHRUTI KI!: Shruti is caught slipping the chit into her handbag, sweat drop",
+    "chip RESOLUTION: KAL SE: Megha asks the chai hisaab, Shruti says 37 rupees exactly, round off from tomorrow"
+  ],
+  "beats": "hook: dabba of chits, kiski hai? / setup: no names, guess / esc: Megha's samosa chit mid-samosa; Ruhi's gossip chit, begging to know whose; Tina's phone chit while live / turn: round off chit, guess 3-2-1, Shruti hides it in her bag / button: chai hisaab Rs 37 exactly, 'round off kal se' mirrors Megha's 'kal se lagu hai'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 4,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type quiz: the last 4 gang reels were day-in-life (12-14-a), countdown (12-14-b), door-arrivals (12-15-a) and sitcom (12-15-b); quiz has the best saves and shares per view of the plateau types (12-10-b). Bank idea 2026-12-13 (2027 resolution types-of, score 9) adapted to quiz since LEARNINGS says types-of has stopped climbing and ran 5 days ago: unsigned chits make it a guessing game. Lead Shruti (last reel led by Myra), in 8 of 9 shots; 4 characters, max 3 a shot. Each friend breaks a resolution only she would write (Megha samosa, Ruhi gossip, Tina phone), Shruti's own is the opposite of the budget queen. Human pass: every line answers the last (Naam toh nahi? / Guess karo; Samosa nahi / Kal se lagu; Gossip band / Bata do na; Phone kam / Chup, live hoon; chhupa kyun rahi ho / Saintees). Twist is a see-it: she slides the chit into her handbag with a sweat drop. Endings tried: (1) Shruti reads her chit aloud proudly and then rounds 37 up to 40, the gang cheers (flat); (2) Tanya adds a fifth chit 'sab time pe aayenge' (5th face, side joke); (3) kept: Shruti hides it, then 'Saintees. Round off kal se.' calls back Megha's 'kal se lagu hai' so the game closes on her. About 70 words in 9 shots, one silent 1.4 s guess shot, no ellipses, about 34 s."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.6,
+    "title": [
+      "2027 ke resolution",
+      "Kiski chit hai?"
+    ]
+  },
+  "caption": "Resolution likhna aasaan hai, ek din nibhana mushkil! Aapne har chit ka maalik pehle hi guess kar liya tha? Comment karo aapka 2027 resolution kitne din chalega. Tag your Shruti!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#newyearresolution",
+    "#kittypartyfun",
+    "#housie",
+    "#guessthis"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "hook": ["2027 ke resolution", "Kiski hai? Guess karo!"],
+      "chip": "RESOLUTION: KISKI?",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "turn": 0, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 720, "y": 1560, "s": 1.2 },
+        { "name": "Housie cage", "x": 240, "y": 1820, "s": 1.0 },
+        { "name": "Calendar page", "x": 860, "y": 1180, "s": 0.9 }
+      ],
+      "sfx": [
+        { "at": 0.2, "name": "cage", "vol": 0.3 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Saal ki aakhri kitty! Sab ke resolution aa gaye.", "say": "साल की आख़िरी किटी! सबके रेज़ोल्यूशन आ गए।", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "RESOLUTION: KISKI?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Megha", "x": 300, "y": 1730, "s": 2.0, "pose": "hold", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 950, "y": 1820, "s": 1.0 },
+        { "name": "Samosa plate", "x": 420, "y": 1840, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Megha", "text": "Naam toh nahi likha na?", "say": "नाम तो नहीं लिखा ना?", "beat": "setup", "gap": 0.05 },
+        { "who": "Shruti", "text": "Nahi. Guess karo!", "say": "नहीं। गेस करो!", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "1: SAMOSA BAND · KISKI?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Megha", "x": 790, "y": 1740, "s": 2.0, "pose": "hold", "turn": -0.5, "eyes": "side", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 820, "y": 1280, "s": 1.0, "at": 0.1 },
+        { "name": "Kitty pot", "x": 160, "y": 1830, "s": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 880, "y": 1000, "at": 1.2, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Is saal ek bhi samosa nahi.", "say": "इस साल एक भी समोसा नहीं।", "beat": "escalation", "gap": 0.3 },
+        { "who": "Megha", "text": "Woh kal se lagu hai, aaj toh kitty hai!", "say": "वो कल से लागू है, आज तो किटी है!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "2: GOSSIP BAND · KISKI?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o", "hop": true }
+      ],
+      "props": [
+        { "name": "Cutting chai", "x": 560, "y": 1840, "s": 1.0 },
+        { "name": "Kitty pot", "x": 160, "y": 1830, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Kisi ki baat aage nahi bataungi.", "say": "किसी की बात आगे नहीं बताऊँगी।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Haaw, kiski hai? Bata do, kisi ko nahi bataungi!", "say": "हाव, किसकी है? बता दो, किसी को नहीं बताऊँगी!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "3: PHONE KAM · KISKI?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Tina", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Ring light", "x": 960, "y": 1820, "s": 1.0, "at": 0.2 },
+        { "name": "Kitty pot", "x": 160, "y": 1830, "s": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "exclaim", "x": 860, "y": 980, "at": 1.0, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Kitty mein phone kam chalaungi.", "say": "किटी में फ़ोन कम चलाऊँगी।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Tina", "text": "Darling, shh! Main live hoon.", "say": "डार्लिंग, श्श! मैं लाइव हूँ।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "4: ROUND OFF · KISKI?",
+      "chipY": 600,
+      "music": false,
+      "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "turn": 0, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 880, "y": 1830, "s": 1.0 },
+        { "name": "Handbag", "x": 240, "y": 1830, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Aakhri. Hisaab mein round off karungi.", "say": "आख़िरी। हिसाब में राउंड ऑफ़ करूँगी।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "GUESS KARO: 3, 2, 1",
+      "chipY": 600,
+      "music": false,
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        { "name": "Megha", "x": 300, "y": 1730, "s": 2.0, "pose": "hold", "turn": 0.6, "eyes": "side", "mouth": "flat" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 560, "y": 1820, "s": 1.0 }
+      ],
+      "stickers": [
+        { "kind": "question", "x": 540, "y": 900, "at": 0.2, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.1, "name": "tick", "vol": 0.5 },
+        { "at": 0.55, "name": "tick", "vol": 0.5 },
+        { "at": 1.0, "name": "tick", "vol": 0.5 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "4: SHRUTI KI!",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1730, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "turn": -0.5, "eyes": "side", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Handbag", "x": 900, "y": 1600, "s": 1.1 },
+        { "name": "Housie ticket", "x": 560, "y": 1840, "s": 0.9 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 880, "y": 980, "at": 0.4, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "zip", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Arre, apni chit bag mein kyun chhupa rahi ho?", "say": "अरे, अपनी चिट बैग में क्यों छुपा रही हो?", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "RESOLUTION: KAL SE",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        { "name": "Megha", "x": 300, "y": 1730, "s": 2.0, "pose": "cup", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Cutting chai", "x": 560, "y": 1840, "s": 1.0 },
+        { "name": "Samosa plate", "x": 160, "y": 1840, "s": 0.9 }
+      ],
+      "sfx": [
+        { "at": 1.6, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Megha", "text": "Achha, chai ka hisaab? Kitna ek ka?", "say": "अच्छा, चाय का हिसाब? कितना एक का?", "beat": "button", "gap": 0.3 },
+        { "who": "Shruti", "text": "Saintees. Round off kal se.", "say": "सैंतीस। राउंड ऑफ़ कल से।", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
