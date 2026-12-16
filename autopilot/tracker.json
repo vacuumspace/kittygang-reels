@@ -22592,6 +22592,148 @@
       "yt_id": "7dh65XQIBMk",
       "yt_url": "https://youtube.com/shorts/7dh65XQIBMk",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-16-a",
+      "created": "2026-12-16",
+      "title": "Resolution chit: kiski hai?",
+      "format": "Quiz: Shruti reads the gang's anonymous 2027 resolution chits from the kitty dabba at the Housie table, a KISKI? chip on each so viewers guess before the owner gives herself away, and the last chit is the budget queen's own",
+      "hook": "2027 ke resolution Kiski hai? Guess karo!",
+      "cast": [
+        "Shruti",
+        "Megha",
+        "Ruhi",
+        "Tina"
+      ],
+      "caption": "Resolution likhna aasaan hai, ek din nibhana mushkil! Aapne har chit ka maalik pehle hi guess kar liya tha? Comment karo aapka 2027 resolution kitne din chalega. Tag your Shruti!",
+      "status": "queued",
+      "idea": "Last kitty of 2026: everyone dropped an unsigned 2027 resolution in the kitty dabba. Shruti reads them out one by one and each owner gets caught breaking hers on the spot (Megha's no-samosa chit while eating a samosa, Ruhi's no-gossip chit while begging to know whose it is, Tina's less-phone chit while she is live). The last chit says 'Hisaab mein round off karungi', Shruti tries to slip it into her own handbag, and when Megha asks the chai hisaab she says: 'Saintees. Round off kal se.'",
+      "beats": "hook: dabba of chits, kiski hai? / setup: no names, guess / esc: Megha's samosa chit mid-samosa; Ruhi's gossip chit, begging to know whose; Tina's phone chit while live / turn: round off chit, guess 3-2-1, Shruti hides it in her bag / button: chai hisaab Rs 37 exactly, 'round off kal se' mirrors Megha's 'kal se lagu hai'",
+      "experiment": {
+        "type": "quiz",
+        "hook": "Shruti at the Housie table shaking the steel kitty dabba full of folded chits: \"Saal ki aakhri kitty! Sab ke resolution aa gaye.\" with the banner \"2027 ke resolution / Kiski hai? Guess karo!\" and the chip RESOLUTION: KISKI?",
+        "variable": "a year-end resolution every viewer is writing this week as the quiz object (one chit per shot, the owner busted by her own action, a silent 3, 2, 1 guess beat before the last reveal) instead of found objects",
+        "hypothesis": "the khoya-paaya quiz (12-10-b) got 3 saves and 2 shares on 1624 views; resolutions are what every woman is joking about in the last two weeks of December, so this should beat it: skip under 34%, watched above 40% at about 35 s, 4+ shares and 5+ comments on 'Aapka resolution kitne din chalega?'"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Saal ki aakhri kitty! Sab ke resolution aa gaye.",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Naam toh nahi likha na?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Nahi. Guess karo!",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Is saal ek bhi samosa nahi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Woh kal se lagu hai, aaj toh kitty hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Kisi ki baat aage nahi bataungi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Haaw, kiski hai? Bata do, kisi ko nahi bataungi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Kitty mein phone kam chalaungi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Darling, shh! Main live hoon.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aakhri. Hisaab mein round off karungi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Arre, apni chit bag mein kyun chhupa rahi ho?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Achha, chai ka hisaab? Kitna ek ka?",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Saintees. Round off kal se.",
+          "beat": "button"
+        }
+      ],
+      "duration": 43.25,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 4,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type quiz: the last 4 gang reels were day-in-life (12-14-a), countdown (12-14-b), door-arrivals (12-15-a) and sitcom (12-15-b); quiz has the best saves and shares per view of the plateau types (12-10-b). Bank idea 2026-12-13 (2027 resolution types-of, score 9) adapted to quiz since LEARNINGS says types-of has stopped climbing and ran 5 days ago: unsigned chits make it a guessing game. Lead Shruti (last reel led by Myra), in 8 of 9 shots; 4 characters, max 3 a shot. Each friend breaks a resolution only she would write (Megha samosa, Ruhi gossip, Tina phone), Shruti's own is the opposite of the budget queen. Human pass: every line answers the last (Naam toh nahi? / Guess karo; Samosa nahi / Kal se lagu; Gossip band / Bata do na; Phone kam / Chup, live hoon; chhupa kyun rahi ho / Saintees). Twist is a see-it: she slides the chit into her handbag with a sweat drop. Endings tried: (1) Shruti reads her chit aloud proudly and then rounds 37 up to 40, the gang cheers (flat); (2) Tanya adds a fifth chit 'sab time pe aayenge' (5th face, side joke); (3) kept: Shruti hides it, then 'Saintees. Round off kal se.' calls back Megha's 'kal se lagu hai' so the game closes on her. About 70 words in 9 shots, one silent 1.4 s guess shot, no ellipses, about 34 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-16-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-16-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-16-a-board.jpg",
+      "queue_id": "85d4fad7-8d85-4972-a39b-dc075bf7e656",
+      "scheduled_ist": "2026-12-16 13:08",
+      "yt_id": "eEMMfa8a7Pw",
+      "yt_url": "https://youtube.com/shorts/eEMMfa8a7Pw",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
