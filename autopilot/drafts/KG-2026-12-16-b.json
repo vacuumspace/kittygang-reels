@@ -1,0 +1,269 @@
+{
+  "id": "KG-2026-12-16-b",
+  "title": "Bas ek number, bus aa rahi!",
+  "format": "Map journey: the school bus on the live bus tracker, cut against Ruhi at the Housie table needing one number; the bus dot jumps one stop closer on every call, and its last stop turns out to be the host's own gate",
+  "idea": "Afternoon kitty, 2:20. Ruhi needs only 27 for Full House, but her son's school bus reaches the stop at 2:30. Tanya calls slowly, sips chai, the bus tracker jumps a stop every call, Myra offers to fetch the boy. At 2:29, 27 comes, Ruhi grabs her keys to run, and Tanya calmly says the bus stops at her gate too. 'Teen saal se?' 'Tum kabhi poori kitty ruki ho?' Ruhi waves down from the window: 'Beta, upar aa ja! Ek game aur!'",
+  "logline": "Ruhi needs one Housie number before her son's school bus arrives, the bus gets a stop closer on every call, and when she finally wins and runs, Tanya tells her the bus has always stopped at Tanya's own gate.",
+  "game": "every number called is not hers while the bus dot jumps one stop closer",
+  "experiment": {
+    "type": "map-journey",
+    "hook": "Ruhi at the Housie table clutching her ticket, wall clock 2:20, banner 'Bas ek number... / aur school bus aa rahi!', chip RUHI: 1 NUMBER · BUS: 3 STOP, and her line 'Bas ek number! Sattais aaya toh Full House!'",
+    "variable": "a map journey where the moving dot is the school bus, not a friend on her way: a mother's daily race every viewer knows (Housie vs the 2:30 bus), with the map cut against the Housie table and a two-part chip (her number vs the bus stops) that moves every shot",
+    "hypothesis": "the two map reels with a real pain got 2718 and 2411 views at skip 34-36% but 0 shares; the school bus deadline is a mother's daily pain plus a host-knew-all-along twist, so skip under 33%, watched above 40% at about 34 s, and 3+ shares or comments on 'Comment BUS agar aap bhi Housie beech mein chhod ke bhaagti ho'"
+  },
+  "mute": [
+    "Banner: one number left, school bus coming; Ruhi grips her Housie ticket, wall clock 2:20, chip 1 NUMBER · BUS: 3 STOP",
+    "Tanya at the Housie cage asks what the tension is; Ruhi says the bus, she must be at the stop at 2:30",
+    "Map: the bus dot moves one stop closer, chip BUS: 2 STOP, clock 2:23; Ruhi begs Tanya to hurry",
+    "Tanya sips chai before calling 62; Ruhi does not have it, sweat drop",
+    "Myra offers to fetch Ruhi's son; Ruhi: he does not even know you",
+    "Map: bus dot one stop away, clock 2:27, chip BUS: 1 STOP; 86 is called, Ruhi says she is leaving",
+    "Ruhi standing with car keys; Tanya calls 27, Ruhi shouts Full House, chip FULL HOUSE · BUS: AA GAYI",
+    "Tanya points to the window, chip BUS STOP: TANYA KA GATE; Ruhi frozen with her keys",
+    "Ruhi: for three years? Tanya: you never stayed a whole kitty",
+    "Ruhi at the window waving down, sitting back with a new ticket, chip RUHI: EK GAME AUR · BUS: NEECHE"
+  ],
+  "beats": "hook: bas ek number, 27 for Full House / setup: the bus at 2:30 / esc: map 2 stops, Tanya sips chai then 62; Myra offers to fetch the son; map 1 stop, 86, Ruhi leaves / turn: 27, Full House, Tanya points out the bus stops at her gate / button: Ruhi waves down 'Beta, upar aa ja! Ek game aur!' flips the opening 'Bas ek number!'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 4,
+    "ending": 5,
+    "tight": 4,
+    "character": 4,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type map-journey: the last 4 gang reels were countdown (12-14-b), door-arrivals (12-15-a), sitcom (12-15-b) and quiz (12-16-a); map-journey has the best views of the non-door types (2718, 2411) and has not run since 12-05. Bank idea 2026-12-11 (school bus Housie, score 8) adapted: the bus tracker map carries the journey and the ending is simplified to one see-it reveal (the bus stop is the host's gate) instead of an empty room plus a second bus line. Lead Ruhi (last reel led by Shruti), in 9 of 10 shots; 3 characters, max 2 a shot. Human pass: every line answers the last (Toh tension kya? / Bus!; Jaldi bolo na / Pehle chai; Main le aaun? / Woh tumhe jaanta bhi nahi; Teen saal se? / Tum kabhi poori kitty ruki ho?). Real details: 2:30 bus, the bus tracker, chai before the call, same society. Endings tried: (1) the bus group pings 'bus 20 min late' as she runs (no flip, she just loses time); (2) Myra claims Full House on Ruhi's ticket while she is gone (needs reasoning); (3) kept: Tanya knew all along the bus stops at her gate, which pays off Ruhi always leaving early and lets the button flip 'Bas ek number!' into 'Ek game aur!'. About 78 words in 10 shots, one silenceBefore line alone in its shot, no ellipses in spoken lines, about 34 s."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.6,
+    "title": [
+      "Bas ek number...",
+      "aur bus aa rahi!"
+    ]
+  },
+  "caption": "Full House ek number door, aur school bus do stop door. Har mummy ki dopahar ki race! Comment BUS agar aap bhi Housie beech mein chhod ke bhaagti ho. Tag your Ruhi!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#housie",
+    "#momlife",
+    "#schoolbus",
+    "#kittypartyfun"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "hook": ["Bas ek number...", "aur school bus aa rahi!"],
+      "chip": "RUHI: 1 NUMBER · BUS: 3 STOP",
+      "chipY": 600,
+      "clock": { "h": 2, "m": 20 },
+      "camera": "push",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.15, "pose": "hold", "prop": "phone", "turn": 0, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 560, "y": 1300, "s": 1.3, "rot": -8 },
+        { "name": "Dabber marker", "x": 760, "y": 1820, "s": 1.0 },
+        { "name": "Cutting chai", "x": 300, "y": 1840, "s": 1.0 }
+      ],
+      "sfx": [
+        { "at": 0.2, "name": "cage", "vol": 0.3 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Bas ek number! Sattais aaya toh Full House!", "say": "बस एक नंबर! सत्ताईस आया तो फुल हाउस!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "RUHI: 1 NUMBER · BUS: 3 STOP",
+      "chipY": 600,
+      "clock": { "h": 2, "m": 21 },
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": 0.6, "eyes": "half", "mouth": "smile" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Housie cage", "x": 180, "y": 1830, "s": 1.1 },
+        { "name": "Cutting chai", "x": 540, "y": 1840, "s": 1.0 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Toh tension kya hai?", "say": "तो टेंशन क्या है?", "beat": "setup", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Bus! Dhai baje stop pe hona hai.", "say": "बस! ढाई बजे स्टॉप पे होना है।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "map",
+      "from": [220, 560],
+      "to": [480, 900],
+      "chip": "BUS: 2 STOP · 2:23",
+      "chipY": 760,
+      "props": [
+        { "name": "Apartment building", "x": 820, "y": 1500, "s": 1.1 },
+        { "name": "Tree", "x": 380, "y": 1100, "s": 1 },
+        { "name": "Tree", "x": 640, "y": 860, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.1, "name": "tick", "vol": 0.3 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Do stop! Tanya, jaldi bolo na!", "say": "दो स्टॉप! तान्या, जल्दी बोलो ना!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "RUHI: 1 NUMBER · BUS: 2 STOP",
+      "chipY": 600,
+      "clock": { "h": 2, "m": 24 },
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "cup", "turn": 0.6, "eyes": "half", "mouth": "smile" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.6, "eyes": "side", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie ball", "x": 420, "y": 1320, "s": 1.0, "at": 1.2 },
+        { "name": "Housie cage", "x": 180, "y": 1830, "s": 1.1 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 880, "y": 1000, "at": 1.6, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.2, "name": "slurp", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Pehle chai. Haan, baasath.", "say": "पहले चाय। हाँ, बासठ।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Nahi hai! Haaye!", "say": "नहीं है! हाय!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "RUHI: 1 NUMBER · BUS: 2 STOP",
+      "chipY": 600,
+      "clock": { "h": 2, "m": 25 },
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 1.9, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 420, "y": 1840, "s": 1.0 },
+        { "name": "Samosa plate", "x": 640, "y": 1850, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Main le aaun tumhare bete ko?", "say": "मैं ले आऊँ तुम्हारे बेटे को?", "beat": "escalation", "gap": 0.1 },
+        { "who": "Ruhi", "text": "Woh tumhe jaanta bhi nahi, Myra!", "say": "वो तुम्हें जानता भी नहीं, मायरा!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "map",
+      "from": [480, 900],
+      "to": [760, 1300],
+      "chip": "BUS: 1 STOP · 2:27",
+      "chipY": 760,
+      "camera": "punch",
+      "props": [
+        { "name": "Apartment building", "x": 820, "y": 1500, "s": 1.1 },
+        { "name": "Street lamp", "x": 560, "y": 1180, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.1, "name": "heartbeat", "vol": 0.35 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Chhiyaasi.", "say": "छियासी।", "beat": "escalation", "gap": 0.1 },
+        { "who": "Ruhi", "text": "Bas! Main chali!", "say": "बस! मैं चली!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "RUHI: FULL HOUSE · BUS: AA GAYI",
+      "chipY": 600,
+      "clock": { "h": 2, "m": 29 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "keys", "turn": -0.6, "eyes": "laugh", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Ball 27", "x": 420, "y": 1320, "s": 1.1, "at": 0.4 },
+        { "name": "Housie cage", "x": 180, "y": 1830, "s": 1.1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Ruko! Sattais!", "say": "रुको! सत्ताईस!", "beat": "turn", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Full House! Ab bhaagna padega!", "say": "फुल हाउस! अब भागना पड़ेगा!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "BUS STOP: TANYA KA GATE",
+      "chipY": 600,
+      "clock": { "h": 2, "m": 30 },
+      "music": false,
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "keys", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "stickers": [
+        { "kind": "exclaim", "x": 860, "y": 980, "at": 0.8, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Bus toh mere gate pe bhi rukti hai.", "say": "बस तो मेरे गेट पे भी रुकती है।", "beat": "turn", "silenceBefore": true, "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "BUS STOP: TANYA KA GATE",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.05, "pose": "hold", "prop": "keys", "turn": 0.6, "eyes": "side", "mouth": "o" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.0, "pose": "cup", "turn": -0.6, "eyes": "half", "mouth": "smile" }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Teen saal se?", "say": "तीन साल से?", "beat": "turn", "gap": 0.3 },
+        { "who": "Tanya", "text": "Haan. Tum kabhi poori kitty ruki ho?", "say": "हाँ। तुम कभी पूरी किटी रुकी हो?", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "RUHI: EK GAME AUR · BUS: NEECHE",
+      "chipY": 600,
+      "clock": { "h": 2, "m": 31 },
+      "camera": "still",
+      "chars": [
+        { "name": "Ruhi", "x": 540, "y": 1740, "s": 2.15, "pose": "wave", "turn": 0.4, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 760, "y": 1830, "s": 1.0 },
+        { "name": "Cutting chai", "x": 300, "y": 1840, "s": 1.0 }
+      ],
+      "sfx": [
+        { "at": 1.6, "name": "laughv", "vol": 0.35 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Beta, upar aa ja! Ek game aur!", "say": "बेटा, ऊपर आ जा! एक गेम और!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
