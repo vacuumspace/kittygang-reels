@@ -1,87 +1,6 @@
 {
- "updated": "2026-12-17T15:55:56.009Z",
+ "updated": "2026-12-17T22:22:30.605Z",
  "days": [
-  {
-   "date": "2026-12-17",
-   "day": "Thu, 17 Dec",
-   "times": [
-    "12:30 AM",
-    "12 PM",
-    "3 PM",
-    "4 PM",
-    "7 PM",
-    "9 PM",
-    "11 PM"
-   ],
-   "theme": {
-    "id": "jinglelights",
-    "name": "Jingle Lights",
-    "pack": "themes/jinglelights/v1",
-    "sounds": "sounds/jinglelights/v2",
-    "colors": {
-     "accent": "#D6334F",
-     "accentDeep": "#8A1A30",
-     "gameInk": "#FFFFFF"
-    },
-    "reactions": [
-     "fire",
-     "crazy",
-     "ghost",
-     "crying",
-     "love"
-    ],
-    "ticketGroups": [
-     {
-      "name": "Fairy Lights",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Star",
-      "points": 50,
-      "numbers": 5
-     },
-     {
-      "name": "Bell",
-      "points": 50,
-      "numbers": 3
-     },
-     {
-      "name": "Candy Cane",
-      "points": 50,
-      "numbers": 3
-     }
-    ],
-    "art": {
-     "home": [
-      "gh_9",
-      "gh_10",
-      "gh_0",
-      "gh_1",
-      "gh_2",
-      "gh_3",
-      "gh_4",
-      "gh_5",
-      "gh_6",
-      "gh_7",
-      "gh_8"
-     ],
-     "housie": [
-      "gs_1",
-      "gs_2",
-      "gs_0"
-     ],
-     "mascotBall": [
-      "sc_0",
-      "sc_1"
-     ],
-     "particles": [
-      "gh_11",
-      "fx_8"
-     ]
-    }
-   }
-  },
   {
    "date": "2026-12-18",
    "day": "Fri, 18 Dec",
@@ -94,11 +13,85 @@
     "9 PM",
     "11 PM"
    ],
-   "theme": null
+   "theme": {
+    "id": "ninetiesyaadein",
+    "name": "90s Ki Yaadein",
+    "pack": "themes/ninetiesyaadein/v1",
+    "sounds": "sounds/ninetiesyaadein/v2",
+    "colors": {
+     "accent": "#1E8C8C",
+     "accentDeep": "#0F5E62",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Cassette",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Chitrahaar",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Rasna",
+      "points": 50,
+      "numbers": 3
+     },
+     {
+      "name": "Pager",
+      "points": 50,
+      "numbers": 4
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_1",
+      "gh_2",
+      "gh_0"
+     ],
+     "housie": [
+      "gs_0",
+      "gs_1"
+     ],
+     "mascotBall": [
+      "sc_1",
+      "sc_0"
+     ],
+     "particles": [
+      "gh_3",
+      "gh_4",
+      "gh_5",
+      "gh_6"
+     ]
+    }
+   }
   },
   {
    "date": "2026-12-19",
    "day": "Sat, 19 Dec",
+   "times": [
+    "12:30 AM",
+    "12 PM",
+    "3 PM",
+    "4 PM",
+    "7 PM",
+    "9 PM",
+    "11 PM"
+   ],
+   "theme": null
+  },
+  {
+   "date": "2026-12-20",
+   "day": "Sun, 20 Dec",
    "times": [
     "12:30 AM",
     "12 PM",
