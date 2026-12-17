@@ -22970,6 +22970,169 @@
       "yt_id": "jiwUmyQl8Yw",
       "yt_url": "https://youtube.com/shorts/jiwUmyQl8Yw",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-17-a",
+      "created": "2026-12-17",
+      "title": "Japan ramen, do minute wala!",
+      "format": "News bulletin: Christmas around the world kitty at Tanya's, Tina reports live with a dabber mic on whose dish is really videshi",
+      "hook": "",
+      "cast": [
+        "Tina",
+        "Tanya",
+        "Shruti",
+        "Megha"
+      ],
+      "caption": "Christmas around the world kitty: Italy ka gaajar halwa, France ka dhokla, aur host ka Japan ramen do minute wala. Aapki kitty mein sabse fake videshi dish kiski thi? Comment karo, aur tag your Tanya!",
+      "status": "queued",
+      "idea": "Tanya hosts a Christmas around the world kitty: every dish must be videshi or Rs 100 fine. Tina reports live and busts Shruti's Italian pudding (gajar halwa) and Megha's French sponge cake (dhokla), then lifts the host's own lid: 2 minute noodles labelled Japan Ramen, and the host pays the double fine.",
+      "beats": "hook: Tina live, 'sab videshi khaana', Tanya's Rs 100 fine rule / esc: Shruti's gajar halwa as Italian pudding (fined); Megha's dhokla as French sponge cake (busted by Tina, Paris gayi hun) / turn: Tanya boasts the rule, Tina asks for the host's dish: Japan Ramen is 2 minute noodles / button: host fine double, 'Breaking news! Sabse bada fine, host ka!' and Tanya flips her own rule: 'Agli kitty, sab desi.'",
+      "experiment": {
+        "type": "news-bulletin",
+        "hook": "Tina holds a dabber like a mic beside a Christmas snack table, Tanya in red beside her, chip LIVE · FINE: Rs 0: 'Breaking news! Aaj sab videshi khaana!' / 'Desi laaya, toh sau rupaye fine!'",
+        "variable": "news-bulletin carrying the door-arrivals winning engine (a fine chip that climbs every shot, the host caught by her own rule) on a Christmas potluck every group runs; Tina, the friend who has really been abroad, as the reporter",
+        "hypothesis": "the last gang news-bulletin (KG-2026-12-13-b) had no fine; adding the climbing Rs chip and host-caught twist from the 9.5k-view door reels should bring skip under 30%, watched above 50% at about 38 s, and 3+ shares from the caption asking for the most fake videshi dish in your group"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Breaking news! Aaj sab videshi khaana!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Desi laaya, toh sau rupaye fine!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Shruti ji, yeh Italy?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Italian pudding hai. Gaajar wala.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Gaajar ka halwa hai! Sau rupaye.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Arre, Italy mein gaajar nahi hoti?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Megha, aur France?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "French sponge cake! Zero oil.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Darling, Paris gayi hun. Yeh dhokla hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Rule sabke liye same hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Toh host ki dish bhi dikhao?",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ramen hi toh hai! Do minute wala.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Host hai, toh fine double.",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Do sau, madam!",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Breaking news! Sabse bada fine, host ka!",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Agli kitty, sab desi.",
+          "beat": "button"
+        }
+      ],
+      "duration": 46.62,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 4,
+        "laughs": 5,
+        "twist": 5,
+        "ending": 4,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 56,
+        "notes": "Type news-bulletin: the last four gang reels were door-arrivals (12-15-a), sitcom (12-15-b), quiz (12-16-a) and map-journey (12-16-b), so door-arrivals is not allowed today; this borrows its engine (a fine every group charges, a Rs chip that climbs, the host caught by her own rule) inside a bulletin. Bank idea used: Christmas around the world potluck (score 9), adapted from door to live report. Lead Tina, the friend who has really been abroad, as the reporter (the last reel was Ruhi-led); 4 characters in all, max 2 a shot. Game played 3 times: ordinary (Shruti's gajar halwa as Italian pudding), ordinary (Megha's dhokla as French sponge cake), absurd (the host's 2 minute noodles as Japan Ramen). See-it twist: the host's pot with the chip naming it. Endings tried: (1) Tanya hides the pot in the kitchen, less clear; (2) everyone orders pizza, off-game; (3) kept: the double fine and Tanya flipping her opening rule into 'Agli kitty, sab desi.' Lines react to each other ('Sau rupaye.' / 'Italy mein gaajar nahi hoti?'; 'Rule sabke liye same hai' / 'Toh host ki dish bhi dikhao?'). Silent pot shot under 1.5 s, the silenceBefore line alone in its shot, no ellipses. About 85 spoken words, 10 shots, about 38 s. Kind humour: everyone cheats a little, nobody is mocked, the fine is play money for the kitty pot."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-17-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-17-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-17-a-board.jpg",
+      "queue_id": "f3e43a70-6148-4b99-b559-2b94e8289ce5",
+      "scheduled_ist": "2026-12-17 13:54",
+      "yt_id": "UPlGh_z7NS4",
+      "yt_url": "https://youtube.com/shorts/UPlGh_z7NS4",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
