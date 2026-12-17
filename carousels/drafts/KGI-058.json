@@ -1,0 +1,1632 @@
+{
+ "id": "KGI-058",
+ "n": 58,
+ "slug": "baarah-baje-ka-lota-new-year-countdown-pass-kitty-party-game",
+ "game": "Baarah Baje Ka Lota",
+ "tagline": "Zero pe lota? Aap bahar!",
+ "candidates": [
+  {
+   "game": "Baarah Baje Ka Lota (bank 2026-11-30)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 23,
+   "note": "pass the parcel every viewer played at school birthdays, timed to a New Year countdown (31 Dec is 14 days out). The lota stuck in a hand at ZERO and a lady freezing when the direction flips are visible fails; the bank's acting chits are dropped (acting payoffs flopped, LEARNINGS 2026-12-07), so zero simply means out"
+  },
+  {
+   "game": "Saal Ki Potli (bank 2026-12-13)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 3,
+    "fits": 5
+   },
+   "total": 20,
+   "note": "month-by-month pass-the-parcel is fun but close to Thand Ka Parcel (017) and Santa Ki Potli (054)"
+  },
+  {
+   "game": "Barah Angoor (bank 2026-12-12)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 3,
+    "easy": 4,
+    "fresh": 5,
+    "fits": 4
+   },
+   "total": 20,
+   "note": "eating fast on a bell is a choking worry and the under-the-table twist is hidden; better for the 31 Dec week itself"
+  },
+  {
+   "game": "2026 Ki Gallery (bank 2026-12-17)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 5,
+    "fits": 4
+   },
+   "total": 20,
+   "note": "the funny part is on a phone screen nobody on video can read"
+  },
+  {
+   "game": "Namaste Ghanti (bank 2026-12-17)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 3
+   },
+   "total": 18,
+   "note": "the fail is a bell sound (sound payoffs flop) and mixing a puja bell with Merry Christmas touches religion; dropped"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "k": "person",
+   "x": 140,
+   "y": 230,
+   "s": 0.9,
+   "color": "pink"
+  },
+  {
+   "k": "person",
+   "x": 340,
+   "y": 230,
+   "s": 0.9,
+   "color": "yel"
+  },
+  {
+   "k": "person",
+   "x": 740,
+   "y": 230,
+   "s": 0.9,
+   "color": "green"
+  },
+  {
+   "k": "person",
+   "x": 940,
+   "y": 230,
+   "s": 0.9,
+   "color": "blue"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(540 230) rotate(-10) scale(0.9)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+  },
+  {
+   "k": "arrow",
+   "x1": 400,
+   "y1": 120,
+   "x2": 470,
+   "y2": 170,
+   "color": "pink",
+   "w": 8
+  },
+  {
+   "k": "arrow",
+   "x1": 610,
+   "y1": 170,
+   "x2": 680,
+   "y2": 120,
+   "color": "pink",
+   "w": 8
+  },
+  {
+   "k": "text",
+   "x": 540,
+   "y": 70,
+   "text": "12... 3, 2, 1, ZERO!",
+   "size": 58,
+   "color": "white"
+  }
+ ],
+ "need": {
+  "kicker": "Kya chahiye",
+  "title": "Bas yeh 2 cheezein",
+  "body": "Thodi khulli jagah aur ek host jo ginti kare.",
+  "items": [
+   {
+    "label": "Steel ka lota",
+    "sub": "khaali, ek hi",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 120) rotate(0) scale(1.05)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Chhota inaam",
+    "sub": "jeetne wali ke liye",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 130) scale(1.1)\"><rect x=\"-70\" y=\"-40\" width=\"140\" height=\"100\" rx=\"6\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-62\" width=\"160\" height=\"30\" rx=\"6\" fill=\"#F06C98\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-12\" y=\"-62\" width=\"24\" height=\"122\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -62 Q-46 -110 -50 -74 Q-48 -56 0 -62 Q46 -110 50 -74 Q48 -56 0 -62\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Sab gol ghere mein khade",
+   "body": "Ladies gol ghera banayein, host bahar sofe pe baithe.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<ellipse cx=\"420\" cy=\"540\" rx=\"340\" ry=\"95\" fill=\"none\" stroke=\"#E85D8A\" stroke-width=\"6\" stroke-dasharray=\"18 14\"/>"
+    },
+    {
+     "k": "person",
+     "x": 260,
+     "y": 330,
+     "s": 0.8,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 420,
+     "y": 300,
+     "s": 0.8,
+     "color": "green"
+    },
+    {
+     "k": "person",
+     "x": 580,
+     "y": 330,
+     "s": 0.8,
+     "color": "blue"
+    },
+    {
+     "k": "person",
+     "x": 140,
+     "y": 470,
+     "s": 1,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 420,
+     "y": 500,
+     "s": 1,
+     "color": "#B48CD8"
+    },
+    {
+     "k": "person",
+     "x": 700,
+     "y": 470,
+     "s": 1,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 870,
+     "y": 420,
+     "s": 0.9,
+     "color": "green",
+     "label": "Host"
+    },
+    {
+     "k": "text",
+     "x": 420,
+     "y": 740,
+     "text": "8 se 20 ladies",
+     "size": 44,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "title": "Lota ghumao, host ulta gine",
+   "body": "Lota haath se haath daayein jaaye. Host 12 se ulta gine.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 200,
+     "y": 520,
+     "s": 1.3,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 720,
+     "y": 520,
+     "s": 1.3,
+     "color": "blue"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(460 400) rotate(10) scale(0.9)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 330,
+     "y1": 300,
+     "x2": 600,
+     "y2": 300,
+     "color": "pink",
+     "w": 10
+    },
+    {
+     "k": "text",
+     "x": 480,
+     "y": 130,
+     "text": "12, 11, 10, 9...",
+     "size": 72,
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "title": "Zero pe lota? Aap bahar!",
+   "body": "Zero pe jiske haath lota, woh game se bahar.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 300,
+     "y": 520,
+     "s": 1.3,
+     "color": "blue"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(450 470) rotate(0) scale(0.8)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "hand",
+     "x": 430,
+     "y": 530,
+     "s": 0.8,
+     "rot": 0
+    },
+    {
+     "k": "text",
+     "x": 700,
+     "y": 260,
+     "text": "ZERO!",
+     "size": 110,
+     "color": "pink"
+    },
+    {
+     "k": "cross",
+     "x": 720,
+     "y": 450,
+     "s": 1.3
+    },
+    {
+     "k": "text",
+     "x": 720,
+     "y": 600,
+     "text": "BAHAR",
+     "size": 56,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "title": "Happy New Year? Ulta ghumao!",
+   "body": "Host beech mein Happy New Year bole, lota ulti taraf.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 200,
+     "y": 520,
+     "s": 1.3,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 720,
+     "y": 520,
+     "s": 1.3,
+     "color": "green"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(850 470) rotate(0) scale(0.7)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M330 330 L590 330\" stroke=\"#9AA0A8\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M560 305 L595 330 L560 355\" stroke=\"#9AA0A8\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M420 290 L500 370 M500 290 L420 370\" stroke=\"#D84A4A\" stroke-width=\"10\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "arrow",
+     "x1": 600,
+     "y1": 430,
+     "x2": 330,
+     "y2": 430,
+     "color": "pink",
+     "w": 12
+    },
+    {
+     "k": "text",
+     "x": 465,
+     "y": 140,
+     "text": "HAPPY NEW YEAR!",
+     "size": 72,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 465,
+     "y": 510,
+     "text": "ULTA",
+     "size": 48,
+     "color": "pink"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Aakhri bachi lady jeeti",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Zero pe lota haath mein?",
+     "Game se bahar."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Happy New Year pe galat taraf?",
+     "Woh bhi bahar."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Lota gira ya phenka?",
+     "Seedha bahar."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Sabse aakhir tak bachi?",
+     "2027 ki pehli rani!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Sirf ulte haath se pass karo,",
+    "seedha haath peeche."
+   ],
+   [
+    "Lota mein aadha paani bharo,",
+    "chhalka toh bahar."
+   ],
+   [
+    "Host ginti tez dheere kare,",
+    "kabhi 5 se bhi shuru kare."
+   ]
+  ],
+  "tip": "Steel ka khaali lota lo, girne pe toote nahi."
+ },
+ "comment_hint": "kaun bahar?",
+ "caption": "12, 11, 10... 3, 2, 1, ZERO! Aur lota abhi bhi Avika ke haath mein! Naye saal ki kitty ka sabse aasan game. Aapki kitty mein sabse pehle kaun bahar hogi? Ek naam likho!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#newyearkitty",
+  "#baarahbajekalota"
+ ],
+ "web": {
+  "title": "Baarah Baje Ka Lota: New Year Countdown Kitty Party Game",
+  "description": "Baarah Baje Ka Lota is a New Year kitty party game: pass a steel lota while the host counts down from 12. Rules, the Happy New Year twist, tips and FAQ.",
+  "intro": "Baarah Baje Ka Lota is a New Year countdown passing game for a kitty party: the ladies stand in a circle and pass a steel lota hand to hand while the host counts down from 12 to zero like the clock at midnight, and whoever holds the lota at zero is out. The last lady left in the circle wins. The twist: the host can shout \"Happy New Year!\" at any number, and the lota must instantly change direction; anyone who passes it the wrong way is out too. It is pass the parcel from school birthdays, made for the last kitty of the year or a New Year kitty.",
+  "players": "8 to 20",
+  "time": "10 to 15 minutes",
+  "materials": [
+   "One empty steel lota (or any unbreakable steel glass or small dabba)",
+   "A small prize for the winner",
+   "Some open space for a circle, or chairs placed in a circle",
+   "One host who counts out loud (no phone or music needed)"
+  ],
+  "steps": [
+   "All the ladies stand in a circle, close enough to hand the lota to the next lady. The host sits outside the circle on the sofa.",
+   "The host gives the lota to any lady. She passes it to the lady on her right, and it keeps going round the circle hand to hand.",
+   "As soon as the lota starts moving, the host counts down out loud from 12: \"12, 11, 10...\" at any speed she likes, fast or slow.",
+   "When the host says \"Zero!\", the lady holding the lota is out and sits down. The host starts a new countdown from 12 with the lota where it is.",
+   "Twist: at any number, the host can shout \"Happy New Year!\". From that moment the lota must go the other way round the circle. Anyone who passes it in the old direction is out.",
+   "Keep playing until only one lady is left. She is the first queen of the new year and takes the prize."
+  ],
+  "rules": [
+   "Pass the lota hand to hand. Throwing it is not allowed.",
+   "Whoever holds the lota at \"Zero!\" is out.",
+   "After \"Happy New Year!\", passing in the old direction means you are out.",
+   "If the lota falls, the lady who dropped it is out.",
+   "When only 2 ladies are left, they pass it back and forth; the one without the lota at zero wins."
+  ],
+  "variations": [
+   "Ulta haath: everyone passes only with her weaker hand and keeps the other hand behind her back.",
+   "Paani wala lota: fill the lota half with water; anyone who spills a drop is out (play this one on a floor that can get wet).",
+   "Surprise countdown: the host sometimes starts from 5 or 20 instead of 12, so nobody can relax.",
+   "Seated version: everyone sits on chairs in a circle, which suits older ladies and big groups."
+  ],
+  "tips": [
+   "Use an empty steel lota so nothing breaks or spills if it falls.",
+   "The host should change speed a lot: slow, slow, then 3-2-1-zero very fast. That is where the screams come from.",
+   "Ladies who are out can sit and count along loudly, which makes the room feel like a real New Year countdown.",
+   "Keep the prize simple, like a 2027 diary, a small mithai box or a fancy lota.",
+   "Play it just before dinner: it takes 10 minutes and gets everyone on their feet."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Baarah Baje Ka Lota?",
+    "a": "It works best with 8 to 20 ladies in one circle plus one host who counts. With more than 20, make two circles and let the two winners play a final."
+   },
+   {
+    "q": "What do you need to play Baarah Baje Ka Lota?",
+    "a": "Only one empty steel lota and a small prize. No music, no chits, no phone: the host simply counts down out loud."
+   },
+   {
+    "q": "Is Baarah Baje Ka Lota a good New Year kitty party game?",
+    "a": "Yes. The 12 to zero countdown and the \"Happy New Year!\" shout make it feel like midnight on 31 December, so it suits the last kitty of December or the first kitty of January."
+   },
+   {
+    "q": "Can older ladies play Baarah Baje Ka Lota?",
+    "a": "Yes. Nobody runs and the lota is light. Play the seated version on chairs in a circle if anyone prefers to sit."
+   },
+   {
+    "q": "How long does Baarah Baje Ka Lota take?",
+    "a": "Each countdown takes about 10 to 20 seconds and one lady goes out each time, so a group of 15 finishes in about 10 to 15 minutes."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Baarah Baje Ka Lota",
+  "gameSay": "बारह बजे का लोटा",
+  "logline": "Tanya explains Baarah Baje Ka Lota step by step while the gang plays it: a circle, one steel lota passed hand to hand, the host counts down from 12, whoever holds it at zero is out, and \"Happy New Year!\" flips the direction.",
+  "experiment": {
+   "hook": "question hook about a picture the viewer can see (like 041, 043, 052, 057): \"kal kitty mein lota itni tezi se kyun ghoom raha tha?\"",
+   "variable": "tension: a live countdown on screen (12... 3, 2, 1, ZERO!) in both action shots, so the viewer waits for the number to hit zero, with a New Year tie-in 14 days out and a childhood pass the parcel memory, instead of a throwing game (057) or a Housie (056)",
+   "hypothesis": "a countdown makes people stay to see who is caught at zero, so watched % goes up vs 055 to 057, and \"sabse pehle kaun bahar hogi?\" pulls one-name comments"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Myra",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Tanya",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Myra",
+      "text": "Kal kitty mein lota itni tezi se kyun ghoom raha tha?",
+      "say": "कल किटी में लोटा इतनी तेज़ी से क्यों घूम रहा था?"
+     },
+     {
+      "who": "Tanya",
+      "text": "Baarah Baje Ka Lota khel rahe the! Main step by step batati hun.",
+      "say": "बारह बजे का लोटा खेल रहे थे! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Ek lota, ek inaam"
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       400,
+       1300,
+       300,
+       230
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.2
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       640,
+       1340,
+       220,
+       180
+      ],
+      "at": 1.1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.35,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.2,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Bas ek steel ka lota aur ek chhota inaam.",
+      "say": "बस एक स्टील का लोटा और एक छोटा इनाम।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Sab gol ghere mein khade"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 160,
+        "y": 175,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 95) rotate(0) scale(0.95)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       380,
+       1420,
+       150,
+       160
+      ],
+      "at": 1.2
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Shruti",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Avika",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.3,
+      "name": "pop",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Sab ladies gol ghere mein khadi hoti hain.",
+      "say": "सब लेडीज़ गोल घेरे में खड़ी होती हें।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Lota ghumao, host ulta gine"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 160,
+        "y": 175,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 95) rotate(0) scale(0.95)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       380,
+       1420,
+       150,
+       160
+      ],
+      "grab": {
+       "who": "Shruti",
+       "at": 0.5
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.8,
+       "pose": "talkR",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Shruti",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "poseAt": {
+       "at": 0.3,
+       "pose": "wave",
+       "mouth": "laugh"
+      }
+     },
+     {
+      "name": "Avika",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "o"
+     }
+    ],
+    "pops": [
+     {
+      "text": "12...",
+      "x": 540,
+      "y": 1000,
+      "at": 1,
+      "color": "pink"
+     },
+     {
+      "text": "11...",
+      "x": 540,
+      "y": 1000,
+      "at": 1.8,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "whoosh",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Lota haath se haath ghoome, host baarah se ulta gine.",
+      "say": "लोटा हाथ से हाथ घूमे, होस्ट बारह से उल्टा गिने।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Zero pe lota? Aap bahar!"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 160,
+        "y": 175,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 95) rotate(0) scale(0.95)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       380,
+       1420,
+       150,
+       160
+      ],
+      "grab": {
+       "who": "Shruti",
+       "at": 0,
+       "dur": 0.01
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Shruti",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "wave",
+      "mouth": "smirk"
+     },
+     {
+      "name": "Avika",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "o"
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Zero pe jiske haath mein lota ho, woh game se bahar.",
+      "say": "ज़ीरो पे जिसके हाथ में लोटा हो, वो गेम से बाहर।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 160,
+        "y": 175,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 95) rotate(0) scale(0.95)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       318,
+       1160,
+       124,
+       132
+      ],
+      "grab": {
+       "who": "Avika",
+       "at": 1,
+       "dur": 0.35
+      },
+      "ring": {
+       "at": 1.9
+      }
+     }
+    ],
+    "focus": {
+     "x": 620,
+     "y": 1300,
+     "z": 1.2,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": [
+       {
+        "at": 0.2,
+        "pose": "talkR",
+        "mouth": "o"
+       },
+       {
+        "at": 1.8,
+        "pose": "clapR",
+        "mouth": "laugh",
+        "eyes": "laugh"
+       }
+      ]
+     },
+     {
+      "name": "Shruti",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "wave",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.1,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Avika",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "smirk",
+      "poseAt": [
+       {
+        "at": 0.9,
+        "pose": "wave",
+        "mouth": "o"
+       },
+       {
+        "at": 1.9,
+        "mouth": "o",
+        "eyes": "half"
+       }
+      ]
+     }
+    ],
+    "pops": [
+     {
+      "text": "3!",
+      "x": 540,
+      "y": 980,
+      "at": 0.2,
+      "color": "pink"
+     },
+     {
+      "text": "2!",
+      "x": 540,
+      "y": 980,
+      "at": 0.7,
+      "color": "pink"
+     },
+     {
+      "text": "1!",
+      "x": 540,
+      "y": 980,
+      "at": 1.2,
+      "color": "pink"
+     },
+     {
+      "text": "ZERO!",
+      "x": 540,
+      "y": 980,
+      "at": 1.7,
+      "color": "pink"
+     },
+     {
+      "text": "BAHAR!",
+      "x": 860,
+      "y": 1060,
+      "at": 2,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 700,
+      "y": 1080,
+      "at": 2
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1,
+      "name": "whoosh",
+      "vol": 0.45
+     },
+     {
+      "at": 1.7,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 2,
+      "name": "waah",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Happy New Year? Ulta ghumao!"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 360,
+        "y": 160,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M320 110 Q180 10 50 100\" stroke=\"#E85D8A\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M30 70 L50 112 L92 96\" stroke=\"#E85D8A\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>"
+       }
+      ],
+      "box": [
+       370,
+       1180,
+       340,
+       150
+      ],
+      "at": 0.8
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 160,
+        "y": 175,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 95) rotate(0) scale(0.95)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       888,
+       1160,
+       124,
+       132
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.4,
+       "pose": "cheer",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Shruti",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "smirk"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "wave",
+      "mouth": "smirk",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 0.6
+     }
+    ],
+    "pops": [
+     {
+      "text": "Happy New Year!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.5,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "chimes",
+      "vol": 0.45
+     },
+     {
+      "at": 0.8,
+      "name": "whoosh",
+      "vol": 0.35
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Host Happy New Year bole, toh lota ulta ghoomega.",
+      "say": "होस्ट हैप्पी न्यू ईयर बोले, तो लोटा उल्टा घूमेगा।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 160,
+        "y": 175,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 95) rotate(0) scale(0.95)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       888,
+       1160,
+       124,
+       132
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01
+      },
+      "ring": {
+       "at": 1.8
+      }
+     }
+    ],
+    "focus": {
+     "x": 760,
+     "y": 1300,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": [
+       {
+        "at": 0.2,
+        "pose": "cheer",
+        "mouth": "laugh"
+       },
+       {
+        "at": 1.6,
+        "pose": "clapR",
+        "mouth": "laugh",
+        "eyes": "laugh"
+       }
+      ]
+     },
+     {
+      "name": "Shruti",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.9,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "wave",
+      "mouth": "smirk",
+      "poseAt": [
+       {
+        "at": 0.5,
+        "mouth": "o",
+        "eyes": "open"
+       },
+       {
+        "at": 1.9,
+        "mouth": "o",
+        "eyes": "half"
+       }
+      ]
+     }
+    ],
+    "pops": [
+     {
+      "text": "Happy New Year!",
+      "x": 540,
+      "y": 980,
+      "at": 0.2,
+      "color": "green"
+     },
+     {
+      "text": "2... 1...",
+      "x": 540,
+      "y": 1080,
+      "at": 0.9,
+      "color": "pink"
+     },
+     {
+      "text": "ZERO!",
+      "x": 540,
+      "y": 980,
+      "at": 1.6,
+      "color": "pink"
+     },
+     {
+      "text": "BAHAR!",
+      "x": 860,
+      "y": 1060,
+      "at": 1.9,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 700,
+      "y": 1080,
+      "at": 1.9
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.2,
+      "name": "chimes",
+      "vol": 0.45
+     },
+     {
+      "at": 1.6,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 1.9,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 2.2,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Aakhri bachi lady jeeti"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 160,
+        "y": 175,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 95) rotate(0) scale(0.95)\"><path d=\"M-30 -62 L-24 -34 Q-74 -14 -70 30 Q-64 88 0 90 Q64 88 70 30 Q74 -14 24 -34 L30 -62 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M-66 40 Q0 58 66 40\" stroke=\"#9AA0A8\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"38\" ry=\"10\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-48 8 Q-44 -8 -26 -18\" stroke=\"#F4F1EA\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-50 50 Q-40 70 -20 76\" stroke=\"#F4F1EA\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       380,
+       1420,
+       150,
+       160
+      ],
+      "grab": {
+       "who": "Shruti",
+       "at": 0,
+       "dur": 0.01,
+       "pose": "cheer"
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "prop": "phone",
+      "eyes": "laugh",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Shruti",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "shrug",
+      "mouth": "flat",
+      "eyes": "half"
+     }
+    ],
+    "chip": "SHRUTI: 2027 KI PEHLI RANI",
+    "chipY": 640,
+    "confetti": 0.3,
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Jo lady aakhir tak bachi, wahi jeet gayi.",
+      "say": "जो लेडी आख़िर तक बची, वही जीत गई।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Myra",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Tanya",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Myra",
+      "text": "Mast hai! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "मस्त हे! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
