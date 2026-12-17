@@ -1,0 +1,674 @@
+{
+  "id": "KG-2026-12-17-a",
+  "title": "Japan ramen, do minute wala!",
+  "format": "News bulletin: Christmas around the world kitty at Tanya's, Tina reports live with a dabber mic on whose dish is really videshi",
+  "idea": "Tanya hosts a Christmas around the world kitty: every dish must be videshi or Rs 100 fine. Tina reports live and busts Shruti's Italian pudding (gajar halwa) and Megha's French sponge cake (dhokla), then lifts the host's own lid: 2 minute noodles labelled Japan Ramen, and the host pays the double fine.",
+  "logline": "At a Christmas kitty where desi food costs a Rs 100 fine, Tina busts every fake videshi dish live, and the host's own Japan Ramen turns out to be 2 minute noodles.",
+  "game": "every desi dish is passed off with a videshi name and busted live",
+  "experiment": {
+    "type": "news-bulletin",
+    "hook": "Tina holds a dabber like a mic beside a Christmas snack table, Tanya in red beside her, chip LIVE · FINE: Rs 0: 'Breaking news! Aaj sab videshi khaana!' / 'Desi laaya, toh sau rupaye fine!'",
+    "variable": "news-bulletin carrying the door-arrivals winning engine (a fine chip that climbs every shot, the host caught by her own rule) on a Christmas potluck every group runs; Tina, the friend who has really been abroad, as the reporter",
+    "hypothesis": "the last gang news-bulletin (KG-2026-12-13-b) had no fine; adding the climbing Rs chip and host-caught twist from the 9.5k-view door reels should bring skip under 30%, watched above 50% at about 38 s, and 3+ shares from the caption asking for the most fake videshi dish in your group"
+  },
+  "mute": [
+    "chip LIVE · FINE: Rs 0: Tina with a dabber mic at a Christmas kitty, caption says everything must be videshi or Rs 100 fine",
+    "chip ITALY?: Tina asks Shruti about her plate, Shruti calls it Italian pudding, gajar wala",
+    "chip FINE: Rs 100: Tanya says it is gajar ka halwa, Shruti protests",
+    "chip FRANCE?: Megha proudly calls her plate French sponge cake",
+    "chip FINE: Rs 200: Tina says she has been to Paris, this is dhokla; Megha sweats",
+    "chip FINE: Rs 200: Tanya boasts the rule is for everyone, Tina asks to see the host's dish",
+    "chip JAPAN RAMEN = 2 MINUTE NOODLES: Tina gapes at the host's pot",
+    "same chip: Tanya caught, insists ramen is just the 2 minute one",
+    "chip FINE: TANYA, Rs 200: Shruti and Megha make the host pay double",
+    "chip LIVE · FINE: Rs 400: Tina reports the biggest fine is the host's, Tanya says next kitty sab desi, flipping her opening rule"
+  ],
+  "beats": "hook: Tina live, 'sab videshi khaana', Tanya's Rs 100 fine rule / esc: Shruti's gajar halwa as Italian pudding (fined); Megha's dhokla as French sponge cake (busted by Tina, Paris gayi hun) / turn: Tanya boasts the rule, Tina asks for the host's dish: Japan Ramen is 2 minute noodles / button: host fine double, 'Breaking news! Sabse bada fine, host ka!' and Tanya flips her own rule: 'Agli kitty, sab desi.'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 4,
+    "laughs": 5,
+    "twist": 5,
+    "ending": 4,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type news-bulletin: the last four gang reels were door-arrivals (12-15-a), sitcom (12-15-b), quiz (12-16-a) and map-journey (12-16-b), so door-arrivals is not allowed today; this borrows its engine (a fine every group charges, a Rs chip that climbs, the host caught by her own rule) inside a bulletin. Bank idea used: Christmas around the world potluck (score 9), adapted from door to live report. Lead Tina, the friend who has really been abroad, as the reporter (the last reel was Ruhi-led); 4 characters in all, max 2 a shot. Game played 3 times: ordinary (Shruti's gajar halwa as Italian pudding), ordinary (Megha's dhokla as French sponge cake), absurd (the host's 2 minute noodles as Japan Ramen). See-it twist: the host's pot with the chip naming it. Endings tried: (1) Tanya hides the pot in the kitchen, less clear; (2) everyone orders pizza, off-game; (3) kept: the double fine and Tanya flipping her opening rule into 'Agli kitty, sab desi.' Lines react to each other ('Sau rupaye.' / 'Italy mein gaajar nahi hoti?'; 'Rule sabke liye same hai' / 'Toh host ki dish bhi dikhao?'). Silent pot shot under 1.5 s, the silenceBefore line alone in its shot, no ellipses. About 64 spoken words, 10 shots, about 38 s. Kind humour: everyone cheats a little, nobody is mocked, the fine is play money for the kitty pot."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.6,
+    "title": [
+      "Japan ramen?",
+      "Do minute wala!"
+    ]
+  },
+  "caption": "Christmas around the world kitty: Italy ka gaajar halwa, France ka dhokla, aur host ka Japan ramen do minute wala. Aapki kitty mein sabse fake videshi dish kiski thi? Comment karo, aur tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#christmaskitty",
+    "#christmasparty",
+    "#potluck",
+    "#kittypartygames"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "front": true,
+      "chip": "LIVE · FINE: Rs 0",
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "smirk",
+          "main": "#C8283C",
+          "mainSh": "#9E1E2E"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1
+        },
+        {
+          "name": "Dhokla",
+          "x": 470,
+          "y": 1500,
+          "s": 0.9
+        },
+        {
+          "name": "Thali",
+          "x": 650,
+          "y": 1500,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "sting",
+          "vol": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Breaking news! Aaj sab videshi khaana!",
+          "say": "ब्रेकिंग न्यूज़! आज सब विदेशी खाना!",
+          "beat": "hook",
+          "gap": 0.1
+        },
+        {
+          "who": "Tanya",
+          "text": "Desi laaya, toh sau rupaye fine!",
+          "say": "देसी लाया, तो सौ रुपये फ़ाइन!",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "front": true,
+      "chip": "ITALY? · FINE: Rs 0",
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Thali",
+          "x": 760,
+          "y": 1330,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Shruti ji, yeh Italy?",
+          "say": "श्रुति जी, ये इटली?",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Shruti",
+          "text": "Italian pudding hai. Gaajar wala.",
+          "say": "इटैलियन पुडिंग है। गाजर वाला।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "front": true,
+      "chip": "FINE: Rs 100",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#C8283C",
+          "mainSh": "#9E1E2E"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Thali",
+          "x": 760,
+          "y": 1330,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.6,
+          "name": "calc",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Gaajar ka halwa hai! Sau rupaye.",
+          "say": "गाजर का हलवा है! सौ रुपये।",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Shruti",
+          "text": "Arre, Italy mein gaajar nahi hoti?",
+          "say": "अरे, इटली में गाजर नहीं होती?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "front": true,
+      "chip": "FRANCE? · FINE: Rs 100",
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Megha",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Dhokla",
+          "x": 760,
+          "y": 1330,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Megha, aur France?",
+          "say": "मेघा, और फ़्रांस?",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Megha",
+          "text": "French sponge cake! Zero oil.",
+          "say": "फ़्रेंच स्पंज केक! ज़ीरो ऑयल।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "front": true,
+      "chip": "FINE: Rs 200",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Megha",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dhokla",
+          "x": 760,
+          "y": 1330,
+          "s": 0.9
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 860,
+          "y": 820,
+          "at": 0.5,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Darling, Paris gayi hun. Yeh dhokla hai.",
+          "say": "डार्लिंग, पेरिस गई हूँ। ये ढोकला है।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "front": true,
+      "chip": "FINE: Rs 200",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smirk",
+          "main": "#C8283C",
+          "mainSh": "#9E1E2E"
+        },
+        {
+          "name": "Tina",
+          "x": 790,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkL",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 870,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Pressure cooker",
+          "x": 560,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Rule sabke liye same hai.",
+          "say": "रूल सबके लिए सेम है।",
+          "beat": "turn",
+          "gap": 0.3
+        },
+        {
+          "who": "Tina",
+          "text": "Toh host ki dish bhi dikhao?",
+          "say": "तो होस्ट की डिश भी दिखाओ?",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "chip": "JAPAN RAMEN = 2 MINUTE NOODLES",
+      "music": false,
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Pressure cooker",
+          "x": 700,
+          "y": 1500,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 760,
+          "y": 900,
+          "at": 0.2,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "scratch",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "chip": "JAPAN RAMEN = 2 MINUTE NOODLES",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1750,
+          "s": 2.15,
+          "pose": "talkR",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "main": "#C8283C",
+          "mainSh": "#9E1E2E"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 760,
+          "y": 800,
+          "at": 0.3,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Ramen hi toh hai! Do minute wala.",
+          "say": "रामेन ही तो है! दो मिनट वाला।",
+          "beat": "turn",
+          "punch": true,
+          "silenceBefore": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "front": true,
+      "chip": "FINE: TANYA, Rs 200",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Megha",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "clapL",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Prize envelope",
+          "x": 540,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "calc",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Host hai, toh fine double.",
+          "say": "होस्ट है, तो फ़ाइन डबल।",
+          "beat": "button",
+          "gap": 0.05
+        },
+        {
+          "who": "Megha",
+          "text": "Do sau, madam!",
+          "say": "दो सौ, मैडम!",
+          "beat": "button"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "chipY": 600,
+      "front": true,
+      "chip": "LIVE · FINE: Rs 400",
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#C8283C",
+          "mainSh": "#9E1E2E"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1310,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1
+        },
+        {
+          "name": "Pressure cooker",
+          "x": 600,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.6,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Breaking news! Sabse bada fine, host ka!",
+          "say": "ब्रेकिंग न्यूज़! सबसे बड़ा फ़ाइन, होस्ट का!",
+          "beat": "button",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Agli kitty, sab desi.",
+          "say": "अगली किटी, सब देसी।",
+          "beat": "button"
+        }
+      ]
+    }
+  ]
+}
