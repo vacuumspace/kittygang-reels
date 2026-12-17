@@ -30027,6 +30027,101 @@
       "yt_id": "BmBjGpnZ6Ak",
       "yt_url": "https://youtube.com/shorts/BmBjGpnZ6Ak",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-058",
+      "n": 58,
+      "created": "2026-12-17",
+      "game": "Baarah Baje Ka Lota",
+      "tagline": "Zero pe lota? Aap bahar!",
+      "players": "8 to 20",
+      "time": "10 to 15 minutes",
+      "slug": "baarah-baje-ka-lota-new-year-countdown-pass-kitty-party-game",
+      "caption": "12, 11, 10... 3, 2, 1, ZERO! Aur lota abhi bhi Avika ke haath mein! Naye saal ki kitty ka sabse aasan game. Aapki kitty mein sabse pehle kaun bahar hogi? Ek naam likho!",
+      "status": "queued",
+      "slides": 9,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-058/s9.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/baarah-baje-ka-lota-new-year-countdown-pass-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/jinglelights/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (like 041, 043, 052, 057): \"kal kitty mein lota itni tezi se kyun ghoom raha tha?\"",
+        "variable": "tension: a live countdown on screen (12... 3, 2, 1, ZERO!) in both action shots, so the viewer waits for the number to hit zero, with a New Year tie-in 14 days out and a childhood pass the parcel memory, instead of a throwing game (057) or a Housie (056)",
+        "hypothesis": "a countdown makes people stay to see who is caught at zero, so watched % goes up vs 055 to 057, and \"sabse pehle kaun bahar hogi?\" pulls one-name comments"
+      },
+      "hook": "",
+      "duration": 47.04,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 58: Baarah Baje Ka Lota!"
+        },
+        {
+          "shot": 2,
+          "who": "Myra",
+          "line": "Kal kitty mein lota itni tezi se kyun ghoom raha tha?"
+        },
+        {
+          "shot": 2,
+          "who": "Tanya",
+          "line": "Baarah Baje Ka Lota khel rahe the! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Tanya",
+          "line": "Bas ek steel ka lota aur ek chhota inaam."
+        },
+        {
+          "shot": 4,
+          "who": "Tanya",
+          "line": "Sab ladies gol ghere mein khadi hoti hain."
+        },
+        {
+          "shot": 5,
+          "who": "Tanya",
+          "line": "Lota haath se haath ghoome, host baarah se ulta gine."
+        },
+        {
+          "shot": 6,
+          "who": "Tanya",
+          "line": "Zero pe jiske haath mein lota ho, woh game se bahar."
+        },
+        {
+          "shot": 8,
+          "who": "Tanya",
+          "line": "Host Happy New Year bole, toh lota ulta ghoomega."
+        },
+        {
+          "shot": 10,
+          "who": "Tanya",
+          "line": "Jo lady aakhir tak bachi, wahi jeet gayi."
+        },
+        {
+          "shot": 11,
+          "who": "Myra",
+          "line": "Mast hai! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-058-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-058-reel-r1-cover.jpg",
+      "queue_id": "09b50cd7-2757-4f39-9b01-da9b3d63fb86",
+      "scheduled_ist": "2026-12-20 11:21",
+      "yt_id": "D-WSCN0FvsE",
+      "yt_url": "https://youtube.com/shorts/D-WSCN0FvsE",
+      "yt_privacy": "private"
     }
   ],
   "research": [
