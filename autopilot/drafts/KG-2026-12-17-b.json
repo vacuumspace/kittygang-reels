@@ -1,0 +1,847 @@
+{
+  "id": "KG-2026-12-17-b",
+  "title": "Nayi member? Pehle interview!",
+  "format": "Door arrivals: Shruti interviews new girl Myra at the door on four real kitty rules, a RULES PASS chip that climbs every answer, and a twist where Myra's one question back catches the host Tanya's old udhaar",
+  "idea": "Shruti will not let Myra in until she answers the kitty rules (late fine, jaldi five, UPI hisaab, gossip). Myra gets all four right, even quoting Shruti's own line, then asks who still owes Rs 800 from last year, and it is Tanya. Shruti blocks Tanya at the door with the same words.",
+  "logline": "Shruti grills new girl Myra on four kitty rules before letting her in; Myra passes all four, then asks who still owes Rs 800 from last year, and it is the host Tanya.",
+  "game": "every rule Shruti throws at the new girl, Myra already knows better than the old members",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "Doorbell, Shruti blocks the door with her calculator while Myra stands on the mat: 'Nayi member? Pehle interview!' / 'Kitty ke liye interview?', chip RULES PASS: 0/4",
+    "variable": "door-arrivals with a PASS chip that climbs on rules every group really has (late fine, jaldi five, UPI hisaab, gossip) instead of a fine chip, and the host caught by an old udhaar (the udhaar door reel KG-2026-11-09-b had skip 26.5%)",
+    "hypothesis": "a new-member interview every group has done should keep skip under 28% and watched above 55% at about 42 s; the caption asking what your group asks new members should bring 4+ comments and 3+ shares tagging the strict friend"
+  },
+  "mute": [
+    "chip RULES PASS 0/4: Shruti with a calculator blocks Myra at the door; captions: new member, interview first; Myra is surprised",
+    "chip 0/4: late? Myra: Rs 100 fine",
+    "chip 1/4: wrong jaldi five claim? ticket cancel",
+    "chip 2/4: cash or UPI? UPI, no round off; a heart pops over Shruti",
+    "chip 3/4: Shruti beams, that is her line; gossip? Myra: at home I only say Housie happened",
+    "chip 4/4: Tanya slides in waving, all four right, come in; Myra holds up a finger, she has a question too",
+    "close on Myra, music stops: who still owes Rs 800 from last year?",
+    "chip UDHAAR Rs 800: Shruti and Myra turn to Tanya with her chai, sweat drop, she says the chai is getting cold",
+    "same door shot flipped: Tanya now in the doorway, Shruti blocks her with the calculator: old member? accounts first",
+    "chip UDHAAR Rs 0: Tanya drops an envelope in the kitty pot, everyone laughs"
+  ],
+  "beats": "hook: Shruti blocks Myra, nayi member pehle interview / setup: late aayi toh, sau rupaye fine / esc: jaldi five galat claim, ticket cancel; cash ya UPI, UPI round off nahi (Shruti's own line); gossip, ghar pe bas Housie hui / turn: 4/4, Tanya says andar aao, Myra asks who owes Rs 800 from last year; Tanya dodges with chai / button: Shruti blocks Tanya in the same door shot, purani member pehle hisaab",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type door-arrivals: the last four gang reels were sitcom (12-15-b), quiz (12-16-a), map-journey (12-16-b) and news-bulletin (12-17-a), and door, the winner, was last used on 12-15-a, so every 2nd reel holds. Bank idea used: the new member interview (score 8, added 2026-12-15), adapted from a sofa interview to the door kit that wins, with Myra (the new girl in the bible) instead of Zoya, and no January date so it stays fresh in the queue. Lead Shruti (the last reel was Tina-led). 3 characters, max 3 a shot. Game: ordinary (late fine), ordinary (jaldi five), then Myra quotes Shruti's own 'round off nahi' and the gossip answer 'ghar pe bas Housie hui' as the absurd third. Every line answers the last; Shruti softens from strict to proud (a real feeling). Endings tried: (1) Myra fails the gossip question, flat; (2) Tanya pays at once, no button; (3) kept: Shruti blocks Tanya in the same door framing with the same shape of line, a mirror of shot 1 that loops. Two-line shots under 8 words a line, the silenceBefore line alone in its shot. 77 spoken words, 10 shots, about 42 s. Kind humour: the joke is the rules and a forgotten udhaar between friends, not money trouble."
+  },
+  "cover": {
+    "shot": 6,
+    "at": 1,
+    "title": [
+      "Nayi member ka interview",
+      "Udhaar kiska baaki hai?"
+    ]
+  },
+  "caption": "Nayi member se saare rules poochhe, purani member se hisaab koi nahi poochhta. Aapke group mein naye member se kya poochte ho? Tag your Shruti!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#kittyrules",
+    "#housie",
+    "#newmember"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 5
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "RULES PASS: 0/4",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o",
+          "from": [
+            1150,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.4
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Nayi member? Pehle interview!",
+          "say": "नई मेंबर? पहले इंटरव्यू!",
+          "beat": "hook"
+        },
+        {
+          "who": "Myra",
+          "text": "Kitty ke liye interview?",
+          "say": "किटी के लिए इंटरव्यू?",
+          "beat": "hook",
+          "gap": 0.05
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 5
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "RULES PASS: 0/4",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.4,
+          "name": "ding",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Late aayi toh?",
+          "say": "लेट आई तो?",
+          "beat": "setup"
+        },
+        {
+          "who": "Myra",
+          "text": "Sau rupaye fine.",
+          "say": "सौ रुपये फ़ाइन।",
+          "beat": "setup",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 6
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "RULES PASS: 1/4",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.6,
+          "name": "ding",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Achha. Jaldi five galat claim kiya?",
+          "say": "अच्छा। जल्दी फ़ाइव ग़लत क्लेम किया?",
+          "beat": "escalation"
+        },
+        {
+          "who": "Myra",
+          "text": "Ticket cancel.",
+          "say": "टिकट कैंसल।",
+          "beat": "escalation",
+          "gap": 0.12
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 7
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "RULES PASS: 2/4",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "heart",
+          "x": 300,
+          "y": 900,
+          "at": 1.8,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.7,
+          "name": "ding",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Hisaab? Cash ya UPI?",
+          "say": "हिसाब? कैश या यूपीआई?",
+          "beat": "escalation"
+        },
+        {
+          "who": "Myra",
+          "text": "UPI. Aur round off nahi.",
+          "say": "यूपीआई। और राउंड ऑफ़ नहीं।",
+          "beat": "escalation",
+          "gap": 0.05
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 8
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "RULES PASS: 3/4",
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 2.6,
+          "name": "ding",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Arre, meri line! Aur kitty ki gossip?",
+          "say": "अरे, मेरी लाइन! और किटी की गॉसिप?",
+          "beat": "escalation"
+        },
+        {
+          "who": "Myra",
+          "text": "Ghar pe bas itna, Housie hui.",
+          "say": "घर पे बस इतना, हाउज़ी हुई।",
+          "beat": "escalation",
+          "punch": true,
+          "gap": 0.12
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 9
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "RULES PASS: 4/4",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 250,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Tanya",
+          "x": 560,
+          "y": 1660,
+          "s": 2,
+          "pose": "wave",
+          "turn": 0.5,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "from": [
+            -200,
+            1660
+          ],
+          "moveAt": 0,
+          "moveDur": 0.4
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "flat",
+          "prop": "phone"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "clap",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Chaaron sahi! Andar aao.",
+          "say": "चारों सही! अंदर आओ।",
+          "beat": "turn"
+        },
+        {
+          "who": "Myra",
+          "text": "Ek minute. Mera bhi ek sawaal hai.",
+          "say": "एक मिनट। मेरा भी एक सवाल है।",
+          "beat": "turn",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 9
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "MYRA KA SAWAAL",
+      "music": false,
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 640,
+          "y": 1600,
+          "s": 2.3,
+          "pose": "hold",
+          "turn": -0.3,
+          "eyes": "half",
+          "mouth": "smirk",
+          "prop": "phone"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.9,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Pichhle saal ka aath sau udhaar, kiska baaki hai?",
+          "say": "पिछले साल का आठ सौ उधार, किसका बाकी है?",
+          "beat": "turn",
+          "silenceBefore": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 10
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "UDHAAR: Rs 800",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 250,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "prop": "calc",
+          "turn": 0.7,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 560,
+          "y": 1660,
+          "s": 2,
+          "pose": "cup",
+          "turn": -0.4,
+          "eyes": "side",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hips",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 650,
+          "y": 1000,
+          "at": 0.6,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Haan Tanya, kiska?",
+          "say": "हाँ तान्या, किसका?",
+          "beat": "turn"
+        },
+        {
+          "who": "Tanya",
+          "text": "Arre, chai thandi ho rahi hai!",
+          "say": "अरे, चाय ठंडी हो रही है!",
+          "beat": "turn",
+          "gap": 0.12
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 10
+      },
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Indoor plant",
+          "x": 120,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "chip": "PURANI MEMBER: 0/1",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "cup",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 560,
+          "y": 1660,
+          "s": 2,
+          "pose": "laughs",
+          "turn": 0.4,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Purani member? Pehle hisaab!",
+          "say": "पुरानी मेंबर? पहले हिसाब!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "UDHAAR: Rs 0",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 11
+      },
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 240,
+          "y": 1730,
+          "s": 1.95,
+          "pose": "laughs",
+          "turn": 0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": 0,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Shruti",
+          "x": 840,
+          "y": 1730,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 540,
+          "y": 1850,
+          "s": 1.1
+        },
+        {
+          "name": "Prize envelope",
+          "x": 600,
+          "y": 1700,
+          "s": 0.8,
+          "at": 0.2
+        },
+        {
+          "name": "Cutting chai",
+          "x": 860,
+          "y": 1860,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
