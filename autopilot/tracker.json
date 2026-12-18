@@ -30717,6 +30717,106 @@
       "yt_id": "D-WSCN0FvsE",
       "yt_url": "https://youtube.com/shorts/D-WSCN0FvsE",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-059",
+      "n": 59,
+      "created": "2026-12-18",
+      "game": "Muffler Housie",
+      "tagline": "Pen latke, number kate!",
+      "players": "8 to 20",
+      "time": "15 minutes",
+      "slug": "muffler-housie-dangling-pen-winter-tambola-kitty-party-game",
+      "caption": "Muffler se latakta pen, aur usi se number kaatna hai! Sardi ki kitty ka naya Housie. Aapki kitty mein sabse pehle kiska pen chookega? Ek naam likho!",
+      "status": "queued",
+      "slides": 9,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-059/s9.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/muffler-housie-dangling-pen-winter-tambola-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/ninetiesyaadein/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (like 041, 043, 052, 058): \"kal kitty mein sab muffler se pen kyun latka rahi thi?\"",
+        "variable": "a physical handicap on the Housie that is visible in EVERY shot from the start (the pen swinging on a muffler) instead of one that grows only for the leader (050), with a fresh explainer pair (Shruti and Avika)",
+        "hypothesis": "the swinging pen and the visible miss keep people watching to the full house, so watched % beats 050 and 056, and \"sabse pehle kiska pen chookega?\" pulls one-name comments"
+      },
+      "hook": "",
+      "duration": 56.8,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 59: Muffler Housie!"
+        },
+        {
+          "shot": 2,
+          "who": "Avika",
+          "line": "Kal kitty mein sab muffler se pen kyun latka rahi thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Shruti",
+          "line": "Muffler Housie khel rahe the! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Shruti",
+          "line": "Ticket, pen, aur ek muffler ya dupatta."
+        },
+        {
+          "shot": 4,
+          "who": "Shruti",
+          "line": "Pehle muffler ke ek kone pe pen baandh lo."
+        },
+        {
+          "shot": 5,
+          "who": "Shruti",
+          "line": "Muffler ka doosra kona pakdo, aur haath door rakho."
+        },
+        {
+          "shot": 6,
+          "who": "Shruti",
+          "line": "Host number bole, toh latakte pen se kaato."
+        },
+        {
+          "shot": 8,
+          "who": "Shruti",
+          "line": "Host Kohra bole, toh agle teen number ek baar, dheere."
+        },
+        {
+          "shot": 8,
+          "who": "Shruti",
+          "line": "Kaun sa poocha, toh aakhri kata number wapas."
+        },
+        {
+          "shot": 10,
+          "who": "Shruti",
+          "line": "Jo pehle full house kaate, wahi jeetegi."
+        },
+        {
+          "shot": 11,
+          "who": "Avika",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-059-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-059-reel-r1-cover.jpg",
+      "queue_id": "61299ae9-49fe-46f0-8509-357c92e5369c",
+      "scheduled_ist": "2026-12-21 16:11",
+      "yt_id": "pODyCmHQTBk",
+      "yt_url": "https://youtube.com/shorts/pODyCmHQTBk",
+      "yt_privacy": "private"
     }
   ],
   "research": [
