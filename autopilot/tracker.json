@@ -23744,6 +23744,41 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/DhGCP_9t5T6/",
       "media_id": "18356683333283781"
+    },
+    {
+      "id": "TH-2026-12-19",
+      "created": "2026-12-19",
+      "title": "Secret Santa ka secret, kaan se kaan",
+      "format": "Theme Housie",
+      "theme": "secretsanta",
+      "story": "ai",
+      "variant": "whisper-chain",
+      "hook": "",
+      "cast": [],
+      "status": "posted",
+      "idea": "Ruhi whispers that Shruti is Tina's Secret Santa; Megha passes it on as 'Santa sasta hai', Myra tells Tina 'tumhara gift sasta hai'; Tina confronts Shruti, who defends the 300 rupee limit and gives away that she is the Santa; Shruti then wins the Surprise group; Aditi closes.",
+      "beats": "hook: Ruhi's secret / chain 1: Megha hears 'sasta' / game: Surprise 2 baaki / chain 2: Myra tells Tina gift sasta hai / game: ball spinning / turn: Shruti gives herself away / reveal: Surprise is Shruti's / button: Aditi, ab sirf Santa",
+      "experiment": {
+        "format": "whisper-chain",
+        "hook": "Ruhi leaning in to whisper on the Secret Santa home art, music off, heartbeat at 0 s, chip 'SECRET: TINA KA SANTA = SHRUTI' pinned from the first frame so the viewer holds the original, she says 'Kisi ko mat batana, par...'",
+        "variable": "a message that visibly mutates at every cut (broken telephone / kaan se kaan): the chip always shows the current version of the secret, so the viewer compares it with the one from the first frame and waits to see how wrong it lands, instead of a known voice (TV host, announcer), a picture-only gag (fairy lights), a clock (oven timer) or a meme ending the viewer already knows",
+        "hypothesis": "every kitty group has a gossip that came back totally different, and a chip that gets more wrong each cut turns the middle into 'ab kya ban gaya?': skip under 52% (best 45.2) and watched % above 22 at about 22 s, with at least 1 share or tag from 'jo baat badal ke aage bhejti hai'"
+      },
+      "duration": 50.5,
+      "lufs": null,
+      "caption": "Aapke group mein baat kaan se kaan kya ban jaati hai? Us saheli ko tag karo! Aaj ki Secret Santa Kitty Housie mein milte hain.\n\nPublic Housie aaj 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM.\n\nDownload \"Kitty Party\" app from Play Store or App Store.\n\n#kittyparty #housie #tambola #kittygang #secretsanta #christmas #ladiesparty #kittypartygames",
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-19.mp4",
+      "story_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-19-story.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-19-cover.jpg",
+      "ig_type": "story",
+      "job_id": "731de962-479a-4d95-847e-3e4cf61d48b6",
+      "permalink": "https://www.instagram.com/stories/kittyparty.app/4055167145230216464",
+      "media_id": "18032607671696002",
+      "fb_status": "posted",
+      "fb_post_id": "1181791834399226",
+      "yt_id": "rAXprtZwb9w",
+      "yt_url": "https://youtube.com/shorts/rAXprtZwb9w",
+      "yt_privacy": "public"
     }
   ],
   "ideas": [
