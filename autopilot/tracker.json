@@ -23593,6 +23593,155 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/DhFOvO5hI8L/",
       "media_id": "18105425696466651"
+    },
+    {
+      "id": "KG-2026-12-18-b",
+      "created": "2026-12-18",
+      "title": "Secret Santa ki chit, kiski?",
+      "format": "Countdown: Tanya reads the Christmas kitty's 'secret' Santa wish chits #3, #2, #1 aloud, each one gives its owner away at once; a bonus chit #0 is the host's own",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Ruhi",
+        "Shruti",
+        "Myra"
+      ],
+      "caption": "Har kitty mein ek Tanya hoti hai jo chaar saal se host kar rahi hai aur Santa se bhi chhutti maang rahi hai. Aapki chit mein kya likha hota? Tag your Tanya!",
+      "status": "queued",
+      "idea": "At the Christmas kitty Tanya reads the anonymous Santa wish chits: gossip first (Ruhi denies it), UPI on time (Shruti owns it), what is jaldi five (Myra proudly claims it). Tanya wants to start Housie, Shruti finds one more chit: 'agli kitty koi aur host kare', in Tanya's handwriting. Everyone turns to Myra.",
+      "beats": "hook: Tanya reads chit #3, gossip first, Ruhi denies it / esc: #2 UPI time pe round off nahi, Shruti owns it; #1 jaldi five kya hota hai, Myra proudly claims it / turn: Tanya wants Housie, Shruti finds one more chit, agli kitty koi aur host kare, Tanya's handwriting, chaar saal se main hi bula rahi hoon / button: all turn to Myra, she says Dear Santa... bachao (mirror of the opening Dear Santa)",
+      "experiment": {
+        "type": "countdown",
+        "hook": "Christmas kitty, Tanya at the fairy-lit plant with a box of chits reads 'Dear Santa, gossip sabse pehle mujhe mile!' while Ruhi, on her phone, side-eyes: 'Pata nahi, kiski hai.' chip SECRET SANTA CHIT #3: KISKI?",
+        "variable": "a countdown (#3, #2, #1, then a bonus #0) on a Christmas kitty set the week before Christmas, with a 'kiski?' chip a muted viewer can play along with, and the host who does all the work as the twist (the 'Myra ne kuch kiya hi nahi?' countdown got 6 shares on the no-credit friend)",
+        "hypothesis": "a guess-the-owner question pinned in the chip plus Christmas week should bring skip under 35% and watched above 45% at about 40 s (the last countdown, 12-14-b, is the baseline), and 'Tag your Tanya' (the host who always hosts) should bring 4+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dear Santa, gossip sabse pehle mujhe mile!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Pata nahi, kiski hai.",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dear Santa, UPI time pe, round off nahi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Toh? Galat kya hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dear Santa, jaldi five kya hota hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Meri hai! Chaar mahine se pooch rahi hoon!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Bas! Chalo, Housie.",
+          "beat": "turn"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ek aur hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Dear Santa, agli kitty koi aur host kare.",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Yeh toh teri handwriting hai!",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haan toh! Chaar saal se main hi bula rahi hoon!",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Toh agli kitty...",
+          "beat": "button"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Main? Mujhe jaldi five bhi nahi pata!",
+          "beat": "button"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Dear Santa... bachao.",
+          "beat": "button"
+        }
+      ],
+      "duration": 39.87,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type countdown: the last four gang reels were day-in-life (12-18-a), door-arrivals (12-17-b), news-bulletin (12-17-a) and map-journey (12-16-b); countdown was last used on 12-14-b. Bank idea used: the Christmas Santa wishlist chits (score 9, added 2026-12-01), simplified: instead of each wish swerving mid-sentence, each wish is so typical of its owner that the room knows at once, and the owners react three ways (deny, own it, proudly claim): ordinary, ordinary, absurd (the new girl still does not know jaldi five after four months). Twist is a see-it reveal: a bonus chit #0 after Tanya says 'Bas!', read by Shruti, in Tanya's handwriting; Tanya's line is a real feeling (four years of hosting). Lead Tanya (the last reel was Myra-led). 4 characters, max 3 a shot. Endings tried: (1) Tanya admits and the gang claps for her, sweet but no laugh; (2) Shruti volunteers to host and the budget menu appears, a new joke too late; (3) kept: everyone turns to Myra, whose own chit was 'what is jaldi five', and she ends on 'Dear Santa... bachao', mirroring the opening. The silenceBefore line sits alone in its shot. 80 spoken words, 8 shots, about 40 s. Posts the week before Christmas (no gang reels are queued). Kind humour: chits between friends, no money trouble."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-18-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-18-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-18-b-board.jpg",
+      "queue_id": "33469299-95f7-4c0c-91b2-ebf4b4e11ee1",
+      "scheduled_ist": "2026-12-18 20:32",
+      "yt_id": "b4nAEhJ33ZM",
+      "yt_url": "https://youtube.com/shorts/b4nAEhJ33ZM",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
