@@ -1,0 +1,778 @@
+{
+  "id": "KG-2026-12-18-b",
+  "title": "Secret Santa ki chit, kiski?",
+  "format": "Countdown: Tanya reads the Christmas kitty's 'secret' Santa wish chits #3, #2, #1 aloud, each one gives its owner away at once; a bonus chit #0 is the host's own",
+  "idea": "At the Christmas kitty Tanya reads the anonymous Santa wish chits: gossip first (Ruhi denies it), UPI on time (Shruti owns it), what is jaldi five (Myra proudly claims it). Tanya wants to start Housie, Shruti finds one more chit: 'agli kitty koi aur host kare', in Tanya's handwriting. Everyone turns to Myra.",
+  "logline": "Tanya reads the gang's secret Santa wishes and every one gives its owner away, until the last chit, 'let someone else host next time', turns out to be in Tanya's own handwriting.",
+  "game": "every 'secret' Santa wish screams whose it is",
+  "experiment": {
+    "type": "countdown",
+    "hook": "Christmas kitty, Tanya at the fairy-lit plant with a box of chits reads 'Dear Santa, gossip sabse pehle mujhe mile!' while Ruhi, on her phone, side-eyes: 'Pata nahi, kiski hai.' chip SECRET SANTA CHIT #3: KISKI?",
+    "variable": "a countdown (#3, #2, #1, then a bonus #0) on a Christmas kitty set the week before Christmas, with a 'kiski?' chip a muted viewer can play along with, and the host who does all the work as the twist (the 'Myra ne kuch kiya hi nahi?' countdown got 6 shares on the no-credit friend)",
+    "hypothesis": "a guess-the-owner question pinned in the chip plus Christmas week should bring skip under 35% and watched above 45% at about 40 s (the last countdown, 12-14-b, is the baseline), and 'Tag your Tanya' (the host who always hosts) should bring 4+ shares"
+  },
+  "mute": [
+    "Christmas kitty banner, fairy lights; chip SECRET SANTA CHIT #3: KISKI?; Tanya reads a chit: gossip first; Ruhi on her phone says she does not know whose it is (side-eye: it is hers)",
+    "chip #2: UPI on time, no round off; Shruti with her calculator: so? what is wrong with that",
+    "chip #1: what is jaldi five?; Myra hops and waves: mine, asking for four months",
+    "chip CHITS: KHATAM?; Tanya claps, done, Housie now; Shruti holds the box: one more",
+    "music stops, close on Shruti with the chit, chip #0?!: next kitty someone else should host",
+    "chip CHIT #0: TANYA KI!; Ruhi: that is your handwriting; Tanya with a sweat drop: I have hosted for four years",
+    "chip NEXT HOST: ?; Shruti and Ruhi turn to Myra, question mark over her: me? I don't even know jaldi five",
+    "chip NEXT HOST: MYRA; Myra alone, same Dear Santa as the opening: save me"
+  ],
+  "beats": "hook: Tanya reads chit #3, gossip first, Ruhi denies it / esc: #2 UPI time pe round off nahi, Shruti owns it; #1 jaldi five kya hota hai, Myra proudly claims it / turn: Tanya wants Housie, Shruti finds one more chit, agli kitty koi aur host kare, Tanya's handwriting, chaar saal se main hi bula rahi hoon / button: all turn to Myra, she says Dear Santa... bachao (mirror of the opening Dear Santa)",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type countdown: the last four gang reels were day-in-life (12-18-a), door-arrivals (12-17-b), news-bulletin (12-17-a) and map-journey (12-16-b); countdown was last used on 12-14-b. Bank idea used: the Christmas Santa wishlist chits (score 9, added 2026-12-01), simplified: instead of each wish swerving mid-sentence, each wish is so typical of its owner that the room knows at once, and the owners react three ways (deny, own it, proudly claim): ordinary, ordinary, absurd (the new girl still does not know jaldi five after four months). Twist is a see-it reveal: a bonus chit #0 after Tanya says 'Bas!', read by Shruti, in Tanya's handwriting; Tanya's line is a real feeling (four years of hosting). Lead Tanya (the last reel was Myra-led). 4 characters, max 3 a shot. Endings tried: (1) Tanya admits and the gang claps for her, sweet but no laugh; (2) Shruti volunteers to host and the budget menu appears, a new joke too late; (3) kept: everyone turns to Myra, whose own chit was 'what is jaldi five', and she ends on 'Dear Santa... bachao', mirroring the opening. The silenceBefore line sits alone in its shot. 80 spoken words, 8 shots, about 40 s. Posts the week before Christmas (no gang reels are queued). Kind humour: chits between friends, no money trouble."
+  },
+  "cover": {
+    "shot": 5,
+    "at": 1,
+    "title": [
+      "Secret Santa ki chit",
+      "Host ki wish: chhutti!"
+    ]
+  },
+  "caption": "Har kitty mein ek Tanya hoti hai jo chaar saal se host kar rahi hai aur Santa se bhi chhutti maang rahi hai. Aapki chit mein kya likha hota? Tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#christmaskitty",
+    "#secretsanta",
+    "#kittypartyfun",
+    "#housie"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 40
+      },
+      "chip": "SECRET SANTA CHIT #3: KISKI?",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "phone2",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1.6
+        },
+        {
+          "name": "Indoor plant",
+          "x": 960,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 960,
+          "y": 1060,
+          "s": 0.7
+        },
+        {
+          "name": "Gift box",
+          "x": 150,
+          "y": 1860,
+          "s": 0.9
+        },
+        {
+          "name": "Gift box",
+          "x": 420,
+          "y": 1560,
+          "s": 0.7
+        },
+        {
+          "name": "Prize envelope",
+          "x": 470,
+          "y": 1380,
+          "s": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Dear Santa, gossip sabse pehle mujhe mile!",
+          "say": "डियर सैंटा, गॉसिप सबसे पहले मुझे मिले!",
+          "beat": "hook"
+        },
+        {
+          "who": "Ruhi",
+          "text": "Pata nahi, kiski hai.",
+          "say": "पता नहीं, किसकी है।",
+          "beat": "hook",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 41
+      },
+      "chip": "CHIT #2: KISKI?",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1.6
+        },
+        {
+          "name": "Indoor plant",
+          "x": 960,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 960,
+          "y": 1060,
+          "s": 0.7
+        },
+        {
+          "name": "Gift box",
+          "x": 150,
+          "y": 1860,
+          "s": 0.9
+        },
+        {
+          "name": "Gift box",
+          "x": 420,
+          "y": 1560,
+          "s": 0.7
+        },
+        {
+          "name": "Prize envelope",
+          "x": 470,
+          "y": 1380,
+          "s": 0.6
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 800,
+          "y": 820,
+          "at": 1.8,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Dear Santa, UPI time pe, round off nahi.",
+          "say": "डियर सैंटा, यूपीआई टाइम पे, राउंड ऑफ़ नहीं।",
+          "beat": "escalation"
+        },
+        {
+          "who": "Shruti",
+          "text": "Toh? Galat kya hai?",
+          "say": "तो? ग़लत क्या है?",
+          "beat": "escalation",
+          "gap": 0.12
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 42
+      },
+      "chip": "CHIT #1: KISKI?",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.5,
+          "eyes": "side",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "wave",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "laugh",
+          "hop": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1.6
+        },
+        {
+          "name": "Indoor plant",
+          "x": 960,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 960,
+          "y": 1060,
+          "s": 0.7
+        },
+        {
+          "name": "Gift box",
+          "x": 150,
+          "y": 1860,
+          "s": 0.9
+        },
+        {
+          "name": "Gift box",
+          "x": 420,
+          "y": 1560,
+          "s": 0.7
+        },
+        {
+          "name": "Prize envelope",
+          "x": 470,
+          "y": 1380,
+          "s": 0.6
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Dear Santa, jaldi five kya hota hai?",
+          "say": "डियर सैंटा, जल्दी फ़ाइव क्या होता है?",
+          "beat": "escalation"
+        },
+        {
+          "who": "Myra",
+          "text": "Meri hai! Chaar mahine se pooch rahi hoon!",
+          "say": "मेरी है! चार महीने से पूछ रही हूँ!",
+          "beat": "escalation",
+          "punch": true,
+          "gap": 0.12
+        }
+      ],
+      "sfx": [
+        {
+          "at": 3.2,
+          "name": "laughv",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 43
+      },
+      "chip": "CHITS: KHATAM?",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1740,
+          "s": 2,
+          "pose": "clapR",
+          "turn": 0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "smirk",
+          "prop": "phone"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1.6
+        },
+        {
+          "name": "Indoor plant",
+          "x": 960,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 960,
+          "y": 1060,
+          "s": 0.7
+        },
+        {
+          "name": "Gift box",
+          "x": 150,
+          "y": 1860,
+          "s": 0.9
+        },
+        {
+          "name": "Gift box",
+          "x": 760,
+          "y": 1560,
+          "s": 0.7
+        },
+        {
+          "name": "Housie cage",
+          "x": 540,
+          "y": 1850,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Bas! Chalo, Housie.",
+          "say": "बस! चलो, हाउज़ी।",
+          "beat": "turn"
+        },
+        {
+          "who": "Shruti",
+          "text": "Ek aur hai.",
+          "say": "एक और है।",
+          "beat": "turn",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 43
+      },
+      "chip": "CHIT #0?!",
+      "music": false,
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 560,
+          "y": 1720,
+          "s": 2.2,
+          "pose": "talkL",
+          "turn": -0.3,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1.6
+        },
+        {
+          "name": "Indoor plant",
+          "x": 960,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 960,
+          "y": 1060,
+          "s": 0.7
+        },
+        {
+          "name": "Gift box",
+          "x": 150,
+          "y": 1860,
+          "s": 0.9
+        },
+        {
+          "name": "Prize envelope",
+          "x": 430,
+          "y": 1360,
+          "s": 0.7
+        }
+      ],
+      "sfx": [
+        {
+          "at": 2.4,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Dear Santa, agli kitty koi aur host kare.",
+          "say": "डियर सैंटा, अगली किटी कोई और होस्ट करे।",
+          "beat": "turn",
+          "silenceBefore": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 44
+      },
+      "chip": "CHIT #0: TANYA KI!",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 240,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1740,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.3,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Shruti",
+          "x": 840,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1.6
+        },
+        {
+          "name": "Indoor plant",
+          "x": 960,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 960,
+          "y": 1060,
+          "s": 0.7
+        },
+        {
+          "name": "Gift box",
+          "x": 150,
+          "y": 1860,
+          "s": 0.9
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 600,
+          "y": 980,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Yeh toh teri handwriting hai!",
+          "say": "ये तो तेरी हैंडराइटिंग है!",
+          "beat": "turn"
+        },
+        {
+          "who": "Tanya",
+          "text": "Haan toh! Chaar saal se main hi bula rahi hoon!",
+          "say": "हाँ तो! चार साल से मैं ही बुला रही हूँ!",
+          "beat": "turn",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 45
+      },
+      "chip": "NEXT HOST: ?",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 240,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Ruhi",
+          "x": 520,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 830,
+          "y": 1740,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1.6
+        },
+        {
+          "name": "Indoor plant",
+          "x": 960,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 960,
+          "y": 1060,
+          "s": 0.7
+        },
+        {
+          "name": "Gift box",
+          "x": 150,
+          "y": 1860,
+          "s": 0.9
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 830,
+          "y": 900,
+          "at": 1.2,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Toh agli kitty...",
+          "say": "तो अगली किटी...",
+          "beat": "button",
+          "gap": 0.3
+        },
+        {
+          "who": "Myra",
+          "text": "Main? Mujhe jaldi five bhi nahi pata!",
+          "say": "मैं? मुझे जल्दी फ़ाइव भी नहीं पता!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "CHRISTMAS KITTY",
+      "front": true,
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 46
+      },
+      "chip": "NEXT HOST: MYRA",
+      "camera": "still",
+      "hold": 0.9,
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1740,
+          "s": 2.2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 520,
+          "s": 1.6
+        },
+        {
+          "name": "Indoor plant",
+          "x": 960,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 960,
+          "y": 1060,
+          "s": 0.7
+        },
+        {
+          "name": "Gift box",
+          "x": 150,
+          "y": 1860,
+          "s": 0.9
+        },
+        {
+          "name": "Gift box",
+          "x": 660,
+          "y": 1560,
+          "s": 0.7
+        },
+        {
+          "name": "Prize envelope",
+          "x": 430,
+          "y": 1380,
+          "s": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.4,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Dear Santa... bachao.",
+          "say": "डियर सैंटा... बचाओ।",
+          "beat": "button"
+        }
+      ]
+    }
+  ]
+}
