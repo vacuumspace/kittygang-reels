@@ -23457,6 +23457,140 @@
       "yt_id": "uFKlH9i7ybA",
       "yt_url": "https://youtube.com/shorts/uFKlH9i7ybA",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-18-a",
+      "created": "2026-12-18",
+      "title": "Reel maine banaya, main kahan?",
+      "format": "Day in the life: Myra's kitty day as the one who shoots the reel, a clock chip that jumps every shot (3 PM to 11 PM), every friend asks for her own shot, and at 11 PM the group chat asks where Myra is in her own reel",
+      "hook": "",
+      "cast": [
+        "Myra",
+        "Tanya",
+        "Shruti"
+      ],
+      "caption": "Teen ghante shoot, teen ghante edit... aur reel mein khud 0 second. Tag the friend jo har kitty ka reel banati hai par kabhi dikhti nahi!",
+      "status": "queued",
+      "idea": "Myra offers to make the Christmas kitty reel. Tanya wants only her left side, Shruti wants her UPI hisaab in it, Tanya wants 'A Tanya production' at the end because it is her house. At 11 PM Myra posts it, the chat loves their own shots, then asks where Myra is. She turns the camera on herself for one second.",
+      "beats": "hook: 3 PM, Myra will make the kitty reel / setup: Tanya talks over her, my shot first / esc: 4:30 Tanya left side only; 6 PM Shruti wants her UPI hisaab in the reel; 8 PM Tanya wants 'A Tanya production', ghar toh mera hai / turn: 11 PM posted, the chat praises their own shots, then asks where Myra is / button: Myra turns the camera on herself, MYRA IN REEL: 1 SEC, the opening line flipped",
+      "experiment": {
+        "type": "day-in-life",
+        "hook": "3:00 PM, Myra in the living room with a selfie stick and a ring light: 'Aaj kitty ka reel main banaungi!' and Tanya talks over her: 'Toh mera shot pehle!', chip 3:00 PM · MYRA IN REEL: 0 SEC",
+        "variable": "day-in-life told from the friend who does the work and gets no credit (the 'Myra ne kuch kiya hi nahi?' countdown got 6 shares on that feeling), with a stake chip MYRA IN REEL: 0 SEC pinned next to the jumping clock",
+        "hypothesis": "the second day-in-life (the first, KG-2026-12-14-a, watched 44%) with a tag-the-friend trigger every group has (the one who always films) should keep watched at 40%+ and bring 5+ shares with skip under 36%"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Aaj kitty ka reel main banaungi!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Toh mera shot pehle!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Left side se lena. Right se thaki lagti hoon.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Left side, done!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Mera hisaab wala shot daalna. Kaun UPI bhoola, sab dekhein.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Reel mein hisaab?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "End mein likhna, A Tanya production!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Reel toh main bana rahi hoon.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haan, par ghar toh mera hai na!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Teen ghante edit. Post!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Main? Poore din camera ke peeche thi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Ye lo. Ab main bhi reel mein hoon!",
+          "beat": "button"
+        }
+      ],
+      "duration": 37.47,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 4,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 53,
+        "notes": "Type day-in-life: the last four gang reels were quiz (12-16-a), map-journey (12-16-b), news-bulletin (12-17-a) and door-arrivals (12-17-b, the winner, so not two in a row anyway). Day-in-life has run once (12-14-a, watched 44%, the best middle of the plateau), so this is its second test, now built on the shares trigger from LEARNINGS: the friend who does all the work and gets no credit. Bank idea used: Myra's kitty reel, 'Teen ghante lage!' (score 8, added 2026-12-16), adapted into hours: shooting at 4:30 and 6, the credit fight at 8, posting at 11, and the 'no Myra in her own reel' reveal as a see-it chat message plus the chip. Lead Myra (last reel was Shruti-led); 3 talking characters (Myra, Tanya, Shruti). Every line answers the last (main banaungi / toh mera shot pehle; left side / done; hisaab? ; production / reel toh main bana rahi hoon / ghar toh mera hai). Endings tried: (1) Myra tags herself in the comments, no picture; (2) the gang crowds into her selfie and pushes her out again, funny but unkind and a fourth character; (3) kept: Myra flips to the front camera, alone, and the chip ticks 0 SEC to 1 SEC, mirroring the opening with the camera turned round. Two-line shots at 13 words or fewer, no ellipses, one silent-voice chat shot. About 70 spoken words, 9 shots, about 38 s. Kind humour: friends being a bit self-absorbed, Myra ends happy."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-18-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-18-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-18-a-board.jpg",
+      "queue_id": "97d11c60-7b47-45d6-b9e0-0490037e6ce1",
+      "scheduled_ist": "2026-12-18 13:04",
+      "yt_id": "mBw26jIQRzA",
+      "yt_url": "https://youtube.com/shorts/mBw26jIQRzA",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
