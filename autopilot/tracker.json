@@ -23957,6 +23957,176 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/DhH3hWoNITj/",
       "media_id": "18000855594102834"
+    },
+    {
+      "id": "KG-2026-12-19-b",
+      "created": "2026-12-19",
+      "title": "Kitty ke baad, chappal kiski?",
+      "format": "News bulletin at the front door: Shruti reports live from the shoe rack after the kitty, a pair chip that moves every shot, each guest tries the odd brown chappal, and the host walks in wearing the missing one",
+      "hook": "",
+      "cast": [
+        "Shruti",
+        "Myra",
+        "Ruhi",
+        "Tanya"
+      ],
+      "caption": "Kitty ke baad kisi aur ki chappal pehen ke ghar gayi ho kabhi? Comment JOOTA, aur tag karo us friend ko jo hamesha galat pair le jaati hai!",
+      "status": "queued",
+      "idea": "After the kitty one black chappal is missing and a brown one is extra. Shruti reports it live; Ruhi wants the brown one even though it is two sizes big, Myra wants to wear one black and one brown home, Ruhi claims it is her saas's. Then the host Tanya waves everyone off wearing Myra's black chappal and her own brown one.",
+      "beats": "hook: Shruti live at the shoe rack, ek chappal gayab / Myra: meri, left wali / setup: kaali, sabki jaisi; ek bhuri extra / esc: Ruhi two sizes big but chalegi; Myra one black one brown, raat hai kaun dekhega; Ruhi says it is her saas's, who never came / turn: host Tanya waves everyone off in one black and one brown / button: Shruti's breaking news flipped, chappal mil gayi, host ke pair mein",
+      "experiment": {
+        "type": "news-bulletin",
+        "hook": "Shruti at the shoe rack with a dabber as her mic: 'Breaking news! Ek chappal gayab!' and Myra waving from the doorway: 'Meri! Left wali!', chip LIVE · CHAPPAL: 7/8 JODI",
+        "variable": "news-bulletin on a door moment every guest has lived (going home in someone else's chappal) with a pair chip 7/8 to 8/8 instead of a fine chip, at the entrance set that carries our best door reels",
+        "hypothesis": "the chappal mix-up every kitty has had should keep skip under 30% (news 12-17-a had 29.4%) and watched above 45% at about 40 s; the caption 'Comment JOOTA' should bring 5+ comments and 3+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Breaking news! Ek chappal gayab!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Meri! Left wali!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Kaisi thi?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Kaali. Sabki jaisi.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aur ek bhuri extra hai.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Meri ho shayad!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Do number badi. Par chalegi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Wapas rakhiye.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Main pehen lun? Pair ban jayega.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ek kaali, ek bhuri?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Raat hai, kaun dekhega?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Ruko! Yeh meri saas ki hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Woh toh aayi hi nahi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Tanya! Meri chappal!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Haaye! Mujhe laga dono meri hain.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Toh saas ki nahi thi?",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Breaking news! Chappal mil gayi, host ke pair mein!",
+          "beat": "button"
+        }
+      ],
+      "duration": 43.11,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 4,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type news-bulletin: the last four gang reels were door-arrivals (12-17-b), day-in-life (12-18-a), countdown (12-18-b) and meme-format (12-19-a), so door is not allowed and sitcom is avoided on purpose; news-bulletin was the best non-door type lately (12-17-a: 2030 views, skip 29.4%). It keeps the door engine: entrance set, a chip that moves every shot, the host caught at the end. Bank idea used: the boot mix-up at the shoe rack (score 8), adapted from winter boots to chappals because every kitty guest leaves chappals at the door and we have a Heels prop for them; no date in it, so it stays fresh in the queue. Lead Shruti, the anchor who counts pairs to the rupee (the last reel was Megha-led); 4 characters, max 3 a shot. Game: ordinary (Ruhi: two sizes big but chalegi), ordinary (Myra: one black one brown, raat hai kaun dekhega), absurd (Ruhi: it is my saas's, who never came). See-it twist: Tanya waves in, chip and two chappals at her feet. Endings tried: (1) the brown one is Aditi's, she left barefoot, needs a new face; (2) Myra goes home in odd chappals, no twist; (3) kept: the host has it, and Shruti repeats her opening line flipped, which loops. Every line answers the last; Myra naive, Ruhi cheeky, Tanya embarrassed. Silent reveal shot 1.4 s, the silenceBefore line alone in its shot, no ellipses. 76 spoken words, 10 shots, about 40 s. Kind humour: a mix-up every group has, nobody is mocked."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-19-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-19-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-19-b-board.jpg",
+      "queue_id": "b7a4f058-752d-4707-a6d7-7d5c186cb142",
+      "scheduled_ist": "2026-12-19 20:01",
+      "yt_id": "ajHuBNEEbBY",
+      "yt_url": "https://youtube.com/shorts/ajHuBNEEbBY",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
