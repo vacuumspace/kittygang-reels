@@ -1,0 +1,1798 @@
+{
+ "id": "KGI-060",
+ "n": 60,
+ "slug": "bekaar-ka-tohfa-white-elephant-gift-swap-christmas-kitty-party-game",
+ "game": "Bekaar Ka Tohfa",
+ "tagline": "Kholo ya churao?",
+ "candidates": [
+  {
+   "game": "Bekaar Ka Tohfa (bank 2026-12-15, white elephant swap for the Christmas kitty)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 24,
+   "note": "a gift snatched out of one lady's hands is a big visible moment, every home has an unused gift, Christmas is 6 days out; the guess-the-giver twist ends in a visible TV-ad penalty, not a spoken guess"
+  },
+  {
+   "game": "Rewri Ka Minar (bank 2026-12-19)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 3,
+    "fits": 3
+   },
+   "total": 20,
+   "note": "tower collapse is visible, but one-hand stacking flopped (032) and Lohri is 25 days out; keep for January"
+  },
+  {
+   "game": "Barah Angoor (bank 2026-12-12)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 19,
+   "note": "eating grapes at speed while talking is a choking risk, and a New Year countdown was just used in 058"
+  },
+  {
+   "game": "Chhupa Ke Pack Karo (bank 2026-12-04)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 3,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "payoff is a guess after shaking a parcel, guessing payoffs flopped (LEARNINGS 2026-12-07)"
+  },
+  {
+   "game": "Saal Ki Thaali (bank 2026-12-14)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 3,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 17,
+   "note": "memory game, the payoff is a list on paper; dropped"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "person",
+   "x": 140,
+   "y": 230,
+   "s": 1.5,
+   "color": "pink"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(290 200) scale(0.6)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+  },
+  {
+   "k": "arrow",
+   "x1": 370,
+   "y1": 200,
+   "x2": 560,
+   "y2": 200,
+   "color": "yel",
+   "w": 14
+  },
+  {
+   "k": "text",
+   "x": 465,
+   "y": 120,
+   "text": "CHHEEN LIYA!",
+   "size": 50,
+   "color": "#FFFFFF",
+   "a": "middle"
+  },
+  {
+   "k": "person",
+   "x": 660,
+   "y": 230,
+   "s": 1.5,
+   "color": "green"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(860 350) rotate(0) scale(0.7)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(980 350) rotate(0) scale(0.75)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(920 250) rotate(6) scale(0.55)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 3 cheezein",
+  "body": "Kuch naya mat kharido, ghar ka hi gift.",
+  "items": [
+   {
+    "label": "Ek bekaar gift",
+    "sub": "har lady ka, wrap karke",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 205) rotate(0) scale(1.2)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Number chits",
+    "sub": "bowl mein, 1 se 20",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 130) scale(1.05)\"><g transform=\"translate(-40 -40) rotate(-14) scale(0.8)\"><rect x=\"-46\" y=\"-34\" width=\"92\" height=\"68\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"16\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#D9365F\">3</text></g><g transform=\"translate(35 -45) rotate(12) scale(0.8)\"><rect x=\"-46\" y=\"-34\" width=\"92\" height=\"68\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"16\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#D9365F\">7</text></g><path d=\"M-110 -20 L110 -20 Q100 70 0 72 Q-100 70 -110 -20 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-20\" rx=\"110\" ry=\"20\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-70 10 Q-60 40 -30 52\" stroke=\"#FFFFFF\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Purana akhbaar",
+    "sub": "gift wrap karne ko",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(140 115) scale(1.05)\"><rect x=\"-120\" y=\"-80\" width=\"240\" height=\"160\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-100\" y=\"-62\" width=\"200\" height=\"26\" fill=\"#2B1B2E\"/><text x=\"0\" y=\"-42\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"20\" fill=\"#FFFFFF\">SAMACHAR</text><rect x=\"-100\" y=\"-24\" width=\"80\" height=\"60\" fill=\"#C9C2B0\"/><path d=\"M0 -20 L100 -20 M0 -4 L100 -4 M0 12 L90 12 M0 28 L100 28 M-100 54 L100 54\" stroke=\"#C9C2B0\" stroke-width=\"6\"/><path d=\"M120 -80 L120 80 L150 60 L150 -60 Z\" fill=\"#E8E3D3\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Bekaar gift laao, beech mein",
+   "body": "Har lady ghar ka ek unused gift wrap karke laaye.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 100,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 920,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 650 L920 650\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 170,
+     "y": 520,
+     "s": 1.2,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(290 470) rotate(0) scale(0.5)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "person",
+     "x": 830,
+     "y": 520,
+     "s": 1.2,
+     "color": "blue"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(710 470) rotate(0) scale(0.6)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 330,
+     "y1": 420,
+     "x2": 410,
+     "y2": 500,
+     "color": "yel",
+     "w": 10
+    },
+    {
+     "k": "arrow",
+     "x1": 670,
+     "y1": 420,
+     "x2": 590,
+     "y2": 500,
+     "color": "yel",
+     "w": 10
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(500 640) scale(0.9)\"><g transform=\"translate(-95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 0) rotate(0) scale(0.9)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(-45 -95) rotate(-6) scale(0.65)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(55 -95) rotate(8) scale(0.6)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+    },
+    {
+     "k": "text",
+     "x": 500,
+     "y": 200,
+     "text": "Sab gift ek dher mein",
+     "size": 44,
+     "color": "ink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Number chit nikaalo",
+   "body": "Bowl se chit uthao. Number 1 sabse pehle khelegi.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 100,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 920,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(300 500) scale(1.4)\"><g transform=\"translate(-40 -40) rotate(-14) scale(0.8)\"><rect x=\"-46\" y=\"-34\" width=\"92\" height=\"68\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"16\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#D9365F\">3</text></g><g transform=\"translate(35 -45) rotate(12) scale(0.8)\"><rect x=\"-46\" y=\"-34\" width=\"92\" height=\"68\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"16\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#D9365F\">7</text></g><path d=\"M-110 -20 L110 -20 Q100 70 0 72 Q-100 70 -110 -20 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-20\" rx=\"110\" ry=\"20\" fill=\"#DDE1E7\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-70 10 Q-60 40 -30 52\" stroke=\"#FFFFFF\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.8\"/></g>"
+    },
+    {
+     "k": "hand",
+     "x": 560,
+     "y": 330,
+     "rot": -20,
+     "s": 1.3
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(640 270) rotate(8) scale(1.6)\"><rect x=\"-46\" y=\"-34\" width=\"92\" height=\"68\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"16\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#D9365F\">1</text></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(780 470) rotate(-6) scale(1.1)\"><rect x=\"-46\" y=\"-34\" width=\"92\" height=\"68\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"16\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#D9365F\">2</text></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(800 590) rotate(5) scale(1.1)\"><rect x=\"-46\" y=\"-34\" width=\"92\" height=\"68\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><text x=\"0\" y=\"16\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"44\" fill=\"#D9365F\">3</text></g>"
+    },
+    {
+     "k": "text",
+     "x": 640,
+     "y": 190,
+     "text": "Pehli baari!",
+     "size": 46,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Kholo ya churao!",
+   "body": "Baari pe naya gift kholo, ya kisi ka khula gift chheen lo.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 60,
+     "y": 100,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 940,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 650 L920 650\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(200 470) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "person",
+     "x": 200,
+     "y": 570,
+     "s": 1.1,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 200,
+     "y": 230,
+     "text": "KHOLO",
+     "size": 48,
+     "color": "green",
+     "a": "middle"
+    },
+    {
+     "k": "text",
+     "x": 400,
+     "y": 450,
+     "text": "YA",
+     "size": 56,
+     "color": "ink",
+     "a": "middle"
+    },
+    {
+     "k": "person",
+     "x": 560,
+     "y": 570,
+     "s": 1.1,
+     "color": "yel"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(660 420) scale(0.55)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 840,
+     "y1": 400,
+     "x2": 720,
+     "y2": 410,
+     "color": "pink",
+     "w": 10
+    },
+    {
+     "k": "person",
+     "x": 860,
+     "y": 570,
+     "s": 1.1,
+     "color": "blue"
+    },
+    {
+     "k": "text",
+     "x": 720,
+     "y": 230,
+     "text": "CHURAO",
+     "size": 48,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  },
+  {
+   "title": "Do baar chhina? Lock!",
+   "body": "Jiska chhina, woh phir khele. Do baar chhina gift lock.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 100,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 920,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(330 420) scale(1.3)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<text x=\"610\" y=\"330\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"54\" fill=\"#D9365F\">1 baar</text><text x=\"610\" y=\"430\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"54\" fill=\"#D9365F\">2 baar</text>"
+    },
+    {
+     "k": "arrow",
+     "x1": 600,
+     "y1": 470,
+     "x2": 600,
+     "y2": 530,
+     "color": "ink",
+     "w": 8
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(610 640) scale(1.2)\"><path d=\"M-30 -20 L-30 -50 Q-30 -82 0 -82 Q30 -82 30 -50 L30 -20\" fill=\"none\" stroke=\"#8A8F99\" stroke-width=\"14\"/><path d=\"M-30 -20 L-30 -50 Q-30 -82 0 -82 Q30 -82 30 -50 L30 -20\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-50\" y=\"-24\" width=\"100\" height=\"84\" rx=\"12\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"12\" r=\"11\" fill=\"#2B1B2E\"/><rect x=\"-5\" y=\"14\" width=\"10\" height=\"26\" rx=\"4\" fill=\"#2B1B2E\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 780,
+     "y": 620,
+     "text": "LOCK",
+     "size": 50,
+     "color": "ink",
+     "a": "start"
+    }
+   ]
+  },
+  {
+   "title": "Kisne laaya? Guess karo",
+   "body": "Galat guess? Us gift ka 10 second TV ad karo.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 80,
+     "y": 100,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 920,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M80 650 L920 650\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 230,
+     "y": 520,
+     "s": 1.6,
+     "color": "blue"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(400 400) scale(0.8)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 500,
+     "y1": 330,
+     "x2": 680,
+     "y2": 330,
+     "color": "pink",
+     "w": 12
+    },
+    {
+     "k": "person",
+     "x": 780,
+     "y": 520,
+     "s": 1.6,
+     "color": "yel"
+    },
+    {
+     "k": "svg",
+     "markup": "<text x=\"780\" y=\"280\" text-anchor=\"middle\" font-family=\"Fredoka, sans-serif\" font-weight=\"700\" font-size=\"120\" fill=\"#D9365F\">?</text>"
+    },
+    {
+     "k": "cross",
+     "x": 590,
+     "y": 450,
+     "s": 1
+    },
+    {
+     "k": "text",
+     "x": 500,
+     "y": 170,
+     "text": "Galat? AD TIME!",
+     "size": 60,
+     "color": "pink",
+     "a": "middle"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Jo haath mein, woh tumhara",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Jo gift abhi chhina,",
+     "turant wapas nahi le sakte."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Lock wala gift",
+     "koi nahi chheen sakta."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Gift ghar ka hi ho,",
+     "naya kharcha nahi."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Aakhir mein jo haath mein,",
+     "woh ghar le jao!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Kholne se pehle",
+    "gift hila ke guess karo."
+   ],
+   [
+    "Number 1 ko last mein",
+    "ek aur chori ka mauka."
+   ],
+   [
+    "Santa topi wali",
+    "do baar chura sakti hai."
+   ]
+  ],
+  "tip": "Shaadi ke duplicate gifts sabse best hain."
+ },
+ "comment_hint": "bekaar gift?",
+ "caption": "Megha ne wall clock khola, aur Ishita ne chheen liya! Christmas kitty ka sabse mazedaar gift game. Aapke ghar ka sabse bekaar gift kya hai? Ek word mein likho!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#christmasgames",
+  "#whiteelephant"
+ ],
+ "web": {
+  "title": "Bekaar Ka Tohfa: White Elephant Gift Swap Kitty Party Game",
+  "description": "Bekaar Ka Tohfa is a white elephant gift swap for a Christmas kitty party: open or steal unused gifts, a lock rule and a guess-the-giver twist. Rules and FAQ.",
+  "intro": "Bekaar Ka Tohfa (\"the useless gift\") is a white elephant style gift swap for a kitty party, where every lady brings one wrapped gift from home that she never used and, on her turn, either opens a new gift or steals one that someone has already opened. At the end every lady takes home the gift in her hands, so the fun is in the stealing, and a gift that has been stolen twice gets locked. The twist: everyone must guess who brought her gift, and a wrong guess means a 10 second TV ad for that gift.",
+  "players": "8 to 20",
+  "time": "15 to 20 minutes",
+  "materials": [
+   "One wrapped gift per lady, something from home she got as a gift and never used (a wall clock, a dinner set, a steel glass set, a dry fruit tray)",
+   "Old newspaper or any wrapping paper to wrap the gifts",
+   "Numbered paper chits, 1 up to the number of players, in a bowl",
+   "Optional: a Santa cap for a Christmas kitty"
+  ],
+  "steps": [
+   "Ask every lady to bring one unused gift from her own home, wrapped so nobody can see what it is. Put all the gifts in one pile in the middle of the room.",
+   "Every lady draws a number chit from the bowl. Number 1 plays first, then number 2, and so on.",
+   "On her turn, a lady either picks a wrapped gift from the pile and opens it for everyone to see, or steals any gift another lady has already opened.",
+   "A lady whose gift is stolen takes a turn straight away: she opens a new gift or steals a different one. She cannot take back the gift that was just taken from her.",
+   "Once a gift has been stolen twice it is locked and stays with the lady who holds it.",
+   "When every gift is open, each lady guesses who brought the gift in her hands. A wrong guess means she must sell that gift in a 10 second TV ad for the room.",
+   "Everyone takes home the gift she is holding at the end."
+  ],
+  "rules": [
+   "No instant steal-backs: you cannot take back a gift in the same turn it was taken from you.",
+   "A gift stolen twice is locked and nobody can take it.",
+   "Gifts must come from home; nobody buys anything new.",
+   "Keep your gift wrapped until it is opened in the game, so nobody knows whose it is.",
+   "The gift in your hands at the end is yours to keep."
+  ],
+  "variations": [
+   "Shake and guess: before opening, the lady shakes the box and guesses what is inside; a right guess earns a small chocolate.",
+   "Last chance: after the final gift is opened, number 1 gets one more chance to steal any unlocked gift.",
+   "Santa cap: the lady wearing the Santa cap may steal twice in one turn, then passes the cap on.",
+   "New Year edition: call it the year-end clear-out and play it at the last kitty of December."
+  ],
+  "tips": [
+   "Wedding duplicates make the best gifts: wall clocks, dinner sets, steel glass sets and photo frames.",
+   "Wrap in old newspaper so gifts look alike and nobody can tell whose is whose.",
+   "Keep the TV ad short and filmy (\"Sirf aaj ke liye!\") for the biggest laughs.",
+   "For 20 ladies, keep one lady as host to note how many times each gift has been stolen.",
+   "Agree before the kitty that gifts should be usable, clean and not food that can spoil."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Bekaar Ka Tohfa?",
+    "a": "It works for 8 to 20 ladies, each bringing one gift. More players means more stealing, so bigger kitties are even more fun."
+   },
+   {
+    "q": "What do you need to play Bekaar Ka Tohfa?",
+    "a": "One wrapped unused gift from home per lady, some old newspaper for wrapping and a bowl of numbered chits. Nothing needs to be bought."
+   },
+   {
+    "q": "What is a white elephant gift game?",
+    "a": "It is a gift exchange where players take turns either opening a new wrapped gift or stealing one that has already been opened. Bekaar Ka Tohfa is a kitty party version with unused gifts from home."
+   },
+   {
+    "q": "How many times can a gift be stolen?",
+    "a": "Twice. After the second steal the gift is locked and stays with the lady holding it."
+   },
+   {
+    "q": "Is Bekaar Ka Tohfa good for a Christmas or New Year kitty party?",
+    "a": "Yes. It fits a Christmas, Secret Santa or last kitty of the year theme, costs nothing and clears out unused gifts from every home."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Bekaar Ka Tohfa",
+  "gameSay": "बेकार का तोहफ़ा",
+  "logline": "Ruhi explains Bekaar Ka Tohfa step by step while the gang plays it: every lady brings an unused gift from home, on her turn she opens one or steals an opened one, a gift stolen twice is locked, and a wrong guess of who brought your gift means a TV ad for it.",
+  "experiment": {
+   "hook": "question hook about a picture the viewer can see (like 043, 052, 059): \"kal kitty mein Ishita ne Megha ka gift kyun chheena?\"",
+   "variable": "the payoff is a STEAL between two players (a wall clock snatched out of Megha's hands into Ishita's) instead of a handicap (059) or a countdown (058), with a Christmas tie-in 6 days out and a caption that asks for a one-word answer (the most useless gift at home)",
+   "hypothesis": "a snatch every viewer has felt at a gift game keeps watched % above 059, and \"sabse bekaar gift?\" pulls easy one-word comments"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Ruhi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Kal kitty mein Ishita ne Megha ka gift kyun chheena?",
+      "say": "कल किटी में इशिता ने मेघा का गिफ़्ट क्यों छीना?"
+     },
+     {
+      "who": "Ruhi",
+      "text": "Bekaar Ka Tohfa! Main step by step batati hun.",
+      "say": "बेकार का तोहफ़ा! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Ghar ka bekaar gift + chit"
+    },
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       410,
+       1230,
+       260,
+       230
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.4
+      }
+     },
+     {
+      "need": 2,
+      "box": [
+       680,
+       1260,
+       280,
+       210
+      ],
+      "at": 1.1
+     },
+     {
+      "need": 1,
+      "box": [
+       520,
+       1480,
+       260,
+       200
+      ],
+      "at": 1.8
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.35,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.05,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.4,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Har lady ek bekaar gift wrap karke laati hai.",
+      "say": "हर लेडी एक बेकार गिफ़्ट रैप करके लाती हे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Gift beech mein, chit uthao"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 320,
+        "y": 260,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(160 250) scale(1)\"><g transform=\"translate(-95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 0) rotate(0) scale(0.9)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(-45 -95) rotate(-6) scale(0.65)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(55 -95) rotate(8) scale(0.6)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1330,
+       300,
+       250
+      ]
+     },
+     {
+      "need": 1,
+      "box": [
+       600,
+       1480,
+       200,
+       170
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "chip": "MEGHA: 1   ISHITA: 2",
+    "chipY": 620,
+    "hold": 0.5,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Gift beech mein rakho, aur sab ek number chit nikaalo.",
+      "say": "गिफ़्ट बीच में रखो, और सब एक नंबर चिट निकालो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Kholo ya churao!"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 320,
+        "y": 260,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(160 250) scale(1)\"><g transform=\"translate(-95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 0) rotate(0) scale(0.9)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(-45 -95) rotate(-6) scale(0.65)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(55 -95) rotate(8) scale(0.6)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1330,
+       300,
+       250
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 220,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 110) scale(1.15)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       351,
+       1343,
+       170,
+       170
+      ],
+      "at": 0.8,
+      "ring": {
+       "at": 1.2
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "smirk"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.8,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.2,
+      "name": "ding",
+      "vol": 0.5
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Baari pe naya gift kholo, ya khula gift chheen lo.",
+      "say": "बारी पे नया गिफ़्ट खोलो, या खुला गिफ़्ट छीन लो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.7,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 320,
+        "y": 260,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(160 250) scale(1)\"><g transform=\"translate(-95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 0) rotate(0) scale(0.9)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(-45 -95) rotate(-6) scale(0.65)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(55 -95) rotate(8) scale(0.6)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1330,
+       300,
+       250
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 220,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 110) scale(1.15)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       351,
+       1343,
+       170,
+       170
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0.5
+      }
+     }
+    ],
+    "focus": {
+     "x": 620,
+     "y": 1330,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present",
+      "mouth": "laugh",
+      "poseAt": {
+       "at": 0.9,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "thinking",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 0.4,
+       "pose": "wave",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "CHHEEN LIYA!",
+      "x": 600,
+      "y": 980,
+      "at": 0.9,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 150,
+      "y": 1080,
+      "at": 1.1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.45,
+      "name": "whoosh",
+      "vol": 0.45
+     },
+     {
+      "at": 0.95,
+      "name": "haww",
+      "vol": 0.4
+     },
+     {
+      "at": 1.4,
+      "name": "giggle",
+      "vol": 0.35
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Do baar chhina? Lock!"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 320,
+        "y": 260,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(160 250) scale(1)\"><g transform=\"translate(-95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 0) rotate(0) scale(0.9)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(-45 -95) rotate(-6) scale(0.65)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(55 -95) rotate(8) scale(0.6)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1330,
+       300,
+       250
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 220,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 110) scale(1.15)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       700,
+       1180,
+       170,
+       170
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01,
+       "pose": "hold"
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 160,
+        "y": 160,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(80 110) scale(1.3)\"><path d=\"M-30 -20 L-30 -50 Q-30 -82 0 -82 Q30 -82 30 -50 L30 -20\" fill=\"none\" stroke=\"#8A8F99\" stroke-width=\"14\"/><path d=\"M-30 -20 L-30 -50 Q-30 -82 0 -82 Q30 -82 30 -50 L30 -20\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><rect x=\"-50\" y=\"-24\" width=\"100\" height=\"84\" rx=\"12\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"12\" r=\"11\" fill=\"#2B1B2E\"/><rect x=\"-5\" y=\"14\" width=\"10\" height=\"26\" rx=\"4\" fill=\"#2B1B2E\"/></g>"
+       }
+      ],
+      "box": [
+       870,
+       1150,
+       120,
+       120
+      ],
+      "at": 2.2,
+      "ring": {
+       "at": 2.6
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "o"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hold",
+      "mouth": "smirk"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 2.2,
+      "name": "thud",
+      "vol": 0.4
+     },
+     {
+      "at": 2.6,
+      "name": "ding",
+      "vol": 0.5
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Jiska chhina, woh naya kholegi. Do baar chhina gift lock.",
+      "say": "जिसका छिना, वो नया खोलेगी। दो बार छिना गिफ़्ट लॉक।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Galat guess? Gift ka ad!"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 320,
+        "y": 260,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(160 250) scale(1)\"><g transform=\"translate(-95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 0) rotate(0) scale(0.9)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(-45 -95) rotate(-6) scale(0.65)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(55 -95) rotate(8) scale(0.6)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1330,
+       300,
+       250
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 220,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 110) scale(1.15)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       700,
+       1180,
+       170,
+       170
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01,
+       "pose": "hold"
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hold",
+      "mouth": "o"
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Aakhir mein guess karo, gift kaun laayi. Galat guess pe ad karo.",
+      "say": "आख़िर में गेस करो, गिफ़्ट कौन लाई। ग़लत गेस पे ऐड करो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 320,
+        "y": 260,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(160 250) scale(1)\"><g transform=\"translate(-95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 0) rotate(0) scale(0.9)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(-45 -95) rotate(-6) scale(0.65)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(55 -95) rotate(8) scale(0.6)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1330,
+       300,
+       250
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 220,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 110) scale(1.15)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       700,
+       1180,
+       170,
+       170
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0.9,
+       "dur": 0.35,
+       "pose": "present"
+      }
+     }
+    ],
+    "focus": {
+     "x": 800,
+     "y": 1350,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.4,
+       "mouth": "smirk"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hold",
+      "mouth": "o",
+      "poseAt": {
+       "at": 0.85,
+       "pose": "present",
+       "mouth": "laugh"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "GALAT!",
+      "x": 780,
+      "y": 960,
+      "at": 0.4,
+      "color": "red"
+     },
+     {
+      "text": "AD TIME!",
+      "x": 620,
+      "y": 1060,
+      "at": 1.3,
+      "color": "green"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "exclaim",
+      "x": 900,
+      "y": 1020,
+      "at": 1.3
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 1,
+      "name": "whoosh",
+      "vol": 0.35
+     },
+     {
+      "at": 1.3,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Jo haath mein, woh tumhara!"
+    },
+    "confetti": 0.3,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 320,
+        "y": 260,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(160 250) scale(1)\"><g transform=\"translate(-95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(95 0) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 0) rotate(0) scale(0.9)\"><rect x=\"-60\" y=\"-80\" width=\"120\" height=\"80\" rx=\"4\" fill=\"#F4F1E8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-50 -64 L20 -64 M-50 -50 L30 -50 M-50 -36 L10 -36 M30 -36 L50 -36 M-50 -22 L40 -22\" stroke=\"#C9C2B0\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-46\" width=\"120\" height=\"14\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"3\"/></g><g transform=\"translate(-45 -95) rotate(-6) scale(0.65)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#3B7DD8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(55 -95) rotate(8) scale(0.6)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1330,
+       300,
+       250
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 220,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 110) scale(1.15)\"><circle r=\"88\" fill=\"#B7793F\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle r=\"72\" fill=\"#FFF8EA\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0.0\" cy=\"-58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"58.0\" cy=\"-0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"0.0\" cy=\"58.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"50.2\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-58.0\" cy=\"0.0\" r=\"7\" fill=\"#2B1B2E\"/><circle cx=\"-50.2\" cy=\"-29.0\" r=\"4\" fill=\"#2B1B2E\"/><circle cx=\"-29.0\" cy=\"-50.2\" r=\"4\" fill=\"#2B1B2E\"/><path d=\"M0 0 L0 -46 M0 0 L32 14\" stroke=\"#2B1B2E\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M0 0 L-20 52\" stroke=\"#D9365F\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle r=\"7\" fill=\"#D9365F\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M-18 -88 L0 -106 L18 -88\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       700,
+       1180,
+       170,
+       170
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01,
+       "pose": "cheer"
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 200,
+        "y": 200,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(100 190) rotate(0) scale(1.15)\"><rect x=\"-70\" y=\"-110\" width=\"140\" height=\"110\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-80\" y=\"-138\" width=\"160\" height=\"32\" rx=\"6\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-38\" cy=\"-70\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"40\" cy=\"-40\" r=\"6\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"-30\" cy=\"-25\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><circle cx=\"45\" cy=\"-85\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.7\"/><rect x=\"-12\" y=\"-138\" width=\"24\" height=\"138\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"3\"/><path d=\"M0 -140 C-40 -185 -70 -150 -10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M0 -140 C40 -185 70 -150 10 -140 Z\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-140\" r=\"9\" fill=\"#F2C14E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "box": [
+       300,
+       1150,
+       160,
+       160
+      ],
+      "grab": {
+       "who": "Megha",
+       "at": 0,
+       "dur": 0.01,
+       "pose": "laughs"
+      }
+     }
+    ],
+    "chip": "ISHITA: WALL CLOCK",
+    "chipY": 640,
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Jo gift haath mein bacha, woh ghar le jao.",
+      "say": "जो गिफ़्ट हाथ में बचा, वो घर ले जाओ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Ruhi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Bekaar gifts toh bahut hain! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "बेकार गिफ़्ट्स तो बहुत हें! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
