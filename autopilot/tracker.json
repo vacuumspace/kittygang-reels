@@ -23779,6 +23779,182 @@
       "yt_id": "rAXprtZwb9w",
       "yt_url": "https://youtube.com/shorts/rAXprtZwb9w",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-19-a",
+      "created": "2026-12-19",
+      "title": "Six seven, Housie mein bhi!",
+      "format": "Meme-format: the 'six seven' hand wave every school kid shouts this winter break, played at the gang's Housie table",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Ruhi",
+        "Megha"
+      ],
+      "caption": "Bachchon ki chhuttiyan, aur ab Housie mein bhi six seven! Aapke ghar mein six seven sabse zyada kaun bolta hai? Tag karo, aur tag your Megha!",
+      "status": "queued",
+      "idea": "Kids home for winter break have Megha shouting SIX SEVEN with the hand wave at every 6 or 7 in Housie; Ruhi begs for a normal kitty, but her own hand starts waving, and she wins Full House on 67 with the wave.",
+      "beats": "hook: sixty seven called, Megha's six seven wave / setup: Ruhi wants a normal Housie, 'Kitty mein nahi!' / esc: 57 still sets Megha off; 76 sets her off and Ruhi's hand waves too, 'khujli thi' / turn: last number is 67, Ruhi's Full House with the wave / button: Megha repeats 'Yeh kya tha?' and Ruhi flips her rule: 'Kitty mein toh chalta hai!'",
+      "experiment": {
+        "type": "meme-format",
+        "hook": "Housie call 'Chhe aur saat, sixty seven!' and Megha jumps up doing the six seven hand wave, chip 67 BOLA climbing from 0 to 1 in the first 2 s",
+        "variable": "a live meme every parent hears at home this month (six seven) instead of a kitty rule or a season; the meme as the repeating game, with the counting chip the door winners use",
+        "hypothesis": "mothers recognise the six seven wave from their own kids in 1 s, so skip drops under 33% (the last meme-format sat at 38.8%) and the caption 'Ghar mein six seven kaun bolta hai' brings 5+ shares, above the 0-2 plateau"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Chhe aur saat, sixty seven!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "SIX SEVEN!",
+          "beat": "hook"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Megha! Yeh kya tha?",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Sorry! Bachchon ki chhuttiyan hain.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Ghar pe hoga. Kitty mein nahi!",
+          "beat": "setup"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Paanch aur saat, fifty seven!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Seven? SIX SEVEN!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Woh fifty seven tha, Megha!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Saat suna, haath uth gaya.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Saat aur chhe, seventy six!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Six seven!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Ulta hai, seventy six!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Ruhi, tera haath!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Khujli thi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Aakhri number. Chhe aur saat!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Full House! SIX SEVEN!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Ruhi! Yeh kya tha?",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Kitty mein toh chalta hai!",
+          "beat": "button"
+        }
+      ],
+      "duration": 38.21,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 56,
+        "notes": "Type meme-format: the last four gang reels were news-bulletin (12-17-a), door-arrivals (12-17-b), day-in-life (12-18-a) and countdown (12-18-b), so those were out; meme-format was last tried on 12-06 and the brief asked for non-sitcom types. Bank idea used: the six seven kids at Housie (2026-12-19, score 7), adapted: the kids stay offstage and Megha, a mum home with them, brings the meme to the table, because the cast has no child voices. Lead Ruhi (the last two reels were Myra and Tanya led); 3 characters, max 3 a shot. Game played 3 times: ordinary (67 called, Megha waves), ordinary (57, she waves at a seven), absurd (76, and now Ruhi's own hand waves). See-it twist: the last ball is 67 and Ruhi jumps with the wave on her Full House. Endings tried: (1) Tanya, the caller, starts saying six seven in every call, loses the lead's arc; (2) the kids come out and are embarrassed by the mums, needs child characters; (3) kept: Megha asks Ruhi her own 'Yeh kya tha?' and Ruhi flips 'Kitty mein nahi' into 'Kitty mein toh chalta hai!', a clean loop to the opening. Lines answer each other (Yeh kya tha? / Sorry, chhuttiyan; Woh fifty seven tha / Saat suna, haath uth gaya). The silenceBefore line sits alone in its shot, no ellipses. About 73 spoken words, 10 shots, about 38 s. Kind humour: the meme is the kids' and the mums catching it is the joke, nobody is mocked."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-19-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-19-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-19-a-board.jpg",
+      "queue_id": "e55e5797-d3b1-461d-b75c-f4246ceec1cf",
+      "scheduled_ist": "2026-12-19 13:37",
+      "yt_id": "QWegNRu_Mnw",
+      "yt_url": "https://youtube.com/shorts/QWegNRu_Mnw",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
