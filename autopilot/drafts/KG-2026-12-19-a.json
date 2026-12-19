@@ -1,0 +1,752 @@
+{
+  "id": "KG-2026-12-19-a",
+  "title": "Six seven, Housie mein bhi!",
+  "format": "Meme-format: the 'six seven' hand wave every school kid shouts this winter break, played at the gang's Housie table",
+  "idea": "Kids home for winter break have Megha shouting SIX SEVEN with the hand wave at every 6 or 7 in Housie; Ruhi begs for a normal kitty, but her own hand starts waving, and she wins Full House on 67 with the wave.",
+  "logline": "Megha shouts 'six seven' with the kids' hand wave at every Housie call, Ruhi hates it, and then Ruhi wins Full House on 67 and does the wave herself.",
+  "game": "every 6 or 7 called sets off the six seven wave, and it spreads",
+  "experiment": {
+    "type": "meme-format",
+    "hook": "Housie call 'Chhe aur saat, sixty seven!' and Megha jumps up doing the six seven hand wave, chip 67 BOLA climbing from 0 to 1 in the first 2 s",
+    "variable": "a live meme every parent hears at home this month (six seven) instead of a kitty rule or a season; the meme as the repeating game, with the counting chip the door winners use",
+    "hypothesis": "mothers recognise the six seven wave from their own kids in 1 s, so skip drops under 33% (the last meme-format sat at 38.8%) and the caption 'Ghar mein six seven kaun bolta hai' brings 5+ shares, above the 0-2 plateau"
+  },
+  "mute": [
+    "chip 67 BOLA: 0, winter Housie in a dressed living room, Tanya calls sixty seven and a 67 ball pops up",
+    "chip 67 BOLA: 1, Megha jumps up waving both hands shouting SIX SEVEN, Ruhi stares",
+    "Ruhi asks what that was, Megha says the kids are on holiday; Ruhi says fine at home, not at the kitty",
+    "chip 67 BOLA: 2, Tanya calls fifty seven and Megha still shouts SIX SEVEN",
+    "Ruhi says it was fifty seven, Megha says her hand goes up by itself on a seven",
+    "chip 67 BOLA: 3, seventy six called, Megha shouts six seven and Ruhi's hand is waving while she corrects her",
+    "Megha points at Ruhi's hand, Ruhi sweats and says it was an itch",
+    "music cuts, Tanya calls the last number, six and seven, Ruhi stares at her ticket",
+    "chip 67 BOLA: RUHI BHI, Ruhi jumps up waving: Full House! SIX SEVEN!",
+    "Megha asks Ruhi her own opening question, Ruhi waving says at the kitty it works, flipping her own rule"
+  ],
+  "beats": "hook: sixty seven called, Megha's six seven wave / setup: Ruhi wants a normal Housie, 'Kitty mein nahi!' / esc: 57 still sets Megha off; 76 sets her off and Ruhi's hand waves too, 'khujli thi' / turn: last number is 67, Ruhi's Full House with the wave / button: Megha repeats 'Yeh kya tha?' and Ruhi flips her rule: 'Kitty mein toh chalta hai!'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type meme-format: the last four gang reels were news-bulletin (12-17-a), door-arrivals (12-17-b), day-in-life (12-18-a) and countdown (12-18-b), so those were out; meme-format was last tried on 12-06 and the brief asked for non-sitcom types. Bank idea used: the six seven kids at Housie (2026-12-19, score 7), adapted: the kids stay offstage and Megha, a mum home with them, brings the meme to the table, because the cast has no child voices. Lead Ruhi (the last two reels were Myra and Tanya led); 3 characters, max 3 a shot. Game played 3 times: ordinary (67 called, Megha waves), ordinary (57, she waves at a seven), absurd (76, and now Ruhi's own hand waves). See-it twist: the last ball is 67 and Ruhi jumps with the wave on her Full House. Endings tried: (1) Tanya, the caller, starts saying six seven in every call, loses the lead's arc; (2) the kids come out and are embarrassed by the mums, needs child characters; (3) kept: Megha asks Ruhi her own 'Yeh kya tha?' and Ruhi flips 'Kitty mein nahi' into 'Kitty mein toh chalta hai!', a clean loop to the opening. Lines answer each other (Yeh kya tha? / Sorry, chhuttiyan; Woh fifty seven tha / Saat suna, haath uth gaya). The silenceBefore line sits alone in its shot, no ellipses. About 73 spoken words, 10 shots, about 38 s. Kind humour: the meme is the kids' and the mums catching it is the joke, nobody is mocked."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 0.6,
+    "title": [
+      "Housie mein bhi",
+      "SIX SEVEN!"
+    ]
+  },
+  "caption": "Bachchon ki chhuttiyan, aur ab Housie mein bhi six seven! Aapke ghar mein six seven sabse zyada kaun bolta hai? Tag karo, aur tag your Megha!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#housie",
+    "#tambola",
+    "#sixseven",
+    "#winterbreak"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: 0",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 250,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Ruhi",
+          "x": 830,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 300,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Housie ticket",
+          "x": 760,
+          "y": 1500,
+          "s": 0.9
+        },
+        {
+          "name": "Cutting chai",
+          "x": 620,
+          "y": 1500,
+          "s": 0.8
+        },
+        {
+          "name": "Ball 67",
+          "x": 420,
+          "y": 1290,
+          "s": 1.2,
+          "at": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Chhe aur saat, sixty seven!",
+          "say": "छह और सात, सिक्सटी सेवन!",
+          "beat": "hook",
+          "gap": 0.05
+        }
+      ],
+      "camera": "push",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "cage",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: 1",
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 540,
+          "y": 1760,
+          "s": 2,
+          "pose": "wave",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        },
+        {
+          "name": "Ruhi",
+          "x": 850,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.8,
+          "eyes": "side",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie ticket",
+          "x": 760,
+          "y": 1500,
+          "s": 0.9
+        },
+        {
+          "name": "Pakora plate",
+          "x": 420,
+          "y": 1500,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "SIX SEVEN!",
+          "say": "सिक्स सेवन!",
+          "beat": "hook"
+        }
+      ],
+      "camera": "punch",
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 540,
+          "y": 700,
+          "at": 0.1,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "boing",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: 1",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hips",
+          "turn": 0.7,
+          "eyes": "open",
+          "mouth": "flat"
+        },
+        {
+          "name": "Megha",
+          "x": 780,
+          "y": 1760,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.7,
+          "eyes": "half",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie ticket",
+          "x": 540,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Megha! Yeh kya tha?",
+          "say": "मेघा! ये क्या था?",
+          "beat": "setup",
+          "gap": 0.1
+        },
+        {
+          "who": "Megha",
+          "text": "Sorry! Bachchon ki chhuttiyan hain.",
+          "say": "सॉरी! बच्चों की छुट्टियाँ हैं।",
+          "beat": "setup",
+          "gap": 0.1
+        },
+        {
+          "who": "Ruhi",
+          "text": "Ghar pe hoga. Kitty mein nahi!",
+          "say": "घर पे होगा। किटी में नहीं!",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: 2",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 250,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Megha",
+          "x": 800,
+          "y": 1760,
+          "s": 2,
+          "pose": "wave",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 300,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Housie ticket",
+          "x": 760,
+          "y": 1500,
+          "s": 0.9
+        },
+        {
+          "name": "Ball 7",
+          "x": 420,
+          "y": 1290,
+          "s": 1.2,
+          "at": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Paanch aur saat, fifty seven!",
+          "say": "पाँच और सात, फ़िफ़्टी सेवन!",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Megha",
+          "text": "Seven? SIX SEVEN!",
+          "say": "सेवन? सिक्स सेवन!",
+          "beat": "escalation"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "cage",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: 2",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.7,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Megha",
+          "x": 780,
+          "y": 1760,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.7,
+          "eyes": "half",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie ticket",
+          "x": 540,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Woh fifty seven tha, Megha!",
+          "say": "वो फ़िफ़्टी सेवन था, मेघा!",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Megha",
+          "text": "Saat suna, haath uth gaya.",
+          "say": "सात सुना, हाथ उठ गया।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: 3",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 250,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Megha",
+          "x": 560,
+          "y": 1760,
+          "s": 2,
+          "pose": "wave",
+          "turn": 0.3,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        },
+        {
+          "name": "Ruhi",
+          "x": 860,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "wave",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 250,
+          "y": 1330,
+          "s": 1
+        },
+        {
+          "name": "Ball 76",
+          "x": 420,
+          "y": 1290,
+          "s": 1.1,
+          "at": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Saat aur chhe, seventy six!",
+          "say": "सात और छह, सेवेंटी सिक्स!",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Megha",
+          "text": "Six seven!",
+          "say": "सिक्स सेवन!",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Ruhi",
+          "text": "Ulta hai, seventy six!",
+          "say": "उल्टा है, सेवेंटी सिक्स!",
+          "beat": "escalation"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 900,
+          "y": 900,
+          "at": 1.6,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: 3",
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1760,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.7,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Ruhi",
+          "x": 780,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "wave",
+          "turn": -0.7,
+          "eyes": "side",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie ticket",
+          "x": 540,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Ruhi, tera haath!",
+          "say": "रूही, तेरा हाथ!",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Ruhi",
+          "text": "Khujli thi.",
+          "say": "खुजली थी।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 880,
+          "y": 820,
+          "at": 0.9,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: 3",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 250,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.7,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Ruhi",
+          "x": 830,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie cage",
+          "x": 300,
+          "y": 1330,
+          "s": 1.1
+        },
+        {
+          "name": "Housie ticket",
+          "x": 700,
+          "y": 1500,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Aakhri number. Chhe aur saat!",
+          "say": "आख़िरी नंबर। छह और सात!",
+          "beat": "turn"
+        }
+      ],
+      "music": false,
+      "camera": "still",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "cage",
+          "vol": 0.4
+        },
+        {
+          "at": 1.6,
+          "name": "heartbeat",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: RUHI BHI",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 540,
+          "y": 1760,
+          "s": 2.1,
+          "pose": "wave",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie ticket",
+          "x": 540,
+          "y": 1250,
+          "s": 1.3,
+          "at": 0.1
+        },
+        {
+          "name": "Ball 67",
+          "x": 830,
+          "y": 1300,
+          "s": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Full House! SIX SEVEN!",
+          "say": "फ़ुल हाउस! सिक्स सेवन!",
+          "beat": "turn",
+          "punch": true,
+          "silenceBefore": true
+        }
+      ],
+      "camera": "punch",
+      "stickers": [
+        {
+          "kind": "spark",
+          "x": 300,
+          "y": 700,
+          "at": 0.3,
+          "s": 1.1
+        },
+        {
+          "kind": "spark",
+          "x": 800,
+          "y": 640,
+          "at": 0.5,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "waah",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "WINTER HOUSIE",
+      "front": true,
+      "chipY": 600,
+      "chip": "67 BOLA: RUHI BHI",
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1760,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.7,
+          "eyes": "half",
+          "mouth": "smirk",
+          "hop": false
+        },
+        {
+          "name": "Ruhi",
+          "x": 780,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "wave",
+          "turn": -0.7,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Housie ticket",
+          "x": 780,
+          "y": 1300,
+          "s": 1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 540,
+          "y": 1500,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Ruhi! Yeh kya tha?",
+          "say": "रूही! ये क्या था?",
+          "beat": "button",
+          "gap": 0.1
+        },
+        {
+          "who": "Ruhi",
+          "text": "Kitty mein toh chalta hai!",
+          "say": "किटी में तो चलता है!",
+          "beat": "button",
+          "punch": true
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "laughv",
+          "vol": 0.35
+        }
+      ]
+    }
+  ]
+}
