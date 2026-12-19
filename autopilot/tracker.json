@@ -31195,6 +31195,102 @@
       "yt_id": "pODyCmHQTBk",
       "yt_url": "https://youtube.com/shorts/pODyCmHQTBk",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-060",
+      "n": 60,
+      "created": "2026-12-19",
+      "game": "Bekaar Ka Tohfa",
+      "tagline": "Kholo ya churao?",
+      "players": "8 to 20",
+      "time": "15 to 20 minutes",
+      "slug": "bekaar-ka-tohfa-white-elephant-gift-swap-christmas-kitty-party-game",
+      "caption": "Megha ne wall clock khola, aur Ishita ne chheen liya! Christmas kitty ka sabse mazedaar gift game. Aapke ghar ka sabse bekaar gift kya hai? Ek word mein likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-060/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/bekaar-ka-tohfa-white-elephant-gift-swap-christmas-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/secretsanta/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (like 043, 052, 059): \"kal kitty mein Ishita ne Megha ka gift kyun chheena?\"",
+        "variable": "the payoff is a STEAL between two players (a wall clock snatched out of Megha's hands into Ishita's) instead of a handicap (059) or a countdown (058), with a Christmas tie-in 6 days out and a caption that asks for a one-word answer (the most useless gift at home)",
+        "hypothesis": "a snatch every viewer has felt at a gift game keeps watched % above 059, and \"sabse bekaar gift?\" pulls easy one-word comments"
+      },
+      "hook": "",
+      "duration": 54.5,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 60: Bekaar Ka Tohfa!"
+        },
+        {
+          "shot": 2,
+          "who": "Aditi",
+          "line": "Kal kitty mein Ishita ne Megha ka gift kyun chheena?"
+        },
+        {
+          "shot": 2,
+          "who": "Ruhi",
+          "line": "Bekaar Ka Tohfa! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Ruhi",
+          "line": "Har lady ek bekaar gift wrap karke laati hai."
+        },
+        {
+          "shot": 4,
+          "who": "Ruhi",
+          "line": "Gift beech mein rakho, aur sab ek number chit nikaalo."
+        },
+        {
+          "shot": 5,
+          "who": "Ruhi",
+          "line": "Baari pe naya gift kholo, ya khula gift chheen lo."
+        },
+        {
+          "shot": 7,
+          "who": "Ruhi",
+          "line": "Jiska chhina, woh naya kholegi. Do baar chhina gift lock."
+        },
+        {
+          "shot": 8,
+          "who": "Ruhi",
+          "line": "Aakhir mein guess karo, gift kaun laayi. Galat guess pe ad karo."
+        },
+        {
+          "shot": 10,
+          "who": "Ruhi",
+          "line": "Jo gift haath mein bacha, woh ghar le jao."
+        },
+        {
+          "shot": 11,
+          "who": "Aditi",
+          "line": "Bekaar gifts toh bahut hain! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-060-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-060-reel-r1-cover.jpg",
+      "queue_id": "72103b6b-eeba-46a9-b2c1-19a6b7ee19df",
+      "scheduled_ist": "2026-12-22 16:29",
+      "yt_id": "eYw3dZeYESE",
+      "yt_url": "https://youtube.com/shorts/eYw3dZeYESE",
+      "yt_privacy": "private"
     }
   ],
   "research": [
