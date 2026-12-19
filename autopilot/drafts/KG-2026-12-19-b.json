@@ -1,0 +1,933 @@
+{
+  "id": "KG-2026-12-19-b",
+  "title": "Kitty ke baad, chappal kiski?",
+  "format": "News bulletin at the front door: Shruti reports live from the shoe rack after the kitty, a pair chip that moves every shot, each guest tries the odd brown chappal, and the host walks in wearing the missing one",
+  "idea": "After the kitty one black chappal is missing and a brown one is extra. Shruti reports it live; Ruhi wants the brown one even though it is two sizes big, Myra wants to wear one black and one brown home, Ruhi claims it is her saas's. Then the host Tanya waves everyone off wearing Myra's black chappal and her own brown one.",
+  "logline": "After the kitty Shruti reports live that Myra's black chappal is gone and a brown one is extra; every guest tries to claim the brown one, until the host Tanya walks in wearing one black and one brown.",
+  "game": "every guest tries to make the odd brown chappal hers, each excuse sillier than the last",
+  "experiment": {
+    "type": "news-bulletin",
+    "hook": "Shruti at the shoe rack with a dabber as her mic: 'Breaking news! Ek chappal gayab!' and Myra waving from the doorway: 'Meri! Left wali!', chip LIVE · CHAPPAL: 7/8 JODI",
+    "variable": "news-bulletin on a door moment every guest has lived (going home in someone else's chappal) with a pair chip 7/8 to 8/8 instead of a fine chip, at the entrance set that carries our best door reels",
+    "hypothesis": "the chappal mix-up every kitty has had should keep skip under 30% (news 12-17-a had 29.4%) and watched above 45% at about 40 s; the caption 'Comment JOOTA' should bring 5+ comments and 3+ shares"
+  },
+  "mute": [
+    "chip LIVE 7/8 JODI: Shruti with a dabber mic at the shoe rack, Myra in the doorway; captions: breaking news, one chappal missing, mine, the left one",
+    "chip GAYAB: MYRA KI LEFT: what did it look like? black, like everyone's",
+    "chip EXTRA: 1 BHURI CHAPPAL: a brown chappal pops in; Ruhi slides in, maybe it is mine",
+    "chip TRY 1: RUHI, 2 NUMBER BADI: Ruhi says it is two sizes big but it will do; Shruti: put it back",
+    "chip TRY 2: MYRA, 1 KAALI + 1 BHURI: Myra wants to wear the odd pair, it is night, who will see",
+    "chip TRY 3: RUHI KI SAAS?: Ruhi says it is her saas's; Myra: she did not even come",
+    "music stops, Tanya slides in waving, chip HOST TANYA: 1 KAALI + 1 BHURI, two chappals pop at her feet, question mark",
+    "Myra points at Tanya: my chappal!",
+    "chip MIL GAYI: HOST KE PAIR MEIN: Tanya laughs with a sweat drop, she thought both were hers; Ruhi: so not the saas's?",
+    "same anchor shot as the opening, chip 8/8 JODI: breaking news, the chappal is found on the host's foot; all laugh"
+  ],
+  "beats": "hook: Shruti live at the shoe rack, ek chappal gayab / Myra: meri, left wali / setup: kaali, sabki jaisi; ek bhuri extra / esc: Ruhi two sizes big but chalegi; Myra one black one brown, raat hai kaun dekhega; Ruhi says it is her saas's, who never came / turn: host Tanya waves everyone off in one black and one brown / button: Shruti's breaking news flipped, chappal mil gayi, host ke pair mein",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 4,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type news-bulletin: the last four gang reels were door-arrivals (12-17-b), day-in-life (12-18-a), countdown (12-18-b) and meme-format (12-19-a), so door is not allowed and sitcom is avoided on purpose; news-bulletin was the best non-door type lately (12-17-a: 2030 views, skip 29.4%). It keeps the door engine: entrance set, a chip that moves every shot, the host caught at the end. Bank idea used: the boot mix-up at the shoe rack (score 8), adapted from winter boots to chappals because every kitty guest leaves chappals at the door and we have a Heels prop for them; no date in it, so it stays fresh in the queue. Lead Shruti, the anchor who counts pairs to the rupee (the last reel was Megha-led); 4 characters, max 3 a shot. Game: ordinary (Ruhi: two sizes big but chalegi), ordinary (Myra: one black one brown, raat hai kaun dekhega), absurd (Ruhi: it is my saas's, who never came). See-it twist: Tanya waves in, chip and two chappals at her feet. Endings tried: (1) the brown one is Aditi's, she left barefoot, needs a new face; (2) Myra goes home in odd chappals, no twist; (3) kept: the host has it, and Shruti repeats her opening line flipped, which loops. Every line answers the last; Myra naive, Ruhi cheeky, Tanya embarrassed. Silent reveal shot 1.4 s, the silenceBefore line alone in its shot, no ellipses. 76 spoken words, 10 shots, about 40 s. Kind humour: a mix-up every group has, nobody is mocked."
+  },
+  "cover": {
+    "shot": 6,
+    "at": 0.9,
+    "title": [
+      "Kitty ke baad",
+      "Chappal kiski?"
+    ]
+  },
+  "caption": "Kitty ke baad kisi aur ki chappal pehen ke ghar gayi ho kabhi? Comment JOOTA, aur tag karo us friend ko jo hamesha galat pair le jaati hai!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#housie",
+    "#chappal",
+    "#desihumour"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "LIVE · CHAPPAL: 7/8 JODI",
+      "camera": "punch",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1380,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Heels",
+          "x": 880,
+          "y": 1760,
+          "s": 0.7
+        },
+        {
+          "name": "Heels",
+          "x": 1000,
+          "y": 1760,
+          "s": 0.7
+        }
+      ],
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "wave",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o",
+          "from": [
+            1150,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.4
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "sting",
+          "vol": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Breaking news! Ek chappal gayab!",
+          "say": "ब्रेकिंग न्यूज़! एक चप्पल ग़ायब!",
+          "beat": "hook"
+        },
+        {
+          "who": "Myra",
+          "text": "Meri! Left wali!",
+          "say": "मेरी! लेफ़्ट वाली!",
+          "beat": "hook",
+          "gap": 0.05
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "GAYAB: MYRA KI LEFT",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1380,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Heels",
+          "x": 880,
+          "y": 1760,
+          "s": 0.7
+        },
+        {
+          "name": "Heels",
+          "x": 1000,
+          "y": 1760,
+          "s": 0.7
+        }
+      ],
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "flat"
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Kaisi thi?",
+          "say": "कैसी थी?",
+          "beat": "setup"
+        },
+        {
+          "who": "Myra",
+          "text": "Kaali. Sabki jaisi.",
+          "say": "काली। सबकी जैसी।",
+          "beat": "setup",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "EXTRA: 1 BHURI CHAPPAL",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1380,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Heels",
+          "x": 560,
+          "y": 1700,
+          "s": 0.9,
+          "at": 0.2
+        }
+      ],
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "smirk",
+          "from": [
+            1150,
+            1460
+          ],
+          "moveAt": 0.6,
+          "moveDur": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Aur ek bhuri extra hai.",
+          "say": "और एक भूरी एक्स्ट्रा है।",
+          "beat": "setup"
+        },
+        {
+          "who": "Ruhi",
+          "text": "Meri ho shayad!",
+          "say": "मेरी हो शायद!",
+          "beat": "escalation",
+          "gap": 0.05
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "TRY 1: RUHI · 2 NUMBER BADI",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1380,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Heels",
+          "x": 760,
+          "y": 1640,
+          "s": 0.9
+        }
+      ],
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "boing",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Do number badi. Par chalegi!",
+          "say": "दो नंबर बड़ी। पर चलेगी!",
+          "beat": "escalation"
+        },
+        {
+          "who": "Shruti",
+          "text": "Wapas rakhiye.",
+          "say": "वापस रखिए।",
+          "beat": "escalation",
+          "gap": 0.12
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "TRY 2: MYRA · 1 KAALI + 1 BHURI",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1380,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Heels",
+          "x": 760,
+          "y": 1640,
+          "s": 0.9
+        }
+      ],
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Main pehen lun? Pair ban jayega.",
+          "say": "मैं पहन लूँ? पेयर बन जाएगा।",
+          "beat": "escalation"
+        },
+        {
+          "who": "Shruti",
+          "text": "Ek kaali, ek bhuri?",
+          "say": "एक काली, एक भूरी?",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Myra",
+          "text": "Raat hai, kaun dekhega?",
+          "say": "रात है, कौन देखेगा?",
+          "beat": "escalation",
+          "gap": 0.05
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "TRY 3: RUHI KI SAAS?",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1380,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Heels",
+          "x": 640,
+          "y": 1640,
+          "s": 0.9
+        }
+      ],
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.4,
+          "eyes": "side",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 600,
+          "y": 1700,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Ruko! Yeh meri saas ki hai!",
+          "say": "रुको! ये मेरी सास की है!",
+          "beat": "escalation"
+        },
+        {
+          "who": "Myra",
+          "text": "Woh toh aayi hi nahi!",
+          "say": "वो तो आई ही नहीं!",
+          "beat": "escalation",
+          "gap": 0.05,
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "HOST TANYA: 1 KAALI + 1 BHURI",
+      "dur": 1.4,
+      "music": false,
+      "camera": "still",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Heels",
+          "x": 420,
+          "y": 1820,
+          "s": 0.8,
+          "at": 0.4
+        },
+        {
+          "name": "Heels",
+          "x": 620,
+          "y": 1820,
+          "s": 0.8,
+          "at": 0.6
+        }
+      ],
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 520,
+          "y": 1760,
+          "s": 2.1,
+          "pose": "wave",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "from": [
+            -200,
+            1760
+          ],
+          "moveAt": 0,
+          "moveDur": 0.4
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 520,
+          "y": 820,
+          "at": 0.7,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "scratch",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "HOST TANYA: 1 KAALI + 1 BHURI",
+      "camera": "punch",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Heels",
+          "x": 330,
+          "y": 1820,
+          "s": 0.8
+        }
+      ],
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 330,
+          "y": 1780,
+          "s": 2,
+          "pose": "wave",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Tanya! Meri chappal!",
+          "say": "तान्या! मेरी चप्पल!",
+          "beat": "turn",
+          "silenceBefore": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "MIL GAYI: HOST KE PAIR MEIN",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Heels",
+          "x": 330,
+          "y": 1820,
+          "s": 0.8
+        }
+      ],
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 330,
+          "y": 1780,
+          "s": 2,
+          "pose": "laughs",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 470,
+          "y": 900,
+          "at": 0.2,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Haaye! Mujhe laga dono meri hain.",
+          "say": "हाय! मुझे लगा दोनों मेरी हैं।",
+          "beat": "turn"
+        },
+        {
+          "who": "Ruhi",
+          "text": "Toh saas ki nahi thi?",
+          "say": "तो सास की नहीं थी?",
+          "beat": "button",
+          "gap": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "clock": {
+        "h": 7,
+        "m": 40
+      },
+      "chip": "LIVE · CHAPPAL: 8/8 JODI",
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 790,
+          "y": 1560,
+          "s": 1.2
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 470,
+          "s": 1
+        },
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1380,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Heels",
+          "x": 880,
+          "y": 1760,
+          "s": 0.7
+        },
+        {
+          "name": "Heels",
+          "x": 1000,
+          "y": 1760,
+          "s": 0.7
+        }
+      ],
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 620,
+          "y": 1700,
+          "s": 1.95,
+          "pose": "laughs",
+          "turn": -0.4,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "clapL",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 2.4,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Breaking news! Chappal mil gayi, host ke pair mein!",
+          "say": "ब्रेकिंग न्यूज़! चप्पल मिल गई, होस्ट के पैर में!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    }
+  ]
+}
