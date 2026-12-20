@@ -1,0 +1,1737 @@
+{
+ "id": "KGI-061",
+ "n": 61,
+ "slug": "penguin-chaal-orange-between-knees-relay-winter-kitty-party-game",
+ "game": "Penguin Chaal",
+ "tagline": "Santra gira? Shuru se!",
+ "candidates": [
+  {
+   "game": "Penguin Chaal (bank 2026-12-20, orange between the knees waddle relay)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 23,
+   "note": "a dropped santra rolling away and a lady who giggles during the freeze are both big visible fails; one orange and one dupatta per team, sardi tie-in while santras are in every home"
+  },
+  {
+   "game": "Charkhi Race (bank 2026-12-18)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 3
+   },
+   "total": 19,
+   "note": "Bo kaata unwinding is fun, but Lohri is 24 days out and winding wool is slow on video; keep for January"
+  },
+  {
+   "game": "Kitty Twin (bank 2026-12-19)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 3,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 19,
+   "note": "finding your twin is a nice social moment, but the payoff is comparing chits; the tied-wrist twist repeats 056"
+  },
+  {
+   "game": "Jingle Pehchano (bank 2026-11-29)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "90s nostalgia is strong, but the payoff is a sound; LEARNINGS says do less of word and sound payoffs"
+  },
+  {
+   "game": "Lohri Ki Agni (bank 2026-12-20)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 3,
+    "easy": 4,
+    "fresh": 3,
+    "fits": 3
+   },
+   "total": 17,
+   "note": "popcorn thrown into a bucket wastes food and the throws are small on video; dropped"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<line x1=\"40\" y1=\"330\" x2=\"1040\" y2=\"330\" stroke=\"#2B1B2E\" stroke-width=\"4\" opacity=\"0.3\"/>"
+  },
+  {
+   "k": "person",
+   "x": 180,
+   "y": 210,
+   "s": 1.4,
+   "color": "pink"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(180 308)\"><circle cx=\"0\" cy=\"0\" r=\"36.4\" fill=\"#F28C1E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-12.739999999999998\" cy=\"-12.739999999999998\" r=\"6.552\" fill=\"#FFFFFF\" opacity=\"0.55\"/><circle cx=\"7.28\" cy=\"9.1\" r=\"3\" fill=\"#C9670E\"/><circle cx=\"-3.64\" cy=\"16.38\" r=\"3\" fill=\"#C9670E\"/><path d=\"M0 -36.4 L4 -48.4\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -46.4 C20 -66.4 42 -56.4 44 -46.4 C30 -38.4 14 -38.4 4 -46.4 Z\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+  },
+  {
+   "k": "person",
+   "x": 420,
+   "y": 210,
+   "s": 1.4,
+   "color": "yel"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(420 308)\"><circle cx=\"0\" cy=\"0\" r=\"36.4\" fill=\"#F28C1E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-12.739999999999998\" cy=\"-12.739999999999998\" r=\"6.552\" fill=\"#FFFFFF\" opacity=\"0.55\"/><circle cx=\"7.28\" cy=\"9.1\" r=\"3\" fill=\"#C9670E\"/><circle cx=\"-3.64\" cy=\"16.38\" r=\"3\" fill=\"#C9670E\"/><path d=\"M0 -36.4 L4 -48.4\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -46.4 C20 -66.4 42 -56.4 44 -46.4 C30 -38.4 14 -38.4 4 -46.4 Z\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+  },
+  {
+   "k": "arrow",
+   "x1": 520,
+   "y1": 300,
+   "x2": 760,
+   "y2": 300,
+   "color": "pink",
+   "w": 7
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(880 300)\"><path d=\"M-110 0 C-55 -18 -27.5 18 0 0 C27.5 -18 55 18 110 0 L110 34 C55 52 27.5 16 0 34 C-27.5 52 -55 16 -110 34 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-110 26 C-55 44 -27.5 8 0 26 C27.5 44 55 8 110 26\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"6\"/><path d=\"M-110 2 L-120 10 M-110 14 L-122 22 M-110 26 L-120 34 M110 2 L120 10 M110 14 L122 22 M110 26 L120 34\" stroke=\"#F2C14E\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>"
+  },
+  {
+   "k": "text",
+   "x": 880,
+   "y": 200,
+   "text": "THAND!",
+   "size": 64,
+   "color": "ink"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 3 cheezein",
+  "body": "Sab ghar mein hai, sardi ke santre bhi.",
+  "items": [
+   {
+    "label": "Ek santra",
+    "sub": "har team ka ek",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 120,
+      "y": 120,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(60 68)\"><circle cx=\"0\" cy=\"0\" r=\"43.199999999999996\" fill=\"#F28C1E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-15.119999999999997\" cy=\"-15.119999999999997\" r=\"7.775999999999999\" fill=\"#FFFFFF\" opacity=\"0.55\"/><circle cx=\"8.639999999999999\" cy=\"10.799999999999999\" r=\"3\" fill=\"#C9670E\"/><circle cx=\"-4.319999999999999\" cy=\"19.439999999999998\" r=\"3\" fill=\"#C9670E\"/><path d=\"M0 -43.199999999999996 L4 -55.199999999999996\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -53.199999999999996 C20 -73.19999999999999 42 -63.199999999999996 44 -53.199999999999996 C30 -45.199999999999996 14 -45.199999999999996 4 -53.199999999999996 Z\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Ek dupatta",
+    "sub": "zameen pe, finish line",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 320,
+      "y": 80,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(160 25)\"><path d=\"M-145 0 C-72.5 -18 -36.25 18 0 0 C36.25 -18 72.5 18 145 0 L145 34 C72.5 52 36.25 16 0 34 C-36.25 52 -72.5 16 -145 34 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-145 26 C-72.5 44 -36.25 8 0 26 C36.25 44 72.5 8 145 26\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"6\"/><path d=\"M-145 2 L-155 10 M-145 14 L-157 22 M-145 26 L-155 34 M145 2 L155 10 M145 14 L157 22 M145 26 L155 34\" stroke=\"#F2C14E\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Steel thaali",
+    "sub": "host ke liye, chammach ke saath",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 240,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(110 120)\"><ellipse cx=\"0\" cy=\"0\" rx=\"95\" ry=\"95\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"70\" ry=\"70\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"4\"/><ellipse cx=\"-25\" cy=\"-30\" rx=\"22\" ry=\"10\" fill=\"#FFFFFF\" opacity=\"0.7\"/><g transform=\"translate(70 60) rotate(-35)\"><rect x=\"-12\" y=\"-110\" width=\"24\" height=\"120\" rx=\"10\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"26\" ry=\"32\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Dupatta door, teams line mein",
+   "body": "Paanch kadam door ek dupatta bichhao. Teams line banao.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "person",
+     "x": 110,
+     "y": 420,
+     "s": 1.3,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 230,
+     "y": 420,
+     "s": 1.3,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 350,
+     "y": 420,
+     "s": 1.3,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(780 600)\"><path d=\"M-120 0 C-60 -18 -30 18 0 0 C30 -18 60 18 120 0 L120 34 C60 52 30 16 0 34 C-30 52 -60 16 -120 34 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-120 26 C-60 44 -30 8 0 26 C30 44 60 8 120 26\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"6\"/><path d=\"M-120 2 L-130 10 M-120 14 L-132 22 M-120 26 L-130 34 M120 2 L130 10 M120 14 L132 22 M120 26 L130 34\" stroke=\"#F2C14E\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 430,
+     "y1": 600,
+     "x2": 640,
+     "y2": 600,
+     "color": "mute",
+     "w": 6
+    },
+    {
+     "k": "text",
+     "x": 540,
+     "y": 560,
+     "text": "5 kadam",
+     "size": 52,
+     "color": "ink"
+    },
+    {
+     "k": "text",
+     "x": 780,
+     "y": 690,
+     "text": "dupatta",
+     "size": 50,
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "title": "Santra ghutno mein, haath kamar pe",
+   "body": "Pehli lady ghutno mein santra dabaaye, haath kamar pe rakhe.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "person",
+     "x": 480,
+     "y": 360,
+     "s": 2.4,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(480 528)\"><circle cx=\"0\" cy=\"0\" r=\"62.4\" fill=\"#F28C1E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-21.84\" cy=\"-21.84\" r=\"11.232\" fill=\"#FFFFFF\" opacity=\"0.55\"/><circle cx=\"12.48\" cy=\"15.6\" r=\"3\" fill=\"#C9670E\"/><circle cx=\"-6.24\" cy=\"28.08\" r=\"3\" fill=\"#C9670E\"/><path d=\"M0 -62.4 L4 -74.4\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -72.4 C20 -92.4 42 -82.4 44 -72.4 C30 -64.4 14 -64.4 4 -72.4 Z\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 760,
+     "y1": 520,
+     "x2": 560,
+     "y2": 540,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "text",
+     "x": 800,
+     "y": 500,
+     "text": "santra",
+     "size": 54,
+     "color": "ink"
+    },
+    {
+     "k": "text",
+     "x": 800,
+     "y": 300,
+     "text": "haath kamar pe",
+     "size": 50,
+     "color": "ink"
+    },
+    {
+     "k": "arrow",
+     "x1": 740,
+     "y1": 320,
+     "x2": 580,
+     "y2": 380,
+     "color": "mute",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "title": "Penguin chaal, dupatta tak",
+   "body": "Chhote kadam, dupatta chhoo ke wapas aao. Santra na gire.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "person",
+     "x": 160,
+     "y": 420,
+     "s": 1.5,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(160 525)\"><circle cx=\"0\" cy=\"0\" r=\"39\" fill=\"#F28C1E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-13.649999999999999\" cy=\"-13.649999999999999\" r=\"7.02\" fill=\"#FFFFFF\" opacity=\"0.55\"/><circle cx=\"7.800000000000001\" cy=\"9.75\" r=\"3\" fill=\"#C9670E\"/><circle cx=\"-3.9000000000000004\" cy=\"17.55\" r=\"3\" fill=\"#C9670E\"/><path d=\"M0 -39 L4 -51\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -49 C20 -69 42 -59 44 -49 C30 -41 14 -41 4 -49 Z\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(800 600)\"><path d=\"M-120 0 C-60 -18 -30 18 0 0 C30 -18 60 18 120 0 L120 34 C60 52 30 16 0 34 C-30 52 -60 16 -120 34 Z\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-120 26 C-60 44 -30 8 0 26 C30 44 60 8 120 26\" fill=\"none\" stroke=\"#F2C14E\" stroke-width=\"6\"/><path d=\"M-120 2 L-130 10 M-120 14 L-132 22 M-120 26 L-130 34 M120 2 L130 10 M120 14 L132 22 M120 26 L130 34\" stroke=\"#F2C14E\" stroke-width=\"5\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 260,
+     "y1": 520,
+     "x2": 680,
+     "y2": 520,
+     "color": "pink",
+     "w": 7
+    },
+    {
+     "k": "arrow",
+     "x1": 680,
+     "y1": 580,
+     "x2": 260,
+     "y2": 580,
+     "color": "mute",
+     "w": 6
+    },
+    {
+     "k": "text",
+     "x": 470,
+     "y": 490,
+     "text": "jao",
+     "size": 50,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 470,
+     "y": 640,
+     "text": "wapas",
+     "size": 50,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "title": "Ghutne se ghutne pass karo",
+   "body": "Wapas aake santra agli lady ke ghutno mein, bina haath.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "person",
+     "x": 330,
+     "y": 380,
+     "s": 2,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 630,
+     "y": 380,
+     "s": 2,
+     "color": "yel"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(480 520)\"><circle cx=\"0\" cy=\"0\" r=\"52\" fill=\"#F28C1E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-18.2\" cy=\"-18.2\" r=\"9.36\" fill=\"#FFFFFF\" opacity=\"0.55\"/><circle cx=\"10.4\" cy=\"13\" r=\"3\" fill=\"#C9670E\"/><circle cx=\"-5.2\" cy=\"23.400000000000002\" r=\"3\" fill=\"#C9670E\"/><path d=\"M0 -52 L4 -64\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -62 C20 -82 42 -72 44 -62 C30 -54 14 -54 4 -62 Z\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 360,
+     "y1": 620,
+     "x2": 600,
+     "y2": 620,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "cross",
+     "x": 320,
+     "y": 80,
+     "s": 0.8
+    },
+    {
+     "k": "text",
+     "x": 540,
+     "y": 100,
+     "text": "haath nahi!",
+     "size": 52,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "title": "Thand! bole toh freeze",
+   "body": "Host thaali bajaake Thand! bole, sab penguin jaisi ruk jaao.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "person",
+     "x": 250,
+     "y": 400,
+     "s": 1.6,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(250 512)\"><circle cx=\"0\" cy=\"0\" r=\"41.6\" fill=\"#F28C1E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-14.559999999999999\" cy=\"-14.559999999999999\" r=\"7.4879999999999995\" fill=\"#FFFFFF\" opacity=\"0.55\"/><circle cx=\"8.32\" cy=\"10.4\" r=\"3\" fill=\"#C9670E\"/><circle cx=\"-4.16\" cy=\"18.720000000000002\" r=\"3\" fill=\"#C9670E\"/><path d=\"M0 -41.6 L4 -53.6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -51.6 C20 -71.6 42 -61.6 44 -51.6 C30 -43.6 14 -43.6 4 -51.6 Z\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "person",
+     "x": 700,
+     "y": 400,
+     "s": 1.6,
+     "color": "yel"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(700 512)\"><circle cx=\"0\" cy=\"0\" r=\"41.6\" fill=\"#F28C1E\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><circle cx=\"-14.559999999999999\" cy=\"-14.559999999999999\" r=\"7.4879999999999995\" fill=\"#FFFFFF\" opacity=\"0.55\"/><circle cx=\"8.32\" cy=\"10.4\" r=\"3\" fill=\"#C9670E\"/><circle cx=\"-4.16\" cy=\"18.720000000000002\" r=\"3\" fill=\"#C9670E\"/><path d=\"M0 -41.6 L4 -53.6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -51.6 C20 -71.6 42 -61.6 44 -51.6 C30 -43.6 14 -43.6 4 -51.6 Z\" fill=\"#2E9E6A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 475,
+     "y": 90,
+     "text": "THAND!",
+     "size": 72,
+     "color": "pink"
+    },
+    {
+     "k": "tick",
+     "x": 250,
+     "y": 190,
+     "s": 0.7
+    },
+    {
+     "k": "text",
+     "x": 250,
+     "y": 650,
+     "text": "jam gayi",
+     "size": 46,
+     "color": "ink"
+    },
+    {
+     "k": "cross",
+     "x": 700,
+     "y": 190,
+     "s": 0.7
+    },
+    {
+     "k": "text",
+     "x": 700,
+     "y": 650,
+     "text": "hili? wapas!",
+     "size": 46,
+     "color": "ink"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Aise jeetogi",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Santra haath se chhua?",
+     "Wapas line pe, shuru se"
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Santra gira?",
+     "Wahi lady shuru se chalegi"
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Thand pe hili?",
+     "Wapas line pe jaao"
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Poori team pehle chal li?",
+     "Woh team jeet gayi!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Santra ki jagah balloon lo,",
+    "phisalna aur pakka"
+   ],
+   [
+    "Wapas aate waqt ulti chaal,",
+    "peeche ki taraf chalo"
+   ],
+   [
+    "Thand pe ek line gaana gao,",
+    "aur hilna mana hai"
+   ]
+  ],
+  "tip": "Kaleen pe khelo, chikne farsh pe santra bhaagta hai."
+ },
+ "comment_hint": "kitne kadam?",
+ "caption": "Ghutno mein santra, haath kamar pe, aur \"Thand!\" pe jam jaao! Sardi ki kitty ka sabse mazedaar penguin game. Aap santra giraaye bina kitne kadam chal paogi? Number likho!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#penguinchaal",
+  "#wintergames",
+  "#kittygames"
+ ],
+ "web": {
+  "title": "Penguin Chaal: Kitty Party Orange Relay Game Rules and Twists",
+  "description": "Penguin Chaal is a winter kitty party relay: hold an orange between your knees, waddle to a dupatta and back, and freeze on \"Thand!\". Rules, tips and FAQ.",
+  "intro": "Penguin Chaal is a team relay kitty party game where each lady holds an orange (santra) between her knees, keeps her hands on her hips and waddles like a penguin to a dupatta on the floor and back. To play, she then passes the santra knee to knee to the next lady without using her hands, and the first team whose every player has finished wins. The crazy twist is the host's call of \"Thand!\": everyone must freeze like a penguin, and anyone who moves goes back to the start.",
+  "players": "8 to 20",
+  "time": "10 to 15 minutes",
+  "materials": [
+   "One orange (santra) per team",
+   "One dupatta per team, laid on the floor as the turning line",
+   "A steel thaali and a spoon for the host to bang",
+   "Optional: a phone to time the race"
+  ],
+  "steps": [
+   "Lay one dupatta per team on the floor, about five steps away from a start line, and split the ladies into teams of 4 or 5 standing in lines.",
+   "The first lady of each team holds a santra between her knees and puts both hands on her hips.",
+   "On \"Shuru!\" she waddles in small penguin steps to her dupatta, touches it with her foot and waddles back without dropping the santra.",
+   "Back at the line, she passes the santra from her knees to the next lady's knees without using hands, and the next lady sets off.",
+   "Whenever the host bangs the thaali and shouts \"Thand!\", every player must freeze like a penguin until the host says \"Chalo!\"."
+  ],
+  "rules": [
+   "No hands on the santra at any time; touching it with a hand sends that lady back to the start line.",
+   "If the santra drops, the same lady starts her walk again from the line.",
+   "If a lady moves, laughs out loud or wobbles during a \"Thand!\" freeze, she goes back to the line.",
+   "The first team whose every lady has completed the walk wins."
+  ],
+  "variations": [
+   "Use a balloon instead of an orange, which slips more and makes the race longer.",
+   "Make the return walk backwards, like a penguin reversing.",
+   "On every \"Thand!\" the frozen ladies must also sing one line of a winter song without moving."
+  ],
+  "tips": [
+   "Play on a carpet or durrie, since a santra rolls fast on a smooth floor.",
+   "Keep the path clear of tables and glass, and give elderly guests the job of host or judge.",
+   "Call \"Thand!\" just as a lady reaches the dupatta, that is when the funniest wobbles happen.",
+   "Keep the oranges for the snack round after the game, so nothing goes to waste."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Penguin Chaal?",
+    "a": "It works best with 8 to 20 ladies split into 2 to 4 teams of 4 or 5. With fewer guests, play it as a timed solo race."
+   },
+   {
+    "q": "What do you need to play Penguin Chaal?",
+    "a": "One orange and one dupatta per team, plus a steel thaali and a spoon for the host to bang when she calls \"Thand!\"."
+   },
+   {
+    "q": "Is Penguin Chaal good for a winter kitty party?",
+    "a": "Yes. Oranges are in every home in winter, the penguin theme fits the cold, and it gets everyone moving after a long sitting kitty."
+   },
+   {
+    "q": "Is Penguin Chaal safe for older ladies?",
+    "a": "The steps are small and slow, so most ladies can play. Use a carpet, keep the path clear, and let anyone with knee pain be the host or the judge."
+   },
+   {
+    "q": "How long does Penguin Chaal take?",
+    "a": "One round takes about 5 minutes for teams of 4 or 5, so a best of 3 fits in 10 to 15 minutes."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Penguin Chaal",
+  "gameSay": "पेंगुइन चाल",
+  "logline": "Tanya explains Penguin Chaal step by step to Zoya while the gang plays it: a santra between the knees, hands on hips, a penguin waddle to a dupatta and back, a knee to knee pass, and a \"Thand!\" freeze where anyone who moves goes back to the line.",
+  "experiment": {
+   "hook": "question hook about a picture the viewer can see (like 043, 059, 060): \"kal kitty mein sab penguin jaisi kyun chal rahi thi?\"",
+   "variable": "game type: the first physical relay race since 040, with TWO visible fails in action shots (a santra dropping to the floor, a lady who laughs during the freeze), instead of a steal (060) or a countdown (058), with a sardi tie-in and a caption that asks for a number",
+   "hypothesis": "a body-only race where the fail is a drop the viewer sees coming keeps watched % above 060, and \"kitne kadam?\" pulls easy one-number comments"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Tanya",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Kal kitty mein sab penguin jaisi kyun chal rahi thi?",
+      "say": "कल किटी में सब पेंगुइन जैसी क्यों चल रही थी?"
+     },
+     {
+      "who": "Tanya",
+      "text": "Penguin Chaal! Main step by step batati hun.",
+      "say": "पेंगुइन चाल! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Santra, dupatta aur thaali"
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       430,
+       1240,
+       200,
+       200
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.4
+      }
+     },
+     {
+      "need": 2,
+      "box": [
+       690,
+       1250,
+       250,
+       230
+      ],
+      "at": 1.1
+     },
+     {
+      "need": 1,
+      "box": [
+       480,
+       1500,
+       340,
+       110
+      ],
+      "at": 1.8
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.35,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.05,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.4,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Ek santra, ek dupatta, aur host ke liye thaali.",
+      "say": "एक संतरा, एक दुपट्टा, और होस्ट के लिए थाली।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Dupatta paanch kadam door"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       400,
+       1740,
+       280,
+       80
+      ],
+      "at": 1.1
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.35,
+      "name": "whoosh",
+      "vol": 0.35
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Dupatta paanch kadam door bichhao, teams line mein khadi ho.",
+      "say": "दुपट्टा पाँच कदम दूर बिछाओ, टीम्स लाइन में खड़ी हो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Santra ghutno mein, haath kamar pe"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       400,
+       1740,
+       280,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       190,
+       1582,
+       80,
+       80
+      ],
+      "at": 0.5
+     },
+     {
+      "need": 0,
+      "box": [
+       760,
+       1582,
+       80,
+       80
+      ],
+      "at": 0.8
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "poseAt": {
+       "at": 0.9,
+       "pose": "hips",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 1.1,
+       "pose": "hips"
+      }
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.75,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.05,
+      "name": "pop",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Pehli lady ghutno mein santra dabaaye, haath kamar pe.",
+      "say": "पहली लेडी घुटनों में संतरा दबाए, हाथ कमर पे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Penguin chaal, dupatta tak"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       400,
+       1740,
+       280,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       190,
+       1582,
+       80,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       760,
+       1582,
+       80,
+       80
+      ]
+     }
+    ],
+    "focus": {
+     "x": 540,
+     "y": 1500,
+     "z": 1.1,
+     "at": 0.3
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "hips",
+      "mouth": "o"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk"
+     }
+    ],
+    "pops": [
+     {
+      "text": "1",
+      "x": 300,
+      "y": 1150,
+      "at": 0.4,
+      "color": "pink"
+     },
+     {
+      "text": "2",
+      "x": 360,
+      "y": 1150,
+      "at": 0.9,
+      "color": "pink"
+     },
+     {
+      "text": "3",
+      "x": 420,
+      "y": 1150,
+      "at": 1.4,
+      "color": "pink"
+     },
+     {
+      "text": "4",
+      "x": 480,
+      "y": 1150,
+      "at": 1.9,
+      "color": "pink"
+     },
+     {
+      "text": "5!",
+      "x": 540,
+      "y": 1150,
+      "at": 2.4,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.4,
+      "name": "pop",
+      "vol": 0.3
+     },
+     {
+      "at": 0.9,
+      "name": "pop",
+      "vol": 0.3
+     },
+     {
+      "at": 1.4,
+      "name": "pop",
+      "vol": 0.3
+     },
+     {
+      "at": 1.9,
+      "name": "pop",
+      "vol": 0.3
+     },
+     {
+      "at": 2.4,
+      "name": "chimes",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Penguin jaisi chalo, dupatta chhoo ke wapas. Santra gira toh shuru se.",
+      "say": "पेंगुइन जैसी चलो, दुपट्टा छू के वापस। संतरा गिरा तो शुरू से।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.7,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       400,
+       1740,
+       280,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       190,
+       1582,
+       80,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       840,
+       1700,
+       80,
+       80
+      ],
+      "at": 0.6
+     }
+    ],
+    "focus": {
+     "x": 800,
+     "y": 1500,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "o",
+      "poseAt": [
+       {
+        "at": 0.6,
+        "pose": "shrug",
+        "mouth": "o",
+        "eyes": "open"
+       },
+       {
+        "at": 1.4,
+        "pose": "facepalm",
+        "mouth": "o",
+        "eyes": "half"
+       }
+      ]
+     }
+    ],
+    "pops": [
+     {
+      "text": "GIRA!",
+      "x": 820,
+      "y": 1180,
+      "at": 0.9,
+      "color": "red"
+     },
+     {
+      "text": "WAPAS!",
+      "x": 820,
+      "y": 1080,
+      "at": 1.6,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 700,
+      "y": 1080,
+      "at": 1.4
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.9,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 1.3,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.8,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 4",
+     "text": "Ghutne se ghutne pass karo"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       400,
+       1740,
+       280,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       490,
+       1582,
+       80,
+       80
+      ],
+      "at": 0.6
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 430,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "hips",
+      "from": [
+       230,
+       1760
+      ],
+      "moveDur": 0.6,
+      "mouth": "o"
+     },
+     {
+      "name": "Ishita",
+      "x": 630,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "from": [
+       800,
+       1760
+      ],
+      "moveDur": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.8,
+      "name": "pop",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Wapas aake santra agli lady ke ghutno mein do, bina haath.",
+      "say": "वापस आके संतरा अगली लेडी के घुटनों में दो, बिना हाथ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "\"Thand!\" bole toh freeze"
+    },
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       400,
+       1740,
+       280,
+       80
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       440,
+       1150,
+       200,
+       180
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       190,
+       1582,
+       80,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       760,
+       1582,
+       80,
+       80
+      ]
+     }
+    ],
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.5,
+       "pose": "pointUp",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "hips",
+      "mouth": "o"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk"
+     }
+    ],
+    "pops": [
+     {
+      "text": "THAND!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.6,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "chimes",
+      "vol": 0.45
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Thaali baje aur host Thand bole, toh sab jam jaao. Hili toh wapas.",
+      "say": "थाली बजे और होस्ट ठंड बोले, तो सब जम जाओ। हिली तो वापस।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       400,
+       1740,
+       280,
+       80
+      ]
+     },
+     {
+      "need": 2,
+      "box": [
+       440,
+       1150,
+       200,
+       180
+      ],
+      "ring": {
+       "at": 0.3
+      }
+     },
+     {
+      "need": 0,
+      "box": [
+       190,
+       1582,
+       80,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       760,
+       1582,
+       80,
+       80
+      ]
+     }
+    ],
+    "focus": {
+     "x": 300,
+     "y": 1450,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.3,
+       "pose": "pointUp",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "eyes": "open",
+      "poseAt": {
+       "at": 1.3,
+       "pose": "laughs",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "flat",
+      "eyes": "open"
+     }
+    ],
+    "pops": [
+     {
+      "text": "THAND!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.3,
+      "color": "pink"
+     },
+     {
+      "text": "HILI! WAPAS",
+      "x": 300,
+      "y": 1150,
+      "at": 1.6,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 380,
+      "y": 1080,
+      "at": 1.7
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "chimes",
+      "vol": 0.5
+     },
+     {
+      "at": 1.3,
+      "name": "giggle",
+      "vol": 0.45
+     },
+     {
+      "at": 1.6,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 1.9,
+      "name": "haww",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Poori team pehle = jeet!"
+    },
+    "confetti": 0.3,
+    "game": [
+     {
+      "need": 1,
+      "box": [
+       400,
+       1740,
+       280,
+       80
+      ]
+     },
+     {
+      "need": 0,
+      "box": [
+       760,
+       1582,
+       80,
+       80
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01,
+       "pose": "cheer"
+      }
+     }
+    ],
+    "chip": "ISHITA KI TEAM JEETI!",
+    "chipY": 640,
+    "chars": [
+     {
+      "name": "Shruti",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "prop": "phone",
+      "eyes": "laugh",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "flat",
+      "eyes": "half"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Jis team ki saari ladies pehle chal lein, woh jeeti.",
+      "say": "जिस टीम की सारी लेडीज़ पहले चल लें, वो जीती।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Tanya",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Sardi mein santre bhi hain! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "सर्दी में संतरे भी हें! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
