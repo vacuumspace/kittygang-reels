@@ -31732,6 +31732,107 @@
       "yt_id": "eYw3dZeYESE",
       "yt_url": "https://youtube.com/shorts/eYw3dZeYESE",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-061",
+      "n": 61,
+      "created": "2026-12-20",
+      "game": "Penguin Chaal",
+      "tagline": "Santra gira? Shuru se!",
+      "players": "8 to 20",
+      "time": "10 to 15 minutes",
+      "slug": "penguin-chaal-orange-between-knees-relay-winter-kitty-party-game",
+      "caption": "Ghutno mein santra, haath kamar pe, aur \"Thand!\" pe jam jaao! Sardi ki kitty ka sabse mazedaar penguin game. Aap santra giraaye bina kitne kadam chal paogi? Number likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-061/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/penguin-chaal-orange-between-knees-relay-winter-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/shaadikakhana/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (like 043, 059, 060): \"kal kitty mein sab penguin jaisi kyun chal rahi thi?\"",
+        "variable": "game type: the first physical relay race since 040, with TWO visible fails in action shots (a santra dropping to the floor, a lady who laughs during the freeze), instead of a steal (060) or a countdown (058), with a sardi tie-in and a caption that asks for a number",
+        "hypothesis": "a body-only race where the fail is a drop the viewer sees coming keeps watched % above 060, and \"kitne kadam?\" pulls easy one-number comments"
+      },
+      "hook": "",
+      "duration": 56.44,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 61: Penguin Chaal!"
+        },
+        {
+          "shot": 2,
+          "who": "Zoya",
+          "line": "Kal kitty mein sab penguin jaisi kyun chal rahi thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Tanya",
+          "line": "Penguin Chaal! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Tanya",
+          "line": "Ek santra, ek dupatta, aur host ke liye thaali."
+        },
+        {
+          "shot": 4,
+          "who": "Tanya",
+          "line": "Dupatta paanch kadam door bichhao, teams line mein khadi ho."
+        },
+        {
+          "shot": 5,
+          "who": "Tanya",
+          "line": "Pehli lady ghutno mein santra dabaaye, haath kamar pe."
+        },
+        {
+          "shot": 6,
+          "who": "Tanya",
+          "line": "Penguin jaisi chalo, dupatta chhoo ke wapas. Santra gira toh shuru se."
+        },
+        {
+          "shot": 8,
+          "who": "Tanya",
+          "line": "Wapas aake santra agli lady ke ghutno mein do, bina haath."
+        },
+        {
+          "shot": 9,
+          "who": "Tanya",
+          "line": "Thaali baje aur host Thand bole, toh sab jam jaao. Hili toh wapas."
+        },
+        {
+          "shot": 11,
+          "who": "Tanya",
+          "line": "Jis team ki saari ladies pehle chal lein, woh jeeti."
+        },
+        {
+          "shot": 12,
+          "who": "Zoya",
+          "line": "Sardi mein santre bhi hain! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-061-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-061-reel-r1-cover.jpg",
+      "queue_id": "d9bbe8df-be56-474f-b3e7-cce79ca4480a",
+      "scheduled_ist": "2026-12-23 16:42",
+      "yt_id": "H4anETqCPEI",
+      "yt_url": "https://youtube.com/shorts/H4anETqCPEI",
+      "yt_privacy": "private"
     }
   ],
   "research": [
