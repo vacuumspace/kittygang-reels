@@ -1,0 +1,277 @@
+{
+  "id": "KG-2026-12-20-a",
+  "title": "Barah se pehle gayi, toh fine!",
+  "format": "Door arrivals, exit version: New Year's Eve kitty, Tanya blocks her own front door from inside with the key, every friend who tries to leave before midnight pays Rs 100, a FINE chip that climbs each try, and the host caught by her own rule when her husband calls her down for his mother's countdown",
+  "idea": "New Year's Eve kitty at 10:30 pm: Tanya locks her door and fines Ruhi (husband waiting in the car), Myra (saas said 11 baje tak) and Shruti (night auto doubles after 11, so the fine is cheaper), then at 11:45 Tanya's own husband is downstairs for his mother's countdown, she says Ruhi's exact excuse and Ruhi answers with Tanya's exact fine.",
+  "logline": "Tanya fines every friend Rs 100 for leaving her New Year's Eve kitty before midnight, until her own husband calls her down at 11:45 and Ruhi fines her with her own words.",
+  "game": "every friend has a real reason to leave early and every reason still costs Rs 100",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "Tanya stands in her own doorway at 10:30 pm swinging the house key, blocking Ruhi who has her bag on her shoulder: 'Barah baje se pehle gayi, toh fine!', chip JALDI JAANE KA FINE: Rs 0",
+    "variable": "the first exit version of the door shape (friends trying to LEAVE, not arrive), with a fine every group argues about on New Year's Eve (leaving before midnight), and a double mirror button where the host repeats a guest's excuse word for word; 64 words and 9 shots",
+    "hypothesis": "door-arrivals with a real fine is our winner (12-06-b: 9531 views, skip 26.6%); flipping it to the exit on the night every kitty runs late should keep skip under 28% and watched above 55%, and the caption 'sabse pehle kaun bhaagti hai?' should bring 4+ shares tagging the friend who always leaves first"
+  },
+  "mute": [
+    "chip JALDI JAANE KA FINE: Rs 0, clock 10:30: Tanya blocks her own door with a key, Ruhi with her bag wants out; caption says leave before 12 and pay a fine",
+    "chip Rs 0: Ruhi shows her phone, says her husband is waiting in the car; Tanya says let him wait, Rs 100",
+    "chip Rs 100, clock 10:55: Myra at the door says her mother-in-law wanted her home by 11; Tanya wishes the mother-in-law Happy New Year, Rs 100",
+    "chip Rs 200, clock 11:20: Shruti with her calculator says the auto doubles after 11; Tanya says the fine is only 100",
+    "chip Rs 200: Shruti does the sum, happily hands over 100 because it is cheaper, Tanya stunned",
+    "chip Rs 300, clock 11:40: Tanya happy with the kitty pot, nobody is leaving",
+    "chip MSG: NEECHE HOON, CHALO! clock 11:45: Tanya on her phone, shocked, says her husband is waiting in the car, the same line Ruhi used",
+    "chip HOST KA FINE: Rs ?: now Ruhi stands in the doorway with the key and Tanya has her bag; Ruhi says let him wait, Rs 100, Tanya's own words",
+    "chip FINE: Rs 400: Tanya drops a note in the kitty pot, Myra and Shruti laugh"
+  ],
+  "beats": "hook: Tanya blocks the door with the key, barah baje se pehle gayi toh fine / setup: Ruhi, yeh neeche gaadi mein baithe hain; baithe rehne do, sau rupaye / esc: Myra, mummyji ne gyarah tak bola tha; mummyji ko Happy New Year, sau; Shruti, gyarah ke baad auto double; fine toh sirf sau; sirf sau? yeh lo, sasta pada / turn: teen sau, ab koi nahi jaayega; 11:45 her phone: arre, yeh neeche gaadi mein baithe hain! / button: Ruhi in the doorway with the key: baithe rehne do, sau rupaye; Rs 400",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 4,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 57,
+    "notes": "Type door-arrivals: the last four gang reels were day-in-life (12-18-a), countdown (12-18-b), meme-format (12-19-a) and news-bulletin (12-19-b), so door is allowed, and it is the LEARNINGS winner (every 2nd reel at most; last used 12-17-b, four reels ago). Bank idea used: the door exit version (score 9, added 2026-12-18), adapted: the husband cannot be drawn, so the twist is his message on Tanya's phone (chip MSG: NEECHE HOON, CHALO!) and Tanya saying Ruhi's exact excuse, which the viewer heard 25 s earlier; tuition at 8 am on Jan 1 did not ring true, so Shruti's reason became the night auto that doubles after 11, which also makes her the budget queen who pays the fine happily because it is cheaper (the absurd third beat). Lead Tanya (last reel was Shruti and Myra); 4 characters, max 2 in a door shot, 3 in the last. Game: ordinary (husband in the car), ordinary (saas said 11), absurd (the fine is cheaper than the auto, so she pays gladly). Every line answers the last (gaadi mein baithe / baithe rehne do; gyarah tak bola tha / mummyji ko Happy New Year; auto double / fine toh sirf sau / sirf sau? sasta pada). Endings tried: (1) the husband walks in with the car keys, cannot be drawn; (2) Tanya sneaks out through the balcony, no balcony set; (3) kept: Tanya says Ruhi's line word for word and Ruhi, now in the doorway with the key, answers with Tanya's 'baithe rehne do, sau rupaye', a double mirror of shots 1 and 2 that loops to the start. Two-line shots at 8 words or fewer per line, no ellipses, no silenceBefore. 64 spoken words, 9 shots, about 33 s. Kind humour: the joke is the host and her own rule, nobody's body or money troubles."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 1.0,
+    "title": [
+      "Jaldi gayi toh fine!",
+      "Aur host khud bhaagi?"
+    ]
+  },
+  "caption": "New Year kitty mein rule sabse strict wahi banati hai jo 11:45 pe khud bhaagti hai. Aapki kitty mein sabse pehle kaun bhaagti hai? Tag karo!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#newyearkitty",
+    "#newyearseve",
+    "#decemberkitty"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "JALDI JAANE KA FINE: Rs 0",
+      "chipY": 600,
+      "clock": { "h": 10, "m": 30 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Tanya", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Handbag", "x": 470, "y": 1830, "s": 0.9 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "thud", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Barah baje se pehle gayi, toh fine!", "say": "बारह बजे से पहले गई, तो फ़ाइन!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "JALDI JAANE KA FINE: Rs 0",
+      "chipY": 600,
+      "clock": { "h": 10, "m": 31 },
+      "chars": [
+        { "name": "Ruhi", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Tanya", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Handbag", "x": 470, "y": 1830, "s": 0.9 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "sfx": [
+        { "at": 1.9, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Arre, yeh neeche gaadi mein baithe hain!", "say": "अरे, ये नीचे गाड़ी में बैठे हैं!", "beat": "setup" },
+        { "who": "Tanya", "text": "Baithe rehne do. Sau rupaye.", "say": "बैठे रहने दो। सौ रुपये।", "beat": "setup", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "JALDI JAANE KA FINE: Rs 100",
+      "chipY": 600,
+      "clock": { "h": 10, "m": 55 },
+      "chars": [
+        { "name": "Myra", "x": 290, "y": 1800, "s": 2, "pose": "relaxed", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Tanya", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Party hat", "x": 470, "y": 1840, "s": 0.8 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 360, "y": 1000, "at": 0.4, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 2.4, "name": "haww", "vol": 0.3 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Di, mummyji ne gyarah tak bola tha.", "say": "दी, मम्मीजी ने ग्यारह तक बोला था।", "beat": "escalation" },
+        { "who": "Tanya", "text": "Mummyji ko Happy New Year. Sau.", "say": "मम्मीजी को हैप्पी न्यू ईयर। सौ।", "beat": "escalation", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "JALDI JAANE KA FINE: Rs 200",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 20 },
+      "chars": [
+        { "name": "Shruti", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Tanya", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "open", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Auto rickshaw", "x": 160, "y": 1180, "s": 0.6, "at": 0.4 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Gyarah ke baad auto double leta hai!", "say": "ग्यारह के बाद ऑटो डबल लेता है!", "beat": "escalation" },
+        { "who": "Tanya", "text": "Fine toh sirf sau hai.", "say": "फ़ाइन तो सिर्फ़ सौ है।", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "JALDI JAANE KA FINE: Rs 200",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 21 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "laugh", "mouth": "smile", "hop": true },
+        { "name": "Tanya", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Prize envelope", "x": 470, "y": 1700, "s": 0.8, "at": 0.8 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "bulb", "x": 300, "y": 900, "at": 0.2, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.2, "name": "calc", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Sirf sau? Yeh lo, sasta pada!", "say": "सिर्फ़ सौ? ये लो, सस्ता पड़ा!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "JALDI JAANE KA FINE: Rs 300",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 40 },
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "laughs", "turn": 0, "eyes": "laugh", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 820, "y": 1840, "s": 1.2 },
+        { "name": "Balloons", "x": 200, "y": 1500, "s": 1.1 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "spark", "x": 820, "y": 1250, "at": 0.4, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Teen sau! Ab koi nahi jaayega.", "say": "तीन सौ! अब कोई नहीं जाएगा।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MSG: NEECHE HOON, CHALO!",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 45 },
+      "music": false,
+      "camera": "push",
+      "chars": [
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 2.1, "pose": "phone2", "turn": 0, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Phone + notification", "x": 820, "y": 1250, "s": 1.1, "at": 0.1 },
+        { "name": "Kitty pot", "x": 820, "y": 1840, "s": 1.2 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "exclaim", "x": 300, "y": 900, "at": 0.3, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "ping", "vol": 0.5 },
+        { "at": 0.4, "name": "sting", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Arre, yeh neeche gaadi mein baithe hain!", "say": "अरे, ये नीचे गाड़ी में बैठे हैं!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "HOST KA FINE: Rs ?",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 46 },
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1800, "s": 2, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Handbag", "x": 470, "y": 1830, "s": 0.9 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 360, "y": 1000, "at": 0.8, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Baithe rehne do. Sau rupaye.", "say": "बैठे रहने दो। सौ रुपये।", "beat": "button", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "JALDI JAANE KA FINE: Rs 400",
+      "chipY": 600,
+      "clock": { "h": 11, "m": 47 },
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        { "name": "Myra", "x": 240, "y": 1730, "s": 1.95, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Tanya", "x": 540, "y": 1740, "s": 1.95, "pose": "relaxed", "turn": 0, "eyes": "half", "mouth": "flat" },
+        { "name": "Shruti", "x": 840, "y": 1730, "s": 1.95, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 540, "y": 1850, "s": 1.1 },
+        { "name": "Prize envelope", "x": 600, "y": 1700, "s": 0.8, "at": 0.2 },
+        { "name": "Fairy lights", "x": 540, "y": 430, "s": 2.6 }
+      ],
+      "sfx": [
+        { "at": 0.3, "name": "laughv", "vol": 0.4 }
+      ]
+    }
+  ]
+}
