@@ -24164,6 +24164,134 @@
       "yt_id": "qLIH3jyu_dM",
       "yt_url": "https://youtube.com/shorts/qLIH3jyu_dM",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-20-a",
+      "created": "2026-12-20",
+      "title": "Barah se pehle gayi, toh fine!",
+      "format": "Door arrivals, exit version: New Year's Eve kitty, Tanya blocks her own front door from inside with the key, every friend who tries to leave before midnight pays Rs 100, a FINE chip that climbs each try, and the host caught by her own rule when her husband calls her down for his mother's countdown",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Tanya",
+        "Myra",
+        "Shruti"
+      ],
+      "caption": "New Year kitty mein rule sabse strict wahi banati hai jo 11:45 pe khud bhaagti hai. Aapki kitty mein sabse pehle kaun bhaagti hai? Tag karo!",
+      "status": "queued",
+      "idea": "New Year's Eve kitty at 10:30 pm: Tanya locks her door and fines Ruhi (husband waiting in the car), Myra (saas said 11 baje tak) and Shruti (night auto doubles after 11, so the fine is cheaper), then at 11:45 Tanya's own husband is downstairs for his mother's countdown, she says Ruhi's exact excuse and Ruhi answers with Tanya's exact fine.",
+      "beats": "hook: Tanya blocks the door with the key, barah baje se pehle gayi toh fine / setup: Ruhi, yeh neeche gaadi mein baithe hain; baithe rehne do, sau rupaye / esc: Myra, mummyji ne gyarah tak bola tha; mummyji ko Happy New Year, sau; Shruti, gyarah ke baad auto double; fine toh sirf sau; sirf sau? yeh lo, sasta pada / turn: teen sau, ab koi nahi jaayega; 11:45 her phone: arre, yeh neeche gaadi mein baithe hain! / button: Ruhi in the doorway with the key: baithe rehne do, sau rupaye; Rs 400",
+      "experiment": {
+        "type": "door-arrivals",
+        "hook": "Tanya stands in her own doorway at 10:30 pm swinging the house key, blocking Ruhi who has her bag on her shoulder: 'Barah baje se pehle gayi, toh fine!', chip JALDI JAANE KA FINE: Rs 0",
+        "variable": "the first exit version of the door shape (friends trying to LEAVE, not arrive), with a fine every group argues about on New Year's Eve (leaving before midnight), and a double mirror button where the host repeats a guest's excuse word for word; 64 words and 9 shots",
+        "hypothesis": "door-arrivals with a real fine is our winner (12-06-b: 9531 views, skip 26.6%); flipping it to the exit on the night every kitty runs late should keep skip under 28% and watched above 55%, and the caption 'sabse pehle kaun bhaagti hai?' should bring 4+ shares tagging the friend who always leaves first"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Barah baje se pehle gayi, toh fine!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Arre, yeh neeche gaadi mein baithe hain!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Baithe rehne do. Sau rupaye.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Di, mummyji ne gyarah tak bola tha.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Mummyji ko Happy New Year. Sau.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Gyarah ke baad auto double leta hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Fine toh sirf sau hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sirf sau? Yeh lo, sasta pada!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Teen sau! Ab koi nahi jaayega.",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Arre, yeh neeche gaadi mein baithe hain!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Baithe rehne do. Sau rupaye.",
+          "beat": "button"
+        }
+      ],
+      "duration": 32.74,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 4,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 57,
+        "notes": "Type door-arrivals: the last four gang reels were day-in-life (12-18-a), countdown (12-18-b), meme-format (12-19-a) and news-bulletin (12-19-b), so door is allowed, and it is the LEARNINGS winner (every 2nd reel at most; last used 12-17-b, four reels ago). Bank idea used: the door exit version (score 9, added 2026-12-18), adapted: the husband cannot be drawn, so the twist is his message on Tanya's phone (chip MSG: NEECHE HOON, CHALO!) and Tanya saying Ruhi's exact excuse, which the viewer heard 25 s earlier; tuition at 8 am on Jan 1 did not ring true, so Shruti's reason became the night auto that doubles after 11, which also makes her the budget queen who pays the fine happily because it is cheaper (the absurd third beat). Lead Tanya (last reel was Shruti and Myra); 4 characters, max 2 in a door shot, 3 in the last. Game: ordinary (husband in the car), ordinary (saas said 11), absurd (the fine is cheaper than the auto, so she pays gladly). Every line answers the last (gaadi mein baithe / baithe rehne do; gyarah tak bola tha / mummyji ko Happy New Year; auto double / fine toh sirf sau / sirf sau? sasta pada). Endings tried: (1) the husband walks in with the car keys, cannot be drawn; (2) Tanya sneaks out through the balcony, no balcony set; (3) kept: Tanya says Ruhi's line word for word and Ruhi, now in the doorway with the key, answers with Tanya's 'baithe rehne do, sau rupaye', a double mirror of shots 1 and 2 that loops to the start. Two-line shots at 8 words or fewer per line, no ellipses, no silenceBefore. 64 spoken words, 9 shots, about 33 s. Kind humour: the joke is the host and her own rule, nobody's body or money troubles."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-20-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-20-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-20-a-board.jpg",
+      "queue_id": "abbd5d6a-ef35-4c11-b504-47a6f01e2db4",
+      "scheduled_ist": "2026-12-20 13:54",
+      "yt_id": "S2QRwDw3yCw",
+      "yt_url": "https://youtube.com/shorts/S2QRwDw3yCw",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
