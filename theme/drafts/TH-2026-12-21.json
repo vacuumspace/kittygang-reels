@@ -1,0 +1,140 @@
+{
+ "title": "Thand mein chai kaun banayegi?",
+ "format": "Kitty Gang standoff on the Thand Aa Gayi game: first cold Monday, everyone wants adrak chai but nobody will leave the razai, each friend gives a cosy excuse while the chip 'RAZAI SE UTHI: 0/4' refuses to move, the Adrak Chai group counts down on the game screen, Myra wins it and jumps up, so she gets the chai duty, Aditi closes",
+ "experiment": {
+  "format": "standoff",
+  "hook": "Tanya with an empty chai cup on the Thand Aa Gayi home art, heartbeat plus a shiver whoosh at 0 s, chip 'RAZAI SE KAUN UTHEGI? 0/4' pinned from the first frame, she says 'Thand aa gayi! Chai kaun banayegi?' and Ruhi answers 'Main toh razai mein hoon.'",
+  "variable": "a stalemate as the engine: a counter that refuses to move (RAZAI SE UTHI stays 0/4 for three cuts), so the viewer waits for who breaks first, instead of a counter that climbs (stages-of, oven timer), a message that mutates (whisper chain) or a known media voice",
+  "hypothesis": "every viewer is living the first cold mornings and knows the 'tu uth, main nahi' standoff over chai, so a frozen 0/4 makes them stay for the one who gives in: skip under 52% (best 45.2) and watched % above 24 at about 20 s, with at least 1 share or tag from 'us saheli ko tag karo jo thand mein razai nahi chhodti'"
+ },
+ "idea": "Cold Monday: Tanya asks who will make chai, Ruhi, Shruti and Megha each have a razai excuse, nobody moves; Myra wins the Adrak Chai group and jumps up to celebrate, so Tanya says she won Adrak Chai, now make it; Aditi adds 'adrak zyada'.",
+ "beats": "hook: chai kaun banayegi / esc 1: Ruhi razai mein / esc 2: Shruti pichhli baar meri / game: Adrak Chai 2 baaki / esc 3: Megha sweater garam hua / game: ball spinning, Myra 1 baaki / turn: Myra wins Adrak Chai and jumps up, UTHI 1/4 / button: jeeti ho toh banao, Aditi adrak zyada",
+ "logline": "On the first cold day nobody will leave the razai to make chai, Myra wins the Adrak Chai group at the Thand Aa Gayi Housie, jumps up to celebrate, and gets the chai duty.",
+ "game": "every friend has a cosy excuse not to get up, the RAZAI SE UTHI chip stays at 0/4",
+ "mute": [
+  "Tanya with an empty cup asks who will make chai, chip says nobody has got up, 0 of 4",
+  "Ruhi and Shruti refuse, chip still 0/4",
+  "the Thand Aa Gayi game calls a number, chip says Adrak Chai 2 numbers left",
+  "Megha refuses too, chip still 0/4",
+  "ball spinning, Myra needs 1 number for Adrak Chai",
+  "the ticket marks the last number, chip says Adrak Chai is Myra's, 50 points",
+  "Myra jumps up cheering, chip says 1 of 4 got up: Myra, Tanya says then make the chai",
+  "Myra asks when this rule was made, Aditi with chai says extra ginger"
+ ],
+ "caption": "Thand mein razai se uthna sabse bada game hai. Us saheli ko tag karo jo kabhi nahi uthti! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#thandaagayi", "#adrakchai", "#winter", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.06 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "RAZAI SE KAUN UTHEGI? 0/4",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "cup", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Ruhi", "x": 760, "y": 1780, "s": 2.0, "pose": "relaxed", "eyes": "half", "mouth": "smirk", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Thand aa gayi! Chai kaun banayegi?", "say": "ठंड आ गई! चाय कौन बनाएगी?", "beat": "hook" },
+    { "who": "Ruhi", "text": "Main toh razai mein hoon.", "say": "मैं तो रज़ाई में हूँ।", "gap": 0.25, "beat": "setup" }
+   ],
+   "sfx": [ { "at": 0.0, "name": "heartbeat", "vol": 0.7 }, { "at": 0.1, "name": "whoosh", "vol": 0.4 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "UTHI: 0/4",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Shruti", "x": 330, "y": 1780, "s": 2.0, "pose": "hold", "prop": "calc", "eyes": "half", "mouth": "flat", "turn": 0.5 },
+    { "name": "Tanya", "x": 760, "y": 1780, "s": 2.0, "pose": "talkL", "eyes": "side", "mouth": "smile", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Shruti, tum?", "say": "श्रुति, तुम?", "beat": "escalation" },
+    { "who": "Shruti", "text": "Pichhli baar maine banayi thi.", "say": "पिछली बार मैंने बनाई थी।", "beat": "escalation" }
+   ],
+   "sfx": [ { "at": 0.6, "name": "calc", "vol": 0.4 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 18,
+   "marked": 4,
+   "dab": true,
+   "dur": 1.8,
+   "chip": "ADRAK CHAI: 2 NUMBER BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "UTHI: ABHI BHI 0/4",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 330, "y": 1780, "s": 2.0, "pose": "hold", "prop": "bottle", "eyes": "laugh", "mouth": "smile", "turn": 0.5 },
+    { "name": "Tanya", "x": 760, "y": 1780, "s": 2.0, "pose": "hips", "eyes": "side", "mouth": "flat", "turn": -0.5 }
+   ],
+   "stickers": [ { "kind": "sweat", "x": 760, "y": 1000, "at": 1.6, "s": 1 } ],
+   "lines": [
+    { "who": "Megha", "text": "Sweater abhi garam hua hai.", "say": "स्वेटर अभी गरम हुआ है।", "beat": "escalation" },
+    { "who": "Tanya", "text": "Koi nahi uthegi?", "say": "कोई नहीं उठेगी?", "silenceBefore": true, "punch": true, "beat": "escalation" }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "ball": "?",
+   "dur": 1.6,
+   "music": false,
+   "chip": "MYRA KA ADRAK CHAI: 1 BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.5 }, { "at": 0.3, "name": "heartbeat", "vol": 0.7 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 63,
+   "marked": 7,
+   "dab": true,
+   "reacts": true,
+   "burst": 0.8,
+   "dur": 1.8,
+   "chip": "ADRAK CHAI: MYRA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [ { "at": 0.1, "name": "ding", "vol": 0.6 }, { "at": 0.9, "name": "waah", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "confetti": true,
+   "chip": "UTHI: 1/4 MYRA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Myra", "x": 330, "y": 1780, "s": 2.0, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "turn": 0.5, "hop": true },
+    { "name": "Tanya", "x": 760, "y": 1780, "s": 2.0, "pose": "talkL", "eyes": "open", "mouth": "smile", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Main jeet gayi! Adrak Chai!", "say": "मैं जीत गई! अदरक चाय!", "beat": "turn" },
+    { "who": "Tanya", "text": "Uth hi gayi ho, toh bana bhi do!", "say": "उठ ही गई हो, तो बना भी दो!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [ { "at": 1.5, "name": "ohho", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "CHAI DUTY: MYRA",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Myra", "x": 300, "y": 1780, "s": 2.0, "pose": "relaxed", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Aditi", "x": 770, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Myra", "text": "Yeh rule kab bana?", "say": "यह रूल कब बना?", "beat": "button" },
+    { "who": "Aditi", "text": "Abhi. Adrak zyada daalna.", "say": "अभी। अदरक ज़्यादा डालना।", "silenceBefore": true, "punch": true, "beat": "button" }
+   ],
+   "sfx": [ { "at": 2.8, "name": "laughv", "vol": 0.5 } ]
+  }
+ ]
+}
