@@ -24665,6 +24665,154 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/DhNCVALN2uX/",
       "media_id": "18115682069250332"
+    },
+    {
+      "id": "KG-2026-12-21-b",
+      "created": "2026-12-21",
+      "title": "Kitty ka paisa, khazanchi ka hi baaki!",
+      "format": "Day in the life: the kitty treasurer's collection day, hour by hour, with a wall clock and a JAMA chip that ticks up every shot; every friend pays wrong in a new way, and at 4 pm the one name still unpaid on the list is the treasurer's own",
+      "hook": "Kitty ka paisa, do baje tak!",
+      "cast": [
+        "Shruti",
+        "Ruhi",
+        "Myra"
+      ],
+      "caption": "Subah se sabse ek ek rupaya gin rahi thi, aur list mein baaki sirf ek naam: khud ka. Tag your group ki khazanchi!",
+      "status": "queued",
+      "idea": "Shruti, the kitty treasurer, posts the rule at 10 am: money by 2 pm or your name is out of the draw. Ruhi sends Rs 1999 and asks her to round off, Tanya sends Rs 2001 with a shagun ka rupaya, Myra arrives with two hundred ten-rupee coins from the kids' gullak. At 4 pm seven of eight have paid, Shruti asks who has not, and the list on her own phone shows her own name. Ruhi reads her rule back to her and pulls her chit out of the kitty pot.",
+      "beats": "hook: 10 am, Shruti's rule, money by 2 or name out / setup: JAMA 4/8, she wants everyone paid before the 4 pm draw / esc: Ruhi Rs 1999, round off nahi; Tanya Rs 2001, shagun ka rupaya; Myra two hundred coins from the gullak / turn: 4 pm, 7/8, the unpaid name on Shruti's own list is Shruti / button: Ruhi repeats Shruti's opening line and pulls her chit; Shruti pays, round off nahi",
+      "experiment": {
+        "type": "day-in-life",
+        "hook": "10:00 AM, Shruti at the snack table with her calculator and the kitty pot, chip 'KITTY 4 BAJE · JAMA: 4/8', says her rule straight to the room: 'Do baje tak paisa nahi, toh naam bahar!'",
+        "variable": "day-in-life again (12-14-a held watched 44%, the best middle on the plateau) but with the LEARNINGS share pattern bolted on: the rule-maker caught by her own rule, shown as a see-it list on her phone; Shruti leads, as in both share winners (10 and 9 shares)",
+        "hypothesis": "the clock plus a JAMA chip moving every shot keeps watched above 40%, the money rule in the first line keeps skip under 38%, and 'tag your group ki khazanchi' brings 5+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Do baje tak paisa nahi, toh naam bahar!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Bhej diya! Unnees sau ninyanve.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ek rupaya kam kyun?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Round off kar le na!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Round off nahi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Didi, do sau sikke laayi hun!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Das ke?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Bachchon ki gullak todi, sirf aapke liye!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Thank you, Myra.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Saat jama! Kaun baaki hai?",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Shruti, tera hi naam hai!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Main toh khazanchi hun!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Do baje tak paisa nahi, toh naam bahar!",
+          "beat": "button"
+        },
+        {
+          "shot": 11,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "UPI kar rahi hun. Round off nahi.",
+          "beat": "button"
+        }
+      ],
+      "duration": 43.48,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type day-in-life: the last four gang reels were news-bulletin (12-19-b), door-arrivals (12-20-a), story-time (12-20-b) and sitcom (12-21-a). LEARNINGS 2026-12-21 asks for day-in-life again with a see-it twist and for the rule-maker caught (the self-own brought 10 and 9 shares, both Shruti-led). Lead Shruti (last reel Myra-led). No festival on purpose: the last three reels were New Year, New Year and winter decor; collecting the kitty money is every group's every month. Bank idea adapted: the yearly contribution raise (score 9, door-arrivals, treasurer opens an envelope that is short); kept the money hisaab and the caught-by-her-own-rule twist, moved it to the treasurer's collection day so it fits day-in-life, and made the short one the treasurer herself. First draft scored 47: the 1 pm beat was a fourth talking character (Tanya) and the twist was told, not shown. Rewrite: Tanya's beat is a silent group chat, three voices only (Shruti, Ruhi, Myra), and the twist is a see-it list on Shruti's own phone. Game played three times: one rupee short (ordinary), one rupee extra for shagun (ordinary, mirrors the first), two hundred coins (absurd). Lines react to each other (ek rupaya kam? / round off kar le na / round off nahi; do sau sikke / das ke? / gullak todi, aapke liye / thank you, Myra). Endings tried: (1) Myra offers her coins back to Shruti, sweet but soft; (2) Tanya returns the shagun rupee, too small; (3) kept: Ruhi says Shruti's own 10 am line word for word and pulls her chit, then Shruti meekly pays with her own catchphrase, so the end mirrors the opening flipped. One silenceBefore, alone in its shot. No ellipses. 72 spoken words, 11 shots (two silent phone shots), about 40 s. Kind humour: the joke is the strict treasurer who forgets herself, nobody's body or money troubles."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-21-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-21-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-21-b-board.jpg",
+      "queue_id": "7f7bb1e4-8c16-469c-8d97-5b9bc0e6cd1c",
+      "scheduled_ist": "2026-12-21 20:09",
+      "yt_id": "dC7T50_tKP8",
+      "yt_url": "https://youtube.com/shorts/dC7T50_tKP8",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
