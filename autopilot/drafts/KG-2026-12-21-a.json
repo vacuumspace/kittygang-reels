@@ -1,0 +1,287 @@
+{
+  "id": "KG-2026-12-21-a",
+  "title": "Myra ka Switzerland!",
+  "format": "Living-room sitcom: Myra hosts a winter kitty with two kilo of cotton snow, the guests get snowed on, love it, and the credit goes to someone else",
+  "idea": "Myra turns her living room into a cotton-snow Switzerland for the December kitty. The snow sticks to Ruhi's velvet saree and floats into Tanya's chai, Tanya switches on the fan for snowfall, the selfie goes up in the group, everyone thanks Tanya for the idea, and Myra is left alone with a jhaadu in two kilo of cotton.",
+  "logline": "Myra stays up all night making cotton snow for her winter kitty, everyone loves it, and the group gives Tanya the credit while Myra sweeps up alone.",
+  "game": "every guest gets snowed on by Myra's cotton and still finds a way to enjoy it, and the third time (Tanya's fan snowfall) is the absurd one",
+  "experiment": {
+    "type": "sitcom",
+    "hook": "Myra flings open her door on a living room piled with cotton snow, fairy lights and a pine tree: 'Welcome to Switzerland! Bahar dhund, andar barf!' with the chip 'MYRA KA SWITZERLAND · 2 KG RUI'",
+    "variable": "the 'one friend does all the work, another gets the credit' tag trigger, played as a see-it chat reveal inside a sitcom (sitcom has the best shares of any type, 2.8 a reel, and 'Secret Santa: apna hi naam!' got 10)",
+    "hypothesis": "a winter set every viewer is living this week plus a credit-stealing reveal gets 5+ shares with skip under 38% and watched over 36% (sitcom average)"
+  },
+  "mute": [
+    "front door, chip MYRA KA SWITZERLAND · 2 KG RUI: Myra in the doorway of a room full of cotton heaps and fairy lights welcomes Ruhi to Switzerland",
+    "same door: Ruhi asks if it is cotton, Myra proudly says two kilo, stuck all night",
+    "living room: Ruhi on the sofa, cotton on her saree, shocked, then shrugs, it will look nice in the photo",
+    "living room: Tanya holds a chai cup with cotton in it, Myra says it is Swiss chai",
+    "living room: Tanya turns on the ceiling fan, cotton flies everywhere, Myra panics, Ruhi cheers real Switzerland",
+    "phone camera with flash: Ruhi and Tanya pose for a story in the snow, Myra squeezes in at the edge asking can I come too",
+    "group chat: Ruhi posts Aaj Switzerland, Shruti asks Tanya if it was her idea, Tanya says yes I helped a little",
+    "living room: Myra stares at Tanya, Tanya points at the fan, I turned on the fan",
+    "night door: Tanya and Ruhi leave saying next time Switzerland again",
+    "night living room, chip SAAF KAREGI: MYRA: Myra alone with a jhaadu in heaps of cotton says Welcome to Switzerland, flat"
+  ],
+  "beats": "hook: Myra opens the door on cotton snow, welcome to Switzerland / setup: two kilo, stuck all night (she wants the gang to love it) / esc: snow on Ruhi's velvet, photo mein achha aayega; cotton in Tanya's chai, Swiss chai; Tanya turns on the fan, the room goes white, asli Switzerland / turn: the group chat thanks Tanya for the idea, 'pankha toh maine chalaya' / button: Myra alone with a jhaadu repeats 'Welcome to Switzerland', flat",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 4,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type sitcom: the last four gang reels were meme-format (12-19-a), news-bulletin (12-19-b), door-arrivals (12-20-a) and story-time (12-20-b); sitcom is the best type for shares (avg 2.8, 'Secret Santa: apna hi naam!' 10) and LEARNINGS asks for a helper who does everything and gets no credit. Bank idea used: winter wonderland kitty with cotton snow (score 8, added 2026-12-16), adapted: Myra hosts instead of Shruti (Shruti led the last reel and Myra is the one stuck with the job), and a group-chat credit reveal is added as the see-it twist so the 'no credit' is shown, not told. New Year was skipped on purpose: the last two reels were both New Year. Lead Myra (last reel Shruti-led); 3 talking characters (Myra, Ruhi, Tanya), Shruti only as a chat name. Every line answers the last (rui hai kya? / do kilo; mera velvet / snow hai na, chipakti hai / chal, photo mein achha aayega; chai mein barf? / Swiss chai; snowfall bhi chahiye / pankha nahi! / asli Switzerland; thoda sa help? / pankha toh maine chalaya). Myra's catchphrase 'Main bhi aaun?' used once, in her own house, for the selfie. Endings tried: (1) Myra posts her own story and nobody sees it, quiet; (2) Tanya invites everyone to her house for 'Switzerland part 2', funny but moves the focus off Myra; (3) kept: Myra alone with the jhaadu says her opening line flat, so the end mirrors the start with the opposite meaning. No silenceBefore, no ellipses, 75 spoken words, 10 shots (one silent chat shot), about 40 s. Kind humour: the joke is the friend who does the work and the friend who takes the bow, nobody's body or money."
+  },
+  "cover": {
+    "shot": 4,
+    "at": 1.2,
+    "title": [
+      "Kitty mein snowfall!",
+      "Myra ka Switzerland"
+    ]
+  },
+  "caption": "Raat bhar rui chipkaayi Myra ne, credit le gayi Tanya, aur jhaadu phir Myra ke haath. Tag the friend jo sab karti hai aur credit koi aur le jaata hai!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#winterkitty",
+    "#decemberkitty",
+    "#kittypartytheme",
+    "#hostlife"
+  ],
+  "ambience": { "name": "crowd", "vol": 0.07 },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "MYRA KA SWITZERLAND · 2 KG RUI",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Myra", "x": 290, "y": 1800, "s": 2.0, "pose": "wave", "turn": 0.6, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "o", "from": [1150, 1460], "moveAt": 0, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Cloud", "x": 120, "y": 1860, "s": 1.2 },
+        { "name": "Cloud", "x": 560, "y": 1880, "s": 1.0 },
+        { "name": "Tree", "x": 560, "y": 1500, "s": 0.8 },
+        { "name": "Fairy lights", "x": 540, "y": 470, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "spark", "x": 560, "y": 1100, "at": 0.4, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.05, "name": "doorbell", "vol": 0.45 },
+        { "at": 0.5, "name": "sparkle", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Welcome to Switzerland! Bahar dhund, andar barf!", "say": "वेलकम टू स्विट्ज़रलैंड! बाहर धुंध, अंदर बर्फ़!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "MYRA KA SWITZERLAND · 2 KG RUI",
+      "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 290, "y": 1800, "s": 2.0, "pose": "hips", "turn": 0.6, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Cloud", "x": 120, "y": 1860, "s": 1.2 },
+        { "name": "Cloud", "x": 560, "y": 1880, "s": 1.0 },
+        { "name": "Tree", "x": 560, "y": 1500, "s": 0.8 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Haaye! Yeh rui hai kya?", "say": "हाय! ये रुई है क्या?", "beat": "setup" },
+        { "who": "Myra", "text": "Do kilo! Raat bhar chipkaayi hai.", "say": "दो किलो! रात भर चिपकाई है।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA KA SWITZERLAND · 2 KG RUI",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 380, "y": 1330, "s": 1.25, "pose": "relaxed", "turn": 0.5, "eyes": "open", "mouth": "o" },
+        { "name": "Myra", "x": 800, "y": 1740, "s": 2.0, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Cloud", "x": 380, "y": 1300, "s": 0.6 },
+        { "name": "Cloud", "x": 150, "y": 1870, "s": 1.1 },
+        { "name": "Tree", "x": 960, "y": 1500, "s": 0.8 },
+        { "name": "Fairy lights", "x": 540, "y": 470, "s": 2.6 }
+      ],
+      "stickers": [
+        { "kind": "exclaim", "x": 470, "y": 980, "at": 0.2, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Arre, mera velvet!", "say": "अरे, मेरा वेलवेट!", "beat": "escalation" },
+        { "who": "Myra", "text": "Snow hai na didi, chipakti hai.", "say": "स्नो है ना दीदी, चिपकती है।", "beat": "escalation", "gap": 0.35 },
+        { "who": "Ruhi", "text": "Chal, photo mein achha aayega.", "say": "चल, फ़ोटो में अच्छा आएगा।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "MYRA KA SWITZERLAND · 2 KG RUI",
+      "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.05, "pose": "cup", "turn": 0.5, "eyes": "side", "mouth": "flat" },
+        { "name": "Myra", "x": 780, "y": 1740, "s": 2.0, "pose": "wave", "turn": -0.5, "eyes": "laugh", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Cloud", "x": 540, "y": 1880, "s": 1.0 },
+        { "name": "Cutting chai", "x": 300, "y": 1880, "s": 1.0 },
+        { "name": "Tree", "x": 980, "y": 1500, "s": 0.8 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Myra, chai mein barf?", "say": "मायरा, चाय में बर्फ़?", "beat": "escalation" },
+        { "who": "Myra", "text": "Swiss chai hai, didi!", "say": "स्विस चाय है, दीदी!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "MYRA KA SWITZERLAND · SNOWFALL!",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 260, "y": 1740, "s": 2.0, "pose": "laughs", "turn": 0.3, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Ruhi", "x": 540, "y": 1330, "s": 1.25, "pose": "wave", "turn": 0, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Myra", "x": 830, "y": 1740, "s": 2.0, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Ceiling fan", "x": 540, "y": 560, "s": 1.6 },
+        { "name": "Cloud", "x": 200, "y": 900, "s": 0.7, "at": 0.8 },
+        { "name": "Cloud", "x": 820, "y": 1000, "s": 0.8, "at": 1.0 },
+        { "name": "Cloud", "x": 500, "y": 1150, "s": 0.6, "at": 1.2 },
+        { "name": "Cloud", "x": 540, "y": 1880, "s": 1.3 }
+      ],
+      "stickers": [
+        { "kind": "sweat", "x": 900, "y": 1000, "at": 1.4, "s": 1 }
+      ],
+      "sfx": [
+        { "at": 0.7, "name": "swish", "vol": 0.5 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Snowfall bhi toh chahiye!", "say": "स्नोफ़ॉल भी तो चाहिए!", "beat": "escalation" },
+        { "who": "Myra", "text": "Didi, pankha nahi!", "say": "दीदी, पंखा नहीं!", "beat": "escalation", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Haaye, asli Switzerland!", "say": "हाय, असली स्विट्ज़रलैंड!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "flash": true,
+      "focus": [440, 1150],
+      "chip": "STORY PE",
+      "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1500, "s": 1.6, "pose": "hold", "prop": "phone", "turn": 0.2, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tanya", "x": 600, "y": 1500, "s": 1.6, "pose": "hips", "turn": -0.2, "eyes": "laugh", "mouth": "smirk" },
+        { "name": "Myra", "x": 990, "y": 1520, "s": 1.5, "pose": "wave", "turn": -0.6, "eyes": "open", "mouth": "o", "from": [1250, 1520], "moveAt": 1.2, "moveDur": 0.4 }
+      ],
+      "props": [
+        { "name": "Cloud", "x": 300, "y": 1720, "s": 1.0 },
+        { "name": "Tree", "x": 120, "y": 1650, "s": 0.8 },
+        { "name": "Fairy lights", "x": 540, "y": 520, "s": 3 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Story pe daal rahi hun!", "say": "स्टोरी पे डाल रही हूँ!", "beat": "turn" },
+        { "who": "Myra", "text": "Main bhi aaun?", "say": "मैं भी आऊँ?", "beat": "turn", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Kitty Gang",
+      "camera": "still",
+      "chip": "KISKA IDEA?",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        ["Ruhi", "Aaj Switzerland! Snowfall kitty!", 0, "6:10 PM", 0.1],
+        ["Shruti", "Wow! Tanya, tera idea hoga na?", 0, "6:11 PM", 1.2],
+        ["Tanya", "Haan, thoda sa help kiya", 0, "6:11 PM", 2.4]
+      ],
+      "hold": 0.4,
+      "dur": 3.8
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "CREDIT: TANYA?",
+      "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 300, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "open", "mouth": "o" },
+        { "name": "Tanya", "x": 780, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "laugh", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Ceiling fan", "x": 540, "y": 560, "s": 1.6 },
+        { "name": "Cloud", "x": 540, "y": 1880, "s": 1.3 },
+        { "name": "Cloud", "x": 950, "y": 1300, "s": 0.6 }
+      ],
+      "stickers": [
+        { "kind": "question", "x": 420, "y": 950, "at": 0.2, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Thoda sa help?", "say": "थोड़ा सा हेल्प?", "beat": "turn", "gap": 0.3 },
+        { "who": "Tanya", "text": "Pankha toh maine chalaya na!", "say": "पंखा तो मैंने चलाया ना!", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "night": true,
+      "chip": "KITTY KHATAM",
+      "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 290, "y": 1800, "s": 2.0, "pose": "wave", "turn": 0.6, "eyes": "half", "mouth": "smile" },
+        { "name": "Tanya", "x": 760, "y": 1460, "s": 2.1, "pose": "wave", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Cloud", "x": 120, "y": 1860, "s": 1.2 },
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Bye Myra! Agli baar bhi Switzerland!", "say": "बाय मायरा! अगली बार भी स्विट्ज़रलैंड!", "beat": "button" }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "night": true,
+      "chip": "2 KG RUI · SAAF KAREGI: MYRA",
+      "chipY": 600,
+      "camera": "push",
+      "hold": 1.2,
+      "chars": [
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.0, "pose": "relaxed", "turn": 0, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Jhaadu", "x": 360, "y": 1820, "s": 1.3, "rot": -12 },
+        { "name": "Cloud", "x": 150, "y": 1880, "s": 1.3 },
+        { "name": "Cloud", "x": 900, "y": 1880, "s": 1.3 },
+        { "name": "Cloud", "x": 800, "y": 1330, "s": 0.8 },
+        { "name": "Cutting chai", "x": 640, "y": 1890, "s": 0.9 },
+        { "name": "Tree", "x": 980, "y": 1500, "s": 0.8 }
+      ],
+      "sfx": [
+        { "at": 1.8, "name": "laughv", "vol": 0.4 }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Welcome to Switzerland.", "say": "वेलकम टू स्विट्ज़रलैंड।", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}

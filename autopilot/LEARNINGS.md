@@ -1,5 +1,14 @@
 # Learnings (newest first). Only real learnings from team feedback or post data.
 
+## 2026-12-21 · Monday review (stats as of 2026-12-17)
+- SHARES COME FROM THE SELF-OWN: sitcom "Secret Santa: apna hi naam!" (KG-2026-12-13-a) 10 shares and countdown "Late fine ka number 1: Tanya!" (12-14-b) 9 shares, both Shruti-led, even with skip 42.5% and 44.6%. The person who made the rule or ran the draw gets caught by it. sitcom now leads all types on shares (avg 2.8 over 5 reels, 2367 views).
+- Best hook this week: news-bulletin "Japan ramen, do minute wala!" (12-17-a) skip 29.4%, watched 41%, 2 shares. news-bulletin averages skip 37.3%, second only to door-arrivals (36.6%).
+- day-in-life first test (12-14-a): 2038 views, skip 38.9%, watched 44% (top of the plateau), 1 share. The clock chip holds the middle; the tag trigger needs a sharper twist.
+- door-arrivals still owns the hook (skip 33.8-38.8%) but has gone flat: 1500-2200 views, 0 shares on the last four. The 12-06-b breakout (9531) has not repeated.
+- Weak: map-journey "Bas ek number" 1345 views, watched 21%; quiz "Resolution chit" 1387; photo-attempts 1603, skip 52.4%.
+- Do more: sitcom or countdown where the rule-maker or the hard worker is the one caught (tag trigger); news-bulletin hooks; day-in-life again with a see-it twist.
+- Do less: map-journey, quiz, photo-attempts; two reels on the same festival back to back (12-20-a and 12-20-b were both New Year).
+
 ## 2026-12-14 · Monday review (stats as of 2026-12-12)
 - DOOR-ARRIVALS IS THE BREAKOUT: "Laal ya hara, warna fine!" (KG-2026-12-06-b, 34 s) 9531 views, skip 26.6%, watched 76%, 6 saves; "Late fine, sau rupaye!" (12-01-b, 41 s) 8690 views, skip 25.7%, watched 66%. Both: a fine every group really charges (dress code, late fine), a Rs chip that climbs each ring, the host caught by her own rule. Weaker rules sink it: "Best dressed: sabko khud ka vote!" 1361 views, "Mehmaan ki entry, paanch sau!" 3613.
 - Most shares this fortnight: countdown "Myra ne kuch kiya hi nahi?" (12-04-b) 6 shares despite skip 47.2%: the friend who does all the work and gets no credit is a tag-a-friend trigger. Quiz "chashma kiska?" and news "Secret Santa, sirf Rs 200!" got 3 saves each.
@@ -30,15 +39,8 @@
 - Pipeline: 5 of the last 9 drafts failed QA (pace 2.12 and 2.15 w/s; shots of 5.0 and 5.3 s). The 5.3 s shots held a silenceBefore plus an ellipsis plus two lines. Rule now: a line with silenceBefore sits alone in its shot, no ellipses, and the reply goes on the next shot.
 
 ## 2026-11-16 · Monday review (stats as of 2026-11-15)
-- NEW SHAPES WORK TOO: types-of "Shaadi season mein kitty kab?" (KG-2026-11-10-a) got 1674 views, skip 33.3%, watched 42% (32.5 s); meme-format "Gossip loading... 99%" (KG-2026-11-07-a) 1932 views, skip 37%; map-journey "Avika ki live location" (KG-2026-11-09-a) 1322 views, skip 34%, watched 29%, 1 share. All three are 3-6x the old 300-view floor.
-- Door-arrivals still the best: "Udhaar wapas, phir entry!" (KG-2026-11-09-b) 2236 views, skip 26.5%, watched 51%; "Saree mein aayi toh entry nahi!" (KG-2026-11-05-b) 2023 views, skip 33.8%, watched 42%. Five door reels, all under 34% skip.
-- What the winners share: a live stake chip that moves every shot, one repeating game, a real situation (late friend, udhaar, shaadi season) and a host or friend type named in the caption. pov (437 views, skip 52.6%) and musical (296, skip 49.6%) still lag.
-- Shares are still 0-1 on almost every reel; saves 0-2. Captions naming a friend type are not enough on their own.
-- Theme reels (TH) keep falling: 108-254 views this week, skip 56-81%, watched 10-19%, 0 shares.
-- Do more: door-arrivals every 2nd reel; types-of, meme-format (progress chip) and map-journey as the rotation; a moving chip on every shot; 25-32 s.
-- Do less: pov, musical, quiz, photo-attempts, story-time; reels over 35 s.
-- Pipeline: two more pace fails (2.18 and 2.28 w/s, KG-2026-11-13-b and 11-15-a). Keep 7-8 words per two-line shot, pace 27-28, gaps 0.03-0.05, at most one silenceBefore and one silent shot (under 1.5 s).
-- Backlog: 9 reels are queued (KG-2026-11-11-a to 11-15-b) for one post a day, so new drafts post about 10 days later; avoid dates that will be stale by then.
+- types-of, meme-format and map-journey reached 1300-1900 views (3-6x the old floor); door-arrivals best (skip under 34%). Winners share a live stake chip that moves every shot, one repeating game and a real situation. pov and musical lag; theme reels (TH) keep falling.
+- Pipeline: keep 7-8 words per two-line shot, at most one silenceBefore and one silent shot (under 1.5 s).
 
 ## 2026-10-22 · team feedback on the first reels
 - Scripts must flow like a real conversation: reactions, overlapping replies, claim-before-reveal, room tone. A list of call-and-punchline beats feels choppy. Reel length is not a constraint.

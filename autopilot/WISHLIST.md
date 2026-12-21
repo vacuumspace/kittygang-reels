@@ -30,3 +30,4 @@
 - 2026-12-18 (KG-2026-12-18-b): "Folded chit" prop (small folded paper slip, openable with a handwritten line) for Secret Santa wish chits, now a Prize envelope plus the chip; a "Santa cap" head prop for Tanya, now the Christmas banner and fairy lights. Both still wanted.
 - 2026-12-19 (KG-2026-12-19-b): a "Chappal" prop (a flat ladies' chappal, black and brown versions, single or pair) for shoe rack mix-ups, now the Heels prop plus the chip.
 - 2026-12-20 (KG-2026-12-20-b): a "kitchen" scene set (gas stove, cooker, kettle, steel shelf, small window) for host-in-the-kitchen moments, now the living room with Pressure cooker and Chai kettle props.
+- 2026-12-21 (KG-2026-12-21-a): "Cotton snow" props (white fluffy heaps for the floor and sofa, a flake overlay falling from a ceiling fan) for winter wonderland kitty sets, now Cloud props plus the chip; a "Velvet saree" outfit option (deep maroon with a sheen) for Ruhi.
