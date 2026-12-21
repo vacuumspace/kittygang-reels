@@ -24494,6 +24494,175 @@
       "yt_id": "iwV5S0my-q4",
       "yt_url": "https://youtube.com/shorts/iwV5S0my-q4",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-21-a",
+      "created": "2026-12-21",
+      "title": "Myra ka Switzerland!",
+      "format": "Living-room sitcom: Myra hosts a winter kitty with two kilo of cotton snow, the guests get snowed on, love it, and the credit goes to someone else",
+      "hook": "",
+      "cast": [
+        "Myra",
+        "Ruhi",
+        "Tanya"
+      ],
+      "caption": "Raat bhar rui chipkaayi Myra ne, credit le gayi Tanya, aur jhaadu phir Myra ke haath. Tag the friend jo sab karti hai aur credit koi aur le jaata hai!",
+      "status": "queued",
+      "idea": "Myra turns her living room into a cotton-snow Switzerland for the December kitty. The snow sticks to Ruhi's velvet saree and floats into Tanya's chai, Tanya switches on the fan for snowfall, the selfie goes up in the group, everyone thanks Tanya for the idea, and Myra is left alone with a jhaadu in two kilo of cotton.",
+      "beats": "hook: Myra opens the door on cotton snow, welcome to Switzerland / setup: two kilo, stuck all night (she wants the gang to love it) / esc: snow on Ruhi's velvet, photo mein achha aayega; cotton in Tanya's chai, Swiss chai; Tanya turns on the fan, the room goes white, asli Switzerland / turn: the group chat thanks Tanya for the idea, 'pankha toh maine chalaya' / button: Myra alone with a jhaadu repeats 'Welcome to Switzerland', flat",
+      "experiment": {
+        "type": "sitcom",
+        "hook": "Myra flings open her door on a living room piled with cotton snow, fairy lights and a pine tree: 'Welcome to Switzerland! Bahar dhund, andar barf!' with the chip 'MYRA KA SWITZERLAND · 2 KG RUI'",
+        "variable": "the 'one friend does all the work, another gets the credit' tag trigger, played as a see-it chat reveal inside a sitcom (sitcom has the best shares of any type, 2.8 a reel, and 'Secret Santa: apna hi naam!' got 10)",
+        "hypothesis": "a winter set every viewer is living this week plus a credit-stealing reveal gets 5+ shares with skip under 38% and watched over 36% (sitcom average)"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Welcome to Switzerland! Bahar dhund, andar barf!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Haaye! Yeh rui hai kya?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Do kilo! Raat bhar chipkaayi hai.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Arre, mera velvet!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Snow hai na didi, chipakti hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Chal, photo mein achha aayega.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Myra, chai mein barf?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Swiss chai hai, didi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Snowfall bhi toh chahiye!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Didi, pankha nahi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Haaye, asli Switzerland!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Story pe daal rahi hun!",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Main bhi aaun?",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Thoda sa help?",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Pankha toh maine chalaya na!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Bye Myra! Agli baar bhi Switzerland!",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Welcome to Switzerland.",
+          "beat": "button"
+        }
+      ],
+      "duration": 42.08,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 4,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type sitcom: the last four gang reels were meme-format (12-19-a), news-bulletin (12-19-b), door-arrivals (12-20-a) and story-time (12-20-b); sitcom is the best type for shares (avg 2.8, 'Secret Santa: apna hi naam!' 10) and LEARNINGS asks for a helper who does everything and gets no credit. Bank idea used: winter wonderland kitty with cotton snow (score 8, added 2026-12-16), adapted: Myra hosts instead of Shruti (Shruti led the last reel and Myra is the one stuck with the job), and a group-chat credit reveal is added as the see-it twist so the 'no credit' is shown, not told. New Year was skipped on purpose: the last two reels were both New Year. Lead Myra (last reel Shruti-led); 3 talking characters (Myra, Ruhi, Tanya), Shruti only as a chat name. Every line answers the last (rui hai kya? / do kilo; mera velvet / snow hai na, chipakti hai / chal, photo mein achha aayega; chai mein barf? / Swiss chai; snowfall bhi chahiye / pankha nahi! / asli Switzerland; thoda sa help? / pankha toh maine chalaya). Myra's catchphrase 'Main bhi aaun?' used once, in her own house, for the selfie. Endings tried: (1) Myra posts her own story and nobody sees it, quiet; (2) Tanya invites everyone to her house for 'Switzerland part 2', funny but moves the focus off Myra; (3) kept: Myra alone with the jhaadu says her opening line flat, so the end mirrors the start with the opposite meaning. No silenceBefore, no ellipses, 75 spoken words, 10 shots (one silent chat shot), about 40 s. Kind humour: the joke is the friend who does the work and the friend who takes the bow, nobody's body or money."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-21-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-21-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-21-a-board.jpg",
+      "queue_id": "76328006-b621-479c-bb7c-7cc69ab6dd4d",
+      "scheduled_ist": "2026-12-21 13:48",
+      "yt_id": "0vZcGWizS1M",
+      "yt_url": "https://youtube.com/shorts/0vZcGWizS1M",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
