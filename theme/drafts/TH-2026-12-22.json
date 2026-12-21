@@ -1,0 +1,149 @@
+{
+ "title": "Megha ka gaana, number ne roka!",
+ "format": "Kitty Gang interrupted gag on the Antakshari Raat game: Megha finally gets her turn to sing a purana gaana, and every time she opens her mouth the theme's own number call cuts her off with a record scratch, the chip counts GAANA ROKA 1, 2; the third time she waits, and that call wins her the Purane Gaane group; Aditi closes",
+ "experiment": {
+  "format": "interrupted",
+  "hook": "Megha holding her phone like a mic on the Antakshari Raat home art, heartbeat plus tabla at 0 s, chip 'MEGHA KA GAANA: SHURU' pinned from the first frame, she says 'Meri baari! Purana gaana. Laaa...' and is cut off by the theme's number call with a record scratch inside the first 3 s",
+  "variable": "a sound punchline on a rule of three: the same set-up (Megha starts singing) is cut by the theme's real number call every time, with a 'GAANA ROKA' chip counting the interruptions, so the viewer learns the pattern and waits for the call, instead of a counter that climbs on its own (stages-of, oven timer), a counter that refuses to move (standoff) or a message that mutates (whisper chain)",
+  "hypothesis": "a gag the viewer can predict by the second round turns the theme's own call into the joke and makes them stay for the third time: skip under 52% (best 45.2) and watched % above 24 at about 22 s, with at least 1 share or tag from 'us saheli ko tag karo jiska gaana kabhi poora nahi hota'"
+ },
+ "idea": "Antakshari night: Megha's turn to sing; the number call cuts her off, then again; the third time she waits quietly, the call completes her Purane Gaane group; Tanya says the song is still pending, Aditi says next game first.",
+ "beats": "hook: Megha starts singing, call cuts her / repeat 1: phir se, Tina 'number pehle' / call 2: Purane Gaane 1 baaki / repeat 2: Megha 'teesri baar koi nahi rokega' / tension: ball spinning, Megha silent / turn: the call wins Purane Gaane / button: Tanya gaana baaki, Aditi agla game pehle",
+ "logline": "At the Antakshari Raat Housie, Megha's song is cut off by a number call every time she starts, until one call wins her the Purane Gaane group.",
+ "game": "every time Megha starts singing, the Housie number call cuts her off",
+ "mute": [
+  "Megha holds her phone like a mic on the Antakshari art, chip says her song is starting",
+  "the game ball pops a number, chip says song stopped once",
+  "Megha tries again, Tina smirks, chip still counts 1",
+  "the ticket marks a number, chip says song stopped twice and Purane Gaane needs 1 more",
+  "Megha swears nobody will stop her this time",
+  "ball spinning, Megha holds her breath",
+  "the ticket marks the last number, chip says Purane Gaane is Megha's, 50 points",
+  "Megha cheers with confetti, Tanya points out the song is still not sung",
+  "Megha asks to sing now, Aditi with chai says next game first, chip shows 12:30 AM"
+ ],
+ "caption": "Har antakshari mein ek gaana kabhi poora nahi hota. Us saheli ko tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#antakshari", "#puranegaane", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.07 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "MEGHA KA GAANA: SHURU",
+   "chipY": 1560,
+   "camera": "push",
+   "chars": [
+    { "name": "Megha", "x": 330, "y": 1780, "s": 2.1, "pose": "hold", "prop": "phone", "eyes": "laugh", "mouth": "laugh", "turn": 0.5 },
+    { "name": "Tanya", "x": 770, "y": 1780, "s": 2.0, "pose": "clapL", "eyes": "open", "mouth": "smile", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Meri baari! Purana gaana. Laaa...", "say": "मेरी बारी! पुराना गाना। लाआ...", "beat": "hook" }
+   ],
+   "sfx": [ { "at": 0.0, "name": "heartbeat", "vol": 0.7 }, { "at": 0.1, "name": "tabla", "vol": 0.5 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "call": 27,
+   "dur": 1.6,
+   "chip": "GAANA ROKA: 1",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "scratch", "vol": 0.6 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "GAANA ROKA: 1",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 330, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Tina", "x": 770, "y": 1780, "s": 2.0, "pose": "hips", "eyes": "half", "mouth": "smirk", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Arre! Phir se. Laaa...", "say": "अरे! फिर से। लाआ...", "beat": "escalation" },
+    { "who": "Tina", "text": "Darling, number pehle.", "say": "डार्लिंग, नंबर पहले।", "gap": 0.25, "beat": "escalation" }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 41,
+   "marked": 5,
+   "dab": true,
+   "dur": 1.8,
+   "chip": "GAANA ROKA: 2, PURANE GAANE: 1 BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "scratch", "vol": 0.6 } ]
+  },
+  {
+   "kit": "thome",
+   "burst": 1.2,
+   "chip": "GAANA ROKA: 2",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 330, "y": 1780, "s": 2.0, "pose": "hips", "eyes": "side", "mouth": "flat", "turn": 0.5 },
+    { "name": "Ruhi", "x": 770, "y": 1780, "s": 2.0, "pose": "talkL", "eyes": "side", "mouth": "smirk", "turn": -0.5 }
+   ],
+   "stickers": [ { "kind": "sweat", "x": 430, "y": 1000, "at": 1.4, "s": 1 } ],
+   "lines": [
+    { "who": "Megha", "text": "Teesri baar! Koi nahi rokega.", "say": "तीसरी बार! कोई नहीं रोकेगा।", "beat": "escalation" },
+    { "who": "Ruhi", "text": "Maine suna, agla number aa raha.", "say": "मैंने सुना, अगला नंबर आ रहा।", "punch": true, "beat": "escalation" }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "ball": "?",
+   "dur": 1.5,
+   "music": false,
+   "chip": "MEGHA CHUP. PURANE GAANE: 1 BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.5 }, { "at": 0.3, "name": "heartbeat", "vol": 0.8 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 9,
+   "marked": 8,
+   "dab": true,
+   "reacts": true,
+   "burst": 0.8,
+   "dur": 1.8,
+   "chip": "PURANE GAANE: MEGHA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [ { "at": 0.1, "name": "ding", "vol": 0.6 }, { "at": 0.9, "name": "waah", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "confetti": true,
+   "chip": "PURANE GAANE: MEGHA",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Megha", "x": 330, "y": 1780, "s": 2.0, "pose": "wave", "eyes": "laugh", "mouth": "laugh", "turn": 0.5, "hop": true },
+    { "name": "Tanya", "x": 770, "y": 1780, "s": 2.0, "pose": "talkL", "eyes": "open", "mouth": "smile", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Purane Gaane jeet gayi!", "say": "पुराने गाने जीत गई!", "beat": "turn" },
+    { "who": "Tanya", "text": "Par gaana toh abhi baaki hai!", "say": "पर गाना तो अभी बाकी है!", "punch": true, "beat": "turn" }
+   ],
+   "sfx": [ { "at": 1.4, "name": "ohho", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "AGLA GAME: 12:30 AM",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Megha", "x": 300, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "eyes": "open", "mouth": "o", "turn": 0.5 },
+    { "name": "Aditi", "x": 770, "y": 1780, "s": 2.0, "pose": "cup", "eyes": "half", "mouth": "flat", "turn": -0.5 }
+   ],
+   "lines": [
+    { "who": "Megha", "text": "Toh ab gaaun? Laaa...", "say": "तो अब गाऊँ? लाआ...", "beat": "button" },
+    { "who": "Aditi", "text": "Pehle agla game. Saadhe barah baje.", "say": "पहले अगला गेम। साढ़े बारह बजे।", "silenceBefore": true, "punch": true, "beat": "button" }
+   ],
+   "sfx": [ { "at": 2.8, "name": "laughv", "vol": 0.5 } ]
+  }
+ ]
+}
