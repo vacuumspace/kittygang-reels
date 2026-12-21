@@ -3,6 +3,20 @@
 Read this every run before picking a game. Update it every Monday (IST) from `autopilot/tracker.json` -> `carousels`
 (stats: views, reach, saves, shares, comments, skip %, watched %) and `autopilot/data/trends.json`. Newest first, under 60 lines.
 
+## 2026-12-21 (Monday review, game reels KGI-049..055, stats as of 17 Dec; 056-061 have no stats yet)
+- New best reel: Chupke Chupke Bindi (052): 1278 views, 12 saves, 8 shares, score 6.4. A secret mission running
+  through the whole kitty, with a visible result (bindis on backs), beats every Housie on saves.
+- Shares: Santa Ki Potli (054) 11 shares on 676 views but 0 saves and 7.3 s watched: a festival prop people send on,
+  not keep. Unn Ka Gola (049) 6 shares. Christmas and childhood props get shared.
+- Housie keeps saving: Aandhi (053) 4 saves, Sardi Wali (050) 4 saves + 5 shares, but skip stays 63-66%.
+- Flop: Raja Mantri Chor Santa (055) 355 views, 1 save. Low skip (55%) but a chit-reading game has nothing to watch after
+  the hook. Kal Se Pakka (051) grew to 1022 views, 5 saves: a forbidden-word game can reach, just not hold.
+- Comments are still 0 on every reel since 044, whatever the caption asks.
+- Do more: a visible mark or pose that stays on the player (bindi on back, hands up), school/childhood memory inside a
+  Housie, a one-number caption question (test in 062).
+- Do less: chit-reading role games, festival props whose only payoff is "send to friend".
+- Watch next: 056-061 once stats land; 062 (Pahade Wali Housie) tests school nostalgia + a classroom punishment in Housie.
+
 ## 2026-12-14 (Monday review, game reels KGI-041..051, stats as of 12 Dec)
 - Top reach: Present Ma'am (043) now 1540 views, skip 55.1%, watched 23%; Rui Ki Dadhi (046) 1279 views, skip 58.6%.
   School nostalgia and a visible face transformation with a festival tie-in still stop the scroll best.
@@ -41,19 +55,3 @@ Read this every run before picking a game. Update it every Monday (IST) from `au
   a moment where the one who is winning gets punished; a question in the caption people can answer with a name.
 - Do less: ticket-pass Housie repeats (038 scored 0.5), solo speed races, generic "naya game batao" opening lines.
 - Watch next: 039 (deadpan face-off) and 040 (pairs race) once posted; 041 tests the question hook on skip %.
-
-## 2026-11-26 (seed, from 34 carousels KGI-001..034 and hashtag research)
-Our carousels were weak: 150-750 views, almost no comments. Moving to reels where the gang PLAYS the game.
-- Best scores: Katori Housie (KGI-026, score 10.1, 5 saves, 2 shares), Pencil Bottle Drop (7.1), Kuch Nahi Chahiye (7.0),
-  Teen Shaadi Ek Shaam (6.8), Rubber Band Cup Tower (KGI-001, 750 views, 5 saves), Taash Housie (5.9), Kitty Awards (5.6).
-  Pattern: Housie with a twist, and quick physical challenges with a visible result.
-- Worst (score 0): wedding-season craft/word games (Mandap Banao, Shaadi Akshar, Joota Chupai, Sangeet Ki Practice),
-  photo guessing. Too much setup, no funny moment to watch.
-- Outside our page, the biggest kitty game posts are Housie variants ("Housie quiz" 67K likes, "Normal tambola sab
-  khelte hain, aaj kuch hatke" 156 comments) and one-minute challenges with a silly payoff (blindfold lipstick,
-  stack the cups, pass the pearl on a spoon). Real ladies laughing at a fail is the hook.
-- Do more: a Housie twist game every 3rd game; one-minute challenges; a twist that makes someone fail in a funny way;
-  props every home has; an argument topic everyone has at home (vrat rules, saas rules, who pays).
-- Do less: games that need drawing, writing or long setup; wedding crafts; games you can't SEE being funny.
-- Reel shape to test first: play first (hook scene mid-game), 2-3 fast boards, play scene with a fail, winner + confetti.
-  Watch skip % (hook) and watched % (middle). If watched % falls during boards, cut boards to 2.
