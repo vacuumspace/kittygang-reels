@@ -1,0 +1,730 @@
+{
+  "id": "KG-2026-12-22-b",
+  "title": "Kitty Rs 3000, host ka lifafa 2000!",
+  "format": "News bulletin at the front door: first kitty of 2027 at Tanya's, Shruti reports live with a dabber mic as the host collects the new, higher kitty amount",
+  "idea": "Tanya raises the kitty from Rs 2000 to Rs 3000 and blocks the door: a Rs 2000 envelope means no entry. Shruti reports it live, Myra pays up, Shruti pays the extra in coins, then Shruti asks to see the host's envelope live: it is last month's, Rs 2000, and the host gets locked out by her own rule.",
+  "logline": "Tanya raises the kitty to Rs 3000 and turns away every Rs 2000 envelope at the door, until Shruti, reporting live, opens the host's own envelope and finds Rs 2000.",
+  "game": "every Rs 2000 envelope at the door gets stopped by the host's new Rs 3000 rule",
+  "experiment": {
+    "type": "news-bulletin",
+    "hook": "Shruti holds a dabber like a mic at Tanya's front door, Tanya with a kitty pot and hands on hips, chip LIVE · KITTY: Rs 2000: 'Breaking news! Kitty mehngi ho gayi!' / 'Naye saal se teen hazaar! Do hazaar, entry nahi!'",
+    "variable": "news-bulletin on a money rule every group really argues about in January (raising the kitty amount), set at the front door with a per-person Rs chip, and the budget queen as the reporter who turns the rule back on the host",
+    "hypothesis": "the self-own engine (rule-maker caught, 10 and 9 shares on 12-13-a and 12-14-b) plus the news hook (skip 29.4% on 12-17-a) should give skip under 32%, watched above 45% at about 45 s, and 5+ shares from 'tag the friend who raised your kitty amount'"
+  },
+  "mute": [
+    "chip LIVE · KITTY: Rs 2000: Shruti with a dabber mic at the door, Tanya says the kitty is now 3000 and a 2000 envelope means no entry",
+    "chip KITTY: Rs 3000 · MYRA: Rs 2000: doorbell, Myra hands over 2000, Tanya says 3000",
+    "same chip: Myra asks when this was said, Tanya holds up her phone: it is on the group",
+    "chip MYRA: Rs 3000 PAID: Myra hands over one more envelope, Shruti cheers the first full entry",
+    "chip SHRUTI: Rs ?: Tanya turns on the reporter, Shruti asks for a press discount",
+    "chip SHRUTI: Rs 2000 + 100 SIKKE: Shruti pays the extra thousand in ten rupee coins, Tanya sweats",
+    "chip HOST: Rs ?: Shruti asks to see the host's envelope live, Tanya says hers is ready",
+    "chip TANYA KA LIFAFA: Rs 2000: Shruti gapes at the open envelope",
+    "same chip: Tanya realises it is last month's envelope",
+    "chip HOST: Rs 2000 · ENTRY?: Shruti and Myra throw her own rule back: do hazaar, entry nahi",
+    "chip LIVE · HOST: BAHAR: Tanya is now in the doorway outside, Shruti reports the host is locked out, Tanya runs to the ATM"
+  ],
+  "beats": "hook: Shruti live, kitty mehngi, Tanya's 'do hazaar, entry nahi' / esc: Myra's 2000 (group pe likha hai, she pays); Shruti asks for a press discount; Shruti pays the extra 1000 in ten rupee coins / turn: Shruti asks for the host's envelope live: Rs 2000, December wala / button: Myra throws the rule back, 'Breaking news! Host ki hi entry band!' with Tanya now outside the door",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 5,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type news-bulletin: the last four gang reels were story-time (12-20-b), sitcom (12-21-a), day-in-life (12-21-b) and countdown (12-22-a); news-bulletin has the best recent hook (skip 29.4%) and LEARNINGS asks for more self-owns. Bank idea used: kitty Rs 2000 to Rs 3000 at the door (score 8), with its ending changed from the host winning the draw to the host caught by her own rule, which is what brought 10 and 9 shares. Lead Tanya (the last reel was Ruhi-led); 3 talkers (Shruti, Tanya, Myra), max 2 a shot. Game played 3 times: ordinary (Myra brings 2000, it was on the group), ordinary (Shruti wants a press discount), absurd (Shruti pays the extra thousand in ten rupee coins). See-it twist: the host's own envelope with the chip Rs 2000. Endings tried: (1) Tanya pays by UPI and Shruti says round off nahi, flat; (2) Myra wins the draw, off-game; (3) kept: Myra, the naive one, throws the opening line back, and Tanya ends up in the doorway where her guests stood, mirroring the opening. Lines react to each other ('Do? Teen, Myra, teen!' / 'Teen? Kab bola?'; 'Press ko discount nahi?' / 'Press ko bhi teen.'). Silent envelope shot under 1.5 s, the silenceBefore line alone in its shot, no ellipses. About 92 spoken words, 11 shots, about 45 s. Kind humour: the coins and the forgotten envelope are everyday slips, nobody is short of money."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.6,
+    "title": [
+      "Kitty ab Rs 3000!",
+      "Host ka lifafa: 2000"
+    ]
+  },
+  "caption": "Naye saal se kitty Rs 3000, aur do hazaar wala lifafa, entry nahi. Rule banane wali ka lifafa kitne ka nikla? Tag the friend jisne aapki kitty mehngi ki!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#newyearkitty",
+    "#kittypartygames",
+    "#housie",
+    "#kittycommittee"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "LIVE · KITTY: Rs 2000",
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1760,
+          "s": 2,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Kitty pot",
+          "x": 640,
+          "y": 1560,
+          "s": 0.9
+        },
+        {
+          "name": "Prize envelope",
+          "x": 860,
+          "y": 1330,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "sting",
+          "vol": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Breaking news! Kitty mehngi ho gayi!",
+          "say": "ब्रेकिंग न्यूज़! किटी महंगी हो गई!",
+          "beat": "hook",
+          "gap": 0.1
+        },
+        {
+          "who": "Tanya",
+          "text": "Naye saal se teen hazaar! Do hazaar, entry nahi!",
+          "say": "नए साल से तीन हज़ार! दो हज़ार, एंट्री नहीं!",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "KITTY: Rs 3000 · MYRA: Rs 2000",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.7,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "wave",
+          "turn": -0.7,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "from": [
+            1000,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.5
+        }
+      ],
+      "props": [
+        {
+          "name": "Prize envelope",
+          "x": 700,
+          "y": 1250,
+          "s": 0.8
+        },
+        {
+          "name": "Kitty pot",
+          "x": 150,
+          "y": 1820,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Happy New Year, di! Yeh lo, do hazaar.",
+          "say": "हैप्पी न्यू ईयर, दी! ये लो, दो हज़ार।",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Tanya",
+          "text": "Do? Teen, Myra, teen!",
+          "say": "दो? तीन, मायरा, तीन!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "KITTY: Rs 3000 · MYRA: Rs 2000",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.7,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "relaxed",
+          "turn": -0.7,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 860,
+          "y": 760,
+          "at": 0.2,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Teen? Kab bola?",
+          "say": "तीन? कब बोला?",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Tanya",
+          "text": "Group pe likha hai na.",
+          "say": "ग्रुप पे लिखा है ना।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "MYRA: Rs 3000 PAID",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.7,
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": -0.7,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 370,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Prize envelope",
+          "x": 700,
+          "y": 1250,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "ding",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Pehli entry, poore teen hazaar!",
+          "say": "पहली एंट्री, पूरे तीन हज़ार!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "SHRUTI: Rs ?",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1760,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 870,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Kitty pot",
+          "x": 540,
+          "y": 1560,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Aur reporter madam ka?",
+          "say": "और रिपोर्टर मैडम का?",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "Press ko discount nahi?",
+          "say": "प्रेस को डिस्काउंट नहीं?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "SHRUTI: Rs 2000 + 100 SIKKE",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1760,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Handbag",
+          "x": 660,
+          "y": 1560,
+          "s": 0.9
+        },
+        {
+          "name": "Kitty pot",
+          "x": 440,
+          "y": 1560,
+          "s": 0.9
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 400,
+          "y": 800,
+          "at": 1.4,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.2,
+          "name": "calc",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Press ko bhi teen.",
+          "say": "प्रेस को भी तीन।",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Shruti",
+          "text": "Theek hai. Baaki hazaar, sikkon mein.",
+          "say": "ठीक है। बाकी हज़ार, सिक्कों में।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "HOST: Rs ?",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1760,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Prize envelope",
+          "x": 860,
+          "y": 1330,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Gin lo. Ab host ka lifafa, live!",
+          "say": "गिन लो। अब होस्ट का लिफ़ाफ़ा, लाइव!",
+          "beat": "turn",
+          "gap": 0.12
+        },
+        {
+          "who": "Tanya",
+          "text": "Bilkul! Kab se ready hai.",
+          "say": "बिल्कुल! कब से रेडी है।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "TANYA KA LIFAFA: Rs 2000",
+      "music": false,
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Prize envelope",
+          "x": 720,
+          "y": 1450,
+          "s": 1.3
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 760,
+          "y": 900,
+          "at": 0.2,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "scratch",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "TANYA KA LIFAFA: Rs 2000",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1760,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Prize envelope",
+          "x": 680,
+          "y": 1300,
+          "s": 0.9
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 760,
+          "y": 800,
+          "at": 0.3,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Arre, yeh toh December wala hai!",
+          "say": "अरे, ये तो दिसंबर वाला है!",
+          "beat": "turn",
+          "punch": true,
+          "silenceBefore": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "HOST: Rs 2000 · ENTRY?",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1760,
+          "s": 1.9,
+          "pose": "clapL",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Do hazaar?",
+          "say": "दो हज़ार?",
+          "beat": "button",
+          "gap": 0.05
+        },
+        {
+          "who": "Myra",
+          "text": "Entry nahi!",
+          "say": "एंट्री नहीं!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "LIVE · HOST: BAHAR",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.7,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "keys",
+          "turn": -0.7,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 370,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Prize envelope",
+          "x": 860,
+          "y": 1250,
+          "s": 0.7
+        }
+      ],
+      "sfx": [
+        {
+          "at": 2.2,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Breaking news! Host ki hi entry band!",
+          "say": "ब्रेकिंग न्यूज़! होस्ट की ही एंट्री बंद!",
+          "beat": "button",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Paanch minute, ATM se aayi!",
+          "say": "पाँच मिनट, एटीएम से आई!",
+          "beat": "button"
+        }
+      ]
+    }
+  ]
+}
