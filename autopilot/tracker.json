@@ -25008,6 +25008,182 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/DhPh5yVhfq3/",
       "media_id": "18102045083109536"
+    },
+    {
+      "id": "KG-2026-12-22-b",
+      "created": "2026-12-22",
+      "title": "Kitty Rs 3000, host ka lifafa 2000!",
+      "format": "News bulletin at the front door: first kitty of 2027 at Tanya's, Shruti reports live with a dabber mic as the host collects the new, higher kitty amount",
+      "hook": "",
+      "cast": [
+        "Shruti",
+        "Tanya",
+        "Myra"
+      ],
+      "caption": "Naye saal se kitty Rs 3000, aur do hazaar wala lifafa, entry nahi. Rule banane wali ka lifafa kitne ka nikla? Tag the friend jisne aapki kitty mehngi ki!",
+      "status": "queued",
+      "idea": "Tanya raises the kitty from Rs 2000 to Rs 3000 and blocks the door: a Rs 2000 envelope means no entry. Shruti reports it live, Myra pays up, Shruti pays the extra in coins, then Shruti asks to see the host's envelope live: it is last month's, Rs 2000, and the host gets locked out by her own rule.",
+      "beats": "hook: Shruti live, kitty mehngi, Tanya's 'do hazaar, entry nahi' / esc: Myra's 2000 (group pe likha hai, she pays); Shruti asks for a press discount; Shruti pays the extra 1000 in ten rupee coins / turn: Shruti asks for the host's envelope live: Rs 2000, December wala / button: Myra throws the rule back, 'Breaking news! Host ki hi entry band!' with Tanya now outside the door",
+      "experiment": {
+        "type": "news-bulletin",
+        "hook": "Shruti holds a dabber like a mic at Tanya's front door, Tanya with a kitty pot and hands on hips, chip LIVE · KITTY: Rs 2000: 'Breaking news! Kitty mehngi ho gayi!' / 'Naye saal se teen hazaar! Do hazaar, entry nahi!'",
+        "variable": "news-bulletin on a money rule every group really argues about in January (raising the kitty amount), set at the front door with a per-person Rs chip, and the budget queen as the reporter who turns the rule back on the host",
+        "hypothesis": "the self-own engine (rule-maker caught, 10 and 9 shares on 12-13-a and 12-14-b) plus the news hook (skip 29.4% on 12-17-a) should give skip under 32%, watched above 45% at about 45 s, and 5+ shares from 'tag the friend who raised your kitty amount'"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Breaking news! Kitty mehngi ho gayi!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Naye saal se teen hazaar! Do hazaar, entry nahi!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Happy New Year, di! Yeh lo, do hazaar.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Do? Teen, Myra, teen!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Teen? Kab bola?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Group pe likha hai na.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Pehli entry, poore teen hazaar!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Aur reporter madam ka?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Press ko discount nahi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Press ko bhi teen.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Theek hai. Baaki hazaar, sikkon mein.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Gin lo. Ab host ka lifafa, live!",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Bilkul! Kab se ready hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Arre, yeh toh December wala hai!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Do hazaar?",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Entry nahi!",
+          "beat": "button"
+        },
+        {
+          "shot": 11,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Breaking news! Host ki hi entry band!",
+          "beat": "button"
+        },
+        {
+          "shot": 11,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Paanch minute, ATM se aayi!",
+          "beat": "button"
+        }
+      ],
+      "duration": 50.57,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 56,
+        "notes": "Type news-bulletin: the last four gang reels were story-time (12-20-b), sitcom (12-21-a), day-in-life (12-21-b) and countdown (12-22-a); news-bulletin has the best recent hook (skip 29.4%) and LEARNINGS asks for more self-owns. Bank idea used: kitty Rs 2000 to Rs 3000 at the door (score 8), with its ending changed from the host winning the draw to the host caught by her own rule, which is what brought 10 and 9 shares. Lead Tanya (the last reel was Ruhi-led); 3 talkers (Shruti, Tanya, Myra), max 2 a shot. Game played 3 times: ordinary (Myra brings 2000, it was on the group), ordinary (Shruti wants a press discount), absurd (Shruti pays the extra thousand in ten rupee coins). See-it twist: the host's own envelope with the chip Rs 2000. Endings tried: (1) Tanya pays by UPI and Shruti says round off nahi, flat; (2) Myra wins the draw, off-game; (3) kept: Myra, the naive one, throws the opening line back, and Tanya ends up in the doorway where her guests stood, mirroring the opening. Lines react to each other ('Do? Teen, Myra, teen!' / 'Teen? Kab bola?'; 'Press ko discount nahi?' / 'Press ko bhi teen.'). Silent envelope shot under 1.5 s, the silenceBefore line alone in its shot, no ellipses. About 92 spoken words, 11 shots, about 45 s. Kind humour: the coins and the forgotten envelope are everyday slips, nobody is short of money."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-22-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-22-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-22-b-board.jpg",
+      "queue_id": "d89b7e47-dfc0-4b28-8955-dbd5d7711fb9",
+      "scheduled_ist": "2026-12-22 21:03",
+      "yt_id": "Chl4A8MC4Pw",
+      "yt_url": "https://youtube.com/shorts/Chl4A8MC4Pw",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
