@@ -24850,6 +24850,162 @@
       "yt_id": "YwFk-mLSovw",
       "yt_url": "https://youtube.com/shorts/YwFk-mLSovw",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-22-a",
+      "created": "2026-12-22",
+      "title": "140 photo, Ruhi ek mein bhi nahi!",
+      "format": "Countdown: the last kitty of 2026, Tanya plays the year's top 3 kitty photos on the TV (#3, #2, #1); Ruhi, who took all 140 photos, hunts for herself in each while a RUHI: 0 / 140 chip never moves; the #1 group photo is the one she clicked; a 10-second timer photo finally gets her in",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Ruhi",
+        "Shruti",
+        "Myra"
+      ],
+      "caption": "Poore saal photo kheenchi, khud ek mein bhi nahi aayi. Har group mein ek Ruhi hoti hai jo camera ke peeche reh jaati hai. Tag your Ruhi, is baar usko photo mein daalo!",
+      "status": "queued",
+      "idea": "New Year's Eve kitty. Tanya counts down the year's top 3 kitty photos on the TV and everyone cheers. Ruhi, the camera round her neck, asks where she is. #3 Diwali Housie: only her finger in the corner. #2 Bollywood theme: only her shadow behind Gabbar. Tanya promises #1 is the whole gang, Ruhi lights up, and #1 is the group photo Ruhi took herself. Tanya sets a 10-second timer, Ruhi dashes into frame and the flash catches her mid jump: RUHI: 1.",
+      "beats": "hook: top teen photo! / Ruhi: main kahan hoon? / esc 1: #3 Diwali, sirf ungli / esc 2: #2 Bollywood, sirf parchhai, Shruti: parchhai nahi ginenge / claim: #1 mein poori gang! Ruhi khush / turn: #1 photo... maine hi kheenchi thi / Tanya: isliye itni achhi aayi / timer 10 / button: Main yahan hoon! (her opening 'main kahan hoon?' flipped)",
+      "experiment": {
+        "type": "countdown",
+        "hook": "Tanya with the TV remote at the last kitty of the year: 'Kitty 2026 ki top teen photo!' and everyone claps, while Ruhi, a camera round her neck, cuts in 'Ek minute... isme main kahan hoon?', chip RUHI: 0 / 140 PHOTO",
+        "variable": "a countdown whose stake is a person, not money: the hard worker who gets no credit (the friend who clicks every photo and is never in one), told through see-it photo frames in the camera set, after the 12-04-b and 12-14-b countdowns drew 6 and 9 shares",
+        "hypothesis": "every group has one friend who takes all the photos; a 'tag the friend who is never in the photo' caption should bring 6+ shares, and a frozen 0 chip plus a see-it #1 reveal should keep watched above 40% at about 32 s"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Kitty 2026 ki top teen photo!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Ek minute... isme main kahan hoon?",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Number teen, Diwali Housie! Kitne cute!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Kone mein ungli dekhi? Meri hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Haaw, sach?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Number do, Bollywood theme!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Gabbar ke peeche parchhai? Woh main hoon!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Parchhai bhi ginein ab?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Number ek mein toh poori gang hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Sach? Dikhao dikhao!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Yeh photo... maine hi kheenchi thi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Arre haan! Isliye itni achhi aayi!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ruko! Timer lagao, ek aur!",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Ruhi, beech mein, bhaago!",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Main yahan hoon!",
+          "beat": "button"
+        }
+      ],
+      "duration": 41.33,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 4,
+        "shareable": 5,
+        "total": 53,
+        "notes": "Type countdown: the last 4 gang reels were door-arrivals (12-20-a), story-time (12-20-b), sitcom (12-21-a), day-in-life (12-21-b). LEARNINGS 12-21: countdown with the hard worker caught or uncredited is a share trigger (6 and 9 shares), so bank idea 390 (score 9 class tag trigger, 'Tag karo jo har photo kheenchti hai') fits. Lead Ruhi (last two leads were Myra and Shruti), in 7 of 10 shots and the voice of the game; 4 characters, max 3 a shot. Photos are shown as the camera set so every #3, #2, #1 is a see-it frame without her. Claim before reveal on #1: Tanya promises the whole gang, Ruhi hops, then the frame has no Ruhi. Human pass: every line answers the last (top teen photo / isme main kahan hoon; ungli meri hai / haaw, sach?; parchhai meri hai / parchhai bhi ginein ab?; maine kheenchi thi / isliye itni achhi aayi). Endings tried: Ruhi deletes the slideshow (mean), Tanya puts Ruhi's camera selfie as #1 (needs reasoning), timer photo with Ruhi mid jump (kept: see-it, chip finally moves, mirrors 'main kahan hoon?' as 'main yahan hoon!'). Three punchlines. About 74 words, 10 shots, one 0.35 s thinking gap, no silenceBefore, about 32 s. The TV slideshow is carried by the TV unit prop plus the camera set frames; a 'TV showing a photo' set is on the wishlist."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-22-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-22-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-22-a-board.jpg",
+      "queue_id": "f97f1328-9062-4b1f-9465-7887e12d9ed8",
+      "scheduled_ist": "2026-12-22 13:05",
+      "yt_id": "1QXoLV96D74",
+      "yt_url": "https://youtube.com/shorts/1QXoLV96D74",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
