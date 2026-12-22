@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:34:37.473Z",
+ "updated": "2026-12-22T17:01:46.257Z",
  "days": [
   {
    "date": "2026-12-22",
@@ -89,7 +89,68 @@
     "9 PM",
     "11 PM"
    ],
-   "theme": null
+   "theme": {
+    "id": "secretsanta",
+    "name": "Secret Santa Kitty",
+    "pack": "themes/secretsanta/v1",
+    "sounds": "sounds/secretsanta/v2",
+    "colors": {
+     "accent": "#D6334F",
+     "accentDeep": "#8A1A30",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Wishlist",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Ribbon",
+      "points": 50,
+      "numbers": 3
+     },
+     {
+      "name": "Gift Box",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Surprise",
+      "points": 50,
+      "numbers": 4
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_4",
+      "gh_5",
+      "gh_0",
+      "gh_1",
+      "gh_2",
+      "gh_3"
+     ],
+     "housie": [
+      "gs_0",
+      "gs_1"
+     ],
+     "mascotBall": [
+      "sc_2",
+      "sc_0",
+      "sc_1"
+     ],
+     "particles": [
+      "gh_6"
+     ]
+    }
+   }
   },
   {
    "date": "2026-12-24",
