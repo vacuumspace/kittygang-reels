@@ -1,0 +1,2497 @@
+{
+ "id": "KGI-064",
+ "n": 64,
+ "slug": "labalab-glass-coin-in-brimming-water-glass-kitty-party-game",
+ "game": "Labalab Glass",
+ "tagline": "Ek sikka aur? Chhalka!",
+ "candidates": [
+  {
+   "game": "Labalab Glass (bank 2026-12-22 Pongalo glass, made our own: coins into a brim-full steel glass, with a sabotage twist)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 5,
+    "fits": 4
+   },
+   "total": 23,
+   "note": "the water dome rising over the rim is pure tension the viewer can see, and the spill is a big visible fail; only glasses, water and Rs 1 coins, nothing wasted"
+  },
+  {
+   "game": "Resolution Balloon Pop (web: New Year minute to win it)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 20,
+   "note": "popping is loud and visible but a common minute game; balloons in every list"
+  },
+  {
+   "game": "Jingle Pehchano (bank 2026-11-29)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 5
+   },
+   "total": 20,
+   "note": "90s nostalgia pulls comments, but the payoff is a hummed sound; LEARNINGS says less of sound payoffs"
+  },
+  {
+   "game": "2026 Ki Gallery (bank 2026-12-17)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 19,
+   "note": "year-end fun, but phones held up on video show nothing"
+  },
+  {
+   "game": "Saal Ki Potli (bank 2026-12-13)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 2,
+    "fits": 4
+   },
+   "total": 17,
+   "note": "a pass the parcel right after 058 Baarah Baje Ka Lota is a near-copy; dropped"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<line x1=\"40\" y1=\"340\" x2=\"1040\" y2=\"340\" stroke=\"#2B1B2E\" stroke-width=\"4\" opacity=\"0.3\"/>"
+  },
+  {
+   "k": "person",
+   "x": 170,
+   "y": 200,
+   "s": 1.4,
+   "color": "pink"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(300 150) rotate(15)\"><circle r=\"24\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle r=\"16.799999999999997\" fill=\"none\" stroke=\"#B88A1E\" stroke-width=\"3\"/><text x=\"0\" y=\"9.120000000000001\" font-size=\"25.200000000000003\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#7A5A10\" font-family=\"sans-serif\">1</text></g>"
+  },
+  {
+   "k": "arrow",
+   "x1": 310,
+   "y1": 180,
+   "x2": 440,
+   "y2": 210,
+   "color": "pink",
+   "w": 6
+  },
+  {
+   "k": "svg",
+   "markup": "<g><ellipse cx=\"540\" cy=\"325.2\" rx=\"123.5\" ry=\"28.6\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"540\" cy=\"322.6\" rx=\"88.4\" ry=\"18.2\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M475 125 L605 125 L589.4 320 L490.6 320 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M493.2 145.8 L506.20000000000005 301.8\" stroke=\"#FFFFFF\" stroke-width=\"11.700000000000001\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"475\" y=\"164\" width=\"130\" height=\"7.800000000000001\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"540\" cy=\"125\" rx=\"65\" ry=\"15.600000000000001\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M475 125 C482.8 80.8 597.2 80.8 605 125 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\" opacity=\"0.95\"/><ellipse cx=\"521.8\" cy=\"104.2\" rx=\"15.600000000000001\" ry=\"6.5\" fill=\"#FFFFFF\" opacity=\"0.8\"/></g>"
+  },
+  {
+   "k": "person",
+   "x": 910,
+   "y": 200,
+   "s": 1.4,
+   "color": "yel"
+  },
+  {
+   "k": "text",
+   "x": 540,
+   "y": 70,
+   "text": "CHHALKA?",
+   "size": 60,
+   "color": "ink"
+  }
+ ],
+ "need": {
+  "title": "Bas yeh 4 cheezein",
+  "body": "Sab rasoi mein hai.",
+  "items": [
+   {
+    "label": "Steel glass + plate",
+    "sub": "har team ka ek",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 220,
+      "y": 300,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Rs 1 ke sikke",
+    "sub": "ek katori bhar ke",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 260,
+      "y": 160,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(130 90) scale(1.2)\"><path d=\"M-80 -10 L80 -10 Q72 55 0 55 Q-72 55 -80 -10 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"80\" ry=\"16\" fill=\"#9AA6B2\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g><g transform=\"translate(89.2 63.6) rotate(-10)\"><circle r=\"24\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle r=\"16.799999999999997\" fill=\"none\" stroke=\"#B88A1E\" stroke-width=\"3\"/><text x=\"0\" y=\"9.120000000000001\" font-size=\"25.200000000000003\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#7A5A10\" font-family=\"sans-serif\">1</text></g><g transform=\"translate(132.4 56.4) rotate(8)\"><circle r=\"24\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle r=\"16.799999999999997\" fill=\"none\" stroke=\"#B88A1E\" stroke-width=\"3\"/><text x=\"0\" y=\"9.120000000000001\" font-size=\"25.200000000000003\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#7A5A10\" font-family=\"sans-serif\">1</text></g><g transform=\"translate(173.2 66) rotate(20)\"><circle r=\"24\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle r=\"16.799999999999997\" fill=\"none\" stroke=\"#B88A1E\" stroke-width=\"3\"/><text x=\"0\" y=\"9.120000000000001\" font-size=\"25.200000000000003\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#7A5A10\" font-family=\"sans-serif\">1</text></g>"
+     }
+    ]
+   },
+   {
+    "label": "Ek towel",
+    "sub": "chhalka toh pochha",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 140,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 65)\"><rect x=\"-130\" y=\"-45\" width=\"260\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><rect x=\"-130\" y=\"-31\" width=\"260\" height=\"12\" fill=\"#E8458B\"/><rect x=\"-130\" y=\"19\" width=\"260\" height=\"12\" fill=\"#E8458B\"/><path d=\"M-120 45 l0 12 M-100 45 l0 12 M100 45 l0 12 M120 45 l0 12\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Steel thaali",
+    "sub": "host ke liye",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 240,
+      "y": 240,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(110 120)\"><ellipse rx=\"95\" ry=\"95\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse rx=\"70\" ry=\"70\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"4\"/><ellipse cx=\"-25\" cy=\"-30\" rx=\"22\" ry=\"10\" fill=\"#FFFFFF\" opacity=\"0.7\"/><g transform=\"translate(70 60) rotate(-35)\"><rect x=\"-12\" y=\"-110\" width=\"24\" height=\"120\" rx=\"10\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"26\" ry=\"32\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Glass kinaare tak bharo",
+   "body": "Har team ka glass plate pe, paani bilkul kinaare tak.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "table",
+     "x": 480,
+     "y": 470,
+     "w": 640,
+     "h": 450
+    },
+    {
+     "k": "svg",
+     "markup": "<g><ellipse cx=\"340\" cy=\"456\" rx=\"142.5\" ry=\"33\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"340\" cy=\"453\" rx=\"102\" ry=\"21\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M265 225 L415 225 L397 450 L283 450 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M286 249 L301 429\" stroke=\"#FFFFFF\" stroke-width=\"13.5\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"265\" y=\"270\" width=\"150\" height=\"9\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"340\" cy=\"225\" rx=\"75\" ry=\"18\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g><ellipse cx=\"620\" cy=\"456\" rx=\"142.5\" ry=\"33\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"620\" cy=\"453\" rx=\"102\" ry=\"21\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M545 225 L695 225 L677 450 L563 450 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M566 249 L581 429\" stroke=\"#FFFFFF\" stroke-width=\"13.5\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"545\" y=\"270\" width=\"150\" height=\"9\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"620\" cy=\"225\" rx=\"75\" ry=\"18\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 340,
+     "y": 150,
+     "text": "Team 1",
+     "size": 48,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 620,
+     "y": 150,
+     "text": "Team 2",
+     "size": 48,
+     "color": "blue"
+    },
+    {
+     "k": "arrow",
+     "x1": 830,
+     "y1": 200,
+     "x2": 690,
+     "y2": 220,
+     "color": "mute",
+     "w": 5
+    },
+    {
+     "k": "text",
+     "x": 850,
+     "y": 180,
+     "text": "kinaare tak",
+     "size": 42,
+     "color": "ink",
+     "a": "start"
+    }
+   ]
+  },
+  {
+   "title": "Baari baari ek sikka",
+   "body": "Har lady apni baari pe ek sikka dheere se daale.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "person",
+     "x": 180,
+     "y": 420,
+     "s": 2,
+     "color": "pink"
+    },
+    {
+     "k": "table",
+     "x": 580,
+     "y": 520,
+     "w": 420,
+     "h": 300
+    },
+    {
+     "k": "svg",
+     "markup": "<g><ellipse cx=\"580\" cy=\"506.4\" rx=\"152\" ry=\"35.2\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"580\" cy=\"503.2\" rx=\"108.80000000000001\" ry=\"22.400000000000002\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M500 260 L660 260 L640.8 500 L519.2 500 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M522.4 285.6 L538.4000000000001 477.6\" stroke=\"#FFFFFF\" stroke-width=\"14.4\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"500\" y=\"308\" width=\"160\" height=\"9.600000000000001\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"580\" cy=\"260\" rx=\"80\" ry=\"19.200000000000003\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(470 180) rotate(15)\"><circle r=\"30\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle r=\"21\" fill=\"none\" stroke=\"#B88A1E\" stroke-width=\"3\"/><text x=\"0\" y=\"11.4\" font-size=\"31.5\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#7A5A10\" font-family=\"sans-serif\">1</text></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 500,
+     "y1": 210,
+     "x2": 560,
+     "y2": 255,
+     "color": "pink",
+     "w": 6
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(580 262)\"><ellipse rx=\"9.1\" ry=\"26\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 780,
+     "y": 160,
+     "text": "+1",
+     "size": 80,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "title": "Paani phoola, chhalka toh khatam",
+   "body": "Paani upar phoolta hai. Jiska sikka chhalkaaye, team ka round khatam.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "table",
+     "x": 480,
+     "y": 520,
+     "w": 760,
+     "h": 300
+    },
+    {
+     "k": "svg",
+     "markup": "<g><ellipse cx=\"300\" cy=\"506\" rx=\"142.5\" ry=\"33\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"300\" cy=\"503\" rx=\"102\" ry=\"21\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M225 275 L375 275 L357 500 L243 500 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M246 299 L261 479\" stroke=\"#FFFFFF\" stroke-width=\"13.5\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"225\" y=\"320\" width=\"150\" height=\"9\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"300\" cy=\"275\" rx=\"75\" ry=\"18\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M225 275 C234 224 366 224 375 275 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\" opacity=\"0.95\"/><ellipse cx=\"279\" cy=\"251\" rx=\"18\" ry=\"7.5\" fill=\"#FFFFFF\" opacity=\"0.8\"/></g>"
+    },
+    {
+     "k": "tick",
+     "x": 300,
+     "y": 90,
+     "s": 1.1
+    },
+    {
+     "k": "svg",
+     "markup": "<g><ellipse cx=\"660\" cy=\"506\" rx=\"142.5\" ry=\"33\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"660\" cy=\"503\" rx=\"102\" ry=\"21\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M585 275 L735 275 L717 500 L603 500 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M606 299 L621 479\" stroke=\"#FFFFFF\" stroke-width=\"13.5\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"585\" y=\"320\" width=\"150\" height=\"9\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"660\" cy=\"275\" rx=\"75\" ry=\"18\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M585 275 C594 224 726 224 735 275 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\" opacity=\"0.95\"/><ellipse cx=\"639\" cy=\"251\" rx=\"18\" ry=\"7.5\" fill=\"#FFFFFF\" opacity=\"0.8\"/><path d=\"M729 269 C759 320 741 410 756 491\" fill=\"none\" stroke=\"#8EC9F0\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M591 272 C564 335 582 395 570 485\" fill=\"none\" stroke=\"#8EC9F0\" stroke-width=\"15\" stroke-linecap=\"round\"/><ellipse cx=\"690\" cy=\"515\" rx=\"157.5\" ry=\"30\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"3\" opacity=\"0.9\"/><circle cx=\"780\" cy=\"290\" r=\"9\" fill=\"#8EC9F0\"/><circle cx=\"546\" cy=\"311\" r=\"7.5\" fill=\"#8EC9F0\"/></g>"
+    },
+    {
+     "k": "cross",
+     "x": 660,
+     "y": 90,
+     "s": 1.1
+    },
+    {
+     "k": "text",
+     "x": 300,
+     "y": 200,
+     "text": "phoola",
+     "size": 44,
+     "color": "green"
+    },
+    {
+     "k": "text",
+     "x": 660,
+     "y": 200,
+     "text": "chhalka!",
+     "size": 44,
+     "color": "#D64545"
+    }
+   ]
+  },
+  {
+   "title": "Thaali baji? Doosre glass mein",
+   "body": "Host thaali bajaye toh agla sikka doosri team ke glass mein.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(130 150)\"><ellipse rx=\"95\" ry=\"95\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse rx=\"70\" ry=\"70\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"4\"/><ellipse cx=\"-25\" cy=\"-30\" rx=\"22\" ry=\"10\" fill=\"#FFFFFF\" opacity=\"0.7\"/><g transform=\"translate(70 60) rotate(-35)\"><rect x=\"-12\" y=\"-110\" width=\"24\" height=\"120\" rx=\"10\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"26\" ry=\"32\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g></g>"
+    },
+    {
+     "k": "text",
+     "x": 130,
+     "y": 300,
+     "text": "TAN TAN!",
+     "size": 42,
+     "color": "ink"
+    },
+    {
+     "k": "person",
+     "x": 330,
+     "y": 420,
+     "s": 1.8,
+     "color": "pink"
+    },
+    {
+     "k": "table",
+     "x": 680,
+     "y": 540,
+     "w": 440,
+     "h": 280
+    },
+    {
+     "k": "svg",
+     "markup": "<g><ellipse cx=\"560\" cy=\"525.2\" rx=\"123.5\" ry=\"28.6\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"560\" cy=\"522.6\" rx=\"88.4\" ry=\"18.2\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M495 325 L625 325 L609.4 520 L510.6 520 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M513.2 345.8 L526.2 501.8\" stroke=\"#FFFFFF\" stroke-width=\"11.700000000000001\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"495\" y=\"364\" width=\"130\" height=\"7.800000000000001\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"560\" cy=\"325\" rx=\"65\" ry=\"15.600000000000001\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M495 325 C502.8 280.8 617.2 280.8 625 325 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\" opacity=\"0.95\"/><ellipse cx=\"541.8\" cy=\"304.2\" rx=\"15.600000000000001\" ry=\"6.5\" fill=\"#FFFFFF\" opacity=\"0.8\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g><ellipse cx=\"800\" cy=\"525.2\" rx=\"123.5\" ry=\"28.6\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"800\" cy=\"522.6\" rx=\"88.4\" ry=\"18.2\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M735 325 L865 325 L849.4 520 L750.6 520 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M753.2 345.8 L766.2 501.8\" stroke=\"#FFFFFF\" stroke-width=\"11.700000000000001\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"735\" y=\"364\" width=\"130\" height=\"7.800000000000001\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"800\" cy=\"325\" rx=\"65\" ry=\"15.600000000000001\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M735 325 C742.8 280.8 857.2 280.8 865 325 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\" opacity=\"0.95\"/><ellipse cx=\"781.8\" cy=\"304.2\" rx=\"15.600000000000001\" ry=\"6.5\" fill=\"#FFFFFF\" opacity=\"0.8\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 420,
+     "y1": 280,
+     "x2": 790,
+     "y2": 290,
+     "color": "pink",
+     "w": 7
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(800 250) rotate(10)\"><circle r=\"22\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle r=\"15.399999999999999\" fill=\"none\" stroke=\"#B88A1E\" stroke-width=\"3\"/><text x=\"0\" y=\"8.36\" font-size=\"23.1\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#7A5A10\" font-family=\"sans-serif\">1</text></g>"
+    },
+    {
+     "k": "text",
+     "x": 800,
+     "y": 200,
+     "text": "padosan ka glass!",
+     "size": 38,
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "title": "Sabse zyada sikke, woh jeeti",
+   "body": "Jis team ke glass mein sabse zyada sikke, woh team jeeti.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<line x1=\"20\" y1=\"640\" x2=\"940\" y2=\"640\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-dasharray=\"14 12\" opacity=\"0.4\"/>"
+    },
+    {
+     "k": "person",
+     "x": 250,
+     "y": 420,
+     "s": 2,
+     "color": "yel"
+    },
+    {
+     "k": "table",
+     "x": 640,
+     "y": 520,
+     "w": 420,
+     "h": 300
+    },
+    {
+     "k": "svg",
+     "markup": "<g><ellipse cx=\"640\" cy=\"506.4\" rx=\"152\" ry=\"35.2\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"640\" cy=\"503.2\" rx=\"108.80000000000001\" ry=\"22.400000000000002\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M560 260 L720 260 L700.8 500 L579.2 500 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M582.4 285.6 L598.4000000000001 477.6\" stroke=\"#FFFFFF\" stroke-width=\"14.4\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"560\" y=\"308\" width=\"160\" height=\"9.600000000000001\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"640\" cy=\"260\" rx=\"80\" ry=\"19.200000000000003\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M560 260 C569.6 205.6 710.4 205.6 720 260 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\" opacity=\"0.95\"/><ellipse cx=\"617.6\" cy=\"234.4\" rx=\"19.200000000000003\" ry=\"8\" fill=\"#FFFFFF\" opacity=\"0.8\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 640,
+     "y": 150,
+     "text": "23 sikke!",
+     "size": 72,
+     "color": "green"
+    },
+    {
+     "k": "tick",
+     "x": 840,
+     "y": 280,
+     "s": 1
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Aise jeetogi",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Paani chhalka?",
+     "Us team ka round khatam"
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Glass ko haath lagaya?",
+     "Woh sikka nahi ginega"
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Do sikke ek saath daale?",
+     "Ek sikka wapas nikalo"
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Sabse zyada sikke, bina chhalke?",
+     "Woh team jeet gayi!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Rs 5 ke mote sikke lo,",
+    "glass jaldi bharega"
+   ],
+   [
+    "Ek aankh band karke daalo,",
+    "team bolegi thoda left"
+   ],
+   [
+    "Chhalkaane wali lady,",
+    "ek line gaana gaayegi"
+   ]
+  ],
+  "tip": "Glass tray pe rakho aur paas mein towel, farsh geela nahi hoga."
+ },
+ "comment_hint": "kitne sikke?",
+ "caption": "Glass labalab bhara, aur har sikke pe saans ruk gayi! Thaali baji toh Ishita ne Megha ke glass mein daal diya. Aapke group mein kitne sikke jaayenge? Number likho!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#labalabglass",
+  "#coingame",
+  "#kittygames"
+ ],
+ "web": {
+  "title": "Labalab Glass: Kitty Party Coin and Water Glass Game Rules",
+  "description": "Labalab Glass is a kitty party game: drop Rs 1 coins into a brim-full glass of water until it spills. Rules, the sabotage twist, tips and FAQ.",
+  "intro": "Labalab Glass is a tense team game for a kitty party where ladies take turns slipping one Rs 1 coin into a steel glass filled with water to the very brim (\"labalab\" means full to the top). The water rises into a dome above the rim but holds, so the team that fits the most coins before its glass spills wins. The crazy twist: when the host bangs a steel thaali, the next lady must drop her coin into the other team's glass instead, trying to make it overflow.",
+  "players": "8 to 20",
+  "time": "10 to 15 minutes",
+  "materials": [
+   "One steel glass (tumbler) per team, filled with water to the brim",
+   "One plate or tray under each glass",
+   "A katori of Rs 1 coins (about 40 per team)",
+   "A towel for spills",
+   "A steel thaali and a spoon for the host"
+  ],
+  "steps": [
+   "Split the ladies into teams of 4 or 5, and put one steel glass per team on a plate or tray on a table.",
+   "Fill each glass with water right to the brim, so one more drop would spill it.",
+   "Team by team, each lady takes her turn and gently slips one Rs 1 coin into her own team's glass, holding only the coin and never touching the glass.",
+   "The water bulges into a dome over the rim; keep going round the team, one coin per turn, and count every coin out loud.",
+   "The lady whose coin makes the water spill over ends her team's round, and the coins already in the glass are the team's score.",
+   "Whenever the host bangs the steel thaali, the next lady must drop her coin into the other team's glass; if it spills there, that team's round ends.",
+   "When every glass has spilled or the coins run out, the team with the most coins in its glass wins."
+  ],
+  "rules": [
+   "Only one coin per turn; if two go in together, take one out.",
+   "Touching or holding the glass means that coin does not count.",
+   "No blowing on the water or knocking the table; a team that does loses one coin from its count.",
+   "A spill ends that team's round, even if it was caused by the other team on a thaali bang.",
+   "Most coins in the glass at the end wins."
+  ],
+  "variations": [
+   "Use Rs 5 coins: they are thicker, so the glass fills and spills faster.",
+   "Drop the coin with one eye closed while the team guides you with \"thoda left, thoda right\".",
+   "The lady who spills sings one line of a song before the next round starts.",
+   "Play one glass in the middle for everyone: the lady who spills it is out, and the last lady left wins."
+  ],
+  "tips": [
+   "Play on a tray or a towel so the floor stays dry.",
+   "Slide the coin in edge first at the side of the glass; a flat coin dropped from high makes waves.",
+   "Use clean drinking water and pour it on the plants after the game, so nothing is wasted.",
+   "Fill all glasses with the same jug so every team starts equal."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Labalab Glass?",
+    "a": "It works for 8 to 20 ladies in teams of 4 or 5, with one glass per team. With 6 or fewer, play with one glass and knock out whoever spills it."
+   },
+   {
+    "q": "What do you need to play Labalab Glass?",
+    "a": "One steel glass and a plate per team, water, a katori of Rs 1 coins, a towel and a steel thaali with a spoon for the host. Everything is already in the kitchen."
+   },
+   {
+    "q": "How many coins fit in a full glass of water before it spills?",
+    "a": "Usually far more than people guess: 15 to 30 coins in a normal steel tumbler, because surface tension lets the water rise into a dome above the rim."
+   },
+   {
+    "q": "Is Labalab Glass a good game for a New Year or last kitty of the year?",
+    "a": "Yes. It needs no prep, takes 10 to 15 minutes and the coins can be called shagun ke sikke for the new year. The whole room goes quiet at every coin, which makes it a great ice breaker."
+   },
+   {
+    "q": "How do you stop the game from making a mess?",
+    "a": "Keep each glass on a plate or tray with a towel nearby. A spill is only one glass of water and it lands on the plate."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Labalab Glass",
+  "gameSay": "लबालब ग्लास",
+  "logline": "Aditi explains Labalab Glass step by step to Zoya while the gang plays it: a steel glass filled to the brim, one Rs 1 coin per turn, a water dome that rises over the rim, and a thaali bang where Ishita drops her coin into Megha's glass and makes it spill.",
+  "experiment": {
+   "hook": "question hook about a picture the viewer can see: \"kal kitty mein sab ek glass paani ko saans rok ke kyun dekh rahi thi?\"",
+   "variable": "tension from an object, not a timer: a water dome that grows over the rim coin by coin (the viewer waits for the spill like the 058 countdown), with a sabotage spill as the payoff, and a new explainer (Aditi) with Zoya",
+   "hypothesis": "a slow visible build the viewer can predict (will it spill?) holds watched % above 061 and 063, and \"kitne sikke?\" pulls one-number comments"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Aditi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Kal kitty mein sab ek glass paani ko saans rok ke kyun dekh rahi thi?",
+      "say": "कल किटी में सब एक ग्लास पानी को साँस रोक के क्यों देख रही थी?"
+     },
+     {
+      "who": "Aditi",
+      "text": "Labalab Glass! Main step by step batati hun.",
+      "say": "लबालब ग्लास! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Glass, sikke, towel, thaali"
+    },
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       430,
+       1180,
+       200,
+       270
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.6
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       690,
+       1250,
+       250,
+       160
+      ],
+      "at": 1
+     },
+     {
+      "need": 3,
+      "box": [
+       700,
+       1450,
+       200,
+       200
+      ],
+      "at": 1.6
+     },
+     {
+      "need": 2,
+      "box": [
+       440,
+       1520,
+       230,
+       110
+      ],
+      "at": 2.1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.25,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.85,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.35,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.6,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Har team ka steel glass, sikke, ek towel aur thaali.",
+      "say": "हर टीम का स्टील ग्लास, सिक्के, एक टॉवल और थाली।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Glass kinaare tak bharo"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 420,
+        "y": 120,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<rect x=\"0\" y=\"20\" width=\"420\" height=\"34\" rx=\"14\" fill=\"#8A5A3B\"/><rect x=\"40\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/><rect x=\"358\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/>"
+       }
+      ],
+      "box": [
+       320,
+       1480,
+       440,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 0.9
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ],
+      "at": 1.2
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.1,
+      "name": "pop",
+      "vol": 0.35
+     },
+     {
+      "at": 1.4,
+      "name": "pop",
+      "vol": 0.35
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Glass plate pe rakho, paani bilkul kinaare tak bharo.",
+      "say": "ग्लास प्लेट पे रखो, पानी बिल्कुल किनारे तक भरो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Baari baari ek sikka"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 420,
+        "y": 120,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<rect x=\"0\" y=\"20\" width=\"420\" height=\"34\" rx=\"14\" fill=\"#8A5A3B\"/><rect x=\"40\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/><rect x=\"358\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/>"
+       }
+      ],
+      "box": [
+       320,
+       1480,
+       440,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 82)\"><ellipse rx=\"7\" ry=\"20\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 0.9
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 1.2
+     }
+    ],
+    "focus": {
+     "x": 450,
+     "y": 1450,
+     "z": 1.1,
+     "at": 0.3
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "poseAt": {
+       "at": 0.6,
+       "pose": "reach",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "smirk"
+     }
+    ],
+    "pops": [
+     {
+      "text": "+1",
+      "x": 440,
+      "y": 1180,
+      "at": 1,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1,
+      "name": "pop",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Har lady baari baari ek sikka dheere se daale.",
+      "say": "हर लेडी बारी बारी एक सिक्का धीरे से डाले।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Chhalka toh round khatam"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 420,
+        "y": 120,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<rect x=\"0\" y=\"20\" width=\"420\" height=\"34\" rx=\"14\" fill=\"#8A5A3B\"/><rect x=\"40\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/><rect x=\"358\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/>"
+       }
+      ],
+      "box": [
+       320,
+       1480,
+       440,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 0
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ],
+      "at": 0.8,
+      "ring": {
+       "at": 1
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "hips",
+      "mouth": "o"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "poseAt": {
+       "at": 0.5,
+       "pose": "reach",
+       "mouth": "o"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "+1",
+      "x": 640,
+      "y": 1180,
+      "at": 0.9,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.9,
+      "name": "pop",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Paani phoolega. Jiske sikke se chhalka, us team ka round khatam.",
+      "say": "पानी फूलेगा। जिसके सिक्के से छलका, उस टीम का राउंड खत्म।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 420,
+        "y": 120,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<rect x=\"0\" y=\"20\" width=\"420\" height=\"34\" rx=\"14\" fill=\"#8A5A3B\"/><rect x=\"40\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/><rect x=\"358\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/>"
+       }
+      ],
+      "box": [
+       320,
+       1480,
+       440,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 0
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ],
+      "at": 0
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 82)\"><ellipse rx=\"7\" ry=\"20\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 0.5
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 82)\"><ellipse rx=\"7\" ry=\"20\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ],
+      "at": 1.2
+     }
+    ],
+    "focus": {
+     "x": 540,
+     "y": 1430,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "eyes": "open",
+      "poseAt": {
+       "at": 0.9,
+       "pose": "cheer",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "poseAt": [
+       {
+        "at": 0.9,
+        "pose": "reach",
+        "mouth": "o",
+        "eyes": "open"
+       },
+       {
+        "at": 1.7,
+        "pose": "cheer",
+        "mouth": "laugh"
+       }
+      ]
+     }
+    ],
+    "pops": [
+     {
+      "text": "+1",
+      "x": 440,
+      "y": 1180,
+      "at": 0.6,
+      "color": "green"
+     },
+     {
+      "text": "+1",
+      "x": 640,
+      "y": 1180,
+      "at": 1.3,
+      "color": "green"
+     },
+     {
+      "text": "PHOOLA!",
+      "x": 540,
+      "y": 1080,
+      "at": 1.8,
+      "color": "pink"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 700,
+      "y": 1080,
+      "at": 1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.6,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.3,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.8,
+      "name": "chimes",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Thaali baji? Doosre glass mein"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 420,
+        "y": 120,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<rect x=\"0\" y=\"20\" width=\"420\" height=\"34\" rx=\"14\" fill=\"#8A5A3B\"/><rect x=\"40\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/><rect x=\"358\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/>"
+       }
+      ],
+      "box": [
+       320,
+       1480,
+       440,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 0
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ],
+      "at": 0
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.5,
+       "pose": "pointUp",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "hips",
+      "mouth": "o"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "smirk"
+     }
+    ],
+    "pops": [
+     {
+      "text": "TAN TAN!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.6,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "chimes",
+      "vol": 0.45
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Thaali baje, toh agla sikka doosri team ke glass mein.",
+      "say": "थाली बजे, तो अगला सिक्का दूसरी टीम के ग्लास में।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 420,
+        "y": 120,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<rect x=\"0\" y=\"20\" width=\"420\" height=\"34\" rx=\"14\" fill=\"#8A5A3B\"/><rect x=\"40\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/><rect x=\"358\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/>"
+       }
+      ],
+      "box": [
+       320,
+       1480,
+       440,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ],
+      "at": 0
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(110 82)\"><ellipse rx=\"7\" ry=\"20\" fill=\"#E2B33C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 0.8
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\" opacity=\"0.95\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/><path d=\"M156 96 C176 130 164 190 174 244\" fill=\"none\" stroke=\"#8EC9F0\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M64 98 C46 140 58 180 50 240\" fill=\"none\" stroke=\"#8EC9F0\" stroke-width=\"10\" stroke-linecap=\"round\"/><ellipse cx=\"130\" cy=\"260\" rx=\"105\" ry=\"20\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"3\" opacity=\"0.9\"/><circle cx=\"190\" cy=\"110\" r=\"6\" fill=\"#8EC9F0\"/><circle cx=\"34\" cy=\"124\" r=\"5\" fill=\"#8EC9F0\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ],
+      "at": 1.1
+     }
+    ],
+    "focus": {
+     "x": 450,
+     "y": 1430,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.2,
+       "pose": "pointUp",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "hips",
+      "mouth": "o",
+      "eyes": "open",
+      "poseAt": {
+       "at": 1.3,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "smirk",
+      "poseAt": [
+       {
+        "at": 0.4,
+        "pose": "reach",
+        "mouth": "smirk"
+       },
+       {
+        "at": 1.4,
+        "pose": "laughs",
+        "mouth": "laugh",
+        "eyes": "laugh"
+       }
+      ]
+     }
+    ],
+    "pops": [
+     {
+      "text": "TAN TAN!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.2,
+      "color": "pink"
+     },
+     {
+      "text": "CHHALKA!",
+      "x": 420,
+      "y": 1150,
+      "at": 1.2,
+      "color": "red"
+     },
+     {
+      "text": "-1",
+      "x": 250,
+      "y": 1050,
+      "at": 1.6,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 380,
+      "y": 1080,
+      "at": 1.5
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.2,
+      "name": "chimes",
+      "vol": 0.5
+     },
+     {
+      "at": 1.1,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 1.3,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.8,
+      "name": "giggle",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Sabse zyada sikke = jeet!"
+    },
+    "confetti": 0.3,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 420,
+        "y": 120,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<rect x=\"0\" y=\"20\" width=\"420\" height=\"34\" rx=\"14\" fill=\"#8A5A3B\"/><rect x=\"40\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/><rect x=\"358\" y=\"54\" width=\"22\" height=\"66\" rx=\"8\" fill=\"#8A5A3B\"/>"
+       }
+      ],
+      "box": [
+       320,
+       1480,
+       440,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/></g>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/>"
+       }
+      ],
+      "box": [
+       545,
+       1302,
+       190,
+       260
+      ],
+      "at": 0,
+      "ring": {
+       "at": 0.3
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 220,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g><ellipse cx=\"110\" cy=\"254\" rx=\"95\" ry=\"22\" fill=\"#D6DCE4\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"110\" cy=\"252\" rx=\"68\" ry=\"14\" fill=\"#EEF2F6\" stroke=\"#9AA6B2\" stroke-width=\"3\"/><path d=\"M60 100 L160 100 L148 250 L72 250 Z\" fill=\"#C9D1DA\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><path d=\"M74 116 L84 236\" stroke=\"#FFFFFF\" stroke-width=\"9\" stroke-linecap=\"round\" opacity=\"0.7\"/><rect x=\"60\" y=\"130\" width=\"100\" height=\"6\" fill=\"#9AA6B2\" opacity=\"0.5\"/><ellipse cx=\"110\" cy=\"100\" rx=\"50\" ry=\"12\" fill=\"#8EC9F0\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M60 100 C66 66 154 66 160 100 Z\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"4\" opacity=\"0.95\"/><ellipse cx=\"96\" cy=\"84\" rx=\"12\" ry=\"5\" fill=\"#FFFFFF\" opacity=\"0.8\"/><path d=\"M156 96 C176 130 164 190 174 244\" fill=\"none\" stroke=\"#8EC9F0\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M64 98 C46 140 58 180 50 240\" fill=\"none\" stroke=\"#8EC9F0\" stroke-width=\"10\" stroke-linecap=\"round\"/><ellipse cx=\"130\" cy=\"260\" rx=\"105\" ry=\"20\" fill=\"#8EC9F0\" stroke=\"#3F86C4\" stroke-width=\"3\" opacity=\"0.9\"/><circle cx=\"190\" cy=\"110\" r=\"6\" fill=\"#8EC9F0\"/><circle cx=\"34\" cy=\"124\" r=\"5\" fill=\"#8EC9F0\"/></g>"
+       }
+      ],
+      "box": [
+       345,
+       1302,
+       190,
+       260
+      ]
+     }
+    ],
+    "chip": "ISHITA KI TEAM: 23 SIKKE!",
+    "chipY": 640,
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "clapR",
+      "prop": "phone",
+      "eyes": "laugh",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Megha",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "flat",
+      "eyes": "half"
+     },
+     {
+      "name": "Ishita",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Aditi",
+      "text": "Jiske glass mein sabse zyada sikke, woh team jeeti.",
+      "say": "जिसके ग्लास में सबसे ज़्यादा सिक्के, वो टीम जीती।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Aditi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Sirf paani aur sikke! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "सिर्फ पानी और सिक्के! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
