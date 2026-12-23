@@ -1,0 +1,941 @@
+{
+  "id": "KG-2026-12-23-a",
+  "title": "Rangoli pe pair nahi, warna pachaas!",
+  "format": "Door arrivals: Tanya's kitty, a big welcome rangoli inside the front door, a Rs 50 fine for touching it, RANGOLI % chip falling and FINE chip climbing every ring, and the host caught by her own rule",
+  "idea": "Tanya spent two hours on a rangoli at her door and fines anyone who touches it; Ruhi's dupatta drags a line, Tina's heel takes a dot, Myra pays Rs 50 in advance and walks straight across, then Tanya steps back for a photo and lands in the middle.",
+  "logline": "Tanya fines every guest Rs 50 for touching her door rangoli, then steps back for a photo and lands right in the middle of it.",
+  "game": "every guest tries to save the rangoli and ruins a bit anyway, and every bit costs Rs 50",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "doorbell, Tanya flings both arms out over a huge rangoli as Ruhi steps in: 'Ruko! Rangoli pe pair nahi, warna pachaas!', chip RANGOLI: 100% · FINE: Rs 0",
+    "variable": "a house rule every Indian home has (do not step on the rangoli) instead of a group fine, with two chips moving in opposite directions (rangoli % falling, fine climbing) and the host's self-own as the twist; 70 words, 10 shots",
+    "hypothesis": "door-arrivals with a real rule is our hook winner (12-06-b: skip 26.6%), and the self-own drives shares (12-13-a: 10); a rule everyone knows from their own doorstep should keep skip under 32%, watched above 40% and bring 4+ shares tagging the friend who makes rangoli and steps on it"
+  },
+  "mute": [
+    "chip RANGOLI: 100% · FINE: Rs 0, clock 4:00: doorbell, Tanya blocks a big rangoli at her door with both arms; caption says no feet on it or Rs 50",
+    "Ruhi in the doorway asks how to get in; Tanya says from the side, it took two hours",
+    "chip RANGOLI: 80% · FINE: Rs 50: Ruhi tiptoes past proudly, Tanya with a calculator fines her for the dupatta",
+    "clock 4:20: doorbell, Tina in red heels says she walks on her toes",
+    "chip RANGOLI: 55% · FINE: Rs 100: Tina's heel lands in the rangoli, Tanya fines her",
+    "clock 4:40: doorbell, Myra holds out an envelope: here is the Rs 50, now I walk straight in",
+    "chip RANGOLI: 20% · FINE: Rs 150: Myra hops across the middle, Tanya shocked: it is not a ticket",
+    "Tanya alone with her phone, happy: one photo at least",
+    "chip RANGOLI: 0% · FINE: HOST?: Tanya has stepped back into the middle of the rangoli, Ruhi repeats Tanya's opening line, Myra adds: the host too",
+    "chip FINE: Rs 200 · HOST SE BHI: Tanya puts her note in the kitty pot, Tina and Myra laugh"
+  ],
+  "beats": "hook: Tanya blocks the rangoli, pair nahi warna pachaas / setup: itni badi, main aaun kahan se; side se, do ghante lage / esc: Ruhi's dupatta, dupatta bhi pair hai; Tina's heel, rangoli bhi limited thi; Myra pays in advance and walks across, yeh ticket nahi hai / turn: ek photo toh banti hai, Tanya steps back into it / button: Ruhi repeats the opening line, Myra: host ka bhi!, Rs 200",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type door-arrivals: the last four gang reels were sitcom (12-21-a), day-in-life (12-21-b), countdown (12-22-a) and news-bulletin (12-22-b), so door is allowed and it is the LEARNINGS hook winner (last used 12-20-a, four reels ago). Bank idea used: the kolam door rule (score 8, added 2026-12-23), adapted: Pongal is three weeks away and the last two leads were Shruti, so it became a plain kitty-day welcome rangoli at Tanya's door (Tanya last led 12-22-a, not the previous reel); Myra in sneakers cannot take a heel dot, so Tina's red heels do, and the cycle (a fifth character) became Myra paying the fine in advance as if it were an entry ticket, the absurd third beat. Game: ordinary (dupatta), ordinary (heel), absurd (prepaid fine). Every line answers the last (main aaun kahan se / side se; pair nahi pada / dupatta bhi pair hai; limited edition heel / rangoli bhi limited thi). Endings tried: (1) a kid's cycle rolls through, needs a fifth character; (2) the maid sweeps it away, off-rule and not a self-own; (3) kept: Tanya steps back for her photo and lands in the middle, Ruhi says Tanya's opening line word for word, which loops to shot 1. Four characters, max 3 a shot, no silenceBefore, no ellipses, about 70 words in 10 shots, around 38 s. Kind humour: the joke is the host and her own rule."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 0.9,
+    "title": [
+      "Rangoli pe pair nahi!",
+      "Aur host khud?"
+    ]
+  },
+  "caption": "Rangoli pe sabse strict rule wahi banati hai jo photo ke chakkar mein khud uspe khadi ho jaati hai. Tag the friend jiski rangoli pe sabka pair padta hai!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#rangoli",
+    "#decemberkitty",
+    "#kittypartyhost"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 100% · FINE: Rs 0",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 0
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "wave",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "turn": -0.5,
+          "pose": "hold",
+          "prop": "phone",
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Ruko! Rangoli pe pair nahi, warna pachaas!",
+          "say": "रुको! रंगोली पे पैर नहीं, वरना पचास!",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 100% · FINE: Rs 0",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 1
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "turn": -0.5,
+          "pose": "hold",
+          "prop": "phone",
+          "eyes": "side",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Itni badi? Main aaun kahan se?",
+          "say": "इतनी बड़ी? मैं आऊँ कहाँ से?",
+          "beat": "setup"
+        },
+        {
+          "who": "Tanya",
+          "text": "Side se. Do ghante lage.",
+          "say": "साइड से। दो घंटे लगे।",
+          "beat": "setup",
+          "gap": 0.05
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 80% · FINE: Rs 50",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 2
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.6,
+          "prop": "calc",
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 600,
+          "y": 1560,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "from": [
+            790,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.6
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "swish",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Dekho, pair nahi pada!",
+          "say": "देखो, पैर नहीं पड़ा!",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Dupatta pada. Dupatta bhi pair hai. Pachaas.",
+          "say": "दुपट्टा पड़ा। दुपट्टा भी पैर है। पचास।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 80% · FINE: Rs 50",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 20
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Tina",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "turn": -0.5,
+          "pose": "hips",
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Heels",
+          "x": 880,
+          "y": 1500,
+          "s": 0.7
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Darling, main toh panjon pe chalti hun.",
+          "say": "डार्लिंग, मैं तो पंजों पे चलती हूँ।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 55% · FINE: Rs 100",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 21
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.6,
+          "prop": "calc",
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Tina",
+          "x": 620,
+          "y": 1580,
+          "s": 2.05,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "from": [
+            790,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.6
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 560,
+          "y": 1300,
+          "at": 0.5,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.55,
+          "name": "thud",
+          "vol": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tina",
+          "text": "Oops. Limited edition heel.",
+          "say": "ऊप्स। लिमिटेड एडिशन हील।",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Rangoli bhi limited thi. Pachaas.",
+          "say": "रंगोली भी लिमिटेड थी। पचास।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 55% · FINE: Rs 100",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 40
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "turn": -0.5,
+          "pose": "wave",
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Prize envelope",
+          "x": 880,
+          "y": 1250,
+          "s": 0.8,
+          "at": 0.4
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Di, yeh lo pachaas. Ab seedha aati hun!",
+          "say": "दी, ये लो पचास। अब सीधा आती हूँ!",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 20% · FINE: Rs 150",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 41
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 560,
+          "y": 1640,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "smile",
+          "hop": true,
+          "from": [
+            790,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.5
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 380,
+          "y": 1000,
+          "at": 0.5,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "footsteps",
+          "vol": 0.4
+        },
+        {
+          "at": 0.8,
+          "name": "haww",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Arre! Yeh ticket nahi hai!",
+          "say": "अरे! ये टिकट नहीं है!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 20% · FINE: Rs 150",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 45
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Chalo, ek photo toh banti hai.",
+          "say": "चलो, एक फ़ोटो तो बनती है।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "RANGOLI: 0% · FINE: HOST?",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 46
+      },
+      "music": false,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 200,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 560,
+          "y": 1660,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "o",
+          "from": [
+            290,
+            1800
+          ],
+          "moveAt": 0,
+          "moveDur": 0.5
+        },
+        {
+          "name": "Myra",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 640,
+          "y": 1000,
+          "at": 0.6,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.5,
+          "name": "thud",
+          "vol": 0.5
+        },
+        {
+          "at": 0.7,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Rangoli pe pair nahi, warna pachaas!",
+          "say": "रंगोली पे पैर नहीं, वरना पचास!",
+          "beat": "button",
+          "punch": true,
+          "gap": 0.05
+        },
+        {
+          "who": "Myra",
+          "text": "Host ka bhi!",
+          "say": "होस्ट का भी!",
+          "beat": "button"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "FINE: Rs 200 · HOST SE BHI",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 47
+      },
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Tina",
+          "x": 200,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "laughs",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Tanya",
+          "x": 560,
+          "y": 1660,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": 0,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "laughs",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Rangoli",
+          "x": 560,
+          "y": 1650,
+          "s": 1.6
+        },
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Diya",
+          "x": 400,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Diya",
+          "x": 720,
+          "y": 1640,
+          "s": 0.7
+        },
+        {
+          "name": "Kitty pot",
+          "x": 380,
+          "y": 1850,
+          "s": 1
+        },
+        {
+          "name": "Prize envelope",
+          "x": 420,
+          "y": 1700,
+          "s": 0.7,
+          "at": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
