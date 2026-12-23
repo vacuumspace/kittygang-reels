@@ -1,0 +1,176 @@
+{
+  "id": "KG-2026-12-23-b",
+  "title": "Musical chair, music wali hi bahar!",
+  "format": "Living-room sitcom: Shruti makes musical chair the way to pick the next host, every friend cheats the real kitty way, and Shruti, busy with the music, is the one left standing",
+  "idea": "Nobody wants to host the January kitty, so Shruti sets out 3 chairs for 4 ladies and plays the music on her phone: whoever is left standing hosts. Ruhi reserves a chair with her dupatta, Myra never gets up from her samosa, Tanya walks round carrying her chair. Shruti stops the music and she is the only one standing.",
+  "logline": "Shruti makes musical chair decide the next kitty host, everyone cheats, and Shruti, busy running the music, is the only one left without a chair.",
+  "game": "every friend keeps her chair the cheeky kitty way while Shruti scolds her: dupatta on the seat, never getting up, and the absurd third, Tanya walking round with the chair in her hands",
+  "experiment": {
+    "type": "sitcom",
+    "hook": "Shruti drags 3 chairs into the living room with her phone blaring music: 'Musical chair! Jo bahar, wahi January ki host!' with the chip 'AGLI HOST: ? · 4 LOG, 3 KURSI'",
+    "variable": "the self-own, the rule-maker caught by her own rule (LEARNINGS 2026-12-21: 'Secret Santa: apna hi naam!' 10 shares, 'Late fine ka number 1: Tanya!' 9, both Shruti-led), played as a real kitty game every group has played",
+    "hypothesis": "a game everyone knows plus the rule-maker left standing gets 6+ shares with skip under 38% and watched over 40%"
+  },
+  "mute": [
+    "living room, chip AGLI HOST: ? · 4 LOG, 3 KURSI: Shruti with a phone playing music points at 3 chairs, caption says whoever is out hosts January",
+    "same room: Tanya counts 4 people and 3 chairs, Shruti nods, one of you will host",
+    "Ruhi drops her dupatta on a chair and keeps walking, Shruti points at it angrily",
+    "Myra still sitting with a samosa plate, Shruti tells her to get up, Myra worries her samosa will go cold",
+    "Tanya walks round holding a chair, Shruti gapes, Tanya asks where it says she can't",
+    "Shruti stops the music on her phone, record scratch",
+    "wide: Ruhi, Myra and Tanya all seated, Shruti alone standing with the phone, chip AGLI HOST: SHRUTI; she says she was only the music one; Tanya repeats her rule",
+    "Shruti with her calculator, flat: January kitty, chai yes, samosa no; Myra clutches her samosa"
+  ],
+  "beats": "hook: Shruti sets 3 chairs, whoever is out hosts / setup: 4 log 3 kursi, one of you hosts (Shruti wants anyone but herself) / esc: Ruhi's dupatta reserves a chair; Myra never got up, samosa thanda; Tanya carries her chair round / turn: music stops, Shruti is the only one standing / button: Tanya says Shruti's own rule back, Shruti's budget revenge on the samosa",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type sitcom: the last four gang reels were day-in-life (12-21-b), countdown (12-22-a), news-bulletin (12-22-b) and door-arrivals (12-23-a). LEARNINGS 2026-12-21 asks for a sitcom where the rule-maker is caught; sitcom leads shares. Bank idea used: musical chair host pick (score 8), adapted: Shruti leads instead of Tanya (Tanya led 12-23-a), 3 chairs for 4 ladies instead of 7 so the reel keeps max 4 characters and one round, and set in a plain December kitty, not New Year, so it does not sit on the same festival as the queue. Every line answers the last (chaar log teen kursi? / haan na; dupatta nahi chalega / dupatta baitha hai; utho / samosa thanda; kaun ghoomta hai / kahan likha hai). Shruti is the protagonist in every shot. Endings tried: (1) Shruti calls a re-round and stops the music again standing, repetitive; (2) Shruti says 'Main bhi aaun?' style plea, weak; (3) kept: Tanya says Shruti's opening rule back to her, then Shruti takes it out on the samosa, the budget queen's revenge, with Myra's samosa from beat 2 called back. No silenceBefore, no ellipses, about 78 spoken words, 8 shots, about 40 s. Kind humour: a game, nobody's body or money troubles."
+  },
+  "cover": { "shot": 6, "at": 0.6, "title": ["Musical chair kitty", "Shruti hi khadi reh gayi!"] },
+  "caption": "Rule bhi Shruti ka, music bhi Shruti ka, aur hosting bhi Shruti ki. Tag the friend jo apne hi rule mein phas jaati hai!",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#kittypartygames", "#musicalchair", "#decemberkitty", "#kittyhost"],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "AGLI HOST: ? · 4 LOG, 3 KURSI", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "open", "mouth": "smile", "hop": true },
+        { "name": "Tanya", "x": 800, "y": 1740, "s": 2.0, "pose": "hips", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Armchair", "x": 380, "y": 1380, "s": 0.9 },
+        { "name": "Armchair", "x": 560, "y": 1380, "s": 0.9 },
+        { "name": "Armchair", "x": 740, "y": 1380, "s": 0.9 },
+        { "name": "Samosa plate", "x": 540, "y": 1880, "s": 1.0 }
+      ],
+      "sfx": [ { "at": 0.05, "name": "tabla", "vol": 0.45 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Musical chair! Jo bahar, wahi January ki host!", "say": "म्यूज़िकल चेयर! जो बाहर, वही जनवरी की होस्ट!", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "AGLI HOST: ? · 4 LOG, 3 KURSI", "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 780, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Armchair", "x": 540, "y": 1380, "s": 0.9 },
+        { "name": "Indoor plant", "x": 980, "y": 1500, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Tanya", "text": "Ruko, chaar log aur teen kursi?", "say": "रुको, चार लोग और तीन कुर्सी?", "beat": "setup" },
+        { "who": "Shruti", "text": "Haan na. Ek toh host banegi.", "say": "हाँ ना। एक तो होस्ट बनेगी।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "AGLI HOST: ? · MUSIC CHALU", "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.0, "pose": "wave", "turn": 0.5, "eyes": "side", "mouth": "smirk", "from": [120, 1740], "moveAt": 0.3, "moveDur": 0.6 },
+        { "name": "Shruti", "x": 800, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Armchair", "x": 540, "y": 1380, "s": 0.9 },
+        { "name": "Cushions", "x": 540, "y": 1330, "s": 0.7, "at": 0.4 }
+      ],
+      "stickers": [ { "kind": "exclaim", "x": 820, "y": 980, "at": 0.8, "s": 0.9 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Ruhi! Kursi pe dupatta nahi chalega!", "say": "रूही! कुर्सी पे दुपट्टा नहीं चलेगा!", "beat": "escalation" },
+        { "who": "Ruhi", "text": "Dupatta baitha hai na, main toh ghoom rahi hun!", "say": "दुपट्टा बैठा है ना, मैं तो घूम रही हूँ!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "AGLI HOST: ? · MUSIC CHALU", "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 380, "y": 1330, "s": 1.25, "pose": "relaxed", "turn": 0.5, "eyes": "open", "mouth": "o" },
+        { "name": "Shruti", "x": 800, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 400, "y": 1880, "s": 1.1 },
+        { "name": "Cutting chai", "x": 640, "y": 1890, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Myra, utho! Music chal raha hai!", "say": "मायरा, उठो! म्यूज़िक चल रहा है!", "beat": "escalation" },
+        { "who": "Myra", "text": "Didi, mera samosa thanda ho jayega.", "say": "दीदी, मेरा समोसा ठंडा हो जाएगा।", "beat": "escalation", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "AGLI HOST: ? · MUSIC CHALU", "chipY": 600, "camera": "push",
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "hold", "turn": 0.5, "eyes": "laugh", "mouth": "smirk", "hop": true },
+        { "name": "Shruti", "x": 800, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Armchair", "x": 330, "y": 1600, "s": 0.85, "rot": -8 }
+      ],
+      "stickers": [ { "kind": "question", "x": 820, "y": 980, "at": 0.4, "s": 1 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Tanya! Kursi utha ke kaun ghoomta hai?", "say": "तान्या! कुर्सी उठा के कौन घूमता है?", "beat": "escalation" },
+        { "who": "Tanya", "text": "Group pe dekho, kahan likha hai nahi uthani?", "say": "ग्रुप पे देखो, कहाँ लिखा है नहीं उठानी?", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "AGLI HOST: ? · MUSIC BAND!", "chipY": 600, "camera": "punch", "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 540, "y": 1740, "s": 2.1, "pose": "phone2", "turn": 0, "eyes": "open", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Indoor plant", "x": 980, "y": 1500, "s": 0.9 }
+      ],
+      "sfx": [ { "at": 0.6, "name": "scratch", "vol": 0.5 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Bas! Music band!", "say": "बस! म्यूज़िक बंद!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "AGLI HOST: SHRUTI", "chipY": 600, "camera": "still", "music": false,
+      "chars": [
+        { "name": "Ruhi", "x": 260, "y": 1330, "s": 1.25, "pose": "laughs", "turn": 0.4, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Tanya", "x": 540, "y": 1330, "s": 1.25, "pose": "hips", "turn": 0.4, "eyes": "laugh", "mouth": "smirk" },
+        { "name": "Shruti", "x": 860, "y": 1760, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "stickers": [ { "kind": "sweat", "x": 920, "y": 1000, "at": 0.3, "s": 1 } ],
+      "sfx": [ { "at": 0.1, "name": "sting", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Arre! Main toh music wali thi!", "say": "अरे! मैं तो म्यूज़िक वाली थी!", "beat": "turn", "gap": 0.3 },
+        { "who": "Tanya", "text": "Jo bahar, wahi January ki host!", "say": "जो बाहर, वही जनवरी की होस्ट!", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true,
+      "chip": "JANUARY HOST: SHRUTI · SAMOSA: 0", "chipY": 600, "camera": "push", "hold": 1.2,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+        { "name": "Myra", "x": 760, "y": 1330, "s": 1.25, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 760, "y": 1880, "s": 1.1 },
+        { "name": "Cutting chai", "x": 520, "y": 1890, "s": 0.9 }
+      ],
+      "sfx": [ { "at": 2.6, "name": "laughv", "vol": 0.4 } ],
+      "lines": [
+        { "who": "Shruti", "text": "Theek hai. January mein chai milegi, samosa nahi.", "say": "ठीक है। जनवरी में चाय मिलेगी, समोसा नहीं।", "beat": "button", "punch": true },
+        { "who": "Myra", "text": "Haaw, mera samosa!", "say": "हाव, मेरा समोसा!", "beat": "button", "gap": 0.05 }
+      ]
+    }
+  ]
+}
