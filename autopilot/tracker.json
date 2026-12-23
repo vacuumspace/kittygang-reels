@@ -25344,6 +25344,148 @@
       "yt_id": "VfYFSPpdxvM",
       "yt_url": "https://youtube.com/shorts/VfYFSPpdxvM",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-23-a",
+      "created": "2026-12-23",
+      "title": "Rangoli pe pair nahi, warna pachaas!",
+      "format": "Door arrivals: Tanya's kitty, a big welcome rangoli inside the front door, a Rs 50 fine for touching it, RANGOLI % chip falling and FINE chip climbing every ring, and the host caught by her own rule",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Ruhi",
+        "Tina",
+        "Myra"
+      ],
+      "caption": "Rangoli pe sabse strict rule wahi banati hai jo photo ke chakkar mein khud uspe khadi ho jaati hai. Tag the friend jiski rangoli pe sabka pair padta hai!",
+      "status": "queued",
+      "idea": "Tanya spent two hours on a rangoli at her door and fines anyone who touches it; Ruhi's dupatta drags a line, Tina's heel takes a dot, Myra pays Rs 50 in advance and walks straight across, then Tanya steps back for a photo and lands in the middle.",
+      "beats": "hook: Tanya blocks the rangoli, pair nahi warna pachaas / setup: itni badi, main aaun kahan se; side se, do ghante lage / esc: Ruhi's dupatta, dupatta bhi pair hai; Tina's heel, rangoli bhi limited thi; Myra pays in advance and walks across, yeh ticket nahi hai / turn: ek photo toh banti hai, Tanya steps back into it / button: Ruhi repeats the opening line, Myra: host ka bhi!, Rs 200",
+      "experiment": {
+        "type": "door-arrivals",
+        "hook": "doorbell, Tanya flings both arms out over a huge rangoli as Ruhi steps in: 'Ruko! Rangoli pe pair nahi, warna pachaas!', chip RANGOLI: 100% · FINE: Rs 0",
+        "variable": "a house rule every Indian home has (do not step on the rangoli) instead of a group fine, with two chips moving in opposite directions (rangoli % falling, fine climbing) and the host's self-own as the twist; 70 words, 10 shots",
+        "hypothesis": "door-arrivals with a real rule is our hook winner (12-06-b: skip 26.6%), and the self-own drives shares (12-13-a: 10); a rule everyone knows from their own doorstep should keep skip under 32%, watched above 40% and bring 4+ shares tagging the friend who makes rangoli and steps on it"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ruko! Rangoli pe pair nahi, warna pachaas!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Itni badi? Main aaun kahan se?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Side se. Do ghante lage.",
+          "beat": "setup"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Dekho, pair nahi pada!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Dupatta pada. Dupatta bhi pair hai. Pachaas.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Darling, main toh panjon pe chalti hun.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Oops. Limited edition heel.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Rangoli bhi limited thi. Pachaas.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Di, yeh lo pachaas. Ab seedha aati hun!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Arre! Yeh ticket nahi hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Chalo, ek photo toh banti hai.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Rangoli pe pair nahi, warna pachaas!",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Host ka bhi!",
+          "beat": "button"
+        }
+      ],
+      "duration": 40.54,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 56,
+        "notes": "Type door-arrivals: the last four gang reels were sitcom (12-21-a), day-in-life (12-21-b), countdown (12-22-a) and news-bulletin (12-22-b), so door is allowed and it is the LEARNINGS hook winner (last used 12-20-a, four reels ago). Bank idea used: the kolam door rule (score 8, added 2026-12-23), adapted: Pongal is three weeks away and the last two leads were Shruti, so it became a plain kitty-day welcome rangoli at Tanya's door (Tanya last led 12-22-a, not the previous reel); Myra in sneakers cannot take a heel dot, so Tina's red heels do, and the cycle (a fifth character) became Myra paying the fine in advance as if it were an entry ticket, the absurd third beat. Game: ordinary (dupatta), ordinary (heel), absurd (prepaid fine). Every line answers the last (main aaun kahan se / side se; pair nahi pada / dupatta bhi pair hai; limited edition heel / rangoli bhi limited thi). Endings tried: (1) a kid's cycle rolls through, needs a fifth character; (2) the maid sweeps it away, off-rule and not a self-own; (3) kept: Tanya steps back for her photo and lands in the middle, Ruhi says Tanya's opening line word for word, which loops to shot 1. Four characters, max 3 a shot, no silenceBefore, no ellipses, about 70 words in 10 shots, around 38 s. Kind humour: the joke is the host and her own rule."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-23-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-23-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-23-a-board.jpg",
+      "queue_id": "77b948bb-b4ab-49b4-811d-a99585c5a415",
+      "scheduled_ist": "2026-12-23 13:27",
+      "yt_id": "VJ1nH4pht_k",
+      "yt_url": "https://youtube.com/shorts/VJ1nH4pht_k",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
