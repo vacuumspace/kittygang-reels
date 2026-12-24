@@ -25851,6 +25851,155 @@
         "no shot over 9 s (9.0 s)"
       ],
       "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-24-a-board.jpg"
+    },
+    {
+      "id": "KG-2026-12-24-b",
+      "created": "2026-12-24",
+      "title": "Ek kitty, paanch naam!",
+      "format": "Types-of: Tanya announces a Sankranti theme for the January kitty, and every friend names the same festival her family's way (Lohri, Pongal, Uttarayan) with a TYPE n chip and a NAAM count that climbs every shot; the host who makes the 'ek naam' rule is type 4 when her own saas texts 'Khichdi'",
+      "hook": "January kitty ka naam kya hai?",
+      "cast": [
+        "Tanya",
+        "Shruti",
+        "Ruhi",
+        "Myra"
+      ],
+      "caption": "Ek tyohaar, paanch naam, aur host ka sasural sabse alag nikla! Aapke yahan isko kya kehte hain? Ek word likho. Aur apni Tanya ko tag karo jo har baar ek hi rule banati hai.",
+      "status": "queued",
+      "idea": "At the December kitty Tanya fixes the 14 January kitty as a Sankranti theme. Shruti wants Lohri with rewri and angithi, Ruhi's bhabhi calls it Pongal, Myra wants patang for Uttarayan. Tanya rules 'ek kitty, ek naam', and her own mother-in-law messages that it is Khichdi in the sasural. The theme becomes just 'Kitty', with every family's food.",
+      "beats": "hook: 'Suno! Chaudah January, Sankranti kitty!' / esc: type 1 Shruti, Lohri, rewri angithi; type 2 Ruhi, bhabhi ka Pongal, meetha wala; type 3 Myra, Uttarayan, manjha main laaungi / setup of turn: Tanya 'Ek kitty, ek naam' / turn: Mummy ji's message, Khichdi, host is type 4 / button: opening line flipped, 'naam sirf Kitty', khaana sab",
+      "experiment": {
+        "type": "types-of",
+        "hook": "Tanya claps in her dressed living room under a SANKRANTI KITTY banner: 'Suno! Chaudah January, Sankranti kitty!' with hook text 'January kitty ka naam kya hai?' and the chip NAAM: 1",
+        "variable": "a comment-bait types-of (one festival, a different name in every family, caption 'Aapke yahan kya kehte hain? Ek word likho!') with the host as type 4 caught by her own 'ek naam' rule through a see-it phone message; first types-of in 13 days",
+        "hypothesis": "a question every viewer can answer in one word should give our first reel with 10+ comments, skip under 35% and watched over 40% at about 38 s; the self-own host plus 'Tag your Tanya' should bring 5+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Suno! Chaudah January, Sankranti kitty!",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Hamare yahan toh Lohri hoti hai. Rewri, angithi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Lohri?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Meri bhabhi toh isko Pongal bolti hai.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Pongal? Woh chawal wala?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Aur Ahmedabad mein Uttarayan hota hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Kitty mein patang?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Chhat pe! Manjha main laaungi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Bas! Ek kitty, ek naam. Sankranti, final!",
+          "beat": "setup"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Khichdi?!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Woh, sasural mein Khichdi hi bolte hain.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Suno! Chaudah January, naam sirf Kitty!",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aur khaana?",
+          "beat": "button"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Rewri, pongal, khichdi. Sab!",
+          "beat": "button"
+        }
+      ],
+      "duration": 42.99,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 4,
+        "character": 4,
+        "shareable": 5,
+        "total": 52,
+        "notes": "Fixed version of KG-2026-12-24-a, which failed QA only on shot length (9.0 s; it rendered at 51 s for about 72 words in 8 shots). Every three-line shot is now two lines or less: Shruti's Lohri and Ruhi's Pongal each lose their third line (Shruti's rewri, angithi joins her first line; Ruhi's meetha wala is cut), Myra's manjha punchline and Tanya's final food line each get their own short shot, and both ellipses are gone (11-23 rule). 10 shots, about 66 words, no shot over 11 words, so every shot should stay under 6 s and the reel near 42 s. Script, chips, game, twist and caption otherwise unchanged; experiment type stays types-of because this is the same test re-rendered. Type types-of: the last 4 gang reels were sitcom (12-23-b), door-arrivals (12-23-a), news-bulletin (12-22-b) and countdown (12-22-a); types-of last ran 12-11-b, and LEARNINGS asks for it about once a week with a 'kaunsi type ho?' style ask, plus the rule-maker caught by her own rule (12-13-a, 12-14-b got 10 and 9 shares). Lead Tanya (last lead Shruti), in 7 of 8 shots; 4 characters, max 3 a shot. Bank idea 2026-12-22 (Sankranti / Lohri / Pongal / Uttarayan kitty names) adapted: set at this month's kitty while the January theme is planned, so it fits a reel posted this week; the original ending (Tanya rubs the board out) had no see-it twist, so the host's own sasural message is now type 4 and she is caught by her own 'ek naam' rule. Kind humour: every family's name and food is welcomed; the joke is only on Tanya's rule. Human pass: reactions answer each line (Lohri? / Pongal? Woh chawal wala? / Kitty mein patang? / Khichdi?!), real details (chaudah January, bhabhi Chennai ki, rewri angithi, chhat pe manjha, Mummy ji ka message). Endings tried: Tanya wipes the banner and writes Kitty (no reveal), Shruti's calculator splits the food five ways (side joke), the opening line flipped to 'naam sirf Kitty' with every family's food (kept: loops to the start and pays the comment ask). Three punchlines. About 72 words, 8 shots, one 0.35 s thinking gap, no silenceBefore, about 38 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-24-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-24-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-24-b-board.jpg",
+      "queue_id": "b263391a-1a3e-40bb-bed8-bc0c7f0722d2",
+      "scheduled_ist": "2026-12-24 21:05",
+      "yt_id": "5c1-4XV9E4I",
+      "yt_url": "https://youtube.com/shorts/5c1-4XV9E4I",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
