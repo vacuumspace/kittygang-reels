@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T16:41:03.994Z",
+ "updated": "2026-12-24T23:10:22.900Z",
  "days": [
   {
-   "date": "2026-12-24",
-   "day": "Thu, 24 Dec",
+   "date": "2026-12-25",
+   "day": "Fri, 25 Dec",
    "times": [
     "12:30 AM",
     "12 PM",
@@ -14,10 +14,10 @@
     "11 PM"
    ],
    "theme": {
-    "id": "santasleigh",
-    "name": "Santa Ki Sleigh",
-    "pack": "themes/santasleigh/v1",
-    "sounds": "sounds/santasleigh/v1",
+    "id": "santasawari",
+    "name": "Santa Ki Sawari",
+    "pack": "themes/santasawari/v1",
+    "sounds": "sounds/santasawari/v1",
     "colors": {
      "accent": "#C8233F",
      "accentDeep": "#8A1428",
@@ -34,17 +34,17 @@
      {
       "name": "Reindeer",
       "points": 50,
-      "numbers": 4
+      "numbers": 3
      },
      {
-      "name": "Sleigh",
+      "name": "Santa",
       "points": 50,
       "numbers": 4
      },
      {
       "name": "Chimney",
       "points": 50,
-      "numbers": 3
+      "numbers": 4
      },
      {
       "name": "Gift Bag",
@@ -69,14 +69,20 @@
      ],
      "particles": [
       "gh_3",
-      "fx_5"
+      "gh_4",
+      "gh_5",
+      "gh_6",
+      "fx_9",
+      "fx_10",
+      "fx_11",
+      "fx_12"
      ]
     }
    }
   },
   {
-   "date": "2026-12-25",
-   "day": "Fri, 25 Dec",
+   "date": "2026-12-26",
+   "day": "Sat, 26 Dec",
    "times": [
     "12:30 AM",
     "12 PM",
@@ -86,11 +92,91 @@
     "9 PM",
     "11 PM"
    ],
-   "theme": null
+   "theme": {
+    "id": "christmastree",
+    "name": "Christmas Tree",
+    "pack": "themes/christmastree/v1",
+    "sounds": "sounds/christmastree/v1",
+    "colors": {
+     "accent": "#1C6A40",
+     "accentDeep": "#0F4A2C",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Tree",
+      "points": 50,
+      "numbers": 5
+     },
+     {
+      "name": "Bells",
+      "points": 50,
+      "numbers": 3
+     },
+     {
+      "name": "Stocking",
+      "points": 50,
+      "numbers": 3
+     },
+     {
+      "name": "Gifts",
+      "points": 50,
+      "numbers": 4
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_5",
+      "gh_6",
+      "gh_0",
+      "gh_1",
+      "gh_2",
+      "gh_3",
+      "gh_4"
+     ],
+     "housie": [
+      "gs_5",
+      "gs_6",
+      "gs_0",
+      "gs_1",
+      "gs_2",
+      "gs_3",
+      "gs_4"
+     ],
+     "mascotBall": [
+      "sc_7",
+      "sc_8",
+      "sc_0",
+      "sc_1",
+      "sc_2",
+      "sc_3",
+      "sc_4",
+      "sc_5",
+      "sc_6"
+     ],
+     "particles": [
+      "gh_7",
+      "gh_8",
+      "gh_9",
+      "gh_10",
+      "fx_7",
+      "fx_8",
+      "fx_9",
+      "fx_10"
+     ]
+    }
+   }
   },
   {
-   "date": "2026-12-26",
-   "day": "Sat, 26 Dec",
+   "date": "2026-12-27",
+   "day": "Sun, 27 Dec",
    "times": [
     "12:30 AM",
     "12 PM",
