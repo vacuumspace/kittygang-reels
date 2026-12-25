@@ -1,0 +1,822 @@
+{
+  "id": "KG-2026-12-25-b",
+  "title": "Late ho? Resolution padho!",
+  "format": "Door arrivals: Shruti's first kitty of 2027, every late guest must read her New Year resolution from the group before entry, a LATE FINE chip climbing every ring, a group-chat insert as the see-it reveal, and the fine-keeper caught by her own resolution",
+  "idea": "At the first kitty of 2027 Shruti fines every late guest after making her read out her 'time pe aaungi' type resolution; Avika prepays a year of late fines, then Tanya opens the group and Shruti's own resolution says she will fine nobody in 2027.",
+  "logline": "Shruti fines every late guest at the first kitty of 2027 after making them read their resolutions, until the group chat shows her own resolution was 'no fines this year'.",
+  "game": "every late guest reads a resolution she broke on the way in, and every broken resolution costs Rs 100",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "doorbell at 4:20, Shruti with her calculator blocks Ruhi: 'Bees minute late! Pehle apna resolution padho.', chip LATE FINE: Rs 0",
+    "variable": "New Year resolutions as the entry test (the fine that every group has, the late fine, tied to the week everyone is writing resolutions) plus a one-shot group-chat insert as the see-it twist; 4 characters, 10 shots, about 75 words",
+    "hypothesis": "door-arrivals with a late fine was our top reel twice (12-01-b 8690 views, 12-06-b 9531) and the rule-maker self-own drives shares (12-13-a: 10, 12-14-b: 9); tying it to resolutions in New Year week should keep skip under 33%, watched above 40% and bring 5+ shares tagging the friend who never keeps hers"
+  },
+  "mute": [
+    "chip LATE FINE: Rs 0, clock 4:20: doorbell, Shruti with a calculator stops Ruhi at the door and asks her to read her resolution",
+    "Ruhi reads off her phone 'time pe aaungi'; Shruti fines her Rs 100, chip Rs 100",
+    "clock 4:40: doorbell, Tanya walks in typing on her phone while saying her resolution is no phone at kitty",
+    "chip Rs 200: Shruti punches the calculator, Tanya shocked: I am the group admin",
+    "clock 5:30: Avika with car keys and an envelope, Shruti: one and a half hours; Avika's resolution is to pay fines in advance",
+    "chip Rs 1400: Avika hands over Rs 1200 for twelve months, happy",
+    "Shruti beams that rules fix everyone; Tanya, smirking at her phone, says check the group",
+    "group chat on 31 Dec night: Ruhi time pe, Tanya no phone, Shruti '2027 mein kisi se fine nahi lungi. Promise!'",
+    "chip SHRUTI KA RESOLUTION: NO FINE: Ruhi repeats Shruti's opening line at her, Shruti sweats: kal se?",
+    "chip LATE FINE: Rs 0 WAPAS: Avika takes her envelope back, Ruhi and Avika laugh, Shruti deadpan"
+  ],
+  "beats": "hook: Shruti at the door, bees minute late, resolution padho / setup: Ruhi reads time pe aaungi, Rs 100 / esc: Tanya says no phone while typing, Rs 200, group admin hun; Avika's resolution is fine advance mein, pays Rs 1200 for the year / turn: Shruti gloats, Tanya opens the group: Shruti's own resolution is no fines in 2027 / button: Ruhi repeats the opening line at Shruti, kal se?, fines go back",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type door-arrivals: the last four gang reels were sitcom (12-23-b), types-of (12-24-a and 12-24-b) and news-bulletin (12-25-a); door was last used 12-23-a, so it is allowed and LEARNINGS asks for it every 2nd reel with a fine every group charges. Bank idea used: first kitty of 2027 late-arrival bet (score 8), adapted: the two-person bet needed reasoning, so it became one fine-keeper (Shruti, the budget queen with the calculator) and one chip; the resolution theme from the idea's ending runs through every ring. Lead Shruti (last reel led by Ruhi). Avika is the always-late member, so her prepaid year of fines is the absurd third beat. Game: ordinary (Ruhi late), ordinary (Tanya on her phone), absurd (Avika prepays). Every line answers the last (resolution? / kitty mein phone nahi, bas ek message; sau aur / group admin hun main). Claim before reveal: Shruti gloats that rules fix everyone, then the chat. Endings tried: (1) Shruti herself arrives late at someone else's door, but she is the host here; (2) Shruti's cake says 2026, off the game; (3) kept: her own resolution in the group, Ruhi says Shruti's opening line back to her, which loops to shot 1. 4 characters, max 3 a shot, no silenceBefore, about 75 words in 10 shots, around 38 s. Kind humour: everyone breaks a resolution, nobody is mocked."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 0.8,
+    "title": [
+      "Late? Resolution padho!",
+      "Aur host ka?"
+    ]
+  },
+  "caption": "31 December ko sabse strict resolution wahi likhti hai jo 1 January ko sabse pehle todti hai. Tag your Shruti!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#newyearresolution",
+    "#newyear2027",
+    "#latefine"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 0",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 20
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Bees minute late! Pehle apna resolution padho.",
+          "say": "बीस मिनट लेट! पहले अपना रेज़ोल्यूशन पढ़ो।",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 100",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 21
+      },
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "phone2",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Achha baba... 'Is saal time pe aaungi.'",
+          "say": "अच्छा बाबा... 'इस साल टाइम पे आऊँगी।'",
+          "beat": "setup",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "Aur aayi saadhe chaar baje. Sau rupaye.",
+          "say": "और आई साढ़े चार बजे। सौ रुपये।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 100",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 40
+      },
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "flat"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "phone2",
+          "turn": -0.3,
+          "eyes": "side",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Tanya, resolution?",
+          "say": "तान्या, रेज़ोल्यूशन?",
+          "beat": "escalation",
+          "gap": 0.2
+        },
+        {
+          "who": "Tanya",
+          "text": "Kitty mein phone nahi. Bas ek message, ruk.",
+          "say": "किटी में फ़ोन नहीं। बस एक मैसेज, रुक।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 200",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 41
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Tanya",
+          "x": 620,
+          "y": 1580,
+          "s": 2.05,
+          "pose": "phone2",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "from": [
+            790,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.6
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "calc",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Haath mein phone. Sau aur.",
+          "say": "हाथ में फ़ोन। सौ और।",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Tanya",
+          "text": "Haaw! Group admin hun main!",
+          "say": "हाव! ग्रुप एडमिन हूँ मैं!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 200",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 30
+      },
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Avika",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "keys",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        },
+        {
+          "name": "Prize envelope",
+          "x": 880,
+          "y": 1250,
+          "s": 0.8,
+          "at": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Avika! Dedh ghanta!",
+          "say": "अविका! डेढ़ घंटा!",
+          "beat": "escalation",
+          "gap": 0.2
+        },
+        {
+          "who": "Avika",
+          "text": "Mera resolution suno. 'Is saal fine advance mein.'",
+          "say": "मेरा रेज़ोल्यूशन सुनो। 'इस साल फ़ाइन एडवांस में।'",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 1400",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 31
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Avika",
+          "x": 620,
+          "y": 1580,
+          "s": 2.05,
+          "pose": "wave",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "from": [
+            790,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.6
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        },
+        {
+          "name": "Prize envelope",
+          "x": 430,
+          "y": 1500,
+          "s": 0.8
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 330,
+          "y": 980,
+          "at": 0.5,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Baarah mahine ka, baarah sau. Rakh lo!",
+          "say": "बारह महीने का, बारह सौ। रख लो!",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 1400",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 32
+      },
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1700,
+          "s": 1.95,
+          "pose": "phone2",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        },
+        {
+          "name": "Prize envelope",
+          "x": 430,
+          "y": 1560,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Dekha? Rule ho toh sab sudharte hain.",
+          "say": "देखा? रूल हो तो सब सुधरते हैं।",
+          "beat": "turn",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Ruko. Group pe dekho, sab likha hai.",
+          "say": "रुको। ग्रुप पे देखो, सब लिखा है।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "phone",
+      "title": "Kitty Gang",
+      "camera": "still",
+      "chip": "31 DEC, RAAT",
+      "chipY": 200,
+      "music": false,
+      "chat": [
+        [
+          "Ruhi",
+          "Is saal time pe aaungi!",
+          0,
+          "11:52 PM",
+          0.2
+        ],
+        [
+          "Tanya",
+          "Kitty mein phone nahi!",
+          0,
+          "11:55 PM",
+          0.7
+        ],
+        [
+          "Shruti",
+          "2027 mein kisi se fine nahi lungi. Promise!",
+          0,
+          "11:58 PM",
+          1.4
+        ]
+      ],
+      "sfx": [
+        {
+          "at": 1.6,
+          "name": "sting",
+          "vol": 0.45
+        }
+      ],
+      "hold": 0.4,
+      "dur": 3.4
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SHRUTI KA RESOLUTION: NO FINE",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 33
+      },
+      "music": false,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 200,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 560,
+          "y": 1680,
+          "s": 2.05,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.3,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Avika",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        },
+        {
+          "name": "Prize envelope",
+          "x": 560,
+          "y": 1500,
+          "s": 0.8
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 640,
+          "y": 1000,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Shruti! Pehle apna resolution padho.",
+          "say": "श्रुति! पहले अपना रेज़ोल्यूशन पढ़ो।",
+          "beat": "button",
+          "punch": true,
+          "gap": 0.4
+        },
+        {
+          "who": "Shruti",
+          "text": "Woh... kal se?",
+          "say": "वो... कल से?",
+          "beat": "button"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "LATE FINE: Rs 0 · WAPAS",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 34
+      },
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 200,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "laughs",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Shruti",
+          "x": 560,
+          "y": 1680,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": 0.4,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Avika",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "keys",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 110,
+          "y": 1840,
+          "s": 0.9
+        },
+        {
+          "name": "Prize envelope",
+          "x": 860,
+          "y": 1450,
+          "s": 0.8,
+          "at": 0.2
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
