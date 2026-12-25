@@ -26043,6 +26043,155 @@
       "yt_id": "eDPqug304IU",
       "yt_url": "https://youtube.com/shorts/eDPqug304IU",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-25-a",
+      "created": "2026-12-25",
+      "title": "Rewri chor kaun? Reporter khud!",
+      "format": "News bulletin in Tanya's living room at a winter kitty: Ruhi reports live with a dabber mic as the rewri thaal empties, one 'bachchon ke liye' stash per shot",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Tanya",
+        "Myra",
+        "Shruti"
+      ],
+      "caption": "Kitty khatam bhi nahi hui aur rewri 'bachchon ke liye' pack ho gayi! Tag the friend jo har kitty se dabba bhar ke le jaati hai!",
+      "status": "queued",
+      "idea": "At a winter kitty the host's 2 kilo rewri thaal is emptying before Housie. Ruhi, the gossip queen, reports it live and exposes each lady quietly packing rewri 'bachchon ke liye' (Myra's bag, Shruti in the host's own dabba, the host hugging the whole thaal), then signs off and rewri spills out of her own dupatta.",
+      "beats": "hook: Ruhi live, rewri gayab / esc: Myra's bag (bachchon ke liye, zip band nahi); Shruti in the host's own dabba; the host hugging the whole thaal / turn: Ruhi signs off, rewri falls out of her dupatta; her kids are in a hostel, 'Courier kar dungi!' / button: Tanya takes the mic, 'Breaking news! Rewri mil gayi!'",
+      "experiment": {
+        "type": "news-bulletin",
+        "hook": "Ruhi with a dabber held like a mic next to the rewri thaal, Tanya hands on hips, chip LIVE · REWRI: 2 KILO: 'Breaking news! Tanya ke ghar se rewri gayab ho rahi hai!'",
+        "variable": "the gossip queen (Ruhi, not Shruti) as the reporter, on a snack-stash habit every group laughs about (packing kitty snacks 'bachchon ke liye'), with a falling kilo chip and the reporter caught",
+        "hypothesis": "the news hook (skip 29.4% on 12-17-a) plus the self-own (10 and 9 shares on 12-13-a and 12-14-b) should give skip under 32%, watched above 42% at about 44 s, and 4+ shares from 'tag the friend who packs for her kids'"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Breaking news! Tanya ke ghar se rewri gayab!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Do kilo laayi thi! Housie bhi shuru nahi hui.",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Myra, bag itna phoola kyun hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Kuch nahi! Bachchon ke liye, thodi si.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Thodi si? Zip band nahi ho rahi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Do bachche hain na, di!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Shruti ji ka dabba, ekdum full!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Shruti! Woh dabba bhi mera hai!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aur thaal? Host ki goud mein!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Toh? Mere bhi bachche hain!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Poori jaanch hogi. Main Ruhi, live!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ruhi! Tere bachche toh hostel mein hain!",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Courier kar dungi!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Breaking news! Rewri mil gayi!",
+          "beat": "button"
+        }
+      ],
+      "duration": 43.39,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 5,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 5,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 56,
+        "notes": "Type news-bulletin: the last four gang reels were door-arrivals (12-23-a), sitcom (12-23-b) and types-of twice (12-24-a needs-fix, already fixed as 12-24-b); LEARNINGS asks for news-bulletin hooks and self-owns. Bank idea used: the rewri stash news bulletin (score 9), adapted from a Lohri terrace to a December winter kitty in the living room (Lohri is three weeks off and the post lands in about two days; rewri is a winter snack anyway), and the reporter changed from Shruti (lead of 12-22-b) to Ruhi, the gossip queen; lead is Ruhi, the last reel was Tanya-led. 3 talkers (Ruhi, Tanya, Myra), Shruti silent with the dabba, max 3 a shot. Game played 3 times: ordinary (Myra's bag), ordinary (Shruti, in the host's own dabba), absurd (the host hugging her own thaal). See-it twist: the spill from Ruhi's dupatta with the chip. Endings tried: (1) Ruhi offers to share half, flat; (2) Aditi deadpans 'har mahine yahi hota hai', new character late; (3) kept: hostel / courier comeback, then Tanya takes the mic and flips the opening 'Breaking news' line. Lines react ('thodi si' / 'Thodi si? Zip band nahi ho rahi!'; 'Do bachche hain na' / 'Mere bhi bachche hain'). Silent spill shot 1.4 s, no ellipses. About 85 spoken words, 9 shots, about 44 s. Kind humour: packing snacks for the kids is a shared, affectionate habit."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-25-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-25-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-25-a-board.jpg",
+      "queue_id": "5472a518-dec7-4f3c-b285-353e2ddabfcc",
+      "scheduled_ist": "2026-12-25 13:05",
+      "yt_id": "HKWgUJUDZWk",
+      "yt_url": "https://youtube.com/shorts/HKWgUJUDZWk",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
