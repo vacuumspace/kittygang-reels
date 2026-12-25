@@ -1,85 +1,6 @@
 {
- "updated": "2026-12-25T16:43:28.140Z",
+ "updated": "2026-12-25T23:08:14.678Z",
  "days": [
-  {
-   "date": "2026-12-25",
-   "day": "Fri, 25 Dec",
-   "times": [
-    "12:30 AM",
-    "12 PM",
-    "3 PM",
-    "4 PM",
-    "7 PM",
-    "9 PM",
-    "11 PM"
-   ],
-   "theme": {
-    "id": "santasawari",
-    "name": "Santa Ki Sawari",
-    "pack": "themes/santasawari/v1",
-    "sounds": "sounds/santasawari/v1",
-    "colors": {
-     "accent": "#C8233F",
-     "accentDeep": "#8A1428",
-     "gameInk": "#FFFFFF"
-    },
-    "reactions": [
-     "fire",
-     "crazy",
-     "ghost",
-     "crying",
-     "love"
-    ],
-    "ticketGroups": [
-     {
-      "name": "Reindeer",
-      "points": 50,
-      "numbers": 3
-     },
-     {
-      "name": "Santa",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Chimney",
-      "points": 50,
-      "numbers": 4
-     },
-     {
-      "name": "Gift Bag",
-      "points": 50,
-      "numbers": 4
-     }
-    ],
-    "art": {
-     "home": [
-      "gh_1",
-      "gh_2",
-      "gh_0"
-     ],
-     "housie": [
-      "gs_0",
-      "gs_1"
-     ],
-     "mascotBall": [
-      "sc_2",
-      "sc_0",
-      "sc_1"
-     ],
-     "particles": [
-      "gh_3",
-      "gh_4",
-      "gh_5",
-      "gh_6",
-      "fx_9",
-      "fx_10",
-      "fx_11",
-      "fx_12"
-     ]
-    }
-   }
-  },
   {
    "date": "2026-12-26",
    "day": "Sat, 26 Dec",
@@ -177,6 +98,20 @@
   {
    "date": "2026-12-27",
    "day": "Sun, 27 Dec",
+   "times": [
+    "12:30 AM",
+    "12 PM",
+    "3 PM",
+    "4 PM",
+    "7 PM",
+    "9 PM",
+    "11 PM"
+   ],
+   "theme": null
+  },
+  {
+   "date": "2026-12-28",
+   "day": "Mon, 28 Dec",
    "times": [
     "12:30 AM",
     "12 PM",
