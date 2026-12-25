@@ -1,0 +1,682 @@
+{
+  "id": "KG-2026-12-25-a",
+  "title": "Rewri chor kaun? Reporter khud!",
+  "format": "News bulletin in Tanya's living room at a winter kitty: Ruhi reports live with a dabber mic as the rewri thaal empties, one 'bachchon ke liye' stash per shot",
+  "idea": "At a winter kitty the host's 2 kilo rewri thaal is emptying before Housie. Ruhi, the gossip queen, reports it live and exposes each lady quietly packing rewri 'bachchon ke liye' (Myra's bag, Shruti in the host's own dabba, the host hugging the whole thaal), then signs off and rewri spills out of her own dupatta.",
+  "logline": "Ruhi reports live on who is stealing the kitty rewri and catches everyone packing it 'bachchon ke liye', until it spills out of her own dupatta.",
+  "game": "every lady caught on camera stashing rewri says it is for her kids",
+  "experiment": {
+    "type": "news-bulletin",
+    "hook": "Ruhi with a dabber held like a mic next to the rewri thaal, Tanya hands on hips, chip LIVE · REWRI: 2 KILO: 'Breaking news! Tanya ke ghar se rewri gayab ho rahi hai!'",
+    "variable": "the gossip queen (Ruhi, not Shruti) as the reporter, on a snack-stash habit every group laughs about (packing kitty snacks 'bachchon ke liye'), with a falling kilo chip and the reporter caught",
+    "hypothesis": "the news hook (skip 29.4% on 12-17-a) plus the self-own (10 and 9 shares on 12-13-a and 12-14-b) should give skip under 32%, watched above 42% at about 44 s, and 4+ shares from 'tag the friend who packs for her kids'"
+  },
+  "mute": [
+    "chip LIVE · REWRI: 2 KILO: Ruhi with a dabber mic by a full thaal says rewri is going missing, Tanya says she brought 2 kilo",
+    "chip REWRI: 1.5 KILO: Ruhi points the mic at Myra's bulging bag, Myra says it is for her kids",
+    "same chip: Myra's bag will not zip, she sweats and says she has two kids",
+    "chip REWRI: 800 GRAM: Shruti on the sofa with a full dabba, Tanya shouts that the dabba is hers",
+    "chip THAAL: GAYAB: the host herself is hugging the whole thaal behind a cushion: 'mere bhi bachche hain'",
+    "chip LIVE · CHOR: ?: Ruhi signs off to camera",
+    "chip RUHI KE DUPATTE SE: REWRI!: she turns and rewri spills from her dupatta",
+    "same chip: Tanya says Ruhi's kids are in a hostel, Ruhi says she will courier it",
+    "chip LIVE · CHOR: REPORTER: Tanya has the mic now, Myra laughs, 'Breaking news! Rewri mil gayi!'"
+  ],
+  "beats": "hook: Ruhi live, rewri gayab / esc: Myra's bag (bachchon ke liye, zip band nahi); Shruti in the host's own dabba; the host hugging the whole thaal / turn: Ruhi signs off, rewri falls out of her dupatta; her kids are in a hostel, 'Courier kar dungi!' / button: Tanya takes the mic, 'Breaking news! Rewri mil gayi!'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 5,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 56,
+    "notes": "Type news-bulletin: the last four gang reels were door-arrivals (12-23-a), sitcom (12-23-b) and types-of twice (12-24-a needs-fix, already fixed as 12-24-b); LEARNINGS asks for news-bulletin hooks and self-owns. Bank idea used: the rewri stash news bulletin (score 9), adapted from a Lohri terrace to a December winter kitty in the living room (Lohri is three weeks off and the post lands in about two days; rewri is a winter snack anyway), and the reporter changed from Shruti (lead of 12-22-b) to Ruhi, the gossip queen; lead is Ruhi, the last reel was Tanya-led. 3 talkers (Ruhi, Tanya, Myra), Shruti silent with the dabba, max 3 a shot. Game played 3 times: ordinary (Myra's bag), ordinary (Shruti, in the host's own dabba), absurd (the host hugging her own thaal). See-it twist: the spill from Ruhi's dupatta with the chip. Endings tried: (1) Ruhi offers to share half, flat; (2) Aditi deadpans 'har mahine yahi hota hai', new character late; (3) kept: hostel / courier comeback, then Tanya takes the mic and flips the opening 'Breaking news' line. Lines react ('thodi si' / 'Thodi si? Zip band nahi ho rahi!'; 'Do bachche hain na' / 'Mere bhi bachche hain'). Silent spill shot 1.4 s, no ellipses. About 85 spoken words, 9 shots, about 44 s. Kind humour: packing snacks for the kids is a shared, affectionate habit."
+  },
+  "cover": {
+    "shot": 6,
+    "at": 0.7,
+    "title": [
+      "Rewri chor kaun?",
+      "Reporter khud!"
+    ]
+  },
+  "caption": "Kitty khatam bhi nahi hui aur rewri 'bachchon ke liye' pack ho gayi! Tag the friend jo har kitty se dabba bhar ke le jaati hai!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#winterkitty",
+    "#kittypartygames",
+    "#housie",
+    "#breakingnews"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "LIVE · REWRI: 2 KILO",
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1760,
+          "s": 2,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Thali",
+          "x": 560,
+          "y": 1660,
+          "s": 1.1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 420,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "sting",
+          "vol": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Breaking news! Tanya ke ghar se rewri gayab!",
+          "say": "ब्रेकिंग न्यूज़! तान्या के घर से रेवड़ी गायब!",
+          "beat": "hook",
+          "gap": 0.1
+        },
+        {
+          "who": "Tanya",
+          "text": "Do kilo laayi thi! Housie bhi shuru nahi hui.",
+          "say": "दो किलो लाई थी! हाउज़ी भी शुरू नहीं हुई।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "REWRI: 1.5 KILO",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 720,
+          "y": 1330,
+          "s": 1.25,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Handbag",
+          "x": 820,
+          "y": 1360,
+          "s": 0.9
+        },
+        {
+          "name": "Thali",
+          "x": 560,
+          "y": 1660,
+          "s": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Myra, bag itna phoola kyun hai?",
+          "say": "मायरा, बैग इतना फूला क्यों है?",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Myra",
+          "text": "Kuch nahi! Bachchon ke liye, thodi si.",
+          "say": "कुछ नहीं! बच्चों के लिए, थोड़ी सी।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "REWRI: 1.5 KILO",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 720,
+          "y": 1330,
+          "s": 1.25,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Handbag",
+          "x": 820,
+          "y": 1360,
+          "s": 1.1
+        },
+        {
+          "name": "Thali",
+          "x": 560,
+          "y": 1660,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 820,
+          "y": 860,
+          "at": 0.6,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Thodi si? Zip band nahi ho rahi!",
+          "say": "थोड़ी सी? ज़िप बंद नहीं हो रही!",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Myra",
+          "text": "Do bachche hain na, di!",
+          "say": "दो बच्चे हैं ना, दी!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "REWRI: 800 GRAM",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 260,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.5,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 560,
+          "y": 1330,
+          "s": 1.25,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Tanya",
+          "x": 840,
+          "y": 1760,
+          "s": 2,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 340,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Mithai box",
+          "x": 600,
+          "y": 1390,
+          "s": 0.8
+        },
+        {
+          "name": "Thali",
+          "x": 560,
+          "y": 1660,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 840,
+          "y": 820,
+          "at": 1.6,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Shruti ji ka dabba, ekdum full!",
+          "say": "श्रुति जी का डब्बा, एकदम फुल!",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Tanya",
+          "text": "Shruti! Woh dabba bhi mera hai!",
+          "say": "श्रुति! वो डब्बा भी मेरा है!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "THAAL: GAYAB",
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Tanya",
+          "x": 760,
+          "y": 1330,
+          "s": 1.25,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Thali",
+          "x": 760,
+          "y": 1380,
+          "s": 1
+        },
+        {
+          "name": "Cushions",
+          "x": 880,
+          "y": 1360,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "scratch",
+          "vol": 0.3
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Aur thaal? Host ki goud mein!",
+          "say": "और थाल? होस्ट की गोद में!",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Toh? Mere bhi bachche hain!",
+          "say": "तो? मेरे भी बच्चे हैं!",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "LIVE · CHOR: ?",
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 540,
+          "y": 1760,
+          "s": 2.1,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 620,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Poori jaanch hogi. Main Ruhi, live!",
+          "say": "पूरी जाँच होगी। मैं रूही, लाइव!",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "RUHI KE DUPATTE SE: REWRI!",
+      "music": false,
+      "camera": "punch",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 540,
+          "y": 1760,
+          "s": 2.1,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "o",
+          "twirl": true
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 620,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Popcorn",
+          "x": 480,
+          "y": 1800,
+          "s": 1.2,
+          "rot": 30,
+          "at": 0.4
+        },
+        {
+          "name": "Popcorn",
+          "x": 640,
+          "y": 1810,
+          "s": 1,
+          "rot": -20,
+          "at": 0.5
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 780,
+          "y": 860,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.4,
+          "name": "thud",
+          "vol": 0.35
+        },
+        {
+          "at": 0.6,
+          "name": "gasp",
+          "vol": 0.3
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "RUHI KE DUPATTE SE: REWRI!",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1760,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Popcorn",
+          "x": 760,
+          "y": 1800,
+          "s": 1.1,
+          "rot": 30
+        },
+        {
+          "name": "Thali",
+          "x": 560,
+          "y": 1660,
+          "s": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Ruhi! Tere bachche toh hostel mein hain!",
+          "say": "रूही! तेरे बच्चे तो हॉस्टल में हैं!",
+          "beat": "turn",
+          "gap": 0.3
+        },
+        {
+          "who": "Ruhi",
+          "text": "Courier kar dungi!",
+          "say": "कूरियर कर दूँगी!",
+          "beat": "turn",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SARDI WALI KITTY",
+      "front": true,
+      "chipY": 600,
+      "chip": "LIVE · CHOR: REPORTER",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 300,
+          "y": 1760,
+          "s": 2,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1330,
+          "s": 1.25,
+          "pose": "clapR",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Dabber marker",
+          "x": 380,
+          "y": 1330,
+          "s": 1.3,
+          "rot": -20
+        },
+        {
+          "name": "Popcorn",
+          "x": 760,
+          "y": 1800,
+          "s": 1.1,
+          "rot": 30
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.6,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Breaking news! Rewri mil gayi!",
+          "say": "ब्रेकिंग न्यूज़! रेवड़ी मिल गई!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    }
+  ]
+}
