@@ -26406,6 +26406,162 @@
       "yt_id": "RPVL0XVprnE",
       "yt_url": "https://youtube.com/shorts/RPVL0XVprnE",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-26-a",
+      "created": "2026-12-26",
+      "title": "Kitty Queen 2026: Myra!",
+      "format": "Countdown: at the New Year kitty Tanya holds up a paper crown for 2026 ki Kitty Queen (full attendance) sure it is hers; Shruti reads the register #3, #2, #1 with a HAAZRI chip that climbs; the crown goes to Myra, who served chai at every kitty",
+      "hook": "",
+      "cast": [
+        "Tanya",
+        "Shruti",
+        "Ruhi",
+        "Myra"
+      ],
+      "caption": "Crown Tanya ne apne size ka laaya, pehna Myra ne! Har kitty mein ek Myra hoti hai jo har baar chai banati hai. Tag your Myra.",
+      "status": "queued",
+      "idea": "Tanya brings a crown for the lady who never missed a kitty in 2026 and says it is in her own size. Shruti reads the register: #3 Ruhi 10 (mayke), #2 Shruti 11 (sale thi). Tanya claims number 1, but Shruti asks where she was in March: a cousin's shaadi. So who came to all twelve? Myra walks in with the chai kettle. The crown goes on her while she is still pouring.",
+      "beats": "hook: Tanya with the crown, Kitty Queen kaun? / setup: register dekhte hain / esc 1: #3 Ruhi 10, mayke / esc 2: #2 Shruti 11, sale thi / claim: number ek main, crown apne size ka / turn: March mein kahan thi? cousin ki shaadi / reveal: Myra with the kettle, baarah ki baarah / Myra: main toh bas chai banati thi / button: Tanya repeats her opening line with Myra's name, Myra: pehle chai le lo",
+      "experiment": {
+        "type": "countdown",
+        "hook": "Tanya at the snack table lifts a paper crown: '2026 ki Kitty Queen! Jisne ek bhi kitty nahi chhodi.' and Shruti opens the register, chip KITTY QUEEN 2026: ?",
+        "variable": "a countdown whose number 1 is the quiet helper who does all the work (the countdown 'Myra ne kuch kiya hi nahi?' got 6 shares) plus a claim-before-reveal from the host who bought the crown for herself",
+        "hypothesis": "the friend who does all the work and finally gets credit is our best tag trigger; at about 38 s with a chip that climbs every shot this should keep skip under 38%, watched above 40% and bring 6+ shares from 'Tag your Myra'"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "2026 ki Kitty Queen! Jisne ek bhi kitty nahi chhodi.",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Ruko, register dekhte hain.",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Number teen, Ruhi. Das kitty.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Do baar toh mayke gayi thi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Number do... main. Gyaarah.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Ek kyun chhodi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sale thi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Toh number ek, main! Crown bhi apne size ka laayi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Tanya... March mein kahan thi?",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Arre, cousin ki shaadi thi!",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Toh phir... baarah kiski?",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Myra. Baarah ki baarah.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Main? Main toh bas chai banane aati thi!",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "2026 ki Kitty Queen... Myra!",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Pehle chai le lo, thandi ho rahi hai.",
+          "beat": "button"
+        }
+      ],
+      "duration": 45.56,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type countdown: last 4 gang reels were types-of (12-24-a, 12-24-b), news-bulletin (12-25-a), door-arrivals (12-25-b). Bank idea 2026-12-24 'Kitty Queen' (score 8) used: LEARNINGS say countdown and the helper who gets no credit drive shares. Lead Tanya (last lead was Shruti), in 8 of 9 shots; 4 characters, 3 talking (Ruhi reacts only), max 3 a shot. The bank version had Ruhi late 9 times and Shruti skip her own host month; simplified to one clean miss each so the chip reads as a count (10, 11, 11, 12). Character-true misses: Ruhi at her mayka, Shruti at a sale, Tanya at a shaadi. Claim before reveal: Tanya says the crown is in her size. See-it reveal: Myra walks in with the kettle as the chip lands. Endings tried: Tanya keeps the crown 'agle saal' (no flip), Myra hands it back (undercuts her), Tanya repeats her opening line with Myra's name and Myra just keeps serving (kept: mirrors the hook, kind, loops). Three punchlines. About 76 words, 9 shots, one silenceBefore alone in its shot, two thinking gaps, about 38 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-26-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-26-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-26-a-board.jpg",
+      "queue_id": "b3bc4911-b39c-46de-8a84-30fd52d84fe8",
+      "scheduled_ist": "2026-12-26 13:10",
+      "yt_id": "N0YHiHqMV78",
+      "yt_url": "https://youtube.com/shorts/N0YHiHqMV78",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
