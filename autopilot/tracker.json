@@ -26564,6 +26564,169 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/DhZ1ptzhQIT/",
       "media_id": "18129363157934003"
+    },
+    {
+      "id": "KG-2026-12-26-b",
+      "created": "2026-12-26",
+      "title": "Galti pakadne wali ki galti!",
+      "format": "Day in the life: Shruti's Housie day at her own kitty from 10 AM to 5:41 PM, a clock chip that jumps every shot and counts the mistakes she catches, then Zoya's story catches hers",
+      "hook": "",
+      "cast": [
+        "Shruti",
+        "Tanya",
+        "Ruhi",
+        "Zoya"
+      ],
+      "caption": "Subah se ek rupaya bhi nahi chhoda... aur Housie mein battees khud bhool gayi! Tag your Shruti jo har galti pakadti hai.",
+      "status": "queued",
+      "idea": "Shruti calls the Housie at her kitty and promises zero mistakes; all day she catches everyone's tiny slips (Rs 1 short on UPI, last month's ticket), then refuses Ruhi's top line because 32 'never came', and Zoya's story shows Shruti herself calling 32.",
+      "beats": "hook: 10 AM, Shruti counting Housie balls, ek bhi galti nahi / setup: Tanya, kitty hai exam nahi / esc: 2 PM Tanya Rs 1 short, round off nahi; 4 PM Ruhi's lucky ticket is November's; 5:40 PM Ruhi's top line, 32 aaya hi nahi / turn: Zoya's story shows Shruti calling 32 / button: Ruhi, ek bhi galti nahi haan? Shruti, bas ek",
+      "experiment": {
+        "type": "day-in-life",
+        "hook": "10:00 AM, Shruti at the snack table counting Housie balls with her calculator, Housie cage in front, chip '10:00 AM · GALTI: 0': 'Aaj Housie main bulaungi. Ek bhi galti nahi.'",
+        "variable": "second day-in-life test, this time with the self-own the 12-21 review says brings shares (the rule-maker caught by her own rule) and a see-it twist (Zoya's story playback) instead of a gentle ending",
+        "hypothesis": "the clock and mistake-count chip hold the middle like 12-14-a (watched 44%) and the Shruti self-own repeats the Secret Santa and late-fine share pattern: watched 45%+, skip under 38%, 5+ shares from 'Tag your Shruti'"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Aaj Housie main bulaungi. Ek bhi galti nahi.",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Arre, kitty hai, exam nahi!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Isiliye toh. Nabbe balls, do baar gine.",
+          "beat": "setup"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Main apna lucky ticket laayi hun!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "November ka hai. Naya lo.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Do aur saat, sattaees!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Top line! Battees pe poori hui.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Battees aaya hi nahi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aaya tha! Maine suna!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Maine aaj tak kabhi galti ki hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Zoya, apni story dikha.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Teen aur do, battees!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Toh mere do sau rupaye?",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Poore do sau, Shruti! Round off nahi!",
+          "beat": "turn"
+        },
+        {
+          "shot": 11,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Ek bhi galti nahi, haan?",
+          "beat": "button"
+        },
+        {
+          "shot": 11,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Bas ek.",
+          "beat": "button"
+        }
+      ],
+      "duration": 47.18,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 5,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type day-in-life: the last four gang reels were types-of (12-24-b), news-bulletin (12-25-a), door-arrivals (12-25-b) and countdown (12-26-a), so all four are out; the 12-21 review asks for day-in-life again with a see-it twist and for the rule-maker caught (the Secret Santa and late-fine share pattern), so this is both. Bank idea used: the Housie stand-off where the caller is caught (score 8, added 2026-12-25), adapted: the slate-back reveal becomes Zoya's story playback, which is see-it on the camera set and true to Zoya (films everything) while she stays silent, so only 3 characters talk (Shruti, Tanya, Ruhi). Kept off New Year on purpose: 12-25-b and 12-26-a were both year-end. Lead Shruti (last reel was Myra-led); her catchphrase 'Round off nahi' is planted in the 2 PM chat and thrown back at her by Tanya. Endings tried: (1) Shruti pays from her own purse in silence, clear but no callback; (2) Shruti hands the cage to Zoya, 'agle mahine tum bulana', soft; (3) kept: Ruhi repeats the 10 AM line as a question and Shruti answers 'Bas ek', so the end mirrors the hook. Two lines max per shot, one gap of 0.4 before the last answer, no silenceBefore, no ellipses. About 66 spoken words, 11 shots (one silent chat shot), about 36 s. Kind humour: the joke is the friend who checks everything, not money troubles."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-26-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-26-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-26-b-board.jpg",
+      "queue_id": "3259d28f-2964-4d49-bff2-9a72be28b5a0",
+      "scheduled_ist": "2026-12-26 20:52",
+      "yt_id": "crZEl-b5PNI",
+      "yt_url": "https://youtube.com/shorts/crZEl-b5PNI",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
