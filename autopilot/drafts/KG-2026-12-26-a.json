@@ -1,0 +1,202 @@
+{
+  "id": "KG-2026-12-26-a",
+  "title": "Kitty Queen 2026: Myra!",
+  "format": "Countdown: at the New Year kitty Tanya holds up a paper crown for 2026 ki Kitty Queen (full attendance) sure it is hers; Shruti reads the register #3, #2, #1 with a HAAZRI chip that climbs; the crown goes to Myra, who served chai at every kitty",
+  "idea": "Tanya brings a crown for the lady who never missed a kitty in 2026 and says it is in her own size. Shruti reads the register: #3 Ruhi 10 (mayke), #2 Shruti 11 (sale thi). Tanya claims number 1, but Shruti asks where she was in March: a cousin's shaadi. So who came to all twelve? Myra walks in with the chai kettle. The crown goes on her while she is still pouring.",
+  "logline": "Tanya is sure she is the 2026 Kitty Queen for full attendance, but the register shows Myra, who quietly made the chai at all twelve kitties.",
+  "game": "every lady thinks she never missed a kitty, and the register busts her by one",
+  "experiment": {
+    "type": "countdown",
+    "hook": "Tanya at the snack table lifts a paper crown: '2026 ki Kitty Queen! Jisne ek bhi kitty nahi chhodi.' and Shruti opens the register, chip KITTY QUEEN 2026: ?",
+    "variable": "a countdown whose number 1 is the quiet helper who does all the work (the countdown 'Myra ne kuch kiya hi nahi?' got 6 shares) plus a claim-before-reveal from the host who bought the crown for herself",
+    "hypothesis": "the friend who does all the work and finally gets credit is our best tag trigger; at about 38 s with a chip that climbs every shot this should keep skip under 38%, watched above 40% and bring 6+ shares from 'Tag your Myra'"
+  },
+  "mute": [
+    "New Year kitty, Tanya holds a crown, chip KITTY QUEEN 2026: ?; Shruti opens the register",
+    "chip #3 RUHI: 10/12; Ruhi missed two for her mayka, she side-eyes",
+    "chip #2 SHRUTI: 11/12; Shruti missed one for a sale, Tanya teases",
+    "chip #1: ?; Tanya lifts the crown, sure it is her, says she bought it in her size",
+    "music stops, chip TANYA: ?; Shruti looks up from the register and asks about March",
+    "chip TANYA: 11/12; Tanya sweats: cousin's shaadi; then who came to all twelve?",
+    "Myra walks in with the chai kettle, chip #1 MYRA: 12/12, everyone turns",
+    "Myra is shocked, she only came to make chai",
+    "chip KITTY QUEEN 2026: MYRA; the crown is with Myra, Tanya announces her, Myra keeps serving chai"
+  ],
+  "beats": "hook: Tanya with the crown, Kitty Queen kaun? / setup: register dekhte hain / esc 1: #3 Ruhi 10, mayke / esc 2: #2 Shruti 11, sale thi / claim: number ek main, crown apne size ka / turn: March mein kahan thi? cousin ki shaadi / reveal: Myra with the kettle, baarah ki baarah / Myra: main toh bas chai banati thi / button: Tanya repeats her opening line with Myra's name, Myra: pehle chai le lo",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type countdown: last 4 gang reels were types-of (12-24-a, 12-24-b), news-bulletin (12-25-a), door-arrivals (12-25-b). Bank idea 2026-12-24 'Kitty Queen' (score 8) used: LEARNINGS say countdown and the helper who gets no credit drive shares. Lead Tanya (last lead was Shruti), in 8 of 9 shots; 4 characters, 3 talking (Ruhi reacts only), max 3 a shot. The bank version had Ruhi late 9 times and Shruti skip her own host month; simplified to one clean miss each so the chip reads as a count (10, 11, 11, 12). Character-true misses: Ruhi at her mayka, Shruti at a sale, Tanya at a shaadi. Claim before reveal: Tanya says the crown is in her size. See-it reveal: Myra walks in with the kettle as the chip lands. Endings tried: Tanya keeps the crown 'agle saal' (no flip), Myra hands it back (undercuts her), Tanya repeats her opening line with Myra's name and Myra just keeps serving (kept: mirrors the hook, kind, loops). Three punchlines. About 76 words, 9 shots, one silenceBefore alone in its shot, two thinking gaps, about 38 s."
+  },
+  "cover": {
+    "shot": 6,
+    "at": 0.8,
+    "title": ["Kitty Queen 2026", "Tanya nahi, Myra!"]
+  },
+  "caption": "Crown Tanya ne apne size ka laaya, pehna Myra ne! Har kitty mein ek Myra hoti hai jo har baar chai banati hai. Tag your Myra.",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#kittypartyfun", "#kittyqueen", "#newyear2027", "#housie"],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene", "set": "living", "front": true, "banner": "NAYE SAAL KI KITTY",
+      "chip": "KITTY QUEEN 2026: ?", "chipY": 600, "camera": "push",
+      "clock": { "h": 4, "m": 10 },
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Shruti", "x": 790, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Party hat", "x": 470, "y": 1460, "s": 1.1, "at": 0.1 },
+        { "name": "Calendar page", "x": 640, "y": 1830, "s": 1 },
+        { "name": "Samosa plate", "x": 950, "y": 1830, "s": 1 }
+      ],
+      "stickers": [{ "kind": "spark", "x": 470, "y": 1250, "at": 0.3, "s": 1 }],
+      "sfx": [{ "at": 0.05, "name": "ding", "vol": 0.4 }],
+      "lines": [
+        { "who": "Tanya", "text": "2026 ki Kitty Queen! Jisne ek bhi kitty nahi chhodi.", "say": "दो हज़ार छब्बीस की किटी क्वीन! जिसने एक भी किटी नहीं छोड़ी।", "beat": "hook", "gap": 0.05 },
+        { "who": "Shruti", "text": "Ruko, register dekhte hain.", "say": "रुको, रजिस्टर देखते हैं।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#3 RUHI: 10/12", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 220, "y": 1760, "s": 1.9, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 540, "y": 1750, "s": 1.95, "pose": "relaxed", "turn": 0.5, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tanya", "x": 860, "y": 1760, "s": 1.9, "pose": "talkL", "turn": -0.6, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Calendar page", "x": 380, "y": 1840, "s": 1 },
+        { "name": "Cutting chai", "x": 700, "y": 1840, "s": 1 }
+      ],
+      "sfx": [{ "at": 0.1, "name": "calc", "vol": 0.35 }],
+      "lines": [
+        { "who": "Shruti", "text": "Number teen, Ruhi. Das kitty.", "say": "नंबर तीन, रूही। दस किटी।", "beat": "escalation", "gap": 0.05 },
+        { "who": "Tanya", "text": "Do baar toh mayke gayi thi!", "say": "दो बार तो मायके गई थी!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#2 SHRUTI: 11/12", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "hips", "turn": -0.5, "eyes": "open", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Shopping bags", "x": 140, "y": 1840, "s": 0.9, "at": 2.0 },
+        { "name": "Calendar page", "x": 560, "y": 1840, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Number do... main. Gyaarah.", "say": "नंबर दो... मैं। ग्यारह।", "beat": "escalation", "gap": 0.12 },
+        { "who": "Tanya", "text": "Ek kyun chhodi?", "say": "एक क्यों छोड़ी?", "beat": "escalation", "gap": 0.3 },
+        { "who": "Shruti", "text": "Sale thi.", "say": "सेल थी।", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1: ?", "chipY": 600, "camera": "push",
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.1, "pose": "talkR", "turn": 0.6, "eyes": "laugh", "mouth": "laugh", "hop": true },
+        { "name": "Shruti", "x": 790, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Party hat", "x": 470, "y": 1440, "s": 1.2 },
+        { "name": "Calendar page", "x": 640, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "heart", "x": 300, "y": 900, "at": 0.8, "s": 0.9 }],
+      "lines": [
+        { "who": "Tanya", "text": "Toh number ek, main! Crown bhi apne size ka laayi.", "say": "तो नंबर एक, मैं! क्राउन भी अपने साइज़ का लाई।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "TANYA: ?", "chipY": 600, "camera": "still", "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.1, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Calendar page", "x": 560, "y": 1840, "s": 1.3, "at": 0.1 }
+      ],
+      "sfx": [{ "at": 0, "name": "heartbeat", "vol": 0.4 }],
+      "lines": [
+        { "who": "Shruti", "text": "Tanya... March mein kahan thi?", "say": "तान्या... मार्च में कहाँ थी?", "beat": "turn", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "TANYA: 11/12", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Tanya", "x": 790, "y": 1740, "s": 2.1, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Saree on hanger", "x": 980, "y": 1300, "s": 0.9, "at": 0.3 },
+        { "name": "Calendar page", "x": 560, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 870, "y": 880, "at": 0.3, "s": 1 }],
+      "sfx": [{ "at": 0.05, "name": "sting", "vol": 0.45 }],
+      "lines": [
+        { "who": "Tanya", "text": "Arre, cousin ki shaadi thi!", "say": "अरे, कज़न की शादी थी!", "beat": "turn", "gap": 0.4 },
+        { "who": "Tanya", "text": "Toh phir... baarah kiski?", "say": "तो फिर... बारह किसकी?", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1 MYRA: 12/12", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 220, "y": 1760, "s": 1.9, "pose": "talkR", "turn": 0.6, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tanya", "x": 540, "y": 1750, "s": 1.95, "pose": "relaxed", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Myra", "x": 860, "y": 1760, "s": 1.9, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "smile", "from": [1200, 1760], "moveAt": 0, "moveDur": 0.6 }
+      ],
+      "props": [
+        { "name": "Chai kettle", "x": 980, "y": 1600, "s": 1, "at": 0.4 },
+        { "name": "Cutting chai", "x": 700, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "spark", "x": 860, "y": 860, "at": 0.8, "s": 1.1 }],
+      "sfx": [{ "at": 0.1, "name": "footsteps", "vol": 0.35 }],
+      "lines": [
+        { "who": "Shruti", "text": "Myra. Baarah ki baarah.", "say": "मायरा। बारह की बारह।", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1 MYRA: 12/12", "chipY": 600,
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": 0.6, "eyes": "side", "mouth": "flat" },
+        { "name": "Myra", "x": 790, "y": 1750, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Chai kettle", "x": 960, "y": 1840, "s": 1.1 },
+        { "name": "Cutting chai", "x": 600, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "exclaim", "x": 860, "y": 860, "at": 0.2, "s": 1 }],
+      "lines": [
+        { "who": "Myra", "text": "Main? Main toh bas chai banane aati thi!", "say": "मैं? मैं तो बस चाय बनाने आती थी!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "chip": "KITTY QUEEN 2026: MYRA", "chipY": 600, "camera": "still",
+      "chars": [
+        { "name": "Tanya", "x": 220, "y": 1760, "s": 1.9, "pose": "clapR", "turn": 0.6, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Shruti", "x": 540, "y": 1750, "s": 1.9, "pose": "clapL", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 860, "y": 1750, "s": 1.95, "pose": "cup", "turn": -0.6, "eyes": "laugh", "mouth": "smile", "hop": true }
+      ],
+      "props": [
+        { "name": "Party hat", "x": 860, "y": 1460, "s": 1.1, "at": 0.2 },
+        { "name": "Chai kettle", "x": 980, "y": 1840, "s": 1 },
+        { "name": "Samosa plate", "x": 420, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "spark", "x": 860, "y": 1250, "at": 0.4, "s": 1.1 }],
+      "sfx": [{ "at": 0.1, "name": "clap", "vol": 0.4 }],
+      "lines": [
+        { "who": "Tanya", "text": "2026 ki Kitty Queen... Myra!", "say": "दो हज़ार छब्बीस की किटी क्वीन... मायरा!", "beat": "button", "gap": 0.25 },
+        { "who": "Myra", "text": "Pehle chai le lo, thandi ho rahi hai.", "say": "पहले चाय ले लो, ठंडी हो रही है।", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
