@@ -35018,6 +35018,102 @@
       "yt_id": "1DHFKmg6J_Q",
       "yt_url": "https://youtube.com/shorts/1DHFKmg6J_Q",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-067",
+      "n": 67,
+      "created": "2026-12-26",
+      "game": "Saas So Rahi Hai",
+      "tagline": "Saas jaagi? Statue ban jao!",
+      "players": "8 to 20",
+      "time": "10 to 15 minutes",
+      "slug": "saas-so-rahi-hai-sneak-freeze-kitty-party-game",
+      "caption": "Saas so rahi hai, toffee ka dabba uske paas, aur haath pe teen katori! Kitty wala chupke chupke game. Aap haath pe kitni katori lekar pahunch jaogi? Bas ek number likho!",
+      "status": "queued",
+      "slides": 10,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s9.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-067/s10.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/saas-so-rahi-hai-sneak-freeze-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/christmastree/v1/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (like 043, 052, 066): \"Kal kitty mein sab haath pe katori leke statue kyun bani thi?\"",
+        "variable": "the first sneak and freeze game, with the host playing a sleeping saas and every lady frozen with a wobbly tower of katoris on her palm, after a blindfold game (066) and a Housie (065); new explainer pair (Shruti and Zoya); caption asks for one number",
+        "hypothesis": "a frozen pose with a tipping katori tower is a visible moment that keeps people watching to the spin, so skip % drops under 55%, and a one-number caption question finally pulls comments"
+      },
+      "hook": "",
+      "duration": 61.22,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 67: Saas So Rahi Hai!"
+        },
+        {
+          "shot": 2,
+          "who": "Zoya",
+          "line": "Kal kitty mein sab haath pe katori leke statue kyun bani thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Shruti",
+          "line": "Saas So Rahi Hai! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Shruti",
+          "line": "Kursi, toffee ka dabba, aur har lady ko thaali, teen katori."
+        },
+        {
+          "shot": 4,
+          "who": "Shruti",
+          "line": "Host saas banke kursi pe aankh band karke baithegi."
+        },
+        {
+          "shot": 5,
+          "who": "Shruti",
+          "line": "Baaki sab darwaze pe, hatheli pe thaali aur teen katori."
+        },
+        {
+          "shot": 6,
+          "who": "Shruti",
+          "line": "Chupke aage badho. Saas jaagi toh statue, hili toh wapas."
+        },
+        {
+          "shot": 8,
+          "who": "Shruti",
+          "line": "Saas \"Bahu, chai\" bole toh ek chakkar. Katori giri toh wapas."
+        },
+        {
+          "shot": 10,
+          "who": "Shruti",
+          "line": "Jo pehle dabbe se toffee utha le, woh jeeti."
+        },
+        {
+          "shot": 11,
+          "who": "Zoya",
+          "line": "Wah! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-067-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-067-reel-r1-cover.jpg",
+      "queue_id": "382c8535-b98b-4e1e-9175-f65864a92c3d",
+      "scheduled_ist": "2026-12-29 11:40",
+      "yt_id": "4fl3X7ZDX28",
+      "yt_url": "https://youtube.com/shorts/4fl3X7ZDX28",
+      "yt_privacy": "private"
     }
   ],
   "research": [
