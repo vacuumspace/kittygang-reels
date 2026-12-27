@@ -27049,6 +27049,41 @@
         "no shot over 9 s (9.3 s)"
       ],
       "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-27-b-board.jpg"
+    },
+    {
+      "id": "TH-2026-12-28",
+      "created": "2026-12-28",
+      "title": "Jingle gaao, tabhi entry!",
+      "format": "Theme Housie",
+      "theme": "jinglelights",
+      "story": "ai",
+      "variant": "door-arrivals",
+      "hook": "",
+      "cast": [],
+      "status": "posted",
+      "idea": "Tanya hosts Jingle Lights Housie and lets nobody in without singing a jingle: Ruhi whispers it, Shruti sings half, Avika sang it in the car; then Tanya wins Fairy Lights on the game and the gang makes her sing, and she cannot.",
+      "beats": "hook: Tanya at the door, pehle jingle phir entry / esc 1: Ruhi whispers it, kisi ko mat batana, FAIL 1 / esc 2: Shruti sings half, poora gaana extra lagega? FAIL 2 / esc 3: Avika, gaadi mein gaa liya, FAIL 3 / game: Jingle Lights starts, Fairy Lights 1 baaki, ball spins / win: Fairy Lights Tanya / turn: Ruhi repeats the hook, pehle jingle phir claim / button: Tanya ji... jingle..., Aditi: Fail.",
+      "experiment": {
+        "format": "door-arrivals",
+        "hook": "Tanya blocking the front door wrapped in fairy lights, doorbell plus heartbeat at 0 s, Ruhi already in the doorway, chip 'ENTRY: JINGLE GAAO · FAIL: 0' pinned from the first frame, she says 'Ruko! Pehle jingle, phir entry!'",
+        "variable": "the strongest Kitty Gang format moved into a theme reel for the first time: a host rule at the front door, one friend per doorbell, a counter that climbs every ring, and the host caught by her own rule (KG-12-23-a: 30.7% skip, 43% watched; KG-12-25-b: 38.2% skip, 2 shares), instead of a known media voice, a chip that mutates, a frozen counter or a step tutorial",
+        "hypothesis": "if the door-arrivals win came from the shape (doorbell = new face, climbing count, rule turned on the host) and not from the KG world, it repeats on the Jingle Lights theme: skip under 45% (best theme hook 45.2) and watched % above 30 (best theme 26) at about 22 s, with at least 1 share or tag from 'us host ko tag karo jo apne rule khud bhool jaati hai'; if it lands above 55% skip, theme reels lose because of the game cuts, not the format"
+      },
+      "duration": 49.5,
+      "lufs": null,
+      "caption": "Entry ka rule sabke liye, host ke liye bhi! Us host ko tag karo jo apne rule khud bhool jaati hai. Aaj ki Jingle Lights Housie mein milte hain.\n\nPublic Housie aaj 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM.\n\nDownload \"Kitty Party\" app from Play Store or App Store.\n\n#kittyparty #housie #tambola #kittygang #jinglebells #christmas #fairylights #kittypartygames",
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-28.mp4",
+      "story_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-28-story.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2026-12-28-cover.jpg",
+      "ig_type": "story",
+      "job_id": "6a1498b6-1fab-4b38-b6c1-bc0770302eb6",
+      "permalink": "https://www.instagram.com/stories/kittyparty.app/4061576305840851607",
+      "media_id": "18146924395618581",
+      "fb_status": "posted",
+      "fb_post_id": "1491163569793636",
+      "yt_id": "UYeSBN4l7gk",
+      "yt_url": "https://youtube.com/shorts/UYeSBN4l7gk",
+      "yt_privacy": "public"
     }
   ],
   "ideas": [
