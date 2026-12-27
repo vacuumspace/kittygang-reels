@@ -1,0 +1,190 @@
+{
+ "title": "Jingle gaao, tabhi entry!",
+ "format": "Kitty Gang door arrivals on the Jingle Lights game: Tanya stands at the door in fairy lights and lets nobody in without a jingle, every friend fails her own way with a FAIL count that climbs, the game starts, and when Tanya wins Fairy Lights the gang makes the host sing too",
+ "experiment": {
+  "format": "door-arrivals",
+  "hook": "Tanya blocking the front door wrapped in fairy lights, doorbell plus heartbeat at 0 s, Ruhi already in the doorway, chip 'ENTRY: JINGLE GAAO · FAIL: 0' pinned from the first frame, she says 'Ruko! Pehle jingle, phir entry!'",
+  "variable": "the strongest Kitty Gang format moved into a theme reel for the first time: a host rule at the front door, one friend per doorbell, a counter that climbs every ring, and the host caught by her own rule (KG-12-23-a: 30.7% skip, 43% watched; KG-12-25-b: 38.2% skip, 2 shares), instead of a known media voice, a chip that mutates, a frozen counter or a step tutorial",
+  "hypothesis": "if the door-arrivals win came from the shape (doorbell = new face, climbing count, rule turned on the host) and not from the KG world, it repeats on the Jingle Lights theme: skip under 45% (best theme hook 45.2) and watched % above 30 (best theme 26) at about 22 s, with at least 1 share or tag from 'us host ko tag karo jo apne rule khud bhool jaati hai'; if it lands above 55% skip, theme reels lose because of the game cuts, not the format"
+ },
+ "idea": "Tanya hosts Jingle Lights Housie and lets nobody in without singing a jingle: Ruhi whispers it, Shruti sings half, Avika sang it in the car; then Tanya wins Fairy Lights on the game and the gang makes her sing, and she cannot.",
+ "beats": "hook: Tanya at the door, pehle jingle phir entry / esc 1: Ruhi whispers it, kisi ko mat batana, FAIL 1 / esc 2: Shruti sings half, poora gaana extra lagega? FAIL 2 / esc 3: Avika, gaadi mein gaa liya, FAIL 3 / game: Jingle Lights starts, Fairy Lights 1 baaki, ball spins / win: Fairy Lights Tanya / turn: Ruhi repeats the hook, pehle jingle phir claim / button: Tanya ji... jingle..., Aditi: Fail.",
+ "logline": "At the Jingle Lights Housie kitty, Tanya lets no friend in without singing a jingle, and when she wins Fairy Lights the gang makes the host sing too.",
+ "game": "every friend fails the door rule her own way and the FAIL count climbs, until the rule lands on the host",
+ "mute": [
+  "Tanya in fairy lights blocks the door, chip says entry needs a jingle, fails 0",
+  "Ruhi whispers the song, chip says fail 1",
+  "Shruti sings only half, chip says fail 2",
+  "Avika rushes in late, says she sang in the car, chip says fail 3",
+  "the Jingle Lights game starts, players join",
+  "the ticket marks, chip says Fairy Lights needs 1 more, ball spins",
+  "the last number marks, chip says Fairy Lights is Tanya's, 50 points",
+  "the gang at the Jingle Lights home blocks Tanya, chip says host ka jingle",
+  "Tanya cannot sing, Aditi says fail, chip says fail 4: host"
+ ],
+ "caption": "Entry ka rule sabke liye, host ke liye bhi! Us host ko tag karo jo apne rule khud bhool jaati hai. Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#jinglebells", "#christmas", "#fairylights", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 22,
+ "shots": [
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "chip": "ENTRY: JINGLE GAAO · FAIL: 0",
+   "chipY": 600,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "wave", "turn": 0.6, "eyes": "open", "mouth": "o" },
+    { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "o" }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 290, "y": 1560, "s": 1.6 },
+    { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "doorbell", "vol": 0.5 },
+    { "at": 0.2, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.3, "name": "chimes", "vol": 0.35 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Ruko! Pehle jingle, phir entry!", "say": "रुको! पहले जिंगल, फिर एंट्री!", "beat": "hook" }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "chip": "ENTRY: JINGLE GAAO · FAIL: 1",
+   "chipY": 600,
+   "chars": [
+    { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+    { "name": "Ruhi", "x": 790, "y": 1460, "s": 2.15, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 290, "y": 1560, "s": 1.6 },
+    { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+   ],
+   "sfx": [ { "at": 1.6, "name": "rimshot", "vol": 0.4 } ],
+   "lines": [
+    { "who": "Ruhi", "text": "Kisi ko mat batana... jingle bell.", "say": "किसी को मत बताना... जिंगल बेल।", "beat": "escalation", "gap": 0.3 },
+    { "who": "Tanya", "text": "Gaana hai, gossip nahi. Fail!", "say": "गाना है, गॉसिप नहीं। फ़ेल!", "beat": "escalation" }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "chip": "ENTRY: JINGLE GAAO · FAIL: 2",
+   "chipY": 600,
+   "chars": [
+    { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hips", "turn": 0.6, "eyes": "open", "mouth": "o" },
+    { "name": "Shruti", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 290, "y": 1560, "s": 1.6 },
+    { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+   ],
+   "sfx": [ { "at": 0.0, "name": "doorbell", "vol": 0.5 }, { "at": 1.5, "name": "calc", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Shruti", "text": "Jingle bell, jingle bell. Bas.", "say": "जिंगल बेल, जिंगल बेल। बस।", "beat": "escalation", "gap": 0.3 },
+    { "who": "Tanya", "text": "Aadha gaana? Fail!", "say": "आधा गाना? फ़ेल!", "beat": "escalation" },
+    { "who": "Shruti", "text": "Poora gaana extra lagega.", "say": "पूरा गाना एक्स्ट्रा लगेगा।", "beat": "escalation", "punch": true }
+   ]
+  },
+  {
+   "kit": "scene",
+   "set": "entrance",
+   "chip": "ENTRY: JINGLE GAAO · FAIL: 3",
+   "chipY": 600,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 290, "y": 1800, "s": 2.0, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+    { "name": "Avika", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "props": [
+    { "name": "Fairy lights", "x": 290, "y": 1560, "s": 1.6 },
+    { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 }
+   ],
+   "stickers": [ { "kind": "sweat", "x": 900, "y": 1000, "at": 0.3, "s": 1 } ],
+   "sfx": [ { "at": 0.0, "name": "doorbell", "vol": 0.5 }, { "at": 0.1, "name": "footsteps", "vol": 0.4 } ],
+   "lines": [
+    { "who": "Avika", "text": "Gaadi mein gaa liya tha!", "say": "गाड़ी में गा लिया था!", "beat": "escalation", "gap": 0.25 },
+    { "who": "Tanya", "text": "Gaadi ko entry. Tumko fail!", "say": "गाड़ी को एंट्री। तुमको फ़ेल!", "beat": "escalation" }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "players",
+   "joined": true,
+   "dur": 1.6,
+   "chip": "JINGLE LIGHTS HOUSIE SHURU",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.4 }, { "at": 0.2, "name": "chimes", "vol": 0.35 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 21,
+   "marked": 9,
+   "dab": true,
+   "dur": 1.8,
+   "chip": "FAIRY LIGHTS: 1 BAAKI",
+   "chipY": 600
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "ball": "?",
+   "dur": 1.3,
+   "music": false,
+   "chip": "FAIRY LIGHTS: 1 BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.5 }, { "at": 0.2, "name": "heartbeat", "vol": 0.8 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 64,
+   "marked": 10,
+   "dab": true,
+   "reacts": true,
+   "burst": 0.8,
+   "dur": 1.8,
+   "chip": "FAIRY LIGHTS: TANYA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [ { "at": 0.1, "name": "ding", "vol": 0.6 }, { "at": 0.9, "name": "waah", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "HOST KA JINGLE?",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Ruhi", "x": 230, "y": 1780, "s": 1.9, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.0, "pose": "laughs", "turn": 0, "eyes": "laugh", "mouth": "laugh" },
+    { "name": "Shruti", "x": 850, "y": 1780, "s": 1.9, "pose": "hold", "prop": "calc", "turn": -0.6, "eyes": "half", "mouth": "flat" }
+   ],
+   "sfx": [ { "at": 1.2, "name": "scratch", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Fairy Lights meri!", "say": "फ़ेयरी लाइट्स मेरी!", "beat": "turn", "gap": 0.05 },
+    { "who": "Ruhi", "text": "Ruko! Pehle jingle, phir claim!", "say": "रुको! पहले जिंगल, फिर क्लेम!", "beat": "turn", "punch": true }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.4,
+   "chip": "FAIL: 4 · HOST",
+   "chipY": 1560,
+   "camera": "still",
+   "music": false,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.0, "pose": "relaxed", "turn": 0.5, "eyes": "open", "mouth": "o" },
+    { "name": "Aditi", "x": 770, "y": 1780, "s": 2.0, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+   ],
+   "stickers": [ { "kind": "sweat", "x": 420, "y": 1000, "at": 0.4, "s": 1 } ],
+   "sfx": [ { "at": 2.4, "name": "laughv", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Jingle... jingle... words kya the?", "say": "जिंगल... जिंगल... वर्ड्स क्या थे?", "beat": "button", "gap": 0.3 },
+    { "who": "Aditi", "text": "Fail.", "say": "फ़ेल।", "silenceBefore": true, "punch": true, "beat": "button" }
+   ]
+  }
+ ]
+}
