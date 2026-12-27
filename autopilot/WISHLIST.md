@@ -36,3 +36,4 @@
 - 2026-12-24 (KG-2026-12-24-a): a "Patang" prop (a paper kite with tail, plus a "Manjha charkhi" spool) for Uttarayan and Sankranti reels, and a "Rewri thaal" prop for Lohri, now Cloud and Thali props plus the chip.
 - 2026-12-25 (KG-2026-12-25-a): a "Steel dabba" prop (round steel tiffin with lid, open and closed) for packing kitty snacks, now a Mithai box; a "Rewri spill" prop (small heap of rewri scattered on the floor) for the dupatta reveal, now Popcorn props plus the chip.
 - 2026-12-26 (KG-2026-12-26-a): a "Paper crown" prop (gold card crown, can sit on a head or in a hand) for Kitty Queen and best-dressed reels, now a Party hat; a "Kitty register" prop (open ruled notebook with ticks) for attendance and hisaab reels, now a Calendar page.
+- 2026-12-27 (KG-2026-12-27-b): a "Shawl" prop (folded winter shawl, can drape over a shoulder or lie on the sofa arm) for winter kitty reels and the left-behind shawl, now a Saree on hanger prop plus the chip.

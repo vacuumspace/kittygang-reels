@@ -1,0 +1,213 @@
+{
+  "id": "KG-2026-12-27-b",
+  "title": "Woh gayi, gossip shuru!",
+  "format": "Microdrama: Episode 1 of a kitty soap. Tina leaves early, Shruti (who never gossips) starts on her saree, the doorbell keeps bringing Tina back, a GOSSIP chip flips ON and OFF, cliffhanger freeze",
+  "idea": "Tina leaves the kitty early for her son's tuition. The door shuts and Shruti, who always says she never gossips, starts on Tina's saree. Every time it gets juicy the doorbell rings and Tina is back (phone, car keys) and Shruti switches to praise. The third time Tina walks in through the open door and finds Shruti wrapped in Tina's left-behind shawl, doing her walk. Tina decides to stay.",
+  "logline": "Shruti, who never gossips, talks about Tina's saree every time Tina leaves, until Tina walks back in and catches her doing an impression in Tina's own shawl.",
+  "game": "the door shuts and Shruti gossips; the doorbell rings and Shruti flips to praise",
+  "experiment": {
+    "type": "microdrama",
+    "hook": "Hook banner 'Episode 1: Woh gayi, gossip shuru' while Tina waves bye from the doorway; the chip GOSSIP: OFF flips to ON on the next shot as Shruti leans in",
+    "variable": "first microdrama test: a soap-style Episode 1 framing with a cliffhanger chip (EPISODE 2: AGLI KITTY), on the most real kitty scene there is (gossip after someone leaves), with a GOSSIP chip that flips every shot and the 'no gossip' lady caught",
+    "hypothesis": "serial framing plus a toggling chip should hold the middle better than our recent 20-22% watched: skip under 38%, watched over 40% at about 42 s, 5+ shares from 'Tag your gossip partner' and 3+ comments asking for Episode 2"
+  },
+  "mute": [
+    "Front door, Tina waves bye from the doorway, banner Episode 1: Woh gayi, gossip shuru; chip GOSSIP: OFF",
+    "Living room, chip GOSSIP: ON, Shruti leans in to Ruhi, Ruhi gasps at her",
+    "Shruti with her calculator: it is not gossip, it is accounts",
+    "Doorbell, chip GOSSIP: OFF, Tina back for her phone, Shruti all smiles and praise",
+    "Chip GOSSIP: ON, Ruhi points out the flip, Shruti shushes her and carries on",
+    "Doorbell, chip GOSSIP: OFF, Tina back for her car keys, Shruti praises the blouse, Tina says it is old",
+    "Chip GOSSIP: ON, Shruti twirls in a shawl doing Tina's walk, Ruhi laughing",
+    "Music stops, chip GOSSIP: PAKDI GAYI, Tina in the open doorway staring at Shruti",
+    "Shruti sweats and says she was praising; Tina says tuition is cancelled, she is staying",
+    "All three on the sofa, Tina in the middle smiling, Shruti stiff; chip EPISODE 2: AGLI KITTY"
+  ],
+  "beats": "hook: Tina leaves, Episode 1 banner / setup: Shruti starts on the saree, Ruhi: tum toh gossip nahi karti / claim: gossip nahi, hisaab hai / esc 1: Tina back for her phone, Shruti praises / esc 2: Ruhi catches the flip, Shruti carries on about the blouse / esc 3: Tina back for keys, the 'new' blouse is the old one by Tina's own word / esc 3b: Shruti does Tina's walk in Tina's shawl / turn: Tina in the open doorway / button: Tina, who left in the first shot, sits down to stay; Episode 2 cliffhanger",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 53,
+    "notes": "Type microdrama (new, added to EXPERIMENTS.md): the last 4 gang reels were door-arrivals (12-25-b), countdown (12-26-a), day-in-life (12-26-b), sitcom (12-27-a). Bank idea 2026-12-25 'Microdrama sitcom, Episode 1' (score 8) used: Tanya dropped so only 3 talk (Shruti, Ruhi, Tina), Tina's dupatta became her winter shawl (she wears a co-ord, and it is December). Lead Shruti (12-27-a was Tanya). LEARNINGS 12-21: the rule-maker caught by her own rule drives shares; here the 'main gossip nahi karti' lady is the one caught. Real kitty scene (gossip after someone leaves, LEARNINGS 10-22). Claim before reveal: 'Gossip nahi, hisaab hai' before she is caught. Endings tried: Ruhi says 'chaar sau wali?' to Tina's face (too mean to Tina, cut), Tina joins the gossip about Shruti (needs a 4th talker), Tina cancels tuition and stays (kept: mirrors the opening exit, kind, the cliffhanger chip loops to Episode 1). One silenceBefore alone in its shot. About 80 words, 10 shots, about 42 s."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.8,
+    "title": ["Woh gayi, gossip shuru", "Tina laut aayi!"]
+  },
+  "caption": "Har kitty mein ek Shruti hoti hai: 'Main gossip nahi karti'... jab tak woh ghar se nikal na jaaye. Episode 2 chahiye? Tag your gossip partner.",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#kittypartyfun", "#gossip", "#saheliyan", "#kittydrama"],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene", "set": "entrance", "chip": "GOSSIP: OFF", "chipY": 600, "camera": "push",
+      "hook": ["Episode 1:", "Woh gayi, gossip shuru"],
+      "clock": { "h": 5, "m": 10 },
+      "chars": [
+        { "name": "Shruti", "x": 290, "y": 1800, "s": 2.0, "pose": "wave", "turn": 0.6, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tina", "x": 790, "y": 1460, "s": 2.15, "pose": "wave", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 700, "y": 1560, "s": 1.1 },
+        { "name": "Handbag", "x": 120, "y": 1840, "s": 0.9 }
+      ],
+      "sfx": [{ "at": 2.0, "name": "creak", "vol": 0.4 }],
+      "lines": [
+        { "who": "Tina", "text": "Bye bye! Bete ka tuition hai, chalti hun.", "say": "बाय बाय! बेटे का ट्यूशन है, चलती हूँ।", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "chip": "GOSSIP: ON", "chipY": 600, "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Cutting chai", "x": 560, "y": 1840, "s": 1 },
+        { "name": "Samosa plate", "x": 930, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "exclaim", "x": 790, "y": 880, "at": 2.6, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Gayi? Achha suno... uski saree dekhi?", "say": "गई? अच्छा सुनो... उसकी साड़ी देखी?", "beat": "setup", "gap": 0.12 },
+        { "who": "Ruhi", "text": "Haaw, Shruti! Tum toh gossip nahi karti!", "say": "हाय, श्रुति! तुम तो गॉसिप नहीं करती!", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "GOSSIP: ON", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 560, "y": 1840, "s": 1.1 },
+        { "name": "Indoor plant", "x": 980, "y": 1500, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Gossip nahi, hisaab hai. Sale wali thi, chaar sau ki.", "say": "गॉसिप नहीं, हिसाब है। सेल वाली थी, चार सौ की।", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "entrance", "chip": "GOSSIP: OFF", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 290, "y": 1800, "s": 2.0, "pose": "clapR", "turn": 0.6, "eyes": "laugh", "mouth": "laugh", "from": [100, 1800], "moveAt": 0.1, "moveDur": 0.3 },
+        { "name": "Tina", "x": 790, "y": 1460, "s": 2.15, "pose": "hips", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 700, "y": 1560, "s": 1.1 },
+        { "name": "Phone + notification", "x": 120, "y": 1840, "s": 0.9 }
+      ],
+      "sfx": [{ "at": 0.0, "name": "doorbell", "vol": 0.5 }],
+      "lines": [
+        { "who": "Tina", "text": "Phone bhool gayi!", "say": "फ़ोन भूल गई!", "beat": "escalation", "gap": 0.12 },
+        { "who": "Shruti", "text": "Tina! Kya saree hai, ekdum designer!", "say": "टीना! क्या साड़ी है, एकदम डिज़ाइनर!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "chip": "GOSSIP: ON", "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Cutting chai", "x": 560, "y": 1840, "s": 1 },
+        { "name": "Pakora plate", "x": 930, "y": 1840, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Designer? Abhi toh chaar sau ki thi!", "say": "डिज़ाइनर? अभी तो चार सौ की थी!", "beat": "escalation", "gap": 0.05 },
+        { "who": "Shruti", "text": "Shh! Aur blouse dekha? Purana hai.", "say": "श्श! और ब्लाउज़ देखा? पुराना है।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "entrance", "chip": "GOSSIP: OFF", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 290, "y": 1800, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "laugh", "mouth": "laugh", "from": [100, 1800], "moveAt": 0.1, "moveDur": 0.3 },
+        { "name": "Tina", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 700, "y": 1560, "s": 1.1 }
+      ],
+      "sfx": [{ "at": 0.0, "name": "doorbell", "vol": 0.5 }],
+      "lines": [
+        { "who": "Tina", "text": "Gaadi ki chaabi...", "say": "गाड़ी की चाबी...", "beat": "escalation", "gap": 0.12 },
+        { "who": "Shruti", "text": "Haaye, yeh blouse! Naya hai na?", "say": "हाय, ये ब्लाउज़! नया है न?", "beat": "escalation", "gap": 0.3 },
+        { "who": "Tina", "text": "Nahi, pichhli kitty wala.", "say": "नहीं, पिछली किटी वाला।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "chip": "GOSSIP: ON", "chipY": 600, "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 330, "y": 1740, "s": 2.05, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "smirk", "twirl": true },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "laughs", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Saree on hanger", "x": 120, "y": 1500, "s": 0.9 },
+        { "name": "Sunglasses", "x": 560, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "spark", "x": 330, "y": 880, "at": 0.4, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Ruko, woh aise chalti hai... 'Darling, limited edition!'", "say": "रुको, वो ऐसे चलती है... 'डार्लिंग, लिमिटेड एडिशन!'", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "entrance", "chip": "GOSSIP: PAKDI GAYI", "chipY": 600, "camera": "still", "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 290, "y": 1800, "s": 2.0, "pose": "hips", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Tina", "x": 790, "y": 1460, "s": 2.15, "pose": "hips", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 700, "y": 1560, "s": 1.1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 390, "y": 1060, "at": 0.3, "s": 1 }],
+      "sfx": [{ "at": 0.0, "name": "creak", "vol": 0.45 }, { "at": 0.4, "name": "heartbeat", "vol": 0.4 }],
+      "lines": [
+        { "who": "Tina", "text": "Darwaza khula tha... meri shawl?", "say": "दरवाज़ा खुला था... मेरी शॉल?", "beat": "turn", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "entrance", "chip": "GOSSIP: PAKDI GAYI", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 290, "y": 1800, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Tina", "x": 790, "y": 1460, "s": 2.15, "pose": "hold", "prop": "keys", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 700, "y": 1560, "s": 1.1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 390, "y": 1060, "at": 0.1, "s": 1 }],
+      "lines": [
+        { "who": "Shruti", "text": "Main toh... tumhari tareef kar rahi thi!", "say": "मैं तो... तुम्हारी तारीफ़ कर रही थी!", "beat": "turn", "gap": 0.4 },
+        { "who": "Tina", "text": "Achha? Toh tuition cancel. Main yahin baithti hun.", "say": "अच्छा? तो ट्यूशन कैंसल। मैं यहीं बैठती हूँ।", "beat": "button", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "chip": "EPISODE 2: AGLI KITTY", "chipY": 600, "camera": "still",
+      "chars": [
+        { "name": "Shruti", "x": 230, "y": 1330, "s": 1.25, "pose": "cup", "turn": 0.5, "eyes": "open", "mouth": "flat" },
+        { "name": "Tina", "x": 540, "y": 1330, "s": 1.25, "pose": "relaxed", "turn": -0.4, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Ruhi", "x": 850, "y": 1330, "s": 1.25, "pose": "hold", "prop": "phone", "turn": -0.6, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Samosa plate", "x": 540, "y": 1840, "s": 1 },
+        { "name": "Cushions", "x": 950, "y": 1420, "s": 0.8 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Achha... baaki gossip agli kitty mein.", "say": "अच्छा... बाकी गॉसिप अगली किटी में।", "beat": "button" }
+      ],
+      "hold": 1.0
+    }
+  ]
+}

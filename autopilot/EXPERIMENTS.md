@@ -24,3 +24,4 @@ use it at most every 2nd reel and keep testing the rest. Add new types at the bo
 `experiment` in the draft: `{ "type": "group-chat", "hook": "what the first 2 s do", "variable": "the one thing tested", "hypothesis": "what we expect, with a number" }`
 | news-bulletin | a gang member reports live like a news anchor (dabber or ladle mic, LIVE counter chip), interviewing each friend, "Breaking:" twist line | scene, chip, phone |
 | day-in-life | one member's kitty day hour by hour (host's prep day, the morning of a theme kitty): a clock chip that jumps every shot, one thing breaks each hour, the party itself as the payoff | scene (living, entrance, camera), phone, chip, clock |
+| microdrama | a kitty soap "Episode 1": one real situation, a chip that flips every shot, a cliffhanger freeze and an "EPISODE 2: AGLI KITTY" chip; the caption asks for Episode 2 | scene (living, entrance), chip |
