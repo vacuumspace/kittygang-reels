@@ -36053,6 +36053,101 @@
       "yt_id": "37ncwDGJ0BU",
       "yt_url": "https://youtube.com/shorts/37ncwDGJ0BU",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-069",
+      "n": 69,
+      "created": "2026-12-28",
+      "game": "Rewri Chopsticks",
+      "tagline": "Lohri bola? Pencil aage do!",
+      "players": "8 to 20",
+      "time": "10 to 15 minutes",
+      "slug": "rewri-chopsticks-pencil-pick-up-lohri-kitty-party-game",
+      "caption": "Do pencil, ek rewri, aur beech mein host chillaayi \"Lohri!\" Pencil aage, rewri neeche! Lohri ki kitty ka naya game. Aap ek minute mein kitni rewri utha paogi? Bas ek number likho!",
+      "status": "queued",
+      "slides": 9,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-069/s9.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/rewri-chopsticks-pencil-pick-up-lohri-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/jinglelights/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (like 043, 052, 058, 067): \"Kal kitty mein sab pencil se rewri kyun utha rahi thi?\"",
+        "variable": "game type: the first fine-hand skill race (pencils as chopsticks), with a handover snatch mid-grab and a visible drop as the action-shot fail, keeping the on-screen countdown that made 058 our best reel, plus a Lohri tie-in 16 days out; Tanya explains with Avika",
+        "hypothesis": "a tiny rewri wobbling between two pencils is a moment the viewer waits on (will it fall?), like the water dome in 064 and the zero in 058, so skip % drops under 55% and shares rise with the Lohri tie-in, and \"kitni rewri?\" pulls one-number comments"
+      },
+      "hook": "",
+      "duration": 48.62,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 69: Rewri Chopsticks!"
+        },
+        {
+          "shot": 2,
+          "who": "Avika",
+          "line": "Kal kitty mein sab pencil se rewri kyun utha rahi thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Tanya",
+          "line": "Rewri Chopsticks khel rahe the! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Tanya",
+          "line": "Rewri ki thaali, do pencil, ek glass aur timer."
+        },
+        {
+          "shot": 4,
+          "who": "Tanya",
+          "line": "Chaar chaar ki team, aage thaali aur khaali glass."
+        },
+        {
+          "shot": 5,
+          "who": "Tanya",
+          "line": "Timer chalu, pencil se ek ek rewri glass mein daalo."
+        },
+        {
+          "shot": 7,
+          "who": "Tanya",
+          "line": "Host Lohri bole, toh pencil turant agli lady ko do."
+        },
+        {
+          "shot": 9,
+          "who": "Tanya",
+          "line": "Rewri giri toh wapas thaali mein, haath lagana mana."
+        },
+        {
+          "shot": 10,
+          "who": "Tanya",
+          "line": "Zero pe jiska glass sabse bhara, woh team jeeti."
+        },
+        {
+          "shot": 11,
+          "who": "Avika",
+          "line": "Mast hai! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-069-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-069-reel-r1-cover.jpg",
+      "queue_id": "53342f75-7fed-4e92-a66c-9acb1324c065",
+      "scheduled_ist": "2026-12-31 16:45",
+      "yt_id": "FD3Js_TsGzc",
+      "yt_url": "https://youtube.com/shorts/FD3Js_TsGzc",
+      "yt_privacy": "private"
     }
   ],
   "research": [
