@@ -1,5 +1,12 @@
 # Learnings (newest first). Only real learnings from team feedback or post data.
 
+## 2026-12-28 · Monday review (stats as of 2026-12-27)
+- MOST VIEWS STILL DOOR-ARRIVALS: "Barah se pehle gayi, toh fine!" (KG-2026-12-20-a) 3068 views, "Rangoli pe pair nahi, warna pachaas!" (12-23-a) 2821 views, skip 31.1%, watched 42%. But 0 shares on both: the door gets watched, not tagged.
+- Shares this week: meme-format "Six seven, Housie mein bhi!" (12-19-a) 4 shares, 2700 views; countdown "Kitty Queen 2026: Myra!" (12-26-a) 3 shares, 3 comments, watched 38%: the helper who does everything finally gets the crown (the 12-14 tag trigger again).
+- news-bulletin has faded: "Rewri chor kaun? Reporter khud!" (12-25-a) 696 views, skip 53.2%; "Chappal kiski?" (12-19-b) skip 50.9%, watched 17%. day-in-life slipping too: 12-21-b skip 50.3%, 12-26-b 1358 views.
+- The middle is leaking: most reels this week ran 43-53 s with watched 17-32%. The two over 38% watched were 40.5 s and 45.6 s with a chip that changed every shot. Best hook outside door: sitcom "2026 likha? Bees rupaye!" (12-27-a) skip 33.0%. QA fails (12-24-a, 12-27-b) came at 74-100 words: keep 2 lines a shot, under 85 words.
+- Do more: door-arrivals every 2nd reel, but give the twist a tag-a-friend self-own; the unsung helper crowned; meme-format with a live sound pattern; first microdrama (KG-2026-12-28-a) to test the Episode 2 hook. Do less: news-bulletin and day-in-life for a week; reels over 45 s; more than 85 words.
+
 ## 2026-12-21 · Monday review (stats as of 2026-12-17)
 - SHARES COME FROM THE SELF-OWN: sitcom "Secret Santa: apna hi naam!" (KG-2026-12-13-a) 10 shares and countdown "Late fine ka number 1: Tanya!" (12-14-b) 9 shares, both Shruti-led, even with skip 42.5% and 44.6%. The person who made the rule or ran the draw gets caught by it. sitcom now leads all types on shares (avg 2.8 over 5 reels, 2367 views).
 - Best hook this week: news-bulletin "Japan ramen, do minute wala!" (12-17-a) skip 29.4%, watched 41%, 2 shares. news-bulletin averages skip 37.3%, second only to door-arrivals (36.6%).
