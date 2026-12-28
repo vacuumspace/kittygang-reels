@@ -1,0 +1,965 @@
+{
+  "id": "KG-2026-12-28-b",
+  "title": "Sapna chipkao, phir entry!",
+  "format": "Door arrivals: Tanya's last kitty of December, every guest must stick a 2027 dream on her vision board before entry, a SAPNE chip and a wall clock that climb every ring, and the rule-maker caught by her own rule (her rule made the kitty two hours late)",
+  "idea": "Tanya won't let anyone in until three guests stick a 2027 dream on her vision board; the late Avika's dream is 'time pe aana', and when Tanya proudly adds 'har kitty time pe shuru' the clock shows 6:15 for a 4 o'clock kitty.",
+  "logline": "Tanya keeps her guests at the door until three of them stick a 2027 dream on her vision board, then proudly wishes for kitties that start on time while the clock shows 6:15 for a 4 o'clock kitty.",
+  "game": "every dream on the board is the exact thing she never does, said proudly, while the clock keeps jumping",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "doorbell at 4:00, Tanya blocks Shruti with a board: 'Ruko! Vision board. Sapna chipkao, phir entry!', chip SAPNE: 0/3",
+    "variable": "a counting-up dream chip instead of a Rs fine, with the wall clock as the see-it twist (the host's own rule made the kitty late); 4 characters, 11 shots, under 85 words",
+    "hypothesis": "door-arrivals owns the hook (skip 31-34%) but the last two got 0 shares; making the host's rule the reason the kitty is late (a self-own every group has a Tanya for) should keep skip under 34%, watched above 40% at about 36 s and bring 4+ shares tagging the organiser"
+  },
+  "mute": [
+    "chip SAPNE: 0/3, clock 4:00: doorbell, Tanya stops Shruti at the door and points at a board: stick a dream, then come in",
+    "Shruti, deadpan with her calculator, wishes the hisaab tallies in one go; a bulb pops on the board, chip 1/3",
+    "clock 4:40: Myra hops in the doorway wishing for one Full House; heart pops, chip 2/3, Shruti still standing inside the door",
+    "clock 5:20: Shruti holds a cold chai and says it has gone cold; Tanya says rule is rule, one dream left",
+    "clock 6:10: Avika rushes in with car keys, traffic excuse; Tanya: dream first",
+    "Avika says her dream is to come on time; Tanya: from today?",
+    "chip 3/3: Avika laughs, it is a dream, not real",
+    "chip BOARD FULL: Tanya claps and wishes the kitty starts on time",
+    "chip KITTY: 4 BAJE · ABHI: 6:15 with a big clock: Myra asks wasn't the kitty at 4; Shruti: two hours at the door",
+    "Avika says Tanya's line back to her: a dream, not real; Tanya sweats and goes to heat the chai",
+    "chip SAPNE: 4/4 · KITTY: 6:17: Tanya holding chai, flat face, Avika and Myra laughing"
+  ],
+  "beats": "hook: Tanya blocks the door, sapna chipkao phir entry / setup: Shruti wishes the hisaab tallies / esc: Myra wants a Full House; Shruti's chai goes cold, rule is rule; Avika at 6:10, her dream is time pe aana, sapna hai sach nahi / turn: Tanya's dream, every kitty on time, the clock shows 6:15 for a 4 o'clock kitty / button: Avika throws 'sapna hai, sach nahi' back at Tanya",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type door-arrivals: the last four gang reels were day-in-life (12-26-b), sitcom (12-27-a), microdrama (12-27-b, needs-fix) and microdrama (12-28-a, its fix), so door is allowed; LEARNINGS (2026-12-28) asks for door every 2nd reel with a tag-a-friend self-own twist, and the last door reel was 12-25-b. Bank idea used: Tanya's 2027 vision board (score 9, door-arrivals), the best fit for New Year week. Adapted: the original ending (guests stick a note on Tanya's empty corner) needed reasoning, so the twist is now see-it: the wall clock and chip show 6:15 for a 4 o'clock kitty, and it was Tanya's own rule that kept everyone at the door. Lead Tanya (12-28-a was Shruti and Tina). 4 characters, max 3 a shot. Game: ordinary (hisaab tally), ordinary (Full House), absurd (Avika's dream is to be on time, 'sapna hai, sach nahi'). Every line answers the last (mera sapna? / hisaab tally; chai thandi / rule is rule; time pe aana / toh aaj se? / sapna hai sach nahi; chaar baje thi na? / do ghante se darwaze pe). Claim before reveal: Tanya celebrates the full board and wishes for on-time kitties, then the clock. Endings tried: (1) guests stick 'kitty time pe shuru' on her corner, a fact to work out; (2) the samosas went cold, off the game; (3) kept: Avika throws her own punchline back at Tanya, a callback. 83 spoken words, 11 shots, about 36 s, no silenceBefore. Kind humour: everyone owns her small sin, the host included."
+  },
+  "cover": {
+    "shot": 8,
+    "at": 1.6,
+    "title": [
+      "Sapna chipkao,",
+      "phir entry!"
+    ]
+  },
+  "caption": "Har group mein ek Tanya hoti hai jiske rule ki wajah se chaar baje ki kitty chhe baje shuru hoti hai. Tag your Tanya!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#visionboard",
+    "#newyear2027",
+    "#december"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 0/3",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 0
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "wave",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Ruko! Vision board. Sapna chipkao, phir entry!",
+          "say": "रुको! विज़न बोर्ड। सपना चिपकाओ, फिर एंट्री!",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 1/3",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 5
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "clapR",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "bulb",
+          "x": 200,
+          "y": 1150,
+          "at": 1.6,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.6,
+          "name": "pop",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Mera sapna? Hisaab ek baar mein tally ho.",
+          "say": "मेरा सपना? हिसाब एक बार में टैली हो।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 2/3",
+      "chipY": 600,
+      "clock": {
+        "h": 4,
+        "m": 40
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "wave",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "hop": true
+        },
+        {
+          "name": "Shruti",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "heart",
+          "x": 200,
+          "y": 1150,
+          "at": 1.4,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Main bhi? Ek baar Full House aaye!",
+          "say": "मैं भी? एक बार फ़ुल हाउस आए!",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Tanya",
+          "text": "Haan, chipkao!",
+          "say": "हाँ, चिपकाओ!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 2/3",
+      "chipY": 600,
+      "clock": {
+        "h": 5,
+        "m": 20
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Shruti",
+          "x": 640,
+          "y": 1620,
+          "s": 2.05,
+          "pose": "cup",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        },
+        {
+          "name": "Cutting chai",
+          "x": 560,
+          "y": 1400,
+          "s": 0.7
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 720,
+          "y": 1050,
+          "at": 0.4,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Tanya, chai thandi ho gayi.",
+          "say": "तान्या, चाय ठंडी हो गई।",
+          "beat": "escalation",
+          "gap": 0.2
+        },
+        {
+          "who": "Tanya",
+          "text": "Rule is rule! Ek baaki.",
+          "say": "रूल इज़ रूल! एक बाकी।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 2/3",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 10
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "flat"
+        },
+        {
+          "name": "Avika",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "keys",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Sorry! Traffic tha.",
+          "say": "सॉरी! ट्रैफ़िक था।",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Tanya",
+          "text": "Pehle sapna bolo.",
+          "say": "पहले सपना बोलो।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 2/3",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 11
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Avika",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "prop": "keys",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Mera sapna... time pe aana.",
+          "say": "मेरा सपना... टाइम पे आना।",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Toh aaj se?",
+          "say": "तो आज से?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 3/3",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 12
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Avika",
+          "x": 640,
+          "y": 1600,
+          "s": 2.05,
+          "pose": "wave",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "from": [
+            790,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.6
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "spark",
+          "x": 200,
+          "y": 1150,
+          "at": 0.6,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Sapna hai, Tanya. Sach nahi.",
+          "say": "सपना है, तान्या। सच नहीं।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 3/3 · BOARD FULL",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 14
+      },
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "clapR",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Myra",
+          "x": 640,
+          "y": 1620,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        },
+        {
+          "name": "Shruti",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "sparkle",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Board full! Mera sapna: kitty time pe shuru!",
+          "say": "बोर्ड फ़ुल! मेरा सपना: किटी टाइम पे शुरू!",
+          "beat": "turn",
+          "gap": 0.4
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "KITTY: 4 BAJE · ABHI: 6:15",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 15
+      },
+      "camera": "punch",
+      "music": false,
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 640,
+          "y": 1620,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Shruti",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        },
+        {
+          "name": "Wall clock",
+          "x": 540,
+          "y": 1000,
+          "s": 1.3,
+          "at": 0.1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "tick",
+          "vol": 0.4
+        },
+        {
+          "at": 1.8,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 700,
+          "y": 1050,
+          "at": 0.3,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Par kitty chaar baje thi na?",
+          "say": "पर किटी चार बजे थी ना?",
+          "beat": "turn",
+          "gap": 0.2
+        },
+        {
+          "who": "Shruti",
+          "text": "Do ghante se darwaze pe hain.",
+          "say": "दो घंटे से दरवाज़े पे हैं।",
+          "beat": "turn",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "TANYA KA SAPNA: ?",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 16
+      },
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Avika",
+          "x": 640,
+          "y": 1600,
+          "s": 2.05,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 380,
+          "y": 1000,
+          "at": 0.4,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Sapna hai, Tanya. Sach nahi.",
+          "say": "सपना है, तान्या। सच नहीं।",
+          "beat": "button",
+          "punch": true,
+          "gap": 0.4
+        },
+        {
+          "who": "Tanya",
+          "text": "Achha... chai garam karti hun.",
+          "say": "अच्छा... चाय गरम करती हूँ।",
+          "beat": "button"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SAPNE: 4/4 · KITTY: 6:17",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 17
+      },
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "cup",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Avika",
+          "x": 640,
+          "y": 1600,
+          "s": 2.05,
+          "pose": "laughs",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Myra",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "laughs",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Scoreboard",
+          "x": 130,
+          "y": 1520,
+          "s": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
