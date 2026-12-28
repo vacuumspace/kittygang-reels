@@ -1,0 +1,2040 @@
+{
+ "id": "KGI-069",
+ "n": 69,
+ "slug": "rewri-chopsticks-pencil-pick-up-lohri-kitty-party-game",
+ "game": "Rewri Chopsticks",
+ "tagline": "Lohri bola? Pencil aage do!",
+ "candidates": [
+  {
+   "game": "Rewri Chopsticks, pencils as chopsticks with a Lohri! handover (bank 2026-12-24)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 5,
+    "easy": 5,
+    "fresh": 5,
+    "fits": 4
+   },
+   "total": 23,
+   "note": "a team race against a 1 minute phone timer: two pencils pick one rewri at a time into a steel glass, and on \"Lohri!\" the pencils go to the next lady even mid-grab, so the rewri drops. We have never made a chopstick game, the drop is visible, the countdown keeps the 058 tension, and Lohri is 16 days out"
+  },
+  {
+   "game": "Lohri ki aahuti, toss popcorn into a kadhai (bank 2026-12-25)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 19,
+   "note": "visible tosses and a walk-round twist, but close to Shaadi Bangle Toss (018) and popcorn on the floor is messy"
+  },
+  {
+   "game": "Bhogi ki shakarkandi, pass and name what you throw out (bank 2026-12-23)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 2,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "a pass-and-out circle only 11 games after Baarah Baje Ka Lota (058); too near a copy right now"
+  },
+  {
+   "game": "Is saal kya kiya, wool web with a Rewind twist (bank 2026-12-03)",
+   "scores": {
+    "payoff": 3,
+    "laugh": 3,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "the web looks good, but the fun is repeating words, which is a sound payoff (LEARNINGS 2026-12-14)"
+  },
+  {
+   "game": "Saal ki potli, 12 calendar layers (bank 2026-12-13)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 3,
+    "easy": 4,
+    "fresh": 1,
+    "fits": 4
+   },
+   "total": 16,
+   "note": "a layered pass the parcel with a task per layer is Thand Ka Parcel (017) again; dropped"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "k": "person",
+   "x": 140,
+   "y": 230,
+   "s": 0.9,
+   "color": "pink"
+  },
+  {
+   "k": "person",
+   "x": 320,
+   "y": 230,
+   "s": 0.9,
+   "color": "yel"
+  },
+  {
+   "k": "person",
+   "x": 760,
+   "y": 230,
+   "s": 0.9,
+   "color": "green"
+  },
+  {
+   "k": "person",
+   "x": 940,
+   "y": 230,
+   "s": 0.9,
+   "color": "blue"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(540 310) scale(0.8)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(540 190) rotate(20) scale(0.7)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(118 0) rotate(0) scale(0.9)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+  },
+  {
+   "k": "text",
+   "x": 540,
+   "y": 70,
+   "text": "LOHRI! Pencil aage do!",
+   "size": 58,
+   "color": "white"
+  }
+ ],
+ "need": {
+  "kicker": "Kya chahiye",
+  "title": "Bas yeh 4 cheezein",
+  "body": "Rewri ki jagah moongphali ya gajak bhi chalegi.",
+  "items": [
+   {
+    "label": "Rewri ki thaali",
+    "sub": "har team ki ek",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 120) scale(1.05)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(44 14) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+     }
+    ]
+   },
+   {
+    "label": "Do pencil",
+    "sub": "har team ke liye",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 110) rotate(-12) scale(1.05)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+     }
+    ]
+   },
+   {
+    "label": "Steel ka glass",
+    "sub": "khaali, har team ka",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 115) scale(1.25)\"><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Phone ka timer",
+    "sub": "1 minute",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "timer",
+      "x": 150,
+      "y": 110,
+      "s": 1.2,
+      "text": "1:00"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Team banao, thaali beech mein",
+   "body": "Chaar chaar ki team. Har team ke aage thaali aur khaali glass.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 110,
+     "y": 470,
+     "s": 0.95,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 300,
+     "y": 470,
+     "s": 0.95,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 660,
+     "y": 470,
+     "s": 0.95,
+     "color": "green"
+    },
+    {
+     "k": "person",
+     "x": 850,
+     "y": 470,
+     "s": 0.95,
+     "color": "blue"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(205 600) scale(0.75)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(330 585) scale(0.55)\"><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(755 600) scale(0.75)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(880 585) scale(0.55)\"><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 205,
+     "y": 300,
+     "text": "Team 1",
+     "size": 44,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 755,
+     "y": 300,
+     "text": "Team 2",
+     "size": 44,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "title": "Pencil se ek ek rewri",
+   "body": "Timer on. Do pencil se rewri uthao, glass mein daalo.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(240 560) scale(1.1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(360 300) rotate(18) scale(1.1)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(118 0) rotate(0) scale(0.9)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(760 520) scale(1.3)\"><g transform=\"translate(-20 -66) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(16 -70) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 500,
+     "y1": 250,
+     "x2": 700,
+     "y2": 330,
+     "color": "pink",
+     "w": 10
+    },
+    {
+     "k": "timer",
+     "x": 820,
+     "y": 150,
+     "s": 1,
+     "text": "0:45"
+    },
+    {
+     "k": "text",
+     "x": 300,
+     "y": 120,
+     "text": "Ek baar mein ek",
+     "size": 52,
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "title": "Lohri bola? Pencil aage do!",
+   "body": "Host \"Lohri!\" bole, pencil turant agli lady ko. Beech mein bhi.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 200,
+     "y": 500,
+     "s": 1.25,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 760,
+     "y": 500,
+     "s": 1.25,
+     "color": "yel"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(480 330) rotate(0) scale(0.8)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 330,
+     "y1": 250,
+     "x2": 630,
+     "y2": 250,
+     "color": "pink",
+     "w": 10
+    },
+    {
+     "k": "text",
+     "x": 480,
+     "y": 130,
+     "text": "LOHRI!",
+     "size": 96,
+     "color": "pink"
+    }
+   ]
+  },
+  {
+   "title": "Giri toh wapas thaali mein",
+   "body": "Rewri giri toh thaali mein wapas. Haath lagana mana.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(330 200) rotate(10) scale(1)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(470 360) rotate(15) scale(1.4)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 470,
+     "y1": 400,
+     "x2": 470,
+     "y2": 520,
+     "color": "pink",
+     "w": 10
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(470 600) scale(1.1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+    },
+    {
+     "k": "hand",
+     "x": 790,
+     "y": 330,
+     "rot": 0,
+     "s": 1.2
+    },
+    {
+     "k": "cross",
+     "x": 790,
+     "y": 330,
+     "s": 1.3
+    },
+    {
+     "k": "text",
+     "x": 790,
+     "y": 500,
+     "text": "Haath nahi!",
+     "size": 48,
+     "color": "ink"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Sabse bhara glass jeeta",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Haath se rewri uthayi?",
+     "Woh point nahi gina."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Lohri pe pencil nahi di?",
+     "Ek rewri wapas thaali."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Rewri neeche giri?",
+     "Wapas thaali mein."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Zero pe sabse bhara glass?",
+     "Team jeeti, rewri unki!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Ulte haath se pencil pakdo,",
+    "seedha haath peeche."
+   ],
+   [
+    "Thaali mein moongphali bhi daalo,",
+    "moongphali ke do point."
+   ],
+   [
+    "Glass ko ek kadam door rakho,",
+    "chalte chalte daalo."
+   ]
+  ],
+  "tip": "Gol pencil se rewri fisalti hai, chhe kone wali pencil lo."
+ },
+ "comment_hint": "kitni rewri?",
+ "caption": "Do pencil, ek rewri, aur beech mein host chillaayi \"Lohri!\" Pencil aage, rewri neeche! Lohri ki kitty ka naya game. Aap ek minute mein kitni rewri utha paogi? Bas ek number likho!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#lohrikitty",
+  "#rewrichopsticks"
+ ],
+ "web": {
+  "title": "Rewri Chopsticks: Lohri Kitty Party Game Rules and Fun Twists",
+  "description": "Rewri Chopsticks is a Lohri kitty party game: pick up rewri with two pencils against a 1 minute timer. Rules, the Lohri twist, tips and FAQ.",
+  "intro": "Rewri Chopsticks is a team kitty party game where the ladies use two pencils like chopsticks to pick up rewri, one piece at a time, and drop them into a steel glass before a 1 minute phone timer runs out. The team with the fullest glass at zero wins and keeps the rewri. The twist: whenever the host shouts \"Lohri!\", the lady holding the pencils must hand them to the next lady on her team at once, even in the middle of a pick, so the rewri usually falls back. It needs only things every home has, and it is made for a Lohri or Makar Sankranti kitty in January.",
+  "players": "8 to 20",
+  "time": "10 to 15 minutes",
+  "materials": [
+   "One steel thaali of rewri per team (moongphali or small gajak pieces also work)",
+   "Two pencils per team, to use as chopsticks",
+   "One empty steel glass per team",
+   "A phone with a 1 minute timer",
+   "One host who runs the timer and shouts \"Lohri!\""
+  ],
+  "steps": [
+   "Make teams of 4 or 5 ladies. Put one thaali of rewri and one empty steel glass in front of each team, on a table or on the floor.",
+   "Give the first lady of each team two pencils. The host starts the 1 minute timer on her phone.",
+   "The lady holds the two pencils like chopsticks, picks up one rewri at a time and drops it into her team's glass.",
+   "Twist: whenever the host shouts \"Lohri!\", every lady holding pencils must hand them to the next lady on her team straight away, even if a rewri is in the air.",
+   "If a rewri falls on the table or the floor, it goes back into the thaali. Nobody may pick it up with her hands.",
+   "When the timer hits zero, every team counts the rewri in its glass. The fullest glass wins, and that team shares its rewri."
+  ],
+  "rules": [
+   "Only the two pencils may touch the rewri. A piece moved by hand does not count.",
+   "One rewri at a time; scooping two or three together is not allowed.",
+   "On \"Lohri!\" the pencils must change hands at once. A lady who keeps going sends one rewri from her glass back to the thaali.",
+   "Dropped rewri go back to the thaali.",
+   "The team with the most rewri in its glass at zero wins."
+  ],
+  "variations": [
+   "Ulta haath: everyone holds the pencils in her weaker hand and keeps the other hand behind her back.",
+   "Moongphali bonus: mix peanuts into the thaali; a peanut is harder to hold and counts 2 points.",
+   "Door ka glass: put the glass one step away so each lady has to walk with the rewri balanced on the pencils.",
+   "Solo final: the best lady from each team plays a 30 second final for the prize."
+  ],
+  "tips": [
+   "Hexagonal pencils grip better than round ones; sharpened tips are not needed and are safer blunt.",
+   "Shout \"Lohri!\" often in the last 15 seconds; that is where the drops and the laughs happen.",
+   "Use a steel glass and thaali so nothing breaks if it is knocked over.",
+   "Nothing is wasted: the rewri that fall go back to the thaali and everyone eats them after the game.",
+   "Play the timer sound on a speaker so every team hears zero at the same moment."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Rewri Chopsticks?",
+    "a": "It works for 8 to 20 ladies in teams of 4 or 5, plus one host. With 20 ladies, play 4 teams at once, each with its own thaali and glass."
+   },
+   {
+    "q": "What do you need to play Rewri Chopsticks?",
+    "a": "Per team: a thaali of rewri, two pencils and an empty steel glass. You also need one phone with a 1 minute timer."
+   },
+   {
+    "q": "Is Rewri Chopsticks a good Lohri kitty party game?",
+    "a": "Yes. Rewri is the classic Lohri sweet and the \"Lohri!\" shout is the twist, so it suits a Lohri or Makar Sankranti kitty in January. It also works any time of year with peanuts or toffees."
+   },
+   {
+    "q": "Can older ladies play Rewri Chopsticks?",
+    "a": "Yes. Everyone can sit, nobody runs, and the only skill is holding two pencils steady, which makes it fair for every age."
+   },
+   {
+    "q": "How long does Rewri Chopsticks take?",
+    "a": "Each round is 1 minute. Three rounds with counting and a final take about 10 to 15 minutes."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Rewri Chopsticks",
+  "gameSay": "रेवड़ी चॉपस्टिक्स",
+  "logline": "Tanya explains Rewri Chopsticks step by step while the gang plays it: teams, a thaali of rewri, two pencils as chopsticks against a 1 minute timer, \"Lohri!\" sends the pencils to the next lady mid-grab, and dropped rewri go back to the thaali.",
+  "experiment": {
+   "hook": "question hook about a picture the viewer can see (like 043, 052, 058, 067): \"Kal kitty mein sab pencil se rewri kyun utha rahi thi?\"",
+   "variable": "game type: the first fine-hand skill race (pencils as chopsticks), with a handover snatch mid-grab and a visible drop as the action-shot fail, keeping the on-screen countdown that made 058 our best reel, plus a Lohri tie-in 16 days out; Tanya explains with Avika",
+   "hypothesis": "a tiny rewri wobbling between two pencils is a moment the viewer waits on (will it fall?), like the water dome in 064 and the zero in 058, so skip % drops under 55% and shares rise with the Lohri tie-in, and \"kitni rewri?\" pulls one-number comments"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Avika",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Tanya",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Avika",
+      "text": "Kal kitty mein sab pencil se rewri kyun utha rahi thi?",
+      "say": "कल किटी में सब पेंसिल से रेवड़ी क्यों उठा रही थी?"
+     },
+     {
+      "who": "Tanya",
+      "text": "Rewri Chopsticks khel rahe the! Main step by step batati hun.",
+      "say": "रेवड़ी चॉपस्टिक्स खेल रहे थे! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Rewri, pencil, glass, timer"
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1180,
+       260,
+       170
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.6
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       660,
+       1200,
+       220,
+       150
+      ],
+      "at": 1
+     },
+     {
+      "need": 2,
+      "box": [
+       420,
+       1420,
+       150,
+       190
+      ],
+      "at": 1.6
+     },
+     {
+      "need": 3,
+      "box": [
+       660,
+       1420,
+       190,
+       190
+      ],
+      "at": 2.2
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.25,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.85,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.45,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.6,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Rewri ki thaali, do pencil, ek glass aur timer.",
+      "say": "रेवड़ी की थाली, दो पेंसिल, एक ग्लास और टाइमर।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Team banao, thaali beech mein"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 140,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(150 70) scale(1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(44 14) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1470,
+       240,
+       112
+      ],
+      "at": 1.1
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 120,
+        "y": 200,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(60 120) scale(1)\"><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       650,
+       1400,
+       90,
+       150
+      ],
+      "at": 1.5
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Megha",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.3,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.7,
+      "name": "pop",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Chaar chaar ki team, aage thaali aur khaali glass.",
+      "say": "चार चार की टीम, आगे थाली और ख़ाली ग्लास।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Pencil se ek ek rewri"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 140,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(150 70) scale(1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(44 14) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1470,
+       240,
+       112
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 120,
+        "y": 200,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(60 120) scale(1)\"><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       650,
+       1400,
+       90,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 280,
+        "y": 80,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(140 40) rotate(-10) scale(1)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       420,
+       1360,
+       140,
+       40
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0.5
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.8,
+       "pose": "talkR",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "poseAt": {
+       "at": 0.3,
+       "pose": "wave",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     }
+    ],
+    "pops": [
+     {
+      "text": "1:00",
+      "x": 540,
+      "y": 1000,
+      "at": 1,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "whoosh",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Timer chalu, pencil se ek ek rewri glass mein daalo.",
+      "say": "टाइमर चालू, पेंसिल से एक एक रेवड़ी ग्लास में डालो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 140,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(150 70) scale(1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(44 14) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1470,
+       240,
+       112
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 120,
+        "y": 200,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(60 120) scale(1)\"><g transform=\"translate(-20 -66) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       650,
+       1400,
+       90,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 280,
+        "y": 80,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(140 40) rotate(-10) scale(1)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       320,
+       1215,
+       120,
+       40
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 60,
+        "y": 30,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(30 15) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g>"
+       }
+      ],
+      "box": [
+       665,
+       1335,
+       60,
+       30
+      ],
+      "at": 1.2,
+      "ring": {
+       "at": 1.5
+      }
+     }
+    ],
+    "focus": {
+     "x": 540,
+     "y": 1350,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": [
+       {
+        "at": 0.2,
+        "pose": "talkR",
+        "mouth": "o"
+       },
+       {
+        "at": 1.6,
+        "pose": "clapR",
+        "mouth": "laugh",
+        "eyes": "laugh"
+       }
+      ]
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "wave",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.5,
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "pops": [
+     {
+      "text": "0:12",
+      "x": 540,
+      "y": 980,
+      "at": 0.2,
+      "color": "pink"
+     },
+     {
+      "text": "0:11",
+      "x": 540,
+      "y": 980,
+      "at": 0.8,
+      "color": "pink"
+     },
+     {
+      "text": "+1",
+      "x": 700,
+      "y": 1250,
+      "at": 1.5,
+      "color": "green"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.2,
+      "name": "whoosh",
+      "vol": 0.4
+     },
+     {
+      "at": 1.5,
+      "name": "chimes",
+      "vol": 0.45
+     },
+     {
+      "at": 1.8,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Lohri bola? Pencil aage do!"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 140,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(150 70) scale(1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(44 14) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1470,
+       240,
+       112
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 120,
+        "y": 200,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(60 120) scale(1)\"><g transform=\"translate(-20 -66) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       650,
+       1400,
+       90,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 280,
+        "y": 80,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(140 40) rotate(-10) scale(1)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       320,
+       1215,
+       120,
+       40
+      ],
+      "grab": {
+       "who": "Ishita",
+       "at": 0,
+       "dur": 0.01
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.6,
+       "pose": "cheer",
+       "mouth": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "wave",
+      "mouth": "o"
+     },
+     {
+      "name": "Megha",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "o"
+     }
+    ],
+    "pops": [
+     {
+      "text": "LOHRI!",
+      "x": 540,
+      "y": 1000,
+      "at": 0.8,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.8,
+      "name": "chimes",
+      "vol": 0.45
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Host Lohri bole, toh pencil turant agli lady ko do.",
+      "say": "होस्ट लोहड़ी बोले, तो पेंसिल तुरंत अगली लेडी को दो।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 140,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(150 70) scale(1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(44 14) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1470,
+       240,
+       112
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 120,
+        "y": 200,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(60 120) scale(1)\"><g transform=\"translate(-20 -66) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       650,
+       1400,
+       90,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 280,
+        "y": 80,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(140 40) rotate(-10) scale(1)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       320,
+       1215,
+       120,
+       40
+      ],
+      "grab": {
+       "who": "Megha",
+       "at": 0.7,
+       "dur": 0.4
+      }
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 60,
+        "y": 30,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(30 15) rotate(0) scale(1)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g>"
+       }
+      ],
+      "box": [
+       430,
+       1440,
+       60,
+       30
+      ],
+      "at": 1,
+      "ring": {
+       "at": 1.3
+      }
+     }
+    ],
+    "focus": {
+     "x": 560,
+     "y": 1330,
+     "z": 1.2,
+     "at": 0.2
+    },
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": [
+       {
+        "at": 0.2,
+        "pose": "cheer",
+        "mouth": "laugh"
+       },
+       {
+        "at": 1.6,
+        "pose": "laughs",
+        "mouth": "laugh",
+        "eyes": "laugh"
+       }
+      ]
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "wave",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     },
+     {
+      "name": "Megha",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": [
+       {
+        "at": 0.6,
+        "pose": "wave",
+        "mouth": "o"
+       },
+       {
+        "at": 1.4,
+        "mouth": "smirk"
+       }
+      ]
+     }
+    ],
+    "pops": [
+     {
+      "text": "LOHRI!",
+      "x": 540,
+      "y": 980,
+      "at": 0.2,
+      "color": "pink"
+     },
+     {
+      "text": "GIR GAYI!",
+      "x": 540,
+      "y": 1100,
+      "at": 1.3,
+      "color": "red"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 330,
+      "y": 1100,
+      "at": 1.3
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.2,
+      "name": "chimes",
+      "vol": 0.45
+     },
+     {
+      "at": 0.7,
+      "name": "whoosh",
+      "vol": 0.45
+     },
+     {
+      "at": 1.1,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 1.4,
+      "name": "waah",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 4",
+     "text": "Giri toh wapas thaali mein"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 140,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(150 70) scale(1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(44 14) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1470,
+       240,
+       112
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 120,
+        "y": 200,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(60 120) scale(1)\"><g transform=\"translate(-20 -66) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       650,
+       1400,
+       90,
+       150
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 280,
+        "y": 80,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(140 40) rotate(-10) scale(1)\"><g transform=\"translate(0 -14) rotate(-6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g><g transform=\"translate(0 14) rotate(6)\"><rect x=\"-118\" y=\"-8\" width=\"196\" height=\"16\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><polygon points=\"78,-8 110,0 78,8\" fill=\"#F1D7B0\" stroke=\"#2B1B2E\" stroke-width=\"4\" stroke-linejoin=\"round\"/><polygon points=\"100,-3 110,0 100,3\" fill=\"#2B1B2E\"/><rect x=\"-132\" y=\"-8\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#E85D8A\" stroke=\"#2B1B2E\" stroke-width=\"4\"/></g></g>"
+       }
+      ],
+      "box": [
+       830,
+       1255,
+       120,
+       40
+      ],
+      "grab": {
+       "who": "Megha",
+       "at": 0,
+       "dur": 0.01
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 0.8,
+       "pose": "talkR",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "flat",
+      "eyes": "half"
+     },
+     {
+      "name": "Megha",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "wave",
+      "mouth": "smirk"
+     }
+    ],
+    "hold": 0.3,
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Rewri giri toh wapas thaali mein, haath lagana mana.",
+      "say": "रेवड़ी गिरी तो वापस थाली में, हाथ लगाना मना।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Sabse bhara glass jeeta"
+    },
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 300,
+        "y": 140,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(150 70) scale(1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"130\" ry=\"50\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"2\" rx=\"118\" ry=\"42\" fill=\"#DDE1E7\" stroke=\"#9AA0A8\" stroke-width=\"4\"/><g transform=\"translate(-60 -8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-20 -16) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(22 -10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(62 -4) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-40 10) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(4 8) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(44 14) rotate(0) scale(0.85)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g></g>"
+       }
+      ],
+      "box": [
+       390,
+       1470,
+       240,
+       112
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 120,
+        "y": 200,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(60 120) scale(1)\"><g transform=\"translate(-20 -66) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(16 -70) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-2 -84) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(-24 -96) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(18 -100) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><g transform=\"translate(0 -116) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"4\" rx=\"26\" ry=\"12\" fill=\"#C98F3E\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"9\" fill=\"#E9B866\"/><circle cx=\"-10\" cy=\"-1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"2\" cy=\"-3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"12\" cy=\"1\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"-3\" cy=\"3\" r=\"2.2\" fill=\"#FFF6E0\"/><circle cx=\"8\" cy=\"-5\" r=\"2\" fill=\"#FFF6E0\"/></g><path d=\"M-46 -70 L46 -70 L36 70 L-36 70 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"5\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"46\" ry=\"11\" fill=\"#9AA0A8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><path d=\"M-26 -44 L-20 50\" stroke=\"#F4F1EA\" stroke-width=\"8\" stroke-linecap=\"round\"/></g>"
+       }
+      ],
+      "box": [
+       650,
+       1400,
+       90,
+       150
+      ],
+      "grab": {
+       "who": "Megha",
+       "at": 1.8,
+       "dur": 0.4,
+       "pose": "cheer"
+      }
+     }
+    ],
+    "chars": [
+     {
+      "name": "Tanya",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half",
+      "poseAt": {
+       "at": 1.7,
+       "pose": "clapR",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Ishita",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     },
+     {
+      "name": "Megha",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.7,
+       "pose": "cheer",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "3!",
+      "x": 540,
+      "y": 980,
+      "at": 0.2,
+      "color": "pink"
+     },
+     {
+      "text": "2!",
+      "x": 540,
+      "y": 980,
+      "at": 0.65,
+      "color": "pink"
+     },
+     {
+      "text": "1!",
+      "x": 540,
+      "y": 980,
+      "at": 1.1,
+      "color": "pink"
+     },
+     {
+      "text": "ZERO!",
+      "x": 540,
+      "y": 980,
+      "at": 1.55,
+      "color": "pink"
+     }
+    ],
+    "chip": "TEAM MEGHA: 14 REWRI",
+    "chipY": 640,
+    "confetti": 0.3,
+    "sfx": [
+     {
+      "at": 1.55,
+      "name": "chimes",
+      "vol": 0.45
+     },
+     {
+      "at": 2,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Tanya",
+      "text": "Zero pe jiska glass sabse bhara, woh team jeeti.",
+      "say": "ज़ीरो पे जिसका ग्लास सबसे भरा, वो टीम जीती।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Avika",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Tanya",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Avika",
+      "text": "Mast hai! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "मस्त हे! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}

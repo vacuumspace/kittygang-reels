@@ -3,6 +3,21 @@
 Read this every run before picking a game. Update it every Monday (IST) from `autopilot/tracker.json` -> `carousels`
 (stats: views, reach, saves, shares, comments, skip %, watched %) and `autopilot/data/trends.json`. Newest first, under 60 lines.
 
+## 2026-12-28 (Monday review, game reels KGI-056..065, stats as of 27 Dec; 066-068 have no stats yet)
+- New best reel by far: Baarah Baje Ka Lota (058): 2623 views, 26 shares, 10 saves, skip 50%, watched 28%.
+  A live countdown on screen (12... 3, 2, 1, ZERO!) + a childhood pass game + New Year: people stay to see who is caught.
+- Labalab Glass (064): only 440 views but 10 shares + 5 saves, score 12.4. A slow visible build (will it spill?)
+  gets sent on. Tension you can watch (a timer, a water dome) beats every other hook we tried.
+- Barf Ke Gole (057) 1308 views, watched 21%, and 2 comments: props flying across the frame hold the middle.
+- Housie is slipping: Kaate (065) 221 views, skip 70.7%, our worst; Pahade (062) 410 views, skip 65%; Bandhan (056)
+  skip 65%. Muffler (059) did reach 1551 views. Keep every 3rd, but the Housie needs a visible build or countdown.
+- Flops: Barah Angoor (063, 438 views, 1 save), Penguin Chaal (061, 548 views): a trend prop or slow walking with no tension.
+- Comments still ~0 on every reel, whatever the one-number ask. Keep it short; stop expecting comments to move.
+- Do more: an on-screen countdown in action shots, a moment the viewer waits on (fall, spill, zero), Lohri/Sankranti
+  tie-ins for the next 2 weeks, team games with a snatch or handover.
+- Do less: Housies whose only twist is the marker, trend imports (12 grapes), slow body races.
+- Watch next: 066-068 once stats land; 069 (Rewri Chopsticks) tests a fine-hand skill race + countdown + Lohri.
+
 ## 2026-12-21 (Monday review, game reels KGI-049..055, stats as of 17 Dec; 056-061 have no stats yet)
 - New best reel: Chupke Chupke Bindi (052): 1278 views, 12 saves, 8 shares, score 6.4. A secret mission running
   through the whole kitty, with a visible result (bindis on backs), beats every Housie on saves.
@@ -43,15 +58,3 @@ Read this every run before picking a game. Update it every Monday (IST) from `au
   shown in an action shot; nostalgia and seasonal tie-ins (sardi, school days, New Year); story questions in the caption.
 - Do less: guessing games with a hidden payoff, acting games, cast-only experiments, "tag your partner" captions (0 tags).
 - Watch next: 046 (beard transformation), 047 (silent room blurt), 048 (ice-bag scream, winter razai) on watched %.
-
-## 2026-11-30 (Monday review, KGI-026..040, stats as of 29 Nov)
-- Winner by far: Jodi Pehchano (KGI-035, carousel): 983 views, 11 saves, 9 shares, score 12.5. Pairs + acting +
-  "tag your partner" works. Katori Housie (10.1) still second. Varmala Ki Unchai got 486 views but few saves.
-- First game reels: Vrat Mein Chalega? (036) 430 views, Shaadi Hai Housie (038) 417 views. Reach is 2-3x a carousel
-  (364-387), but skip is 65% and watched is only 14-18% (8-11 s of ~55 s). Zero comments on both.
-- So the hook is the problem, not the game: the "kuch naya batao" opening after the series card does not stop the scroll.
-- Flops: Katori Minar (0), Matar Chhilo (1.1), Peela Dhoondo (2.1): solo races with no social moment.
-- Do more: open the reel on a strange, visible result as a question (test from KGI-041); pair/partner games;
-  a moment where the one who is winning gets punished; a question in the caption people can answer with a name.
-- Do less: ticket-pass Housie repeats (038 scored 0.5), solo speed races, generic "naya game batao" opening lines.
-- Watch next: 039 (deadpan face-off) and 040 (pairs race) once posted; 041 tests the question hook on skip %.
