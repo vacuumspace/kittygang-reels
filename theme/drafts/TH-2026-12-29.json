@@ -1,0 +1,143 @@
+{
+ "title": "Shaadi ke khane ka Top 4!",
+ "format": "Kitty Gang top-4 ranking on the Shaadi Ka Khana game: Tanya ranks the four shaadi stalls from #4 to #1 (the theme's own prize groups), a RANK chip ticks down every cut, each friend fights for her favourite with a line only she would say, two game cuts mark the groups, and when Tanya finally crowns Gulab Jamun at #1, Aditi names her own #1: ghar aake khichdi",
+ "experiment": {
+  "format": "top-4-ranking",
+  "hook": "Tanya holding up her phone like a list on the Shaadi Ka Khana home art, drumroll (tabla) plus heartbeat at 0 s, chip 'SHAADI KHANA TOP 4 · #1: ?' pinned from the first frame, she says 'Shaadi ke khane ka Top 4!' and Ruhi answers 'Number 1 sabko pata hai.'",
+  "variable": "a ranked list the viewer has an opinion on (four shaadi stalls, #4 down to #1, with the #1 held to the end), so every cut is a reveal the viewer agrees or argues with, instead of a counter that climbs on one person (stages-of, door-arrivals), a frozen counter (standoff), a sound gag (interrupted) or a step tutorial (diy-tutorial)",
+  "hypothesis": "the KG countdown KG-12-26-a (#3, #2, #1 with a surprise winner) got 37.6% skip, 38% watched and 3 shares, the most of any reel that week; a ranking where every viewer already has her own #1 should hold the middle the same way: skip under 45% (best theme hook 45.2) and watched % above 30 (best theme 26) at about 23 s, with at least 2 comments or 1 share from 'aapka number 1 kya hai? comment karo'"
+ },
+ "idea": "Tanya ranks shaadi food: Paneer Tikka #4 (Megha protests, she has had six), Chaat #3 (Shruti: free hai toh number 1), Gol Gappe #2 (Tina: Dubai mein gold wale), Gulab Jamun #1 to a drumroll; Aditi's real #1 is ghar aake khichdi.",
+ "beats": "hook: Top 4, number 1 sabko pata hai / #4 Paneer Tikka: Megha, protein ko chautha?, tum chhe kha chuki ho / #3 Chaat: Shruti, free hai toh number 1 / game: Gol Gappe 1 baaki / #2 Gol Gappe: Tina, Dubai mein gold wale, yahan paani wale / #1 drumroll, ball spins / #1 Gulab Jamun, group complete, burst / button: Aditi, mera number 1? ghar aake khichdi",
+ "logline": "At the Shaadi Ka Khana Housie kitty, Tanya ranks the four shaadi stalls from #4 to #1, every friend fights for her favourite, and Aditi's real number 1 is khichdi at home after the shaadi.",
+ "game": "every rank reveal gets an instant protest from the friend who loves that dish, in her own way, and the RANK chip ticks closer to #1",
+ "mute": [
+  "Tanya with a list, chip says Shaadi Khana Top 4, number 1 unknown",
+  "chip says #4 Paneer Tikka, Megha protests, Tanya says she ate six",
+  "chip says #3 Chaat, Shruti says free food should be number 1",
+  "the Shaadi Ka Khana game calls a number, chip says Gol Gappe 1 left",
+  "chip says #2 Gol Gappe, Tina brags about Dubai gold ones",
+  "ball spins with a drumroll, chip says #1 coming",
+  "the ticket marks, chip says #1 Gulab Jamun, reactions fly",
+  "Aditi with chai says her number 1 is khichdi at home"
+ ],
+ "caption": "Shaadi ke khane ka asli number 1 kya hai? Comment karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#shaadikakhana", "#weddingfood", "#gulabjamun", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "SHAADI KHANA TOP 4 · #1: ?",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+    { "name": "Ruhi", "x": 760, "y": 1780, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "tabla", "vol": 0.6 },
+    { "at": 0.1, "name": "heartbeat", "vol": 0.7 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Shaadi ke khane ka Top 4!", "say": "शादी के खाने का टॉप फ़ोर!", "beat": "hook", "gap": 0.05 },
+    { "who": "Ruhi", "text": "Number 1 sabko pata hai.", "say": "नंबर वन सबको पता है।", "beat": "setup" }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "#4: PANEER TIKKA",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+    { "name": "Megha", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "bottle", "turn": -0.5, "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "stickers": [ { "kind": "exclaim", "x": 840, "y": 900, "at": 0.8, "s": 1 } ],
+   "sfx": [ { "at": 0.0, "name": "ding", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Number 4: Paneer Tikka.", "say": "नंबर फ़ोर: पनीर टिक्का।", "beat": "escalation" },
+    { "who": "Megha", "text": "Protein chautha? Shame!", "say": "प्रोटीन चौथा? शेम!", "beat": "escalation", "gap": 0.25 },
+    { "who": "Tanya", "text": "Tum chhe kha chuki ho.", "say": "तुम छह खा चुकी हो।", "beat": "escalation", "punch": true }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "#3: CHAAT",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+    { "name": "Shruti", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+   ],
+   "sfx": [ { "at": 0.0, "name": "ding", "vol": 0.5 }, { "at": 1.4, "name": "calc", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Number 3: Chaat.", "say": "नंबर थ्री: चाट।", "beat": "escalation" },
+    { "who": "Shruti", "text": "Free hai. Toh number 1.", "say": "फ़्री है। तो नंबर वन।", "beat": "escalation", "gap": 0.3, "punch": true }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 27,
+   "marked": 9,
+   "dab": true,
+   "dur": 1.8,
+   "chip": "GOL GAPPE: 1 BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.4 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "#2: GOL GAPPE",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+    { "name": "Tina", "x": 760, "y": 1780, "s": 2.0, "pose": "hips", "turn": -0.5, "eyes": "open", "mouth": "smirk" }
+   ],
+   "sfx": [ { "at": 0.0, "name": "ding", "vol": 0.5 }, { "at": 2.6, "name": "rimshot", "vol": 0.4 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Number 2: Gol Gappe.", "say": "नंबर टू: गोल गप्पे।", "beat": "escalation" },
+    { "who": "Tina", "text": "Dubai mein gold wale the.", "say": "दुबई में गोल्ड वाले थे।", "beat": "escalation", "gap": 0.2 },
+    { "who": "Tanya", "text": "Yahan paani wale hain.", "say": "यहाँ पानी वाले हैं।", "beat": "escalation", "punch": true }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "ball": "?",
+   "dur": 1.4,
+   "music": false,
+   "chip": "#1: ?",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "tabla", "vol": 0.7 }, { "at": 0.2, "name": "heartbeat", "vol": 0.8 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 52,
+   "marked": 12,
+   "dab": true,
+   "reacts": true,
+   "burst": 0.8,
+   "dur": 1.8,
+   "chip": "#1: GULAB JAMUN!",
+   "chipY": 600,
+   "sfx": [ { "at": 0.1, "name": "ding", "vol": 0.6 }, { "at": 0.9, "name": "waah", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.3,
+   "chip": "ADITI KA #1?",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+   ],
+   "sfx": [ { "at": 2.6, "name": "laughv", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Gulab Jamun, number 1!", "say": "गुलाब जामुन, नंबर वन!", "beat": "turn", "gap": 0.3 },
+    { "who": "Aditi", "text": "Mera number 1? Ghar aake khichdi.", "say": "मेरा नंबर वन? घर आके खिचड़ी।", "silenceBefore": true, "punch": true, "beat": "button" }
+   ]
+  }
+ ]
+}
