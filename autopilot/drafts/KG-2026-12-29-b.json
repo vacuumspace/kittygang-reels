@@ -1,0 +1,566 @@
+{
+  "id": "KG-2026-12-29-b",
+  "title": "Filter ne bataya: late Tanya!",
+  "format": "Living-room sitcom: the first kitty of 2027, Tanya runs a phone face-picker filter to name the latest member of 2027 who pays a year of late fines in advance, and it stops on her own face",
+  "idea": "Tanya makes a rule that the filter's pick for 'sabse late 2027' pays 12 months of late fine now; it flicks past Ruhi and Shruti, Tanya brags she is the host so it can't be her, and it lands on Tanya.",
+  "logline": "Tanya says a phone filter will decide who is the latest in 2027 and must pay the year's late fine now, and the filter picks Tanya.",
+  "game": "everyone begs the filter not to stop on them and Tanya answers 'rule is rule'",
+  "experiment": {
+    "type": "sitcom",
+    "hook": "Tanya holds her phone up at the gang: 'Sab idhar! Filter batayega, 2027 mein sabse late kaun.' with chip SABSE LATE 2027: ? in the first 2 s",
+    "variable": "the face-picker filter every viewer has seen this week used as the stake device, cut as real phone camera screens with the chip flipping to each name, and the rule-maker caught by her own rule",
+    "hypothesis": "rule-maker caught drove our best sitcom shares (Secret Santa 10, late fine 9); with a filter screen that changes every shot and 78 words at about 40 s, skip under 36%, watched above 40% and 5+ shares from 'Tag your Tanya'"
+  },
+  "mute": [
+    "Kitty party, Tanya holds up her phone at Ruhi and Shruti, chip SABSE LATE 2027: ?",
+    "Ruhi doubts it, Tanya points at the kitty pot, chip LATE FINE: Rs 100 x 12",
+    "phone camera screen, focus box on Ruhi, chip RUHI?, Ruhi panics",
+    "phone camera screen, focus box on Shruti, chip SHRUTI?, Shruti protests she comes first",
+    "Ruhi asks about Tanya, Tanya laughs that she is the host",
+    "music stops, flash, phone camera on Tanya, chip SABSE LATE 2027: TANYA",
+    "Ruhi smirks and repeats Tanya's rule back at her",
+    "Tanya wants a respin, Shruti taps her calculator: 1200",
+    "chip REGISTER: TANYA Rs 1200, Tanya flat-faced repeats her own rule, Ruhi laughing"
+  ],
+  "beats": "hook: Tanya's filter will name the latest of 2027 / setup: Rs 100 x 12 fine in advance / esc 1: Ruhi 'mere pe mat rukna', 'rule is rule' / esc 2: Shruti 'main toh sabse pehle aati hun' / esc 3 claim: Tanya 'main host hun, ghar pe hi hun' / turn: filter lands on Tanya, Ruhi 'Rule is rule, Tanya' / Tanya wants a respin, Shruti 'baarah sau' / button: Tanya repeats her own rule flat",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type sitcom: the last four gang reels were microdrama (12-27-b, 12-28-a), door-arrivals (12-28-b) and meme-format (12-29-a); door-arrivals is due again but sits in that window, and LEARNINGS asks for less news-bulletin and day-in-life, so sitcom with the rule-maker self-own (our sitcom share engine). Bank idea 2026-12-26 'Meri 2027 kitty filter' (score 8) used: it needs only the living room and the camera set, while the 9-scored ideas need terrace or kitchen sets and are Lohri/Sankranti two weeks out. Stake sharpened from 'sabse late' to a year of late fine paid now (Rs 100 x 12), a fine every group charges. Lead Tanya (last reel Myra). 3 characters, all talking, max 3 a shot. Game three times: Ruhi begs (ordinary), Shruti protests she is always first (ordinary), Tanya brags she is the host so she cannot be late (absurd claim before the reveal). Endings tried: (1) Tanya respins and it lands on her again, extra shot and words; (2) Avika walks in late as the real answer, adds a 4th character and blunts the self-own; (3) kept: Shruti bills her 1200 and Tanya repeats her own opener rule, flat, mirroring the hook. Silent see-it reveal on the phone screen, the silenceBefore line alone in its shot, 78 words, 9 shots, about 40 s. Kind humour: a playful fine, nobody mocked."
+  },
+  "cover": {
+    "shot": 5,
+    "at": 0.8,
+    "title": [
+      "Filter ne bataya:",
+      "Sabse late Tanya!"
+    ]
+  },
+  "caption": "Filter se sabka naam nikalwane chali thi... aur naam apna hi nikla! Aapke group mein 2027 mein sabse late kaun aayegi? Tag karo 😄",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#newyear2027",
+    "#latefine",
+    "#kittypartygames"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "banner": "PEHLI KITTY 2027",
+      "chip": "SABSE LATE 2027: ?",
+      "chipY": 600,
+      "camera": "push",
+      "clock": {
+        "h": 4,
+        "m": 10
+      },
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 260,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1760,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "prop": "phone"
+        },
+        {
+          "name": "Shruti",
+          "x": 830,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat",
+          "prop": "calc"
+        }
+      ],
+      "props": [
+        {
+          "name": "Samosa plate",
+          "x": 380,
+          "y": 1850,
+          "s": 1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 760,
+          "y": 1850,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "spark",
+          "x": 540,
+          "y": 820,
+          "at": 0.3,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Sab idhar! Filter batayega, 2027 mein sabse late kaun.",
+          "say": "सब इधर! फ़िल्टर बताएगा, दो हज़ार सत्ताईस में सबसे लेट कौन।",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "banner": "PEHLI KITTY 2027",
+      "chip": "LATE FINE: Rs 100 x 12",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1750,
+          "s": 2,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 560,
+          "y": 1850,
+          "s": 1.2
+        },
+        {
+          "name": "Cutting chai",
+          "x": 180,
+          "y": 1850,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Ab filter se faisla hoga?",
+          "say": "अब फ़िल्टर से फ़ैसला होगा?",
+          "beat": "setup",
+          "gap": 0.1
+        },
+        {
+          "who": "Tanya",
+          "text": "Haan! Jiska naam aaya, saal bhar ki fine abhi.",
+          "say": "हाँ! जिसका नाम आया, साल भर की फ़ाइन अभी।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "focus": [
+        540,
+        980
+      ],
+      "chip": "SABSE LATE 2027: RUHI?",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 540,
+          "y": 1560,
+          "s": 1.75,
+          "pose": "wave",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "tick",
+          "vol": 0.4
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 640,
+          "y": 860,
+          "at": 0.5,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Arre ruk! Mere pe mat rukna!",
+          "say": "अरे रुक! मेरे पे मत रुकना!",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Tanya",
+          "text": "Rule is rule.",
+          "say": "रूल इज़ रूल।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "focus": [
+        540,
+        980
+      ],
+      "chip": "SABSE LATE 2027: SHRUTI?",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 540,
+          "y": 1560,
+          "s": 1.75,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "o",
+          "prop": "calc"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "tick",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Main? Main toh sabse pehle aati hun!",
+          "say": "मैं? मैं तो सबसे पहले आती हूँ!",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Tanya",
+          "text": "Filter ko kya pata.",
+          "say": "फ़िल्टर को क्या पता।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "banner": "PEHLI KITTY 2027",
+      "chip": "SABSE LATE 2027: ?",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 290,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1750,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "prop": "phone"
+        }
+      ],
+      "props": [
+        {
+          "name": "Samosa plate",
+          "x": 560,
+          "y": 1850,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Aur tera naam aaya toh?",
+          "say": "और तेरा नाम आया तो?",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Tanya",
+          "text": "Mera? Main host hun, ghar pe hi hun!",
+          "say": "मेरा? मैं होस्ट हूँ, घर पे ही हूँ!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "focus": [
+        540,
+        980
+      ],
+      "flash": true,
+      "chip": "SABSE LATE 2027: TANYA",
+      "chipY": 600,
+      "music": false,
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1560,
+          "s": 1.75,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "o",
+          "prop": "phone"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "ding",
+          "vol": 0.5
+        },
+        {
+          "at": 0.4,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 700,
+          "y": 820,
+          "at": 0.4,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "banner": "PEHLI KITTY 2027",
+      "chip": "SABSE LATE 2027: TANYA",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1750,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "prop": "phone"
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Rule is rule, Tanya.",
+          "say": "रूल इज़ रूल, तान्या।",
+          "beat": "turn",
+          "punch": true,
+          "silenceBefore": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "banner": "PEHLI KITTY 2027",
+      "chip": "SABSE LATE 2027: TANYA",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1750,
+          "s": 2,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "prop": "phone"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "prop": "calc"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 1.6,
+          "name": "calc",
+          "vol": 0.35
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 330,
+          "y": 860,
+          "at": 0.2,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Yeh filter kharab hai! Ek baar aur.",
+          "say": "ये फ़िल्टर ख़राब है! एक बार और।",
+          "beat": "turn",
+          "gap": 0.1
+        },
+        {
+          "who": "Shruti",
+          "text": "Tune hi bola tha, final. Baarah sau.",
+          "say": "तूने ही बोला था, फ़ाइनल। बारह सौ।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "banner": "PEHLI KITTY 2027",
+      "chip": "REGISTER: TANYA Rs 1200",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 540,
+          "y": 1760,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "half",
+          "mouth": "flat",
+          "prop": "phone"
+        },
+        {
+          "name": "Ruhi",
+          "x": 880,
+          "y": 1740,
+          "s": 1.9,
+          "pose": "laughs",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 250,
+          "y": 1850,
+          "s": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "laughv",
+          "vol": 0.35
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Filter jo bolega... final.",
+          "say": "फ़िल्टर जो बोलेगा... फ़ाइनल।",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    }
+  ]
+}
