@@ -1,0 +1,171 @@
+{
+ "title": "Mobile bola? Whistle!",
+ "format": "Kitty Gang taboo word on the 90s Ki Yaadein game: Tanya makes it a 90s night where the word 'mobile' is banned, every friend slips her own way and Tanya blows a whistle, a MOBILE BOLA count climbs, Tanya wins Pager on the game and says it herself, and Aditi points out the Housie is on a mobile too",
+ "experiment": {
+  "format": "taboo-word",
+  "hook": "Tanya with a referee whistle on the 90s Ki Yaadein home art, record scratch plus heartbeat at 0 s, chip '90s NIGHT · MOBILE BOLA: 0' pinned from the first frame, she says 'Aaj sirf 90s! Mobile bolna mana.' and blows the whistle",
+  "variable": "a banned word with the same whistle sound every time someone says it, so the viewer listens for the word and hears the slip coming one beat before the whistle (a sound punchline the viewer can predict and play along with), instead of a ranked list (top-4-ranking), a door rule (door-arrivals), a step tutorial (diy-tutorial), a sound that cuts a song off (interrupted) or a frozen counter (standoff)",
+  "hypothesis": "a word game every viewer can play at home with her own group should hold the middle better than a story the viewer only watches: skip under 45% (best theme hook 45.2) and watched % above 30 (best theme 26) at about 22 s, with at least 3 comments from 'kitni baar whistle bajegi? comment karo'; if watched % stays near 16 like the other one-reveal-per-cut reels, the repeat sound gag alone does not fix the middle"
+ },
+ "idea": "Tanya bans the word mobile for 90s night: Ruhi read gossip on her mobile, Zoya wants her mobile for a selfie, Myra corrects herself to Pager too late; then Tanya wins Pager on the game and tells everyone to check it on their mobile, and Aditi says the Housie is on a mobile anyway.",
+ "beats": "hook: aaj sirf 90s, mobile bolna mana, whistle / esc 1: Ruhi, maine toh mobile pe padha, whistle, ek / esc 2: Zoya, mobile do na, selfie, whistle, do / esc 3: Myra, mobile nahi nahi Pager, whistle, teen, yeh rule kab bana / game: 90s Ki Yaadein starts, Pager 1 baaki, ball spins / win: Pager Tanya / turn: Tanya, sab mobile pe dekho, whistle, host / button: Aditi, Housie bhi toh mobile pe hai.",
+ "logline": "At the 90s Ki Yaadein Housie kitty, Tanya bans the word mobile and whistles at every friend who says it, then wins Pager and says it herself.",
+ "game": "every friend says the banned word her own way, the whistle blows and the MOBILE BOLA count climbs, until the host says it too",
+ "mute": [
+  "Tanya on the 90s home art with a whistle, chip says 90s night, mobile said 0 times",
+  "Ruhi starts gossip from her mobile, whistle, chip says 1",
+  "Zoya asks for her mobile for a selfie, whistle, chip says 2",
+  "Myra says mobile then Pager, whistle anyway, chip says 3, she asks when the rule was made",
+  "the 90s Ki Yaadein game starts, players join",
+  "the ticket marks, chip says Pager needs 1 more, ball spins",
+  "the last number marks, chip says Pager is Tanya's, 50 points, reactions fly",
+  "Tanya celebrates and says mobile herself, whistle, chip says 4: host",
+  "Aditi with chai says the Housie is on a mobile too"
+ ],
+ "caption": "Ek din 'mobile' bole bina reh ke dikhao! Aapke group mein kitni baar whistle bajegi? Comment karo. Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#90s", "#90skids", "#90snostalgia", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "90s NIGHT · MOBILE BOLA: 0",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "wave", "turn": 0.5, "eyes": "open", "mouth": "o" },
+    { "name": "Ruhi", "x": 760, "y": 1780, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "scratch", "vol": 0.5 },
+    { "at": 0.1, "name": "heartbeat", "vol": 0.7 },
+    { "at": 2.0, "name": "whistle", "vol": 0.6 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Aaj sirf 90s! Mobile bolna mana.", "say": "आज सिर्फ़ नाइंटीज़! मोबाइल बोलना मना।", "beat": "hook", "gap": 0.4 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MOBILE BOLA: 1",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+    { "name": "Ruhi", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+   ],
+   "sfx": [ { "at": 1.7, "name": "whistle", "vol": 0.6 } ],
+   "lines": [
+    { "who": "Ruhi", "text": "Maine toh mobile pe padha...", "say": "मैंने तो मोबाइल पे पढ़ा...", "beat": "escalation", "gap": 0.45 },
+    { "who": "Tanya", "text": "Ek!", "say": "एक!", "beat": "escalation" }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MOBILE BOLA: 2",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hips", "turn": 0.5, "eyes": "open", "mouth": "flat" },
+    { "name": "Zoya", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "sfx": [ { "at": 1.5, "name": "whistle", "vol": 0.6 } ],
+   "lines": [
+    { "who": "Zoya", "text": "Ek selfie! Mera mobile do na!", "beat": "escalation", "gap": 0.45 },
+    { "who": "Tanya", "text": "Do!", "say": "दो!", "beat": "escalation" },
+    { "who": "Zoya", "text": "Story pe daal rahi hoon.", "beat": "escalation" }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MOBILE BOLA: 3",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+    { "name": "Myra", "x": 760, "y": 1780, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+   ],
+   "stickers": [ { "kind": "sweat", "x": 860, "y": 1000, "at": 1.2, "s": 1 } ],
+   "sfx": [ { "at": 1.6, "name": "whistle", "vol": 0.6 } ],
+   "lines": [
+    { "who": "Myra", "text": "Mobile... nahi nahi, Pager!", "say": "मोबाइल... नहीं नहीं, पेजर!", "beat": "escalation", "gap": 0.4 },
+    { "who": "Tanya", "text": "Teen!", "say": "तीन!", "beat": "escalation" },
+    { "who": "Myra", "text": "Yeh rule kab bana?", "say": "यह रूल कब बना?", "beat": "escalation", "punch": true }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "players",
+   "joined": true,
+   "dur": 1.6,
+   "chip": "90s KI YAADEIN HOUSIE SHURU",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.4 }, { "at": 0.2, "name": "chimes", "vol": 0.35 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 19,
+   "marked": 9,
+   "dab": true,
+   "dur": 1.8,
+   "chip": "PAGER: 1 BAAKI",
+   "chipY": 600
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "ball": "?",
+   "dur": 1.3,
+   "music": false,
+   "chip": "PAGER: 1 BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.5 }, { "at": 0.2, "name": "heartbeat", "vol": 0.8 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 42,
+   "marked": 10,
+   "dab": true,
+   "reacts": true,
+   "burst": 0.8,
+   "dur": 1.8,
+   "chip": "PAGER: TANYA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [ { "at": 0.1, "name": "ding", "vol": 0.6 }, { "at": 0.9, "name": "waah", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "MOBILE BOLA: 4 · HOST",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Ruhi", "x": 230, "y": 1780, "s": 1.9, "pose": "hips", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+    { "name": "Tanya", "x": 540, "y": 1780, "s": 2.0, "pose": "laughs", "turn": 0, "eyes": "laugh", "mouth": "laugh" },
+    { "name": "Myra", "x": 850, "y": 1780, "s": 1.9, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "o" }
+   ],
+   "sfx": [ { "at": 1.9, "name": "whistle", "vol": 0.7 }, { "at": 2.1, "name": "scratch", "vol": 0.4 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Pager meri! Sab mobile pe dekho!", "say": "पेजर मेरी! सब मोबाइल पे देखो!", "beat": "turn", "gap": 0.45 },
+    { "who": "Myra", "text": "Chaar!", "say": "चार!", "beat": "turn", "punch": true }
+   ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.4,
+   "chip": "MOBILE BOLA: 4 · HOST",
+   "chipY": 1560,
+   "camera": "still",
+   "music": false,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.0, "pose": "relaxed", "turn": 0.5, "eyes": "open", "mouth": "o" },
+    { "name": "Aditi", "x": 770, "y": 1780, "s": 2.0, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+   ],
+   "stickers": [ { "kind": "sweat", "x": 420, "y": 1000, "at": 0.4, "s": 1 } ],
+   "sfx": [ { "at": 2.6, "name": "laughv", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Host ko chhoot hai!", "say": "होस्ट को छूट है!", "beat": "button", "gap": 0.3 },
+    { "who": "Aditi", "text": "Housie bhi toh mobile pe hai.", "say": "हाउज़ी भी तो मोबाइल पे है।", "silenceBefore": true, "punch": true, "beat": "button" }
+   ]
+  }
+ ]
+}
