@@ -36600,6 +36600,101 @@
       "yt_id": "FD3Js_TsGzc",
       "yt_url": "https://youtube.com/shorts/FD3Js_TsGzc",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-070",
+      "n": 70,
+      "created": "2026-12-29",
+      "game": "Akhbaar Ki Jhopdi",
+      "tagline": "Pankha chala, jhopdi bachao!",
+      "players": "8 to 20",
+      "time": "10 to 15 minutes",
+      "slug": "akhbaar-ki-jhopdi-newspaper-hut-fan-test-kitty-party-game",
+      "caption": "Das akhbaar, ek tape, andar baithi Myra, aur samne full speed pankha! Bihu aur Sankranti ki kitty ka naya game. Aapki jhopdi kitne second tikegi? Bas ek number likho!",
+      "status": "queued",
+      "slides": 9,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-070/s9.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/akhbaar-ki-jhopdi-newspaper-hut-fan-test-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/shaadikakhana/v2/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (like 043, 052, 058, 069): \"Kal kitty mein Myra akhbaar ki jhopdi mein kyun baithi thi?\"",
+        "variable": "game type: the first build-then-test game, where the team makes something and the room watches it face a fan, with the whole room counting 10 to 1 on screen (the 058 countdown) and a hut that blows away as the action-shot fail; Magh Bihu and Sankranti tie-in 17 days out; new pair (Ruhi explains, Zoya asks)",
+        "hypothesis": "a paper hut shaking in front of a fan while the count runs down is a moment the viewer waits on (will it fly?), like the water dome in 064 and the zero in 058, so skip % drops under 55% and shares rise, and \"kitne second?\" pulls one-number comments"
+      },
+      "hook": "",
+      "duration": 52.36,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 70: Akhbaar Ki Jhopdi!"
+        },
+        {
+          "shot": 2,
+          "who": "Zoya",
+          "line": "Kal kitty mein Myra akhbaar ki jhopdi mein kyun baithi thi?"
+        },
+        {
+          "shot": 2,
+          "who": "Ruhi",
+          "line": "Akhbaar Ki Jhopdi khel rahe the! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Ruhi",
+          "line": "Cello tape, akhbaar, ek pankha aur til ke ladoo."
+        },
+        {
+          "shot": 4,
+          "who": "Ruhi",
+          "line": "Chaar paanch ki team, har team ko das akhbaar aur tape."
+        },
+        {
+          "shot": 5,
+          "who": "Ruhi",
+          "line": "Teen minute mein tape se akhbaar ki jhopdi banao."
+        },
+        {
+          "shot": 7,
+          "who": "Ruhi",
+          "line": "Phir team ki ek lady andar baithegi, uska sir poora dhaka ho."
+        },
+        {
+          "shot": 8,
+          "who": "Ruhi",
+          "line": "Ab host pankha chalayegi, aur sab milke das se ek ginenge."
+        },
+        {
+          "shot": 10,
+          "who": "Ruhi",
+          "line": "Zero pe jiski jhopdi khadi rahe, woh team jeeti."
+        },
+        {
+          "shot": 11,
+          "who": "Zoya",
+          "line": "Mast hai! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-070-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-070-reel-r1-cover.jpg",
+      "queue_id": "739f9ad5-48ac-43ed-bdd2-4081897d64e1",
+      "scheduled_ist": "2027-01-01 17:23",
+      "yt_id": "-rstfei3yGM",
+      "yt_url": "https://youtube.com/shorts/-rstfei3yGM",
+      "yt_privacy": "private"
     }
   ],
   "research": [
