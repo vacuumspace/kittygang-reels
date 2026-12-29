@@ -1,0 +1,748 @@
+{
+  "id": "KG-2026-12-29-a",
+  "title": "Pasand nahi aayi, sab pehen aayi!",
+  "format": "Meme-format: the sale haul 'guess karo kitne ka' reel pattern, played by the gang, with a same-saree doorway reveal",
+  "idea": "Myra shows off her Rs 349 sale saree; everyone calls it dull, then each asks for the link 'for someone else', and at the next kitty all four turn up in it.",
+  "logline": "Myra's friends say they don't like her Rs 349 sale saree, ask for the link 'for mummy' and 'for bhabhi', then all arrive at the next kitty wearing it.",
+  "game": "everyone says she doesn't like it, then asks for the link with an excuse",
+  "experiment": {
+    "type": "meme-format",
+    "hook": "Myra in a phone camera frame holding up a saree on a hanger: 'Sale ka haul! Guess karo, kitne ka?', chip GUESS: Rs ? in the first 2 s",
+    "variable": "the haul-reel 'guess the price' pattern every viewer scrolls past in end-of-year sale season, with a doorway see-it reveal (the door shot is our most watched) and a tag-a-friend self-own on the friends who said 'pasand nahi aayi'",
+    "hypothesis": "the haul pattern plus a price chip that moves every shot keeps skip under 34% (meme-format six seven hit 4 shares), watched above 40% at about 36 s with 84 words and 11 shots, and the 'bas link bhej de' friend brings 5+ shares"
+  },
+  "mute": [
+    "phone camera frame, Myra holds up a saree from her sale shopping, chip GUESS: Rs ?",
+    "living room, Tanya guesses Rs 2000, Ruhi 1500, chip GUESS: Rs 2000",
+    "Shruti on her calculator says 800, Myra says lower, chip GUESS: Rs 800",
+    "chip ASLI: Rs 349, Myra jumps, Ruhi is shocked",
+    "chip PASAND: 0/3, Tanya and Ruhi say the colour is dull and they don't like it, Myra deflates",
+    "Myra says she'll wear it to the kitty alone, Shruti on her phone asks for the link, chip LINK MAANGA: 1",
+    "Ruhi and Tanya on their phones ask for the link for mummy and bhabhi, chip LINK MAANGA: 3",
+    "front door, chip AGLI KITTY, Myra twirls in the green saree: today only she will shine",
+    "music stops, Tanya steps in wearing the same green, chip SAME SAREE: 2, 'bhabhi didn't like it'",
+    "doorbell, Ruhi and Shruti in the doorway in the same green, chip SAME SAREE: 4/4",
+    "Myra alone, flat face, flips her opening line: 'Guess karo... kitni aayi?'"
+  ],
+  "beats": "hook: Myra's haul 'Guess karo, kitne ka?' / setup: guesses 2000, 1500, 800 / reveal: Rs 349 / esc x3: 'colour dull hai', Shruti 'link bhej de, aise hi', Ruhi 'mummy ke liye' and Tanya 'bhabhi ke liye' / turn: next kitty, Tanya in the same saree, then Ruhi and Shruti at the door / button: Myra flips the opener 'Guess karo... kitni aayi?'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 4,
+    "shareable": 5,
+    "total": 53,
+    "notes": "Type meme-format: the last four reels were door-arrivals (12-28-b), microdrama (12-28-a and 12-27-b) and sitcom (12-27-a); LEARNINGS 12-28 asks for meme-format with a live pattern and a tag-a-friend self-own. Bank idea used: the Rs 349 sale-haul same-saree idea (score 8, sitcom), adapted to the haul-reel price-guess pattern; the 9-scored ideas are Lohri and Sankranti, two weeks out, and the last three reels were already New Year themed, so a non-festival idea breaks the run. Lead Myra (last reel was Tanya led); 4 characters, max 3 a shot. Game played 3 times: ordinary (colour dull, pasand nahi), ordinary (Shruti 'link bhej de, aise hi'), absurd (mummy ke liye, bhabhi ke liye, together). Claim before reveal: Myra proud, then they knock it, then the see-it reveal in the doorway. Endings tried: (1) Myra returns the saree and the gang is stuck with it, needs a reasoning step; (2) Aditi arrives in it too as a fifth, breaks the 4-character limit; (3) kept: all four in the same green, Myra flips her own opener. The same-colour outfit override plus the SAME SAREE chip carries the reveal for muted viewers. silenceBefore line sits alone in its shot. About 84 words, 11 shots, about 36 s. Kind humour: the white lies are the joke, nobody is mocked for money (a sale bargain is a brag)."
+  },
+  "cover": {
+    "shot": 9,
+    "at": 0.8,
+    "title": [
+      "Pasand nahi aayi,",
+      "phir sab pehen aayi!"
+    ]
+  },
+  "caption": "Jo saree 'pasand nahi aayi', wohi pehen ke sab aa gayi! Tag the friend jo bolti hai 'bas link bhej de, aise hi' 😄",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#saleshopping",
+    "#sareelove",
+    "#samesaree",
+    "#kittypartyfun"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "camera",
+      "focus": [
+        540,
+        980
+      ],
+      "chipY": 600,
+      "chip": "GUESS: Rs ?",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1560,
+          "s": 1.75,
+          "pose": "wave",
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "turn": 0
+        }
+      ],
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 800,
+          "y": 1450,
+          "s": 1.3
+        },
+        {
+          "name": "Shopping bags",
+          "x": 250,
+          "y": 1650,
+          "s": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Sale ka haul! Guess karo, kitne ka?",
+          "say": "सेल का हॉल! गेस करो, कितने का?",
+          "beat": "hook"
+        }
+      ],
+      "camera": "push",
+      "sfx": [
+        {
+          "at": 0,
+          "name": "shutter",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SALE HAUL",
+      "front": true,
+      "chipY": 600,
+      "chip": "GUESS: Rs 2000",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 260,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.4,
+          "eyes": "laugh",
+          "mouth": "smile"
+        },
+        {
+          "name": "Ruhi",
+          "x": 830,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 640,
+          "y": 1350,
+          "s": 1.1
+        },
+        {
+          "name": "Cutting chai",
+          "x": 420,
+          "y": 1500,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Silk lag rahi hai! Do hazaar?",
+          "say": "सिल्क लग रही है! दो हज़ार?",
+          "beat": "setup",
+          "gap": 0.05
+        },
+        {
+          "who": "Ruhi",
+          "text": "Pandrah sau, pakka.",
+          "say": "पंद्रह सौ, पक्का।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SALE HAUL",
+      "front": true,
+      "chipY": 600,
+      "chip": "GUESS: Rs 800",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "hold",
+          "prop": "calc",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 900,
+          "y": 1350,
+          "s": 1.1
+        },
+        {
+          "name": "Samosa plate",
+          "x": 540,
+          "y": 1500,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Sale hai na. Aath sau, max.",
+          "say": "सेल है ना। आठ सौ, मैक्स।",
+          "beat": "escalation",
+          "gap": 0.1
+        },
+        {
+          "who": "Myra",
+          "text": "Aur neeche!",
+          "say": "और नीचे!",
+          "beat": "escalation"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "calc",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SALE HAUL",
+      "front": true,
+      "chipY": 600,
+      "chip": "ASLI: Rs 349",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1760,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "hop": true
+        },
+        {
+          "name": "Ruhi",
+          "x": 860,
+          "y": 1740,
+          "s": 1.9,
+          "pose": "relaxed",
+          "turn": -0.7,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 300,
+          "y": 1350,
+          "s": 1.2
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Teen sau unchaas!",
+          "say": "तीन सौ उनचास!",
+          "beat": "escalation",
+          "punch": true,
+          "gap": 0.05
+        },
+        {
+          "who": "Ruhi",
+          "text": "Kya? Sach?",
+          "say": "क्या? सच?",
+          "beat": "escalation"
+        }
+      ],
+      "camera": "punch",
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 860,
+          "y": 820,
+          "at": 0.9,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SALE HAUL",
+      "front": true,
+      "chipY": 600,
+      "chip": "PASAND: 0/3",
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 260,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "cup",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "flat"
+        },
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": -0.4,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Ruhi",
+          "x": 830,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 640,
+          "y": 1350,
+          "s": 1.1
+        },
+        {
+          "name": "Cutting chai",
+          "x": 420,
+          "y": 1500,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Achha. Par colour thoda dull hai.",
+          "say": "अच्छा। पर कलर थोड़ा डल है।",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Ruhi",
+          "text": "Haan, mujhe toh pasand nahi aayi.",
+          "say": "हाँ, मुझे तो पसंद नहीं आई।",
+          "beat": "escalation"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 600,
+          "y": 860,
+          "at": 1.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SALE HAUL",
+      "front": true,
+      "chipY": 600,
+      "chip": "LINK MAANGA: 1",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 290,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "phone2",
+          "turn": -0.3,
+          "eyes": "side",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 120,
+          "y": 1350,
+          "s": 1
+        },
+        {
+          "name": "Phone + notification",
+          "x": 900,
+          "y": 1300,
+          "s": 0.9,
+          "at": 1.6
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Koi na. Kitty mein main hi pehnungi.",
+          "say": "कोई ना। किटी में मैं ही पहनूँगी।",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "Achha, link bhej de. Aise hi.",
+          "say": "अच्छा, लिंक भेज दे। ऐसे ही।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "banner": "SALE HAUL",
+      "front": true,
+      "chipY": 600,
+      "chip": "LINK MAANGA: 3",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 260,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "phone2",
+          "turn": 0.5,
+          "eyes": "side",
+          "mouth": "smile"
+        },
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1760,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        },
+        {
+          "name": "Tanya",
+          "x": 830,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "phone2",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 540,
+          "y": 1250,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Mujhe bhi. Mummy ke liye.",
+          "say": "मुझे भी। मम्मी के लिए।",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Tanya",
+          "text": "Mujhe bhi. Bhabhi ke liye.",
+          "say": "मुझे भी। भाभी के लिए।",
+          "beat": "escalation"
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 540,
+          "y": 760,
+          "at": 1.9,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "AGLI KITTY",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "twirl",
+          "twirl": true,
+          "turn": -0.3,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "main": "#1F8A70",
+          "mainSh": "#166B57"
+        }
+      ],
+      "props": [
+        {
+          "name": "Gift box",
+          "x": 300,
+          "y": 1700,
+          "s": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Aaj toh bas main chamkungi!",
+          "say": "आज तो बस मैं चमकूँगी!",
+          "beat": "turn"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "SAME SAREE: 2",
+      "music": false,
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "main": "#1F8A70",
+          "mainSh": "#166B57"
+        },
+        {
+          "name": "Tanya",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk",
+          "from": [
+            -150,
+            1800
+          ],
+          "moveAt": 0,
+          "moveDur": 0.5,
+          "main": "#1F8A70",
+          "mainSh": "#166B57"
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Bhabhi ko pasand nahi aayi.",
+          "say": "भाभी को पसंद नहीं आई।",
+          "beat": "turn",
+          "punch": true,
+          "silenceBefore": true
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "scratch",
+          "vol": 0.4
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "SAME SAREE: 4/4",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.7,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#1F8A70",
+          "mainSh": "#166B57"
+        },
+        {
+          "name": "Ruhi",
+          "x": 700,
+          "y": 1460,
+          "s": 2.1,
+          "pose": "wave",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "main": "#1F8A70",
+          "mainSh": "#166B57"
+        },
+        {
+          "name": "Shruti",
+          "x": 900,
+          "y": 1470,
+          "s": 2.05,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "smirk",
+          "main": "#1F8A70",
+          "mainSh": "#166B57"
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Mummy ko fit nahi aayi.",
+          "say": "मम्मी को फ़िट नहीं आई।",
+          "beat": "turn",
+          "gap": 0.05
+        },
+        {
+          "who": "Shruti",
+          "text": "Aise hi.",
+          "say": "ऐसे ही।",
+          "beat": "turn"
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "doorbell",
+          "vol": 0.45
+        },
+        {
+          "at": 1.6,
+          "name": "haww",
+          "vol": 0.35
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chipY": 600,
+      "chip": "SAME SAREE: 4/4",
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 540,
+          "y": 1780,
+          "s": 2.2,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#1F8A70",
+          "mainSh": "#166B57"
+        }
+      ],
+      "props": [
+        {
+          "name": "Saree on hanger",
+          "x": 860,
+          "y": 1400,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Guess karo... kitni aayi?",
+          "say": "गेस करो... कितनी आई?",
+          "beat": "button",
+          "punch": true
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.2,
+          "name": "laughv",
+          "vol": 0.35
+        }
+      ]
+    }
+  ]
+}
