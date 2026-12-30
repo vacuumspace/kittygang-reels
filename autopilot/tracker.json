@@ -27863,6 +27863,162 @@
       "yt_id": "3r5xfFMEfjA",
       "yt_url": "https://youtube.com/shorts/3r5xfFMEfjA",
       "yt_privacy": "public"
+    },
+    {
+      "id": "KG-2026-12-30-a",
+      "created": "2026-12-30",
+      "title": "Chaar ghante ka soup, do minute se haara!",
+      "format": "Countdown: at the winter kitty Tina runs a blind soup taste-off with a Rs 500 prize, sure her four-hour truffle shorba wins; Shruti reads the chits #3, #2, #1 with a VOTES chip on every shot; number 1 is Myra's two-minute instant packet, and the vote that made Myra win was Tina's own",
+      "hook": "",
+      "cast": [
+        "Tina",
+        "Shruti",
+        "Ruhi",
+        "Myra"
+      ],
+      "caption": "Tina ne chaar ghante truffle shorba banaya, jeeta do minute wala packet. Aur vote kisne diya? Khud Tina ne! Tag the friend jiska instant soup jeet jaata hai.",
+      "status": "queued",
+      "idea": "First winter kitty of 2027 at Tina's, three numbered soup bowls, blind vote, Rs 500 to number 1. #3 Ruhi's bowl gets one vote (her own). Tina brags about her four-hour truffle shorba; #2 is her bowl with one vote and she swears it was not her own. #1 is bowl 3 with six votes: Myra's Rs 10 instant packet. Ruhi asks who Tina's honest vote went to: bowl 3.",
+      "beats": "hook: Tina's taste-off, Rs 500 / esc 1: #3 Ruhi, one vote, her own / claim: Tina's four-hour truffle shorba, Myra asks about bowl 3 / esc 2: #2 Tina, one vote / esc 3: khud ko diya? bilkul nahi / turn: #1 bowl 3, Myra, six votes / reveal: do minute wala packet / twist: Tina's honest vote went to bowl 3 / button: Tina repeats her opening line handing the envelope to Myra, Myra: pachaas packet",
+      "experiment": {
+        "type": "countdown",
+        "hook": "Tina at her dining table of three numbered soup bowls, ladle up: 'Soup taste-off! Jeetne wali ko paanch sau.' chip BLIND VOTE: ?",
+        "variable": "a countdown where the host's own fancy effort loses to the lazy shortcut, and the twist is her own blind vote (the rule-maker caught by her own rule, our best share trigger), with Tina as lead for the first time in a while",
+        "hypothesis": "a vote count chip that moves every shot plus a claim-before-reveal from the show-off host keeps skip under 38% and watched above 38% at about 38 s, and the 'Tag the friend jiska instant soup jeet gaya' caption brings 4+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Soup taste-off! Jeetne wali ko paanch sau.",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Number teen, bowl do. Ek vote.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Ek? Haan... woh maine diya tha.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Ab mera truffle shorba. Chaar ghante lage, darling!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Aur mera bowl teen?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Number do... bowl ek. Ek vote.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Khud ko diya, Tina?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Bilkul nahi! Main honest judge hun.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Number ek, bowl teen. Chhe vote!",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Myra ka?!",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Do minute wala packet. Bas garam paani daala.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Honest judge ka vote kisko gaya?",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Bowl... teen ko.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Jeetne wali ko... paanch sau.",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Isse toh pachaas packet aa jayenge!",
+          "beat": "button"
+        }
+      ],
+      "duration": 50.53,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 4,
+        "character": 5,
+        "shareable": 5,
+        "total": 53,
+        "notes": "Type countdown: last 4 gang reels were microdrama (12-28-a), door-arrivals (12-28-b), meme-format (12-29-a), sitcom (12-29-b). LEARNINGS: countdown with a helper or rule-maker caught got 3 to 9 shares; the self-own drives tags. Bank idea 2026-12-30 soup taste-off (score 8) used and adapted: host moved from Tanya to Tina (show-off, truffle, 'darling') so the lead does not repeat and the fancy effort vs lazy shortcut is character-true; countdown of three bowls instead of four so the chip reads simply. Claim before reveal: Tina brags before #2. See-it reveal: chip #1 BOWL 3 (MYRA) and Myra's packet chip. Endings tried: Tina throws away her shorba (unkind), Myra gives the prize back (soft), Tina's own vote made Myra win then she repeats her hook line handing over the envelope (kept: self-own, mirrors the hook, loops). Three punchlines. About 83 words, 9 shots, one silenceBefore alone in its shot, two lines max a shot, about 38 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-30-a.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-30-a-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-30-a-board.jpg",
+      "queue_id": "7e0eedbd-b93f-4cc3-a490-a0c95d01464e",
+      "scheduled_ist": "2026-12-30 13:07",
+      "yt_id": "0TfAzo9TF24",
+      "yt_url": "https://youtube.com/shorts/0TfAzo9TF24",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
