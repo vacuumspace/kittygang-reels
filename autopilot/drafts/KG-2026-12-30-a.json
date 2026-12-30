@@ -1,0 +1,202 @@
+{
+  "id": "KG-2026-12-30-a",
+  "title": "Chaar ghante ka soup, do minute se haara!",
+  "format": "Countdown: at the winter kitty Tina runs a blind soup taste-off with a Rs 500 prize, sure her four-hour truffle shorba wins; Shruti reads the chits #3, #2, #1 with a VOTES chip on every shot; number 1 is Myra's two-minute instant packet, and the vote that made Myra win was Tina's own",
+  "idea": "First winter kitty of 2027 at Tina's, three numbered soup bowls, blind vote, Rs 500 to number 1. #3 Ruhi's bowl gets one vote (her own). Tina brags about her four-hour truffle shorba; #2 is her bowl with one vote and she swears it was not her own. #1 is bowl 3 with six votes: Myra's Rs 10 instant packet. Ruhi asks who Tina's honest vote went to: bowl 3.",
+  "logline": "Tina is sure her four-hour truffle soup wins her own blind taste-off, but Myra's two-minute instant packet wins, with Tina's own vote.",
+  "game": "every cook's blind vote busts her",
+  "experiment": {
+    "type": "countdown",
+    "hook": "Tina at her dining table of three numbered soup bowls, ladle up: 'Soup taste-off! Jeetne wali ko paanch sau.' chip BLIND VOTE: ?",
+    "variable": "a countdown where the host's own fancy effort loses to the lazy shortcut, and the twist is her own blind vote (the rule-maker caught by her own rule, our best share trigger), with Tina as lead for the first time in a while",
+    "hypothesis": "a vote count chip that moves every shot plus a claim-before-reveal from the show-off host keeps skip under 38% and watched above 38% at about 38 s, and the 'Tag the friend jiska instant soup jeet gaya' caption brings 4+ shares"
+  },
+  "mute": [
+    "winter kitty at Tina's, three numbered soup bowls, Tina announces a taste-off, chip BLIND VOTE: ?, Rs 500 prize",
+    "chip #3 BOWL 2 (RUHI): 1 VOTE; Ruhi admits the one vote was her own",
+    "chip #1: ?; Tina brags her truffle shorba took four hours; Myra asks about her bowl 3",
+    "music stops, chip #2 BOWL 1 (TINA): 1 VOTE; Tina's face drops",
+    "Ruhi asks if Tina voted for herself; Tina says no, sweating",
+    "chip #1 BOWL 3 (MYRA): 6 VOTES; Tina is shocked",
+    "chip INSTANT PACKET: Rs 10; Myra says it was a two-minute packet, just hot water",
+    "chip TINA KA VOTE: ?; Ruhi asks where Tina's honest vote went: bowl 3",
+    "chip WINNER: MYRA; Tina hands Myra the Rs 500 envelope, Myra plans fifty more packets"
+  ],
+  "beats": "hook: Tina's taste-off, Rs 500 / esc 1: #3 Ruhi, one vote, her own / claim: Tina's four-hour truffle shorba, Myra asks about bowl 3 / esc 2: #2 Tina, one vote / esc 3: khud ko diya? bilkul nahi / turn: #1 bowl 3, Myra, six votes / reveal: do minute wala packet / twist: Tina's honest vote went to bowl 3 / button: Tina repeats her opening line handing the envelope to Myra, Myra: pachaas packet",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 4,
+    "character": 5,
+    "shareable": 5,
+    "total": 53,
+    "notes": "Type countdown: last 4 gang reels were microdrama (12-28-a), door-arrivals (12-28-b), meme-format (12-29-a), sitcom (12-29-b). LEARNINGS: countdown with a helper or rule-maker caught got 3 to 9 shares; the self-own drives tags. Bank idea 2026-12-30 soup taste-off (score 8) used and adapted: host moved from Tanya to Tina (show-off, truffle, 'darling') so the lead does not repeat and the fancy effort vs lazy shortcut is character-true; countdown of three bowls instead of four so the chip reads simply. Claim before reveal: Tina brags before #2. See-it reveal: chip #1 BOWL 3 (MYRA) and Myra's packet chip. Endings tried: Tina throws away her shorba (unkind), Myra gives the prize back (soft), Tina's own vote made Myra win then she repeats her hook line handing over the envelope (kept: self-own, mirrors the hook, loops). Three punchlines. About 83 words, 9 shots, one silenceBefore alone in its shot, two lines max a shot, about 38 s."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 0.8,
+    "title": ["Chaar ghante ka soup", "Do minute se haara!"]
+  },
+  "caption": "Tina ne chaar ghante truffle shorba banaya, jeeta do minute wala packet. Aur vote kisne diya? Khud Tina ne! Tag the friend jiska instant soup jeet jaata hai.",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#kittypartyfun", "#wintersoup", "#kittypartygames", "#housie"],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene", "set": "living", "front": true, "banner": "SARDI KI KITTY",
+      "chip": "BLIND VOTE: ?", "chipY": 600, "camera": "push",
+      "clock": { "h": 4, "m": 20 },
+      "chars": [
+        { "name": "Tina", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "smirk", "hop": true },
+        { "name": "Shruti", "x": 790, "y": 1730, "s": 2.0, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Thali", "x": 380, "y": 1840, "s": 0.9 },
+        { "name": "Chips bowl", "x": 560, "y": 1840, "s": 0.9 },
+        { "name": "Thali", "x": 740, "y": 1840, "s": 0.9 },
+        { "name": "Prize envelope", "x": 470, "y": 1460, "s": 1, "at": 0.3 }
+      ],
+      "stickers": [{ "kind": "spark", "x": 470, "y": 1250, "at": 0.4, "s": 1 }],
+      "sfx": [{ "at": 0.05, "name": "ding", "vol": 0.4 }],
+      "lines": [
+        { "who": "Tina", "text": "Soup taste-off! Jeetne wali ko paanch sau.", "say": "सूप टेस्ट-ऑफ़! जीतने वाली को पाँच सौ।", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#3 BOWL 2 (RUHI): 1 VOTE", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 220, "y": 1760, "s": 1.9, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Ruhi", "x": 540, "y": 1750, "s": 1.95, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tina", "x": 860, "y": 1760, "s": 1.9, "pose": "hips", "turn": -0.6, "eyes": "open", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Chips bowl", "x": 380, "y": 1840, "s": 1 },
+        { "name": "Cutting chai", "x": 700, "y": 1840, "s": 1 }
+      ],
+      "sfx": [{ "at": 0.1, "name": "calc", "vol": 0.35 }],
+      "lines": [
+        { "who": "Shruti", "text": "Number teen, bowl do. Ek vote.", "say": "नंबर तीन, बाउल दो। एक वोट।", "beat": "escalation", "gap": 0.3 },
+        { "who": "Ruhi", "text": "Ek? Haan... woh maine diya tha.", "say": "एक? हाँ... वो मैंने दिया था।", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1: ?", "chipY": 600, "camera": "push",
+      "chars": [
+        { "name": "Tina", "x": 300, "y": 1740, "s": 2.1, "pose": "talkR", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Myra", "x": 790, "y": 1750, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Pressure cooker", "x": 140, "y": 1840, "s": 0.9 },
+        { "name": "Thali", "x": 560, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "heart", "x": 300, "y": 900, "at": 0.6, "s": 0.9 }],
+      "lines": [
+        { "who": "Tina", "text": "Ab mera truffle shorba. Chaar ghante lage, darling!", "say": "अब मेरा ट्रफ़ल शोरबा। चार घंटे लगे, डार्लिंग!", "beat": "escalation", "gap": 0.25 },
+        { "who": "Myra", "text": "Aur mera bowl teen?", "say": "और मेरा बाउल तीन?", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#2 BOWL 1 (TINA): 1 VOTE", "chipY": 600, "camera": "still", "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1730, "s": 2.1, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "half", "mouth": "flat" },
+        { "name": "Tina", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Thali", "x": 560, "y": 1840, "s": 1.2, "at": 0.1 }
+      ],
+      "sfx": [{ "at": 0, "name": "heartbeat", "vol": 0.4 }],
+      "lines": [
+        { "who": "Shruti", "text": "Number do... bowl ek. Ek vote.", "say": "नंबर दो... बाउल एक। एक वोट।", "beat": "escalation", "silenceBefore": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#2 BOWL 1 (TINA): 1 VOTE", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tina", "x": 790, "y": 1740, "s": 2.1, "pose": "hips", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Handbag", "x": 980, "y": 1840, "s": 0.9 },
+        { "name": "Cutting chai", "x": 560, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 870, "y": 880, "at": 0.4, "s": 1 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Khud ko diya, Tina?", "say": "ख़ुद को दिया, टीना?", "beat": "escalation", "gap": 0.05 },
+        { "who": "Tina", "text": "Bilkul nahi! Main honest judge hun.", "say": "बिल्कुल नहीं! मैं ऑनेस्ट जज हूँ।", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "#1 BOWL 3 (MYRA): 6 VOTES", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 220, "y": 1760, "s": 1.9, "pose": "talkR", "turn": 0.6, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tina", "x": 540, "y": 1750, "s": 1.95, "pose": "relaxed", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Myra", "x": 860, "y": 1760, "s": 1.9, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Chips bowl", "x": 860, "y": 1840, "s": 1.1, "at": 0.2 },
+        { "name": "Thali", "x": 420, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "exclaim", "x": 540, "y": 860, "at": 0.8, "s": 1 }],
+      "sfx": [{ "at": 0.05, "name": "sting", "vol": 0.45 }],
+      "lines": [
+        { "who": "Shruti", "text": "Number ek, bowl teen. Chhe vote!", "say": "नंबर एक, बाउल तीन। छह वोट!", "beat": "turn", "gap": 0.05 },
+        { "who": "Tina", "text": "Myra ka?!", "say": "मायरा का?!", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "INSTANT PACKET: Rs 10", "chipY": 600,
+      "chars": [
+        { "name": "Tina", "x": 300, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": 0.6, "eyes": "side", "mouth": "flat" },
+        { "name": "Myra", "x": 790, "y": 1750, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+      ],
+      "props": [
+        { "name": "Chai kettle", "x": 980, "y": 1840, "s": 1 },
+        { "name": "Chips bowl", "x": 600, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "bulb", "x": 860, "y": 860, "at": 0.3, "s": 1 }],
+      "lines": [
+        { "who": "Myra", "text": "Do minute wala packet. Bas garam paani daala.", "say": "दो मिनट वाला पैकेट। बस गरम पानी डाला।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "chip": "TINA KA VOTE: ?", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Ruhi", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Tina", "x": 790, "y": 1740, "s": 2.1, "pose": "relaxed", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Chips bowl", "x": 560, "y": 1840, "s": 1.1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 870, "y": 880, "at": 1.6, "s": 1 }],
+      "lines": [
+        { "who": "Ruhi", "text": "Honest judge ka vote kisko gaya?", "say": "ऑनेस्ट जज का वोट किसको गया?", "beat": "turn", "gap": 0.45 },
+        { "who": "Tina", "text": "Bowl... teen ko.", "say": "बाउल... तीन को।", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "chip": "WINNER: MYRA", "chipY": 600, "camera": "still",
+      "chars": [
+        { "name": "Tina", "x": 220, "y": 1760, "s": 1.9, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "half", "mouth": "smile" },
+        { "name": "Ruhi", "x": 540, "y": 1750, "s": 1.9, "pose": "clapL", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 860, "y": 1750, "s": 1.95, "pose": "wave", "turn": -0.6, "eyes": "laugh", "mouth": "smile", "hop": true }
+      ],
+      "props": [
+        { "name": "Prize envelope", "x": 700, "y": 1460, "s": 1.1, "at": 0.2 },
+        { "name": "Chips bowl", "x": 980, "y": 1840, "s": 1 },
+        { "name": "Thali", "x": 420, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "spark", "x": 860, "y": 1250, "at": 0.4, "s": 1.1 }],
+      "sfx": [{ "at": 0.1, "name": "clap", "vol": 0.4 }],
+      "lines": [
+        { "who": "Tina", "text": "Jeetne wali ko... paanch sau.", "say": "जीतने वाली को... पाँच सौ।", "beat": "button", "gap": 0.25 },
+        { "who": "Myra", "text": "Isse toh pachaas packet aa jayenge!", "say": "इससे तो पचास पैकेट आ जाएँगे!", "beat": "button", "punch": true }
+      ]
+    }
+  ]
+}
