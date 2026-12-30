@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:00:13.804Z",
+ "updated": "2026-12-30T17:11:56.999Z",
  "days": [
   {
    "date": "2026-12-30",
@@ -87,13 +87,130 @@
     "9 PM",
     "11 PM"
    ],
-   "theme": null
+   "theme": {
+    "id": "dancefloor",
+    "name": "Dance Floor",
+    "pack": "themes/dancefloor/v1",
+    "sounds": "sounds/dancefloor/v1",
+    "colors": {
+     "accent": "#C81E72",
+     "accentDeep": "#8A0E4C",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Music",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Disco Ball",
+      "points": 50,
+      "numbers": 3
+     },
+     {
+      "name": "Mic",
+      "points": 50,
+      "numbers": 4
+     },
+     {
+      "name": "Shoes",
+      "points": 50,
+      "numbers": 4
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_0",
+      "gh_1"
+     ],
+     "housie": [
+      "gs_0",
+      "gs_1"
+     ],
+     "mascotBall": [
+      "sc_4",
+      "sc_0",
+      "sc_1",
+      "sc_2",
+      "sc_3"
+     ],
+     "particles": [
+      "gh_2",
+      "fx_12"
+     ]
+    }
+   }
   },
   {
    "date": "2027-01-01",
    "day": "Fri, 1 Jan",
    "times": [],
-   "theme": null
+   "theme": {
+    "id": "barahbajedhamaka",
+    "name": "12 Baje Dhamaka",
+    "pack": "themes/barahbajedhamaka/v1",
+    "sounds": "sounds/barahbajedhamaka/v1",
+    "colors": {
+     "accent": "#C01E38",
+     "accentDeep": "#7E0E22",
+     "gameInk": "#FFFFFF"
+    },
+    "reactions": [
+     "fire",
+     "crazy",
+     "ghost",
+     "crying",
+     "love"
+    ],
+    "ticketGroups": [
+     {
+      "name": "Rocket",
+      "points": 50,
+      "numbers": 5
+     },
+     {
+      "name": "Cake",
+      "points": 50,
+      "numbers": 5
+     },
+     {
+      "name": "Party Horn",
+      "points": 50,
+      "numbers": 5
+     }
+    ],
+    "art": {
+     "home": [
+      "gh_2",
+      "gh_3",
+      "gh_0",
+      "gh_1"
+     ],
+     "housie": [
+      "gs_2",
+      "gs_3",
+      "gs_0",
+      "gs_1"
+     ],
+     "mascotBall": [
+      "sc_2",
+      "sc_0",
+      "sc_1"
+     ],
+     "particles": [
+      "fx_6",
+      "fx_7"
+     ]
+    }
+   }
   }
  ]
 }
