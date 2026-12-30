@@ -1,0 +1,179 @@
+{
+  "id": "KG-2026-12-30-b",
+  "title": "Sab khud banaya, credit caterer ko!",
+  "format": "Story-time: the morning after her kitty, Myra tells Aditi over chai how she made every puri, the chutney and the Housie tickets by hand, and every guest asked which caterer it was; cut to the moments; the twist is Tanya's order message landing on Myra's own phone",
+  "idea": "Myra cooks the whole kitty herself; Tanya and Ruhi keep crediting a caterer (puri, chutney, hand-cut Housie tickets); Myra gives them 'the caterer's number', which is her own, and next morning Tanya books the caterer for her 2 Jan kitty, Rs 4000.",
+  "logline": "Myra makes her whole kitty by hand, everyone thinks a caterer did it, so she gives out her own number and Tanya books her as the caterer.",
+  "game": "everything Myra made by hand gets credited to a caterer",
+  "experiment": {
+    "type": "story-time",
+    "hook": "Myra on the sofa next morning, chai in hand, Housie ticket offcuts beside her: 'Di, kal pachaas puri maine khud beli.' banner 'Sab khud banaya, naam caterer ka!' chip KAL KI KITTY: SAB MYRA NE BANAYA",
+    "variable": "story-time with a present-day sofa frame (Myra and Aditi) cut against flashbacks, an every-shot chip asking 'CATERER?', and the unsung helper who wins instead of being crowned",
+    "hypothesis": "the unsung-helper tag trigger (12-04-b, 12-26-a: 3 to 6 shares) in a 32 s story-time with a see-it phone twist keeps skip under 40% and watched above 38%, and 'Tag the Myra jo sab khud banati hai' brings 4+ shares"
+  },
+  "mute": [
+    "next morning, Myra and Aditi on the sofa with chai, banner 'Sab khud banaya, naam caterer ka!', chip says Myra made everything",
+    "flashback to the kitty, chip KAL · PURI: CATERER?; Tanya bites a puri and asks which caterer, Myra tries to answer",
+    "chip KAL · CHUTNEY: CATERER?; Ruhi praises the chutney and asks the caterer too, Myra says it is home made",
+    "chip KAL · TICKETS: CATERER?; Tanya holds a hand-cut Housie ticket and praises the caterer's service, Myra sweats",
+    "back on the sofa, chip AAJ · CATERER KA NUMBER?; Aditi asks if she told the truth, Myra smirks: she gave out the caterer's number",
+    "Myra's phone: message from Tanya 'Caterer ji, 2 Jan ko meri kitty, 15 log', Myra replies Rs 4000, chip CATERER = MYRA",
+    "chip ADVANCE: Rs 2000; Aditi deadpan: good business",
+    "chip CATERER: MYRA, 2 JAN; Myra hops with joy, now she has a hundred puris to roll"
+  ],
+  "beats": "hook: Myra rolled fifty puris herself / esc 1: Tanya, kis caterer ki puri? / esc 2: Ruhi, chutney bhi caterer ki? / esc 3: hand-cut tickets, kya service hai / turn: Myra gave the caterer's number / reveal: Tanya's order lands on Myra's phone / button: mirrors the hook, not fifty but a hundred puris now, happy",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 54,
+    "notes": "Type story-time: last 4 gang reels were door-arrivals (12-28-b), meme-format (12-29-a), sitcom (12-29-b), countdown (12-30-a); news-bulletin and day-in-life rested for the week per LEARNINGS 12-28. Bank idea 'day-in-life, first kitty of 2027 at Myra's, Kis caterer se mangaya?' (score 8) adapted to story-time: the clock chip became a sofa frame with flashbacks, and the ending changed from Myra's blistered thumb (sad) to Myra getting booked as the caterer (the helper wins, kind). Lead Myra, not Tina (12-30-a). Every line reacts to the one before; Myra gets cut off once (gap 0.05). Endings tried: Tanya dials the number and Myra's bag rings at the party (embarrassing, muddier), the gang claps when she tells the truth (soft), Tanya's booking lands on Myra's phone and she happily rolls a hundred puris (kept: see-it reveal on a screen, mirrors the hook line). Three punchlines. About 66 spoken words, 8 shots, two lines max a shot, about 32 s."
+  },
+  "cover": {
+    "shot": 5,
+    "at": 2.5,
+    "title": ["Sab khud banaya,", "credit caterer ko!"]
+  },
+  "caption": "Myra ne pachaas puri khud beli, sabne poocha 'kis caterer se?'. Toh Myra ne number de diya... apna! Tag the Myra jo sab khud banati hai.",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#kittypartyfun", "#kittyhost", "#housie", "#desiladies"],
+  "ambience": { "name": "crowd", "vol": 0.06 },
+  "shots": [
+    {
+      "kit": "scene", "set": "living",
+      "hook": ["Sab khud banaya,", "naam caterer ka!"],
+      "chip": "KAL KI KITTY: SAB MYRA NE BANAYA", "chipY": 600, "camera": "push",
+      "clock": { "h": 10, "m": 0 },
+      "chars": [
+        { "name": "Myra", "x": 400, "y": 1330, "s": 1.25, "pose": "cup", "turn": 0.6, "eyes": "open", "mouth": "smile" },
+        { "name": "Aditi", "x": 700, "y": 1330, "s": 1.25, "pose": "cup", "turn": -0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 250, "y": 1560, "s": 0.9, "rot": -12 },
+        { "name": "Cutting chai", "x": 860, "y": 1600, "s": 0.9 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 470, "y": 980, "at": 0.6, "s": 1 }],
+      "lines": [
+        { "who": "Myra", "text": "Di, kal aap nahi aayi... pachaas puri maine khud beli!", "say": "दी, कल आप नहीं आईं... पचास पूरी मैंने ख़ुद बेलीं!", "beat": "hook" },
+        { "who": "Aditi", "text": "Achha. Phir?", "say": "अच्छा। फिर?", "beat": "setup" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "banner": "MYRA KI KITTY",
+      "chip": "KAL · PURI: CATERER?", "chipY": 600,
+      "clock": { "h": 4, "m": 15 },
+      "chars": [
+        { "name": "Tanya", "x": 300, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Myra", "x": 780, "y": 1740, "s": 1.95, "pose": "relaxed", "turn": -0.6, "eyes": "open", "mouth": "smile", "hop": true }
+      ],
+      "props": [
+        { "name": "Thali", "x": 420, "y": 1850, "s": 1 },
+        { "name": "Chips bowl", "x": 660, "y": 1850, "s": 0.9 }
+      ],
+      "sfx": [{ "at": 0.05, "name": "whoosh", "vol": 0.3 }],
+      "lines": [
+        { "who": "Tanya", "text": "Waah! Yeh puri kis caterer se mangayi?", "say": "वाह! ये पूरी किस कैटरर से मँगाई?", "beat": "escalation" },
+        { "who": "Myra", "text": "Caterer? Nahi nahi, maine...", "say": "कैटरर? नहीं नहीं, मैंने...", "beat": "escalation", "gap": 0.05 }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "banner": "MYRA KI KITTY",
+      "chip": "KAL · CHUTNEY: CATERER?", "chipY": 600,
+      "chars": [
+        { "name": "Ruhi", "x": 290, "y": 1740, "s": 2.0, "pose": "talkR", "turn": 0.6, "eyes": "side", "mouth": "smirk" },
+        { "name": "Myra", "x": 780, "y": 1740, "s": 1.95, "pose": "talkL", "turn": -0.6, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Pakora plate", "x": 420, "y": 1850, "s": 1 },
+        { "name": "Cutting chai", "x": 660, "y": 1850, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Chutney bhi ekdum ghar jaisi! Kaunsa caterer hai?", "say": "चटनी भी एकदम घर जैसी! कौन सा कैटरर है?", "beat": "escalation" },
+        { "who": "Myra", "text": "Ghar ki hi toh hai, Ruhi!", "say": "घर की ही तो है, रूही!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "front": true, "banner": "MYRA KI KITTY",
+      "chip": "KAL · TICKETS: CATERER?", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Tanya", "x": 290, "y": 1740, "s": 2.0, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Ruhi", "x": 540, "y": 1750, "s": 1.9, "pose": "clapR", "turn": 0.4, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Myra", "x": 820, "y": 1740, "s": 1.9, "pose": "relaxed", "turn": -0.6, "eyes": "side", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Housie ticket", "x": 330, "y": 1460, "s": 1.2, "at": 0.2, "rot": -8 },
+        { "name": "Dabber marker", "x": 600, "y": 1850, "s": 0.9 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 880, "y": 1050, "at": 1.8, "s": 1 }],
+      "lines": [
+        { "who": "Tanya", "text": "Tickets bhi haath se kaat ke diye? Kya service hai yaar!", "say": "टिकट्स भी हाथ से काट के दिए? क्या सर्विस है यार!", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "AAJ · CATERER KA NUMBER?", "chipY": 600,
+      "clock": { "h": 10, "m": 5 },
+      "chars": [
+        { "name": "Myra", "x": 400, "y": 1330, "s": 1.25, "pose": "cup", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Aditi", "x": 700, "y": 1330, "s": 1.25, "pose": "cup", "turn": -0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Cutting chai", "x": 860, "y": 1600, "s": 0.9 }
+      ],
+      "lines": [
+        { "who": "Aditi", "text": "Toh tune sach bataya?", "say": "तो तूने सच बताया?", "beat": "turn", "gap": 0.35 },
+        { "who": "Myra", "text": "Number de diya... caterer ka.", "say": "नंबर दे दिया... कैटरर का।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "phone", "set": "living", "title": "Tanya Kitty", "camera": "still",
+      "chip": "CATERER = MYRA", "chipY": 200,
+      "chat": [
+        ["Tanya", "Caterer ji, namaste! 2 Jan ko meri kitty hai, 15 log.", 0, "10:06 AM", 0.2],
+        ["Tanya", "Wahi puri, chutney aur haath wale tickets. Kitna?", 0, "10:06 AM", 1.0],
+        ["Myra", "Rs 4000. Aadha advance.", 1, "10:07 AM", 2.2]
+      ],
+      "sfx": [{ "at": 3.4, "name": "ding", "vol": 0.4 }],
+      "lines": [
+        { "who": "Aditi", "text": "Caterer ji... yeh toh Tanya hai!", "say": "कैटरर जी... ये तो तान्या है!", "beat": "turn", "punch": true }
+      ],
+      "hold": 1.6
+    },
+    {
+      "kit": "scene", "set": "living",
+      "chip": "ADVANCE: Rs 2000", "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 400, "y": 1330, "s": 1.25, "pose": "phone2", "turn": 0.6, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Aditi", "x": 700, "y": 1330, "s": 1.25, "pose": "cup", "turn": -0.6, "eyes": "half", "mouth": "flat" }
+      ],
+      "lines": [
+        { "who": "Myra", "text": "Haan! Advance bhi aa gaya.", "say": "हाँ! एडवांस भी आ गया।", "beat": "button" },
+        { "who": "Aditi", "text": "Hmm. Achha business hai.", "say": "हम्म। अच्छा बिज़नेस है।", "beat": "button", "gap": 0.3 }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "camera": "punch",
+      "chip": "CATERER: MYRA · 2 JAN", "chipY": 600,
+      "chars": [
+        { "name": "Myra", "x": 540, "y": 1740, "s": 2.1, "pose": "clapR", "turn": 0.2, "eyes": "laugh", "mouth": "laugh", "hop": true }
+      ],
+      "props": [
+        { "name": "Thali", "x": 300, "y": 1860, "s": 1 },
+        { "name": "Calendar page", "x": 820, "y": 1500, "s": 1, "at": 0.3 }
+      ],
+      "stickers": [{ "kind": "spark", "x": 760, "y": 1000, "at": 0.4, "s": 1 }],
+      "lines": [
+        { "who": "Myra", "text": "Di, ab pachaas nahi... sau puri belni hai!", "say": "दी, अब पचास नहीं... सौ पूरी बेलनी हैं!", "beat": "button", "punch": true }
+      ],
+      "hold": 0.8
+    }
+  ]
+}
