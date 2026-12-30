@@ -28021,6 +28021,148 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/DhkI1ZGIN5n/",
       "media_id": "18093846395291522"
+    },
+    {
+      "id": "KG-2026-12-30-b",
+      "created": "2026-12-30",
+      "title": "Sab khud banaya, credit caterer ko!",
+      "format": "Story-time: the morning after her kitty, Myra tells Aditi over chai how she made every puri, the chutney and the Housie tickets by hand, and every guest asked which caterer it was; cut to the moments; the twist is Tanya's order message landing on Myra's own phone",
+      "hook": "Sab khud banaya, naam caterer ka!",
+      "cast": [
+        "Myra",
+        "Aditi",
+        "Tanya",
+        "Ruhi"
+      ],
+      "caption": "Myra ne pachaas puri khud beli, sabne poocha 'kis caterer se?'. Toh Myra ne number de diya... apna! Tag the Myra jo sab khud banati hai.",
+      "status": "queued",
+      "idea": "Myra cooks the whole kitty herself; Tanya and Ruhi keep crediting a caterer (puri, chutney, hand-cut Housie tickets); Myra gives them 'the caterer's number', which is her own, and next morning Tanya books the caterer for her 2 Jan kitty, Rs 4000.",
+      "beats": "hook: Myra rolled fifty puris herself / esc 1: Tanya, kis caterer ki puri? / esc 2: Ruhi, chutney bhi caterer ki? / esc 3: hand-cut tickets, kya service hai / turn: Myra gave the caterer's number / reveal: Tanya's order lands on Myra's phone / button: mirrors the hook, not fifty but a hundred puris now, happy",
+      "experiment": {
+        "type": "story-time",
+        "hook": "Myra on the sofa next morning, chai in hand, Housie ticket offcuts beside her: 'Di, kal pachaas puri maine khud beli.' banner 'Sab khud banaya, naam caterer ka!' chip KAL KI KITTY: SAB MYRA NE BANAYA",
+        "variable": "story-time with a present-day sofa frame (Myra and Aditi) cut against flashbacks, an every-shot chip asking 'CATERER?', and the unsung helper who wins instead of being crowned",
+        "hypothesis": "the unsung-helper tag trigger (12-04-b, 12-26-a: 3 to 6 shares) in a 32 s story-time with a see-it phone twist keeps skip under 40% and watched above 38%, and 'Tag the Myra jo sab khud banati hai' brings 4+ shares"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Di, kal aap nahi aayi... pachaas puri maine khud beli!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Achha. Phir?",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Waah! Yeh puri kis caterer se mangayi?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Caterer? Nahi nahi, maine...",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Chutney bhi ekdum ghar jaisi! Kaunsa caterer hai?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Ghar ki hi toh hai, Ruhi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tanya",
+          "line": "Tickets bhi haath se kaat ke diye? Kya service hai yaar!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Toh tune sach bataya?",
+          "beat": "turn"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Number de diya... caterer ka.",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "phone",
+          "who": "Aditi",
+          "line": "Caterer ji... yeh toh Tanya hai!",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Haan! Advance bhi aa gaya.",
+          "beat": "button"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Aditi",
+          "line": "Hmm. Achha business hai.",
+          "beat": "button"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Myra",
+          "line": "Di, ab pachaas nahi... sau puri belni hai!",
+          "beat": "button"
+        }
+      ],
+      "duration": 45.3,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 4,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 54,
+        "notes": "Type story-time: last 4 gang reels were door-arrivals (12-28-b), meme-format (12-29-a), sitcom (12-29-b), countdown (12-30-a); news-bulletin and day-in-life rested for the week per LEARNINGS 12-28. Bank idea 'day-in-life, first kitty of 2027 at Myra's, Kis caterer se mangaya?' (score 8) adapted to story-time: the clock chip became a sofa frame with flashbacks, and the ending changed from Myra's blistered thumb (sad) to Myra getting booked as the caterer (the helper wins, kind). Lead Myra, not Tina (12-30-a). Every line reacts to the one before; Myra gets cut off once (gap 0.05). Endings tried: Tanya dials the number and Myra's bag rings at the party (embarrassing, muddier), the gang claps when she tells the truth (soft), Tanya's booking lands on Myra's phone and she happily rolls a hundred puris (kept: see-it reveal on a screen, mirrors the hook line). Three punchlines. About 66 spoken words, 8 shots, two lines max a shot, about 32 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-30-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-30-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-30-b-board.jpg",
+      "queue_id": "52f2c12b-8682-41d6-99c2-0c340278f760",
+      "scheduled_ist": "2026-12-30 20:08",
+      "yt_id": "nDOKDDLVubM",
+      "yt_url": "https://youtube.com/shorts/nDOKDDLVubM",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
