@@ -1,0 +1,148 @@
+{
+ "title": "12 baje tak pahunchi Avika?",
+ "format": "Kitty Gang clock jumps on the 12 Baje Dhamaka game: every cut is a time stamp from 11:58 PM to the 12:30 AM game, Avika is always 5 minutes away, the gang counts down to the new year without her, she walks in at 12:01, then wins Rocket at the 12:30 game, and Aditi says new year, same Avika",
+ "experiment": {
+  "format": "clock-jumps",
+  "hook": "Tanya with her phone on the 12 Baje Dhamaka home art, heartbeat plus tick at 0 s, chip '11:58 PM · AVIKA: RASTE MEIN' pinned from the first frame, she says 'Do minute baaki! Avika kahan hai?'",
+  "variable": "real time as the engine: a time stamp chip on every cut (11:58, 11:59, 12:00, 12:01, 12:30 AM) that runs up to the moment the viewer is living, since the reel posts at 12:20 AM on 1 Jan, ten minutes before the real 12:30 AM game, instead of a banned word (taboo-word), a ranked list (top-4-ranking), a door rule (door-arrivals), a step tutorial (diy-tutorial) or a sound that cuts a song off (interrupted)",
+  "hypothesis": "a clock the viewer just lived through herself (her own New Year countdown 20 minutes ago) plus a question she wants answered (does Avika make it by 12?) holds both the hook and the middle: skip under 45% (best theme hook 45.2) and watched % above 30 (best theme 26) at about 22 s, with at least 1 share or tag from 'us saheli ko tag karo jo New Year pe bhi late aati hai'; if skip lands above 55%, a festival moment alone is not enough without a known voice"
+ },
+ "idea": "On New Year's Eve Avika keeps saying 5 minutes, the gang counts down to 12 without her, she arrives at 12:01 asking if she missed it, then wins Rocket at the 12:30 AM 12 Baje Dhamaka game, and Aditi closes with new year, same Avika.",
+ "beats": "hook: 11:58, do minute baaki, Avika kahan / setup: 11:59, Avika on phone, 5 min mein / countdown: 12:00, 3 2 1 ball, Happy New Year, burst / turn: 12:01, Avika walks in, miss kiya kya, sirf saal badla / game: 12:30 AM game starts, Rocket 1 baaki, ball spins, Rocket Avika / button: Avika, late aayi par Rocket pehle, Aditi, saal naya, Avika wahi.",
+ "logline": "On New Year's Eve the gang counts down to midnight while Avika is still 5 minutes away, she arrives at 12:01, then wins Rocket first at the 12:30 AM Housie.",
+ "game": "every time stamp jumps closer to 12 and Avika is still 5 minutes away, until she misses midnight and wins the game anyway",
+ "mute": [
+  "Tanya on the 12 Baje Dhamaka home art, chip says 11:58 PM and Avika is on the way",
+  "Avika on her phone in her car keys pose, chip says 11:59 PM, she says 5 minutes",
+  "a ball spins with 3 2 1, chip says 12:00 AM, everyone shouts Happy New Year, reactions fly",
+  "Avika walks in at 12:01 AM asking if she missed it, Tanya says she missed the whole year",
+  "the 12 Baje Dhamaka game starts at 12:30 AM, players join",
+  "the ticket marks, chip says Rocket needs 1 more, ball spins",
+  "the last number marks, chip says Rocket is Avika's, 50 points, reactions fly",
+  "Avika celebrates, Aditi with chai says new year, same Avika"
+ ],
+ "caption": "Har group mein ek saheli jo New Year pe bhi '5 min mein' hoti hai. Tag karo! Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#newyear", "#happynewyear", "#newyear2027", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 20,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "11:58 PM · AVIKA: RASTE MEIN",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "open", "mouth": "o" },
+    { "name": "Ruhi", "x": 760, "y": 1780, "s": 2.0, "pose": "relaxed", "turn": -0.5, "eyes": "side", "mouth": "smirk" }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "heartbeat", "vol": 0.7 },
+    { "at": 0.1, "name": "tick", "vol": 0.5 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Do minute baaki! Avika kahan hai?", "say": "दो मिनट बाकी! अविका कहाँ है?", "beat": "hook", "gap": 0.3 },
+    { "who": "Ruhi", "text": "Maine suna, abhi nikli hai.", "say": "मैंने सुना, अभी निकली है।", "beat": "setup" }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "11:59 PM · AVIKA: RASTE MEIN",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Avika", "x": 540, "y": 1780, "s": 2.1, "pose": "hold", "prop": "keys", "turn": 0, "eyes": "open", "mouth": "o", "hop": true }
+   ],
+   "stickers": [ { "kind": "car", "x": 820, "y": 900, "at": 0.3, "s": 1 }, { "kind": "sweat", "x": 650, "y": 1000, "at": 0.8, "s": 1 } ],
+   "sfx": [ { "at": 0.0, "name": "tick", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Avika", "text": "5 min mein pahunch rahi hoon!", "say": "पाँच मिनट में पहुँच रही हूँ!", "beat": "escalation" }
+   ]
+  },
+  {
+   "kit": "tball",
+   "n": 12,
+   "revealAt": 1.6,
+   "lead": 1.7,
+   "burst": 1.7,
+   "chip": "12:00 AM · AVIKA: RASTE MEIN",
+   "chipY": 1560,
+   "music": false,
+   "sfx": [ { "at": 0.0, "name": "heartbeat", "vol": 0.8 }, { "at": 1.6, "name": "boom", "vol": 0.6 }, { "at": 1.8, "name": "crowd", "vol": 0.5 } ],
+   "lines": [
+    { "who": "ALL", "text": "Happy New Year!", "say": "हैप्पी न्यू ईयर!", "beat": "escalation", "punch": true }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "12:01 AM · AVIKA: PAHUNCH GAYI",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hips", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+    { "name": "Avika", "x": 760, "y": 1780, "s": 2.0, "pose": "wave", "turn": -0.5, "eyes": "open", "mouth": "smile", "from": [1200, 1780], "moveAt": 0, "moveDur": 0.4 }
+   ],
+   "sfx": [ { "at": 0.0, "name": "doorbell", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Avika", "text": "Pahunch gayi! Miss kiya kya?", "say": "पहुँच गई! मिस किया क्या?", "beat": "turn", "gap": 0.4 },
+    { "who": "Tanya", "text": "Bas poora saal.", "say": "बस पूरा साल।", "beat": "turn", "punch": true }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "players",
+   "joined": true,
+   "dur": 1.6,
+   "chip": "12:30 AM · 12 BAJE DHAMAKA HOUSIE",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.4 }, { "at": 0.2, "name": "chimes", "vol": 0.35 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 31,
+   "marked": 4,
+   "dab": true,
+   "dur": 1.8,
+   "chip": "ROCKET: 1 BAAKI",
+   "chipY": 600
+  },
+  {
+   "kit": "tgame",
+   "view": "ball",
+   "ball": "?",
+   "dur": 1.3,
+   "music": false,
+   "chip": "ROCKET: 1 BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.5 }, { "at": 0.2, "name": "heartbeat", "vol": 0.8 } ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 12,
+   "marked": 5,
+   "dab": true,
+   "reacts": true,
+   "burst": 0.8,
+   "dur": 1.8,
+   "chip": "ROCKET: AVIKA! 50 POINTS",
+   "chipY": 600,
+   "sfx": [ { "at": 0.1, "name": "ding", "vol": 0.6 }, { "at": 0.9, "name": "waah", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "burst": 0.4,
+   "chip": "AVIKA: LATE, PAR ROCKET PEHLE",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Avika", "x": 330, "y": 1780, "s": 2.0, "pose": "laughs", "turn": 0.5, "eyes": "laugh", "mouth": "laugh" },
+    { "name": "Aditi", "x": 770, "y": 1780, "s": 2.0, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+   ],
+   "sfx": [ { "at": 2.6, "name": "laughv", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Avika", "text": "Late aayi, par Rocket pehle!", "say": "लेट आई, पर रॉकेट पहले!", "beat": "button", "gap": 0.3 },
+    { "who": "Aditi", "text": "Saal naya. Avika wahi.", "say": "साल नया। अविका वही।", "silenceBefore": true, "punch": true, "beat": "button" }
+   ]
+  }
+ ]
+}
