@@ -1,0 +1,944 @@
+{
+  "id": "KG-2026-12-31-a",
+  "title": "Photo mein dikha, toh sau!",
+  "format": "Door arrivals: first kitty of 2027 at Shruti's, every guest's outfit is zoomed against the December kitty photos, a REPEAT FINE chip that climbs every ring, and the rule-maker caught in the same red sweater from the 31 December photo",
+  "idea": "Shruti fines every guest Rs 100 if her outfit shows up in the December kitty photos; Tanya escapes in her didi's dress, takes the phone, and finds Shruti in the very red sweater she is wearing at the door.",
+  "logline": "Shruti fines every guest whose outfit is in the December kitty photos, until Tanya scrolls one photo and finds Shruti in the same red sweater she is wearing right now.",
+  "game": "every outfit gets zoomed and fined (ordinary, ordinary, a didi loophole), then the zoom lands on the rule-maker",
+  "experiment": {
+    "type": "door-arrivals",
+    "hook": "doorbell, Shruti in a red sweater blocks Ruhi with her phone up: 'Ruko! Naya saal, naya outfit. Photo mein dikha, toh sau!', chip REPEAT FINE: Rs 0",
+    "variable": "phone-photo proof shots (camera set) as the evidence in every beat, and the self-own hidden in plain sight from frame one (Shruti's red sweater) instead of a reveal from off screen",
+    "hypothesis": "door-arrivals holds the hook (skip under 37%); a repeat-outfit rule every group jokes about plus a rule-maker caught in a sweater the viewer saw from the start should lift shares to 3+ with 'tag the friend who repeats', at about 31 s and watched above 38%"
+  },
+  "mute": [
+    "chip REPEAT FINE: Rs 0: doorbell, Shruti in a red sweater blocks Ruhi with her phone: new year, new outfit, seen in a photo means Rs 100",
+    "phone photo, CHRISTMAS KITTY: Ruhi in the same kurta; she insists it is new, chip Rs 100",
+    "doorbell, Myra hops in: saree is new; Shruti: same border, chip Rs 200",
+    "Myra protests every border is the same, Ruhi tells her to just pay, she paid too",
+    "doorbell, Tanya in a purple dress dares her to zoom; Shruti checks, really not there",
+    "Tanya: it is my didi's dress; Shruti: rule says nothing about didi, pass",
+    "Tanya asks for the phone; Shruti proudly says everything shows clearly",
+    "phone photo, 31 DEC KITTY: Shruti in the same red sweater; Ruhi points: the one she is wearing now",
+    "Shruti sweats: it is a winter uniform; Myra: Rs 100, Shruti",
+    "chip Rs 300 · SHRUTI BHI: Tanya throws the opening line back, an envelope drops in the kitty pot",
+    "freeze: Shruti flat face with chai, Ruhi and Myra laughing"
+  ],
+  "beats": "hook: Shruti at the door, photo mein dikha toh sau / setup: Ruhi's kurta in the Christmas photo / esc: Myra's border, Rs 200; Myra protests, Ruhi says pay; Tanya escapes in didi's dress / turn: Tanya takes the phone, Shruti boasts it shows everything, 31 Dec photo shows her red sweater / button: Tanya says naya saal, naya outfit back to her, Rs 300",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 5,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 4,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Type door-arrivals: the last four gang reels were meme-format (12-29-a), sitcom (12-29-b), countdown (12-30-a) and story-time (12-30-b), so door is allowed, and LEARNINGS (2026-12-28) asks for door every 2nd reel with a tag-a-friend self-own; last door was 12-28-b. Bank idea used: first kitty of 2027, December photo repeat fine (score 9, door-arrivals), timely for New Year's Day. Lead Shruti (12-30-b was Myra). 4 characters, max 3 a shot. Game: Ruhi caught (ordinary), Myra caught (ordinary), Tanya slips out with her didi's dress (the loophole), then the rule-maker. Every line answers the last (kurta naya / Christmas kitty wahi phool; saree nayi / border same; border sabka same / de de main bhi de chuki; zoom karo / sach mein nahi; didi ki / didi nahi likha; dikhao zara / sab saaf dikhta; haan saaf, laal sweater / wahi jo abhi pehna). Claim before reveal: Shruti boasts the photos show everything, then her own sweater. Endings tried: (1) the original, Shruti quietly drops Rs 100, no callback; (2) Shruti fines the didi, off the game; (3) kept: Tanya throws the opening line back, chip Rs 300 SHRUTI BHI, a see-it phone photo twist. Shruti wears the red sweater from frame one so the end loops into the start. About 84 spoken words, 11 shots, about 31 s, no silenceBefore. Kind humour: everyone repeats, the host included."
+  },
+  "cover": {
+    "shot": 7,
+    "at": 1,
+    "title": [
+      "Photo mein dikha,",
+      "toh sau rupaye!"
+    ]
+  },
+  "caption": "Naye saal ki pehli kitty, aur sabse pehle pakdi gayi rule banane wali. Tag the friend jo har kitty mein wahi sweater pehenti hai!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#newyear2027",
+    "#outfitrepeat",
+    "#winterkitty"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "REPEAT FINE: Rs 0",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "smirk",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "wave",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Ruko! Naya saal, naya outfit. Photo mein dikha, toh sau!",
+          "say": "रुको! नया साल, नया आउटफ़िट। फ़ोटो में दिखा, तो सौ!",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "focus": [
+        540,
+        1150
+      ],
+      "chip": "CHRISTMAS KITTY · Rs 100",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 540,
+          "y": 1700,
+          "s": 2,
+          "pose": "cup",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Gift box",
+          "x": 250,
+          "y": 1680,
+          "s": 1
+        },
+        {
+          "name": "Fairy lights",
+          "x": 540,
+          "y": 700,
+          "s": 1.2
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "shutter",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Arre, kurta naya hai!",
+          "say": "अरे, कुर्ता नया है!",
+          "beat": "setup",
+          "gap": 0.12
+        },
+        {
+          "who": "Shruti",
+          "text": "Christmas kitty. Wahi phool.",
+          "say": "क्रिसमस किटी। वही फूल।",
+          "beat": "setup"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "REPEAT FINE: Rs 200",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        },
+        {
+          "name": "Myra",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "wave",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "hop": true
+        },
+        {
+          "name": "Ruhi",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Saree nayi hai, pakka!",
+          "say": "साड़ी नई है, पक्का!",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Shruti",
+          "text": "Border same. Do sau.",
+          "say": "बॉर्डर सेम। दो सौ।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "REPEAT FINE: Rs 200",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Myra",
+          "x": 640,
+          "y": 1620,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "prop": "bottle"
+        },
+        {
+          "name": "Ruhi",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "talkL",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 700,
+          "y": 1000,
+          "at": 0.3,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Myra",
+          "text": "Border toh sabka same hota hai...",
+          "say": "बॉर्डर तो सबका सेम होता है...",
+          "beat": "escalation",
+          "gap": 0.05
+        },
+        {
+          "who": "Ruhi",
+          "text": "De de. Main bhi de chuki.",
+          "say": "दे दे। मैं भी दे चुकी।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "REPEAT FINE: Rs 200",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "flat",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hips",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smirk",
+          "main": "#7B4FA0",
+          "mainSh": "#5E3A7C"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "question",
+          "x": 380,
+          "y": 1000,
+          "at": 1.2,
+          "s": 0.9
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Zoom karo. Nahi milegi.",
+          "say": "ज़ूम करो। नहीं मिलेगी।",
+          "beat": "escalation",
+          "gap": 0.3
+        },
+        {
+          "who": "Shruti",
+          "text": "Hmm... sach mein nahi hai.",
+          "say": "हम्म... सच में नहीं है।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "REPEAT FINE: Rs 200 · TANYA PASS",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        },
+        {
+          "name": "Tanya",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "main": "#7B4FA0",
+          "mainSh": "#5E3A7C"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Didi ki dress hai.",
+          "say": "दीदी की ड्रेस है।",
+          "beat": "escalation",
+          "gap": 0.25
+        },
+        {
+          "who": "Shruti",
+          "text": "Rule mein didi nahi likha. Pass.",
+          "say": "रूल में दीदी नहीं लिखा। पास।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "REPEAT FINE: Rs 200",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Tanya",
+          "x": 640,
+          "y": 1620,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "side",
+          "mouth": "smile",
+          "prop": "phone",
+          "main": "#7B4FA0",
+          "mainSh": "#5E3A7C"
+        },
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "clapR",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Dikhao zara.",
+          "say": "दिखाओ ज़रा।",
+          "beat": "turn",
+          "gap": 0.12
+        },
+        {
+          "who": "Shruti",
+          "text": "Dekho! Sab saaf dikhta hai.",
+          "say": "देखो! सब साफ़ दिखता है।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "camera",
+      "focus": [
+        540,
+        1150
+      ],
+      "chip": "31 DEC KITTY · SHRUTI",
+      "chipY": 600,
+      "camera": "punch",
+      "music": false,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 540,
+          "y": 1700,
+          "s": 2,
+          "pose": "cup",
+          "prop": "phone",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "smile",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        }
+      ],
+      "props": [
+        {
+          "name": "Party hat",
+          "x": 820,
+          "y": 1500,
+          "s": 0.9
+        },
+        {
+          "name": "Balloons",
+          "x": 220,
+          "y": 1300,
+          "s": 1
+        },
+        {
+          "name": "Celebration cake",
+          "x": 830,
+          "y": 1720,
+          "s": 0.9
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "shutter",
+          "vol": 0.4
+        },
+        {
+          "at": 0.4,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Haan, saaf. Laal sweater.",
+          "say": "हाँ, साफ़। लाल स्वेटर।",
+          "beat": "turn",
+          "gap": 0.12
+        },
+        {
+          "who": "Ruhi",
+          "text": "Wahi jo abhi pehna!",
+          "say": "वही जो अभी पहना!",
+          "beat": "turn",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "SHRUTI: Rs 100 ?",
+      "chipY": 600,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "o",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        },
+        {
+          "name": "Ruhi",
+          "x": 640,
+          "y": 1620,
+          "s": 2.05,
+          "pose": "hips",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Myra",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "relaxed",
+          "turn": -0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 380,
+          "y": 1000,
+          "at": 0.3,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Woh... sardi ka uniform hai.",
+          "say": "वो... सर्दी का यूनिफ़ॉर्म है।",
+          "beat": "button",
+          "gap": 0.3
+        },
+        {
+          "who": "Myra",
+          "text": "Sau rupaye, Shruti.",
+          "say": "सौ रुपये, श्रुति।",
+          "beat": "button"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "REPEAT FINE: Rs 300 · SHRUTI BHI",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hold",
+          "prop": "phone",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        },
+        {
+          "name": "Tanya",
+          "x": 640,
+          "y": 1620,
+          "s": 2.05,
+          "pose": "wave",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh",
+          "main": "#7B4FA0",
+          "mainSh": "#5E3A7C"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        },
+        {
+          "name": "Prize envelope",
+          "x": 150,
+          "y": 1450,
+          "s": 0.7,
+          "at": 0.6
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.6,
+          "name": "ding",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Tanya",
+          "text": "Naya saal, naya outfit!",
+          "say": "नया साल, नया आउटफ़िट!",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "REPEAT FINE: Rs 300",
+      "chipY": 600,
+      "camera": "still",
+      "dur": 1.4,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "cup",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "main": "#C0392B",
+          "mainSh": "#9A2C22"
+        },
+        {
+          "name": "Ruhi",
+          "x": 640,
+          "y": 1620,
+          "s": 2.05,
+          "pose": "laughs",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        },
+        {
+          "name": "Myra",
+          "x": 900,
+          "y": 1780,
+          "s": 1.95,
+          "pose": "laughs",
+          "turn": -0.6,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 130,
+          "y": 1560,
+          "s": 1.1
+        },
+        {
+          "name": "Calendar page",
+          "x": 150,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.3,
+          "name": "laughv",
+          "vol": 0.4
+        }
+      ]
+    }
+  ]
+}
