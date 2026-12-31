@@ -28549,6 +28549,41 @@
         "no shot over 9 s (10.1 s)"
       ],
       "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-31-b-board.jpg"
+    },
+    {
+      "id": "TH-2027-01-01",
+      "created": "2027-01-01",
+      "title": "12 baje tak pahunchi Avika?",
+      "format": "Theme Housie",
+      "theme": "barahbajedhamaka",
+      "story": "ai",
+      "variant": "clock-jumps",
+      "hook": "",
+      "cast": [],
+      "status": "posted",
+      "idea": "On New Year's Eve Avika keeps saying 5 minutes, the gang counts down to 12 without her, she arrives at 12:01 asking if she missed it, then wins Rocket at the 12:30 AM 12 Baje Dhamaka game, and Aditi closes with new year, same Avika.",
+      "beats": "hook: 11:58, do minute baaki, Avika kahan / setup: 11:59, Avika on phone, 5 min mein / countdown: 12:00, 3 2 1 ball, Happy New Year, burst / turn: 12:01, Avika walks in, miss kiya kya, sirf saal badla / game: 12:30 AM game starts, Rocket 1 baaki, ball spins, Rocket Avika / button: Avika, late aayi par Rocket pehle, Aditi, saal naya, Avika wahi.",
+      "experiment": {
+        "format": "clock-jumps",
+        "hook": "Tanya with her phone on the 12 Baje Dhamaka home art, heartbeat plus tick at 0 s, chip '11:58 PM · AVIKA: RASTE MEIN' pinned from the first frame, she says 'Do minute baaki! Avika kahan hai?'",
+        "variable": "real time as the engine: a time stamp chip on every cut (11:58, 11:59, 12:00, 12:01, 12:30 AM) that runs up to the moment the viewer is living, since the reel posts at 12:20 AM on 1 Jan, ten minutes before the real 12:30 AM game, instead of a banned word (taboo-word), a ranked list (top-4-ranking), a door rule (door-arrivals), a step tutorial (diy-tutorial) or a sound that cuts a song off (interrupted)",
+        "hypothesis": "a clock the viewer just lived through herself (her own New Year countdown 20 minutes ago) plus a question she wants answered (does Avika make it by 12?) holds both the hook and the middle: skip under 45% (best theme hook 45.2) and watched % above 30 (best theme 26) at about 22 s, with at least 1 share or tag from 'us saheli ko tag karo jo New Year pe bhi late aati hai'; if skip lands above 55%, a festival moment alone is not enough without a known voice"
+      },
+      "duration": 39.2,
+      "lufs": null,
+      "caption": "Har group mein ek saheli jo New Year pe bhi '5 min mein' hoti hai. Tag karo! Aaj ki 12 Baje Dhamaka Housie mein milte hain.\n\nPublic Housie aaj 12:30 AM, 12 PM, 3 PM, 4 PM, 7 PM, 9 PM, 11 PM.\n\nDownload \"Kitty Party\" app from Play Store or App Store.\n\n#kittyparty #housie #tambola #kittygang #newyear #happynewyear #newyear2027 #kittypartygames",
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2027-01-01.mp4",
+      "story_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2027-01-01-story.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/theme/TH-2027-01-01-cover.jpg",
+      "ig_type": "story",
+      "job_id": "cb2ae591-98eb-415d-a7a8-fb0b905aa8ca",
+      "permalink": "https://www.instagram.com/stories/kittyparty.app/4064474989585674280",
+      "media_id": "17885642559553681",
+      "fb_status": "posted",
+      "fb_post_id": "29748398508135638",
+      "yt_id": "RQo45WsXlXw",
+      "yt_url": "https://youtube.com/shorts/RQo45WsXlXw",
+      "yt_privacy": "public"
     }
   ],
   "ideas": [
