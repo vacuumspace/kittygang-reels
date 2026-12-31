@@ -28396,6 +28396,157 @@
       "yt_id": "450-NO3ge6g",
       "yt_url": "https://youtube.com/shorts/450-NO3ge6g",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KG-2026-12-31-b",
+      "created": "2026-12-31",
+      "title": "Resolution ke 4 type, pehle din hi toote!",
+      "format": "Types-of: Ruhi whispers the 4 types of New Year resolution at the first kitty of 2027, a TYPE n/4 chip that moves every shot, each type an exchange with a comeback, and the narrator turns out to be type 4 when her own message pops up on the building group",
+      "hook": "",
+      "cast": [
+        "Ruhi",
+        "Shruti",
+        "Megha",
+        "Avika"
+      ],
+      "caption": "Naye saal ki pehli kitty, aur resolution pehle hi ghante mein gaye. Aap kaunsi type ho? 1, 2, 3 ya 4? Tag your Ruhi!",
+      "status": "needs-fix",
+      "idea": "At the first kitty of 2027 Ruhi gossips how everyone broke their resolution on day one (Megha's green juice with a samosa, Shruti's round off that lasts three rupees, Avika early by her own clock), claims her own is zero gossip, and her message about Megha's samosas lands on the building group.",
+      "beats": "hook: Ruhi whispers sabke resolution toot gaye / esc: type 1 Megha juice plus samosa, cheat day; type 2 Shruti round off for three rupees; type 3 Avika early by her own 7 o'clock / turn: Ruhi claims zero gossip, her building group message pings on Megha's phone / button: Ruhi whispers 'kisi ko mat batana, par... resolution kal se'",
+      "experiment": {
+        "type": "types-of",
+        "hook": "Party balloons and a HAPPY NEW YEAR banner, Ruhi leans into Shruti's ear: 'Kisi ko mat batana, par... sabke resolution toot gaye!', chip PEHLI KITTY 2027: RESOLUTION KE 4 TYPE",
+        "variable": "types-of on the topic every viewer is living that exact day (New Year resolutions, posted the first days of January), with the narrator as type 4 caught by a see-it phone message and her opening whisper flipped as the button",
+        "hypothesis": "types-of gave our best shares (pre-boards: 11) and saves (winter: 5) when tied to the week; the resolution topic plus 'Aap kaunsi type ho?' should bring skip under 38%, watched above 38% at about 30 s, and 4+ shares as viewers tag their Megha, Shruti and Avika"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Kisi ko mat batana, par... sabke resolution toot gaye!",
+          "beat": "hook"
+        },
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Pehli tareekh ko hi?",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Is saal sirf green juice.",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aur doosre haath mein samosa?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Arre, cheat day hai. Saal ka pehla!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Is saal main round off karungi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Tum? Sach?",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Sabke 247... chalo, 250.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Nahi. 247 hi bhejna.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Avika",
+          "line": "Dekha? Time pe aa gayi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Kitty chaar baje thi! Abhi 6:40!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Avika",
+          "line": "Saat bola tha na. Bees minute pehle!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Aur mera? Zero gossip. Ek bhi nahi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Megha",
+          "line": "Ruhi! Building group pe mere samose?!",
+          "beat": "turn"
+        },
+        {
+          "shot": 10,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Kisi ko mat batana, par... resolution kal se.",
+          "beat": "button"
+        }
+      ],
+      "duration": 49.58,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 5,
+        "character": 5,
+        "shareable": 5,
+        "total": 55,
+        "notes": "Type types-of: the last four gang reels were sitcom (12-29-b), countdown (12-30-a), story-time (12-30-b) and door-arrivals (12-31-a), so types-of is allowed, and it holds our shares record when tied to the week; New Year resolutions are what every viewer lives on 1-2 January. Lead Ruhi (12-31-a was Shruti), in 8 of 10 shots; 4 characters in all, max 3 a shot. Bank idea adapted: the Lohri resolution sitcom (score 9, 'resolution sabse pehle kaun todti hai'), moved to the New Year kitty and spread over 4 types, each type fitting the character (Megha the diet freak, Shruti the budget queen, Avika always late, Ruhi the gossip). Every line answers the one before (sabke toot gaye / pehli tareekh ko hi; sirf green juice / aur doosre haath mein samosa; round off karungi / tum? sach?; time pe aa gayi / chaar baje thi; zero gossip / the message pings). Claim before reveal on 'Zero gossip' then the see-it phone ping. Endings tried: (1) Shruti fines Ruhi Rs 247 for gossip (off the game); (2) Aditi says 'har saal yahi hota hai' (explains the joke); (3) kept: Ruhi whispers her opening line again with 'resolution kal se', which mirrors the hook and Megha's 'diet kal se', so the end loops. Three punchlines (Shruti 247, Avika bees minute pehle, button). Kind humour: everyone breaks one, the narrator too. About 84 spoken words, 10 shots, about 30 s, no silenceBefore."
+      },
+      "qa": [
+        "no shot over 9 s (10.1 s)"
+      ],
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2026-12-31-b-board.jpg"
     }
   ],
   "ideas": [
