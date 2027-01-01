@@ -38234,6 +38234,101 @@
       "yt_id": "9hn4p44RsVY",
       "yt_url": "https://youtube.com/shorts/9hn4p44RsVY",
       "yt_privacy": "private"
+    },
+    {
+      "id": "KGI-073",
+      "n": 73,
+      "created": "2027-01-01",
+      "game": "Pongal Ka Ubaal",
+      "tagline": "Gubbare uble, patila badlo!",
+      "players": "8 to 20",
+      "time": "10 to 15 minutes",
+      "slug": "pongal-ka-ubaal-balloon-patila-pongal-kitty-party-game",
+      "caption": "Myra ne poora patila gubbaron se bhara, aur Doodh ubla pe Shruti le gayi! Pongal aur Sankranti ki kitty ka naya game. Ek patile mein kitne gubbare aayenge? Bas ek number likho!",
+      "status": "queued",
+      "slides": 9,
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/board.jpg",
+      "image_urls": [
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s1.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s2.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s3.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s4.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s5.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s6.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s7.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s8.jpg",
+        "https://kittyparty-themes.rahul-89e.workers.dev/carousels/KGI-073/s9.jpg"
+      ],
+      "web_url": "https://www.kittyparty.club/kitty-game-ideas/pongal-ka-ubaal-balloon-patila-pongal-kitty-party-game",
+      "format": "reel",
+      "rev": 1,
+      "music": "https://kittyparty-themes.rahul-89e.workers.dev/sounds/barahbajedhamaka/v1/music.m4a",
+      "experiment": {
+        "hook": "question hook about a picture the viewer can see (043, 058, 072): \"Kal kitty mein patile se gubbare kyun ubal rahe the?\"",
+        "variable": "a slow visible fill the viewer waits on (balloons rising to the rim, like Labalab Glass 064) with an on-screen timer counting down, plus a pot snatch on 'Doodh ubla!'; Pongal/Sankranti tie-in 2 weeks out; new pair (Ruhi explains, Zoya asks)",
+        "hypothesis": "a pot that visibly fills toward overflowing keeps the viewer watching for the boil-over, and the snatch of a nearly full patila is a human fail they see at once, so watched % beats 20% and shares beat 065-069"
+      },
+      "hook": "",
+      "duration": 52.24,
+      "script": [
+        {
+          "shot": 1,
+          "who": "Tanya",
+          "line": "Kitty Game Ideas number 73: Pongal Ka Ubaal!"
+        },
+        {
+          "shot": 2,
+          "who": "Zoya",
+          "line": "Kal kitty mein patile se gubbare kyun ubal rahe the?"
+        },
+        {
+          "shot": 2,
+          "who": "Ruhi",
+          "line": "Pongal Ka Ubaal! Main step by step batati hun."
+        },
+        {
+          "shot": 3,
+          "who": "Ruhi",
+          "line": "Har team ko ek steel patila aur tees gubbare."
+        },
+        {
+          "shot": 4,
+          "who": "Ruhi",
+          "line": "Har team ke aage ek patila, aur ek minute ka timer."
+        },
+        {
+          "shot": 5,
+          "who": "Ruhi",
+          "line": "Ek lady gubbara phoonke, gaanth baandhe, aur patile mein daale."
+        },
+        {
+          "shot": 7,
+          "who": "Ruhi",
+          "line": "Twist: host Doodh ubla bole, toh teams patila badal lein."
+        },
+        {
+          "shot": 9,
+          "who": "Ruhi",
+          "line": "Gubbara phoota toh patile se ek gubbara bahar."
+        },
+        {
+          "shot": 10,
+          "who": "Ruhi",
+          "line": "Jiska patila pehle upar tak ubla, woh Pongalo Pongal bole aur jeete."
+        },
+        {
+          "shot": 11,
+          "who": "Zoya",
+          "line": "Kya baat! Is Sunday ki kitty mein yahi khelenge."
+        }
+      ],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-073-reel-r1.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/games/KGI-073-reel-r1-cover.jpg",
+      "queue_id": "af088e71-9fbf-4b66-967c-9dcf8a410c98",
+      "scheduled_ist": "2027-01-04 16:07",
+      "yt_id": "fycaUMTecII",
+      "yt_url": "https://youtube.com/shorts/fycaUMTecII",
+      "yt_privacy": "private"
     }
   ],
   "research": [
