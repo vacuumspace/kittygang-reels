@@ -1,0 +1,1701 @@
+{
+ "id": "KGI-073",
+ "n": 73,
+ "slug": "pongal-ka-ubaal-balloon-patila-pongal-kitty-party-game",
+ "game": "Pongal Ka Ubaal",
+ "tagline": "Gubbare uble, patila badlo!",
+ "candidates": [
+  {
+   "game": "Pongal Ka Ubaal, balloons rise over a steel patila like boiling milk, patila swap on 'Doodh ubla!' (bank 2026-12-30)",
+   "scores": {
+    "payoff": 5,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 22,
+   "note": "a slow visible build the viewer waits on (will it spill over the rim?), the win rule from Labalab Glass (064) and Moza Jodi's handover, a 1 minute on-screen timer, and the Pongal/Sankranti tie-in 2 weeks out. Balloons only; the bank's Rs 10 fine for a pop is replaced by losing one balloon (no money rules). Gubbara Housie (071) popped balloons, this one fills a pot, no near copy"
+  },
+  {
+   "game": "Manjha lapeto, wind wool onto a belan as the firki (bank 2026-12-26)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 4,
+    "fresh": 4,
+    "fits": 4
+   },
+   "total": 20,
+   "note": "Sankranti patang tie-in and a belan swap, but the tangle is hard to read on a phone screen"
+  },
+  {
+   "game": "Gajak ki minaar, packet tower with a table swap (bank 2026-12-28)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 2,
+    "fits": 4
+   },
+   "total": 19,
+   "note": "tension of a fall, but close to Katori Minar (032)"
+  },
+  {
+   "game": "Lohri ki aahuti, toss popcorn into a kadhai (bank 2026-12-25)",
+   "scores": {
+    "payoff": 4,
+    "laugh": 3,
+    "easy": 5,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 19,
+   "note": "props fly, but close to Bangle Toss (018) and Barf Ke Gole (057), and near a ritual"
+  },
+  {
+   "game": "Taali boli, 4-beat clap with a Lohri word (bank 2027-01-01)",
+   "scores": {
+    "payoff": 2,
+    "laugh": 4,
+    "easy": 5,
+    "fresh": 3,
+    "fits": 4
+   },
+   "total": 18,
+   "note": "the payoff is a word, LEARNINGS says less of that"
+  }
+ ],
+ "cover_art": [
+  {
+   "k": "text",
+   "x": 0,
+   "y": 0,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "text",
+   "x": 1080,
+   "y": 360,
+   "text": " ",
+   "size": 20
+  },
+  {
+   "k": "svg",
+   "markup": "<path d=\"M40 350 L1040 350\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+  },
+  {
+   "k": "person",
+   "x": 160,
+   "y": 240,
+   "s": 0.95,
+   "color": "pink"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(300 110) rotate(12) scale(1.1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g>"
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(560 350) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(493.5 230.3) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(541 236) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(593.25 232.2) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(636 228.4) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#9ED36A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(517.25 186.6) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(569.5 188.5) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(617 184.7) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F7A35C\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(545.75 142.9) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(598 144.8) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(560 350) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+  },
+  {
+   "k": "arrow",
+   "x1": 700,
+   "y1": 200,
+   "x2": 820,
+   "y2": 200,
+   "color": "pink",
+   "w": 7
+  },
+  {
+   "k": "arrow",
+   "x1": 820,
+   "y1": 260,
+   "x2": 700,
+   "y2": 260,
+   "color": "blue",
+   "w": 7
+  },
+  {
+   "k": "svg",
+   "markup": "<g transform=\"translate(930 350) scale(0.8)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(898 262) rotate(-10) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(954 265.2) rotate(12) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(930 350) scale(0.8)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+  }
+ ],
+ "need": {
+  "title": "Kya chahiye",
+  "body": "Sab ghar mein mil jaayega.",
+  "items": [
+   {
+    "label": "Steel patila",
+    "sub": "har team ka ek, ek jaisa",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 210) scale(0.8)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g>"
+     }
+    ]
+   },
+   {
+    "label": "Gubbare",
+    "sub": "har team ke 30",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 215) scale(0.95)\"><path d=\"M-90 0 L-80 -170 L80 -170 L90 0 Z\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><rect x=\"-84\" y=\"-186\" width=\"168\" height=\"24\" rx=\"6\" fill=\"#4C86BF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><g transform=\"translate(-34 -96) rotate(-12) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(30 -100) rotate(10) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(-2 -52) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#9ED36A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g></g>"
+     }
+    ]
+   },
+   {
+    "label": "Phone timer",
+    "sub": "1 minute ka",
+    "draw": [
+     {
+      "k": "timer",
+      "x": 150,
+      "y": 110,
+      "s": 0.75,
+      "text": "1:00"
+     }
+    ]
+   },
+   {
+    "label": "Til ladoo",
+    "sub": "jeetne wali team ke liye",
+    "draw": [
+     {
+      "k": "text",
+      "x": 0,
+      "y": 0,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "text",
+      "x": 300,
+      "y": 220,
+      "text": " ",
+      "size": 20
+     },
+     {
+      "k": "svg",
+      "markup": "<g transform=\"translate(150 190) scale(1)\"><rect x=\"-110\" y=\"-90\" width=\"220\" height=\"90\" rx=\"12\" fill=\"#F7C948\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><rect x=\"-118\" y=\"-112\" width=\"236\" height=\"30\" rx=\"10\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><circle cx=\"-60\" cy=\"-45\" r=\"22\" fill=\"#C98A3C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"0\" cy=\"-45\" r=\"22\" fill=\"#C98A3C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><circle cx=\"60\" cy=\"-45\" r=\"22\" fill=\"#C98A3C\" stroke=\"#2B1B2E\" stroke-width=\"4\"/><path d=\"M-66 -52 l4 2 M-4 -50 l5 1 M56 -54 l4 3\" stroke=\"#FFF4D6\" stroke-width=\"4\" stroke-linecap=\"round\"/></g>"
+     }
+    ]
+   }
+  ]
+ },
+ "steps": [
+  {
+   "title": "Team banao, patila beech mein",
+   "body": "Chaar paanch ladies ki team. Har team ke aage ek patila.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 120,
+     "y": 380,
+     "s": 1.1,
+     "color": "pink"
+    },
+    {
+     "k": "person",
+     "x": 260,
+     "y": 380,
+     "s": 1.1,
+     "color": "yel"
+    },
+    {
+     "k": "person",
+     "x": 600,
+     "y": 380,
+     "s": 1.1,
+     "color": "blue"
+    },
+    {
+     "k": "person",
+     "x": 740,
+     "y": 380,
+     "s": 1.1,
+     "color": "green"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(190 640) scale(0.9)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(670 640) scale(0.9)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 190,
+     "y": 690,
+     "text": "Team A",
+     "size": 30,
+     "color": "ink"
+    },
+    {
+     "k": "text",
+     "x": 670,
+     "y": 690,
+     "text": "Team B",
+     "size": 30,
+     "color": "ink"
+    },
+    {
+     "k": "timer",
+     "x": 880,
+     "y": 200,
+     "s": 0.7,
+     "text": "1:00"
+    }
+   ]
+  },
+  {
+   "title": "Phoonko, baandho, patile mein",
+   "body": "Ek lady ek gubbara phoonke, gaanth baandhe, patile mein daale.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "person",
+     "x": 230,
+     "y": 380,
+     "s": 1.3,
+     "color": "pink"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(360 170) rotate(10) scale(1.4)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g>"
+    },
+    {
+     "k": "hand",
+     "x": 340,
+     "y": 270,
+     "rot": -20,
+     "s": 1
+    },
+    {
+     "k": "arrow",
+     "x1": 430,
+     "y1": 200,
+     "x2": 620,
+     "y2": 390,
+     "color": "pink",
+     "w": 8
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(720 640) scale(1)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(680 530) rotate(-10) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(750 534) rotate(12) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(720 640) scale(1)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+    },
+    {
+     "k": "text",
+     "x": 720,
+     "y": 690,
+     "text": "+1 gubbara",
+     "size": 32,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "title": "Doodh ubla! Patila badlo",
+   "body": "Host chillaaye Doodh ubla, toh teams apna patila badal lein.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(220 640) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(167.75 526) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(220 531.7) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(272.25 526) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(196.25 507) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#9ED36A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(220 640) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g><g transform=\"translate(740 640) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(702 535.5) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(768.5 539.3) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(740 640) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+    },
+    {
+     "k": "arrow",
+     "x1": 330,
+     "y1": 300,
+     "x2": 630,
+     "y2": 300,
+     "color": "pink",
+     "w": 8
+    },
+    {
+     "k": "arrow",
+     "x1": 630,
+     "y1": 400,
+     "x2": 330,
+     "y2": 400,
+     "color": "blue",
+     "w": 8
+    },
+    {
+     "k": "text",
+     "x": 480,
+     "y": 150,
+     "text": "DOODH UBLA!",
+     "size": 64,
+     "color": "pink"
+    },
+    {
+     "k": "text",
+     "x": 220,
+     "y": 690,
+     "text": "Team A",
+     "size": 30
+    },
+    {
+     "k": "text",
+     "x": 740,
+     "y": 690,
+     "text": "Team B",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "title": "Pehle ubla? Pongalo Pongal!",
+   "body": "Jiske saamne patila upar tak bhara, woh team chillaaye aur jeete.",
+   "draw": [
+    {
+     "k": "text",
+     "x": 0,
+     "y": 0,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "text",
+     "x": 960,
+     "y": 700,
+     "text": " ",
+     "size": 20
+    },
+    {
+     "k": "svg",
+     "markup": "<path d=\"M40 640 L920 640\" stroke=\"#E6D3DC\" stroke-width=\"8\" stroke-linecap=\"round\"/>"
+    },
+    {
+     "k": "svg",
+     "markup": "<g transform=\"translate(330 640) scale(1.3)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(239 476.2) rotate(-10) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(304 484) rotate(12) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(375.5 478.8) rotate(-10) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(434 473.6) rotate(12) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#9ED36A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(271.5 416.4) rotate(-10) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(343 419) rotate(12) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(408 413.8) rotate(-10) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F7A35C\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(310.5 356.6) rotate(12) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(382 359.2) rotate(-10) scale(1.3)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(330 640) scale(1.3)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+    },
+    {
+     "k": "person",
+     "x": 760,
+     "y": 380,
+     "s": 1.2,
+     "color": "yel"
+    },
+    {
+     "k": "tick",
+     "x": 600,
+     "y": 330,
+     "s": 1.2
+    },
+    {
+     "k": "text",
+     "x": 760,
+     "y": 130,
+     "text": "Pongalo Pongal!",
+     "size": 50,
+     "color": "pink"
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "title": "Pehla ubla patila jeeta",
+  "items": [
+   {
+    "ok": false,
+    "text": [
+     "Gubbara bina gaanth ke?",
+     "Patile mein nahi ginega."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Gubbara phoota?",
+     "Apne patile se ek bahar."
+    ]
+   },
+   {
+    "ok": false,
+    "text": [
+     "Doosri team ka gubbara nikaala?",
+     "Us round se bahar."
+    ]
+   },
+   {
+    "ok": true,
+    "text": [
+     "Patila rim ke upar tak bhara?",
+     "Pongalo Pongal! Ladoo aapke!"
+    ]
+   }
+  ]
+ },
+ "levels": {
+  "title": "Aur mazedaar banao",
+  "items": [
+   [
+    "Sirf ulte haath se",
+    "gaanth baandhne ka rule."
+   ],
+   [
+    "Patila ki jagah chhoti",
+    "balti, aur 2 minute."
+   ],
+   [
+    "Ek 'Doodh ubla' do baar,",
+    "patila do team aage."
+   ]
+  ],
+  "tip": "Gubbare pehle thoda kheench lo, jaldi phoolenge."
+ },
+ "comment_hint": "kitne gubbare?",
+ "caption": "Myra ne poora patila gubbaron se bhara, aur Doodh ubla pe Shruti le gayi! Pongal aur Sankranti ki kitty ka naya game. Ek patile mein kitne gubbare aayenge? Bas ek number likho!",
+ "hashtags": [
+  "#kittyparty",
+  "#kittypartygames",
+  "#kittypartyideas",
+  "#ladieskitty",
+  "#partygames",
+  "#pongal",
+  "#sankrantikitty",
+  "#pongalkaubaal"
+ ],
+ "web": {
+  "title": "Pongal Ka Ubaal: Balloon Patila Kitty Party Game Rules",
+  "description": "Pongal Ka Ubaal is a balloon kitty party game: fill a steel patila with balloons until it boils over, and swap pots on 'Doodh ubla!'. Rules, twists, FAQ.",
+  "intro": "Pongal Ka Ubaal (the Pongal boil-over) is a team kitty party game where each team blows up balloons, ties them and drops them into a steel patila until the balloons rise over the rim like milk boiling over on Pongal morning. The first team standing at a patila filled above the rim shouts \"Pongalo Pongal!\" and wins, but whenever the host shouts \"Doodh ubla!\" the teams must swap patilas, so you may fill a pot and watch another team finish it. It suits a Pongal, Makar Sankranti or January kitty, needs only balloons, steel patilas and a phone timer, and takes about 10 to 15 minutes.",
+  "players": "8 to 20",
+  "time": "10 to 15 minutes",
+  "materials": [
+   "One steel patila (cooking pot) per team, all the same size",
+   "About 30 balloons per team",
+   "A phone with a 1 minute timer",
+   "A box of til ladoo or any sweet for the winning team",
+   "Optional: a small hand pump for ladies who do not want to blow"
+  ],
+  "steps": [
+   "Make teams of 4 or 5 ladies and put one empty steel patila on the floor in front of each team, with a packet of balloons beside it.",
+   "The host starts a 1 minute timer and says \"Shuru!\".",
+   "One lady at a time blows up a balloon, ties a knot and drops it into her team's patila, then the next lady goes.",
+   "Whenever the host shouts \"Doodh ubla!\", every team leaves its patila and moves to the patila of the team on its right, and keeps filling that one.",
+   "A popped balloon does not count, and the team must take one balloon out of the patila in front of it.",
+   "The first team whose patila is filled above the rim shouts \"Pongalo Pongal!\" and wins the round. If the minute ends first, the fullest patila wins. Play best of 3."
+  ],
+  "rules": [
+   "Only tied balloons count; a loose balloon is taken out.",
+   "Each lady puts in one balloon at a time, then passes the turn.",
+   "A popped balloon costs the team one balloon from the patila in front of it.",
+   "Nobody may take balloons out of another team's patila; doing so puts that lady out for the round.",
+   "The team standing at a patila filled above the rim wins, whoever filled it."
+  ],
+  "variations": [
+   "Ulta haath: the knot must be tied with the left hand only.",
+   "Balti round: use a small bucket instead of a patila and play for 2 minutes.",
+   "Double ubaal: the host may shout \"Doodh ubla!\" twice in a row, so patilas move two teams along."
+  ],
+  "tips": [
+   "Stretch the balloons a little before the game so they blow up faster.",
+   "Keep a small hand pump ready so any lady who finds blowing hard can still play.",
+   "Use patilas of the same size so the race is fair.",
+   "Shout \"Doodh ubla!\" when one patila is nearly full to keep everyone guessing."
+  ],
+  "faq": [
+   {
+    "q": "How many players do you need for Pongal Ka Ubaal?",
+    "a": "It works for 8 to 20 ladies in teams of 4 or 5, plus a host who runs the timer and shouts \"Doodh ubla!\"."
+   },
+   {
+    "q": "What do you need to play the balloon patila game?",
+    "a": "One steel patila per team, about 30 balloons per team, a phone timer and a small prize such as til ladoo. A hand pump is optional."
+   },
+   {
+    "q": "Is Pongal Ka Ubaal a good Makar Sankranti or Lohri kitty game?",
+    "a": "Yes. It is built on the Pongal custom of letting the milk boil over, so it fits any January harvest festival kitty, Pongal, Sankranti or Lohri, with things already in the kitchen."
+   },
+   {
+    "q": "What happens when the host shouts Doodh ubla?",
+    "a": "Every team leaves its patila and moves to the next team's patila on its right, and keeps filling that one. So the team that wins is the one standing at the full patila, not always the one that filled most of it."
+   },
+   {
+    "q": "Is the balloon game safe for older ladies?",
+    "a": "Yes. Nothing is hot or sharp, players stay in one place, and anyone who finds blowing balloons tiring can use a hand pump or tie knots for her team instead."
+   }
+  ]
+ },
+ "reel": {
+  "rev": 1,
+  "title": "Pongal Ka Ubaal",
+  "gameSay": "पोंगल का उबाल",
+  "logline": "Ruhi explains Pongal Ka Ubaal step by step while the gang plays it: Myra fills a steel patila with balloons against a 1 minute timer, the host shouts Doodh ubla and Shruti walks off with the nearly full patila, a pop costs a balloon, and Shruti's team shouts Pongalo Pongal at the overflowing pot.",
+  "experiment": {
+   "hook": "question hook about a picture the viewer can see (043, 058, 072): \"Kal kitty mein patile se gubbare kyun ubal rahe the?\"",
+   "variable": "a slow visible fill the viewer waits on (balloons rising to the rim, like Labalab Glass 064) with an on-screen timer counting down, plus a pot snatch on 'Doodh ubla!'; Pongal/Sankranti tie-in 2 weeks out; new pair (Ruhi explains, Zoya asks)",
+   "hypothesis": "a pot that visibly fills toward overflowing keeps the viewer watching for the boil-over, and the snatch of a nearly full patila is a human fail they see at once, so watched % beats 20% and shares beat 065-069"
+  },
+  "shots": [
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "thinking",
+      "mouth": "o"
+     },
+     {
+      "name": "Ruhi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "question",
+      "x": 300,
+      "y": 1000,
+      "at": 0.4
+     }
+    ],
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Kal kitty mein patile se gubbare kyun ubal rahe the?",
+      "say": "कल किटी में पतीले से गुब्बारे क्यों उबल रहे थे?"
+     },
+     {
+      "who": "Ruhi",
+      "text": "Pongal Ka Ubaal! Main step by step batati hun.",
+      "say": "पोंगल का उबाल! में स्टेप बाय स्टेप बताती हूँ।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "KYA CHAHIYE",
+     "text": "Patila, gubbare, timer, ladoo"
+    },
+    "chars": [
+     {
+      "name": "Ruhi",
+      "x": 200,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "present"
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1140,
+       260,
+       200
+      ],
+      "at": 0.4,
+      "ring": {
+       "at": 2.6
+      }
+     },
+     {
+      "need": 1,
+      "box": [
+       680,
+       1130,
+       230,
+       220
+      ],
+      "at": 1
+     },
+     {
+      "need": 2,
+      "box": [
+       420,
+       1420,
+       150,
+       220
+      ],
+      "at": 1.6
+     },
+     {
+      "need": 3,
+      "box": [
+       650,
+       1450,
+       250,
+       170
+      ],
+      "at": 2.1
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.65,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.25,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.85,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.35,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.6,
+      "name": "chimes",
+      "vol": 0.5
+     }
+    ],
+    "hold": 0.6,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Har team ko ek steel patila aur tees gubbare.",
+      "say": "हर टीम को एक स्टील पतीला और तीस गुब्बारे।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 1",
+     "text": "Team ke aage patila"
+    },
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Myra",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "relaxed",
+      "from": [
+       -220,
+       1760
+      ],
+      "moveDur": 1
+     },
+     {
+      "name": "Shruti",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "hips",
+      "mouth": "smirk",
+      "from": [
+       1300,
+       1760
+      ],
+      "moveDur": 1,
+      "moveAt": 0.2
+     }
+    ],
+    "game": [
+     {
+      "need": 0,
+      "box": [
+       380,
+       1400,
+       150,
+       120
+      ],
+      "at": 1.1
+     },
+     {
+      "need": 0,
+      "box": [
+       560,
+       1400,
+       150,
+       120
+      ],
+      "at": 1.4
+     },
+     {
+      "need": 2,
+      "box": [
+       470,
+       1120,
+       120,
+       170
+      ],
+      "at": 1.8,
+      "ring": {
+       "at": 2.2
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "1:00",
+      "x": 540,
+      "y": 1060,
+      "at": 2.2,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.3,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.6,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 2.2,
+      "name": "chimes",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Har team ke aage ek patila, aur ek minute ka timer.",
+      "say": "हर टीम के आगे एक पतीला, और एक मिनट का टाइमर।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 2",
+     "text": "Phoonko, baandho, daalo"
+    },
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Myra",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "wave",
+       "mouth": "o"
+      }
+     },
+     {
+      "name": "Shruti",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 260,
+        "y": 240,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(130 235) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(92 130.5) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(158.5 134.3) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 235) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+       }
+      ],
+      "box": [
+       400,
+       1380,
+       240,
+       220
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 90,
+        "y": 110,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(45 50) rotate(8) scale(1.1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g>"
+       }
+      ],
+      "box": [
+       450,
+       1250,
+       80,
+       100
+      ],
+      "at": 0.3,
+      "grab": {
+       "who": "Myra",
+       "at": 1.2,
+       "dur": 0.5
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "0:50",
+      "x": 540,
+      "y": 1000,
+      "at": 0.4,
+      "color": "pink"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.3,
+      "name": "pop",
+      "vol": 0.35
+     },
+     {
+      "at": 1.2,
+      "name": "whoosh",
+      "vol": 0.35
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Ek lady gubbara phoonke, gaanth baandhe, aur patile mein daale.",
+      "say": "एक लेडी गुब्बारा फूँके, गाँठ बाँधे, और पतीले में डाले।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.6,
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Myra",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "wave",
+      "mouth": "laugh",
+      "poseAt": {
+       "at": 1,
+       "pose": "cheer",
+       "mouth": "laugh",
+       "eyes": "laugh"
+      }
+     },
+     {
+      "name": "Shruti",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "relaxed",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "hips",
+       "mouth": "smirk"
+      }
+     }
+    ],
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 260,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(130 295) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(77.75 181) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 186.7) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(182.25 181) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(106.25 162) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#9ED36A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 295) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+       }
+      ],
+      "box": [
+       400,
+       1320,
+       240,
+       280
+      ],
+      "at": 0.6,
+      "ring": {
+       "at": 0.9
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "0:30",
+      "x": 540,
+      "y": 980,
+      "at": 0.1,
+      "color": "pink"
+     },
+     {
+      "text": "+1",
+      "x": 560,
+      "y": 1180,
+      "at": 0.7,
+      "color": "green"
+     },
+     {
+      "text": "+1",
+      "x": 620,
+      "y": 1140,
+      "at": 1.3,
+      "color": "green"
+     },
+     {
+      "text": "Bas thoda aur!",
+      "x": 300,
+      "y": 1000,
+      "at": 1.7,
+      "color": "blue"
+     }
+    ],
+    "focus": {
+     "x": 520,
+     "y": 1400,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "sfx": [
+     {
+      "at": 0.1,
+      "name": "pop",
+      "vol": 0.3
+     },
+     {
+      "at": 0.7,
+      "name": "chimes",
+      "vol": 0.4
+     },
+     {
+      "at": 1.3,
+      "name": "chimes",
+      "vol": 0.4
+     },
+     {
+      "at": 1.8,
+      "name": "clap",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "TWIST",
+     "text": "Doodh ubla? Patila badlo"
+    },
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Myra",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Shruti",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.4,
+       "pose": "wave",
+       "mouth": "smirk",
+       "eyes": "side"
+      }
+     }
+    ],
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 260,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(130 295) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(77.75 181) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 186.7) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(182.25 181) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(106.25 162) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#9ED36A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 295) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+       }
+      ],
+      "box": [
+       400,
+       1320,
+       240,
+       280
+      ],
+      "grab": {
+       "who": "Shruti",
+       "at": 1.5,
+       "dur": 0.6
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "DOODH UBLA!",
+      "x": 540,
+      "y": 960,
+      "at": 0.6,
+      "color": "pink"
+     }
+    ],
+    "stickers": [
+     {
+      "kind": "exclaim",
+      "x": 540,
+      "y": 860,
+      "at": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.6,
+      "name": "chimes",
+      "vol": 0.45
+     },
+     {
+      "at": 1.5,
+      "name": "whoosh",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Twist: host Doodh ubla bole, toh teams patila badal lein.",
+      "say": "ट्विस्ट: होस्ट दूध उबला बोले, तो टीम्स पतीला बदल लें।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "dur": 2.8,
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Myra",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.2,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     },
+     {
+      "name": "Shruti",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "hop": true
+     }
+    ],
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 260,
+        "y": 300,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(130 295) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(77.75 181) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 186.7) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(182.25 181) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(106.25 162) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#9ED36A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 295) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+       }
+      ],
+      "box": [
+       660,
+       1320,
+       240,
+       280
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 260,
+        "y": 240,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(130 235) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(92 130.5) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(158.5 134.3) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 235) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+       }
+      ],
+      "box": [
+       300,
+       1380,
+       240,
+       220
+      ],
+      "at": 0.2
+     }
+    ],
+    "pops": [
+     {
+      "text": "Arre, mera patila!",
+      "x": 300,
+      "y": 1000,
+      "at": 0.5,
+      "color": "red"
+     },
+     {
+      "text": "-1",
+      "x": 420,
+      "y": 1300,
+      "at": 1.7,
+      "color": "red"
+     }
+    ],
+    "focus": {
+     "x": 520,
+     "y": 1300,
+     "z": 1.25,
+     "at": 0.2
+    },
+    "stickers": [
+     {
+      "kind": "sweat",
+      "x": 330,
+      "y": 1040,
+      "at": 1.2
+     }
+    ],
+    "sfx": [
+     {
+      "at": 0.5,
+      "name": "haww",
+      "vol": 0.45
+     },
+     {
+      "at": 1.7,
+      "name": "boing",
+      "vol": 0.4
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "STEP 3",
+     "text": "Gubbara phoota? Ek bahar"
+    },
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Myra",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "reach",
+      "mouth": "o",
+      "poseAt": {
+       "at": 1.3,
+       "pose": "facepalm",
+       "mouth": "o",
+       "eyes": "half"
+      }
+     },
+     {
+      "name": "Shruti",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "clapR",
+      "mouth": "laugh",
+      "eyes": "laugh"
+     }
+    ],
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 260,
+        "y": 240,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(130 235) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(92 130.5) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(158.5 134.3) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 235) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+       }
+      ],
+      "box": [
+       400,
+       1380,
+       240,
+       220
+      ]
+     },
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 90,
+        "y": 110,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(45 50) rotate(8) scale(1.1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g>"
+       }
+      ],
+      "box": [
+       440,
+       1180,
+       90,
+       110
+      ],
+      "at": 0.3,
+      "ring": {
+       "at": 1.2
+      }
+     }
+    ],
+    "pops": [
+     {
+      "text": "PHAT!",
+      "x": 490,
+      "y": 1120,
+      "at": 1.2,
+      "color": "red"
+     },
+     {
+      "text": "-1",
+      "x": 620,
+      "y": 1100,
+      "at": 1.6,
+      "color": "red"
+     }
+    ],
+    "sfx": [
+     {
+      "at": 1.2,
+      "name": "boing",
+      "vol": 0.45
+     },
+     {
+      "at": 1.6,
+      "name": "waah",
+      "vol": 0.4
+     }
+    ],
+    "hold": 0.4,
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Gubbara phoota toh patile se ek gubbara bahar.",
+      "say": "गुब्बारा फूटा तो पतीले से एक गुब्बारा बाहर।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "label": {
+     "kicker": "JEET",
+     "text": "Pehle ubla, woh jeeti"
+    },
+    "chars": [
+     {
+      "name": "Aditi",
+      "x": 540,
+      "y": 1330,
+      "s": 1.25,
+      "pose": "hold",
+      "prop": "phone",
+      "eyes": "half"
+     },
+     {
+      "name": "Myra",
+      "x": 230,
+      "y": 1760,
+      "s": 2,
+      "turn": 0.5,
+      "pose": "shrug",
+      "mouth": "o"
+     },
+     {
+      "name": "Shruti",
+      "x": 800,
+      "y": 1760,
+      "s": 2,
+      "turn": -0.5,
+      "pose": "cheer",
+      "mouth": "laugh",
+      "eyes": "laugh",
+      "hop": true
+     }
+    ],
+    "game": [
+     {
+      "draw": [
+       {
+        "k": "text",
+        "x": 0,
+        "y": 0,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "text",
+        "x": 260,
+        "y": 360,
+        "text": " ",
+        "size": 20
+       },
+       {
+        "k": "svg",
+        "markup": "<g transform=\"translate(130 355) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"14\" fill=\"#E6D3DC\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"104\" ry=\"20\" fill=\"#E9ECF1\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"-118\" rx=\"86\" ry=\"12\" fill=\"#8E97A4\"/></g><g transform=\"translate(63.5 235.3) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(111 241) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFD166\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(163.25 237.2) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(206 233.4) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#9ED36A\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(87.25 191.6) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#E8458B\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(139.5 193.5) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#FFFFFF\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(187 189.7) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F7A35C\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(115.75 147.9) rotate(12) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#7FB5E6\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(168 149.8) rotate(-10) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"42\" fill=\"#F29BB8\" stroke=\"#2B1B2E\" stroke-width=\"5\"/><ellipse cx=\"-12\" cy=\"-16\" rx=\"7\" ry=\"11\" fill=\"#FFFFFF\" opacity=\"0.55\"/><path d=\"M-6 42 L6 42 L0 52 Z\" fill=\"#2B1B2E\"/></g><g transform=\"translate(130 355) scale(0.95)\"><path d=\"M-100 -120 L-90 -10 Q0 12 90 -10 L100 -120 Q0 -100 -100 -120 Z\" fill=\"#C9CED6\" stroke=\"#2B1B2E\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-72 -92 L-66 -26\" stroke=\"#FFFFFF\" stroke-width=\"10\" stroke-linecap=\"round\" opacity=\"0.7\"/><path d=\"M-100 -100 Q-126 -100 -122 -80 Q-118 -66 -98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M100 -100 Q126 -100 122 -80 Q118 -66 98 -72\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/><path d=\"M-100 -120 Q0 -100 100 -120\" fill=\"none\" stroke=\"#2B1B2E\" stroke-width=\"6\"/></g>"
+       }
+      ],
+      "box": [
+       560,
+       1260,
+       260,
+       340
+      ],
+      "at": 0.2,
+      "ring": {
+       "at": 0.8
+      }
+     },
+     {
+      "need": 3,
+      "box": [
+       330,
+       1450,
+       220,
+       150
+      ],
+      "at": 1.2
+     }
+    ],
+    "chip": "SHRUTI KI TEAM: PONGALO PONGAL!",
+    "chipY": 630,
+    "confetti": 0.3,
+    "sfx": [
+     {
+      "at": 0.8,
+      "name": "chimes",
+      "vol": 0.45
+     },
+     {
+      "at": 1.2,
+      "name": "pop",
+      "vol": 0.4
+     },
+     {
+      "at": 1.8,
+      "name": "clap",
+      "vol": 0.45
+     }
+    ],
+    "lines": [
+     {
+      "who": "Ruhi",
+      "text": "Jiska patila pehle upar tak ubla, woh Pongalo Pongal bole aur jeete.",
+      "say": "जिसका पतीला पहले ऊपर तक उबला, वो पोंगलो पोंगल बोले और जीते।"
+     }
+    ]
+   },
+   {
+    "kit": "scene",
+    "set": "living",
+    "decor": true,
+    "chars": [
+     {
+      "name": "Zoya",
+      "x": 290,
+      "y": 1760,
+      "s": 2.1,
+      "turn": 0.5,
+      "pose": "cheer",
+      "mouth": "laugh"
+     },
+     {
+      "name": "Ruhi",
+      "x": 790,
+      "y": 1760,
+      "s": 2.1,
+      "turn": -0.5,
+      "pose": "laughs",
+      "mouth": "laugh"
+     }
+    ],
+    "hold": 1,
+    "lines": [
+     {
+      "who": "Zoya",
+      "text": "Kya baat! Is Sunday ki kitty mein yahi khelenge.",
+      "say": "क्या बात! इस संडे की किटी में यही खेलेंगे।",
+      "beat": "button"
+     }
+    ]
+   }
+  ]
+ }
+}
