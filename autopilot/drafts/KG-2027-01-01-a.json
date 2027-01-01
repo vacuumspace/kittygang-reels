@@ -1,0 +1,694 @@
+{
+  "id": "KG-2027-01-01-a",
+  "title": "Resolution ke 4 type, pehle din hi toote!",
+  "format": "Types-of: Ruhi whispers the 4 types of New Year resolution at the first kitty of 2027, a TYPE n/4 chip that moves every shot, each type an exchange with a comeback, and the narrator turns out to be type 4 when her own message pops up on the building group",
+  "idea": "At the first kitty of 2027 Ruhi gossips how everyone broke their resolution on day one (Megha's green juice with a samosa, Shruti's round off that lasts three rupees, Avika early by her own clock), claims her own is zero gossip, and her message about Megha's samosas lands on the building group.",
+  "logline": "Ruhi gossips about how every friend broke her New Year resolution on day one, then claims hers is zero gossip just as her own message about Megha's samosas pops up on the building group.",
+  "game": "every resolution breaks the moment she says it (ordinary, ordinary, absurd), then the narrator's breaks too",
+  "experiment": {
+    "type": "types-of",
+    "hook": "Party balloons and a HAPPY NEW YEAR banner, Ruhi leans into Shruti's ear: 'Kisi ko mat batana, par sabke resolution toot gaye!', chip PEHLI KITTY 2027: RESOLUTION KE 4 TYPE",
+    "variable": "types-of on the topic every viewer is living that exact day (New Year resolutions, posted the first days of January), with the narrator as type 4 caught by a see-it phone message and her opening whisper flipped as the button",
+    "hypothesis": "types-of gave our best shares (pre-boards: 11) and saves (winter: 5) when tied to the week; the resolution topic plus 'Aap kaunsi type ho?' should bring skip under 38%, watched above 38% at about 30 s, and 4+ shares as viewers tag their Megha, Shruti and Avika"
+  },
+  "mute": [
+    "Balloons, HAPPY NEW YEAR banner, chip PEHLI KITTY 2027: RESOLUTION KE 4 TYPE: Ruhi whispers to Shruti that everyone's resolution already broke",
+    "chip TYPE 1: SIRF GREEN JUICE: Megha with green juice says only juice this year; Ruhi points at the samosa",
+    "chip TYPE 1: DIET KAL SE: Megha laughs, it is a cheat day, the first of the year",
+    "chip TYPE 2: ROUND OFF KARUNGI: Shruti with her calculator promises to round off this year; Ruhi is shocked",
+    "chip Rs 247 YA Rs 250?: calculator beeps, Shruti rounds everyone to 250",
+    "chip ROUND OFF KAL SE: Shruti takes it straight back to 247; Ruhi gapes",
+    "doorbell, clock 6:40, chip TYPE 3: TIME PE AAUNGI: Avika proud she came on time; Ruhi says the kitty was at 4",
+    "chip 20 MINUTE EARLY?!: Avika says she told them 7, so she is early",
+    "chip TYPE 4: ?: Ruhi alone and proud: zero gossip",
+    "phone ping, chip BUILDING GROUP · RUHI: MEGHA NE 3 SAMOSE KHAAYE: Megha shocked at her phone",
+    "chip TYPE 4: GOSSIP KAL SE: Ruhi whispers her opening line again, resolution from tomorrow; Megha and Shruti stare"
+  ],
+  "beats": "hook: Ruhi whispers sabke resolution toot gaye / esc: type 1 Megha juice plus samosa, cheat day; type 2 Shruti round off for three rupees; type 3 Avika early by her own 7 o'clock / turn: Ruhi claims zero gossip, her building group message pings on Megha's phone / button: Ruhi whispers 'kisi ko mat batana, par resolution kal se'",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 5,
+    "character": 5,
+    "shareable": 5,
+    "total": 55,
+    "notes": "Fixed version of KG-2026-12-31-b, which failed QA only on shot length (10.1 s, reel 49.6 s). That shot was Shruti doing both 247 lines with a 0.4 s think gap and an ellipsis, all Hindi numbers spelled out for the voice: it is now two shots (rounds to 250 / takes it back to 247, the punch on its own shot with a punch-in), no gap. All three ellipses are gone (11-23 rule: the hook and button whispers and the 247 line), and Ruhi's zero gossip claim drops its tail (Ek bhi nahi). 11 shots, about 82 words, no shot over 13 words, so every shot should stay under 6 s and the reel near 42 s. Type types-of is kept on purpose: ROUTINE says a needs-fix reel is fixed first as a new id, and the resolution topic is only live on 1-2 January, so this posts while viewers are living it. Script, chips, game, twist, cover title and caption otherwise unchanged. Original notes: every line answers the one before (sabke toot gaye / pehli tareekh ko hi; sirf green juice / aur doosre haath mein samosa; round off karungi / tum? sach?; time pe aa gayi / chaar baje thi; zero gossip / the message pings), claim before reveal on zero gossip then the see-it phone ping, button mirrors the opening whisper with resolution kal se. Three punchlines. Kind humour: everyone breaks one, the narrator too."
+  },
+  "cover": {
+    "shot": 9,
+    "at": 0.6,
+    "title": [
+      "Resolution ke 4 type,",
+      "pehle din hi toote!"
+    ]
+  },
+  "caption": "Naye saal ki pehli kitty, aur resolution pehle hi ghante mein gaye. Aap kaunsi type ho? 1, 2, 3 ya 4? Tag your Ruhi!",
+  "hashtags": [
+    "#kittyparty",
+    "#kittygang",
+    "#ladieskitty",
+    "#kittypartyfun",
+    "#newyear2027",
+    "#newyearresolution",
+    "#resolution2027"
+  ],
+  "ambience": {
+    "name": "crowd",
+    "vol": 0.08
+  },
+  "shots": [
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "banner": "HAPPY NEW YEAR",
+      "chip": "PEHLI KITTY 2027: RESOLUTION KE 4 TYPE",
+      "chipY": 600,
+      "camera": "push",
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "talkR",
+          "turn": 0.6,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "hold",
+          "turn": -0.5,
+          "eyes": "half",
+          "mouth": "flat",
+          "prop": "calc"
+        }
+      ],
+      "props": [
+        {
+          "name": "Balloons",
+          "x": 150,
+          "y": 1250,
+          "s": 1
+        },
+        {
+          "name": "Party hat",
+          "x": 900,
+          "y": 1300,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Kisi ko mat batana, par sabke resolution toot gaye!",
+          "say": "किसी को मत बताना, पर सबके रेज़ोल्यूशन टूट गए!",
+          "beat": "hook",
+          "gap": 0.05
+        },
+        {
+          "who": "Shruti",
+          "text": "Pehli tareekh ko hi?",
+          "say": "पहली तारीख़ को ही?",
+          "beat": "hook"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 1: SIRF GREEN JUICE",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "prop": "bottle"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "talkL",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "smirk"
+        }
+      ],
+      "props": [
+        {
+          "name": "Samosa plate",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        },
+        {
+          "name": "Cutting chai",
+          "x": 960,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Is saal sirf green juice.",
+          "say": "इस साल सिर्फ़ ग्रीन जूस।",
+          "beat": "setup",
+          "gap": 0.12
+        },
+        {
+          "who": "Ruhi",
+          "text": "Aur doosre haath mein samosa?",
+          "say": "और दूसरे हाथ में समोसा?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 1: DIET KAL SE",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 540,
+          "y": 1740,
+          "s": 2.15,
+          "pose": "laughs",
+          "turn": 0,
+          "eyes": "laugh",
+          "mouth": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "name": "Samosa plate",
+          "x": 820,
+          "y": 1820,
+          "s": 1.2
+        },
+        {
+          "name": "Calendar page",
+          "x": 180,
+          "y": 1200,
+          "s": 0.8
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Arre, cheat day hai. Saal ka pehla!",
+          "say": "अरे, चीट डे है। साल का पहला!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 2: ROUND OFF KARUNGI",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": 0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "prop": "calc"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Is saal main round off karungi.",
+          "say": "इस साल मैं राउंड ऑफ़ करूँगी।",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Ruhi",
+          "text": "Tum? Sach?",
+          "say": "तुम? सच?",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 2: Rs 247 YA Rs 250?",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 540,
+          "y": 1740,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": 0,
+          "eyes": "half",
+          "mouth": "flat",
+          "prop": "calc"
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 820,
+          "y": 1820,
+          "s": 1.1
+        },
+        {
+          "name": "Cutting chai",
+          "x": 250,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.1,
+          "name": "calc",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Sabke 247. Chalo, 250.",
+          "say": "सबके दो सौ सैंतालीस। चलो, दो सौ पचास।",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 2: ROUND OFF KAL SE",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Shruti",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": 0.5,
+          "eyes": "half",
+          "mouth": "flat",
+          "prop": "calc"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Kitty pot",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Shruti",
+          "text": "Nahi. 247 hi bhejna.",
+          "say": "नहीं। दो सौ सैंतालीस ही भेजना।",
+          "beat": "escalation",
+          "punch": true
+        }
+      ],
+      "camera": "punch"
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "TYPE 3: TIME PE AAUNGI",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 40
+      },
+      "chars": [
+        {
+          "name": "Avika",
+          "x": 790,
+          "y": 1460,
+          "s": 2.15,
+          "pose": "hold",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smile",
+          "prop": "keys",
+          "from": [
+            1000,
+            1460
+          ],
+          "moveAt": 0,
+          "moveDur": 0.5
+        },
+        {
+          "name": "Ruhi",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "hips",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0,
+          "name": "doorbell",
+          "vol": 0.5
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Dekha? Time pe aa gayi!",
+          "say": "देखा? टाइम पे आ गई!",
+          "beat": "escalation",
+          "gap": 0.12
+        },
+        {
+          "who": "Ruhi",
+          "text": "Kitty chaar baje thi! Abhi 6:40!",
+          "say": "किटी चार बजे थी! अभी छह चालीस!",
+          "beat": "escalation"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "entrance",
+      "chip": "TYPE 3: 20 MINUTE EARLY?!",
+      "chipY": 600,
+      "clock": {
+        "h": 6,
+        "m": 40
+      },
+      "chars": [
+        {
+          "name": "Avika",
+          "x": 640,
+          "y": 1620,
+          "s": 2.1,
+          "pose": "hips",
+          "turn": -0.5,
+          "eyes": "open",
+          "mouth": "smirk",
+          "prop": "keys"
+        },
+        {
+          "name": "Ruhi",
+          "x": 290,
+          "y": 1800,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o"
+        }
+      ],
+      "props": [
+        {
+          "name": "Shoe rack",
+          "x": 960,
+          "y": 1830,
+          "s": 1.4
+        },
+        {
+          "name": "Door mat",
+          "x": 700,
+          "y": 1560,
+          "s": 1.1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Avika",
+          "text": "Saat bola tha na. Bees minute pehle!",
+          "say": "सात बोला था ना। बीस मिनट पहले!",
+          "beat": "escalation",
+          "punch": true
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "TYPE 4: ?",
+      "chipY": 600,
+      "chars": [
+        {
+          "name": "Ruhi",
+          "x": 540,
+          "y": 1740,
+          "s": 2.15,
+          "pose": "hips",
+          "turn": 0,
+          "eyes": "open",
+          "mouth": "smile"
+        }
+      ],
+      "props": [
+        {
+          "name": "Samosa plate",
+          "x": 820,
+          "y": 1820,
+          "s": 1.1
+        },
+        {
+          "name": "Cutting chai",
+          "x": 250,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Aur mera? Zero gossip.",
+          "say": "और मेरा? ज़ीरो गॉसिप।",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "chip": "BUILDING GROUP · RUHI: \"MEGHA NE 3 SAMOSE KHAAYE\"",
+      "chipY": 600,
+      "music": false,
+      "camera": "punch",
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 300,
+          "y": 1730,
+          "s": 2.05,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "open",
+          "mouth": "o",
+          "prop": "phone"
+        },
+        {
+          "name": "Ruhi",
+          "x": 790,
+          "y": 1740,
+          "s": 2,
+          "pose": "relaxed",
+          "turn": -0.5,
+          "eyes": "side",
+          "mouth": "flat"
+        }
+      ],
+      "props": [
+        {
+          "name": "Phone + notification",
+          "x": 560,
+          "y": 1300,
+          "s": 1.2,
+          "at": 0.1
+        },
+        {
+          "name": "Samosa plate",
+          "x": 560,
+          "y": 1820,
+          "s": 1.1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "exclaim",
+          "x": 320,
+          "y": 880,
+          "at": 0.2,
+          "s": 1
+        }
+      ],
+      "sfx": [
+        {
+          "at": 0.05,
+          "name": "ping",
+          "vol": 0.5
+        },
+        {
+          "at": 0.4,
+          "name": "sting",
+          "vol": 0.4
+        }
+      ],
+      "lines": [
+        {
+          "who": "Megha",
+          "text": "Ruhi! Building group pe mere samose?!",
+          "say": "रुही! बिल्डिंग ग्रुप पे मेरे समोसे?!",
+          "beat": "turn"
+        }
+      ]
+    },
+    {
+      "kit": "scene",
+      "set": "living",
+      "front": true,
+      "chip": "TYPE 4: GOSSIP KAL SE",
+      "chipY": 600,
+      "camera": "still",
+      "chars": [
+        {
+          "name": "Megha",
+          "x": 220,
+          "y": 1730,
+          "s": 1.85,
+          "pose": "hold",
+          "turn": 0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "prop": "phone"
+        },
+        {
+          "name": "Ruhi",
+          "x": 540,
+          "y": 1740,
+          "s": 1.95,
+          "pose": "talkR",
+          "turn": 0,
+          "eyes": "side",
+          "mouth": "smirk"
+        },
+        {
+          "name": "Shruti",
+          "x": 860,
+          "y": 1740,
+          "s": 1.85,
+          "pose": "hold",
+          "turn": -0.6,
+          "eyes": "half",
+          "mouth": "flat",
+          "prop": "calc"
+        }
+      ],
+      "props": [
+        {
+          "name": "Balloons",
+          "x": 150,
+          "y": 1250,
+          "s": 1
+        },
+        {
+          "name": "Kitty pot",
+          "x": 980,
+          "y": 1830,
+          "s": 1
+        }
+      ],
+      "stickers": [
+        {
+          "kind": "sweat",
+          "x": 700,
+          "y": 820,
+          "at": 0.3,
+          "s": 1
+        }
+      ],
+      "lines": [
+        {
+          "who": "Ruhi",
+          "text": "Kisi ko mat batana, par resolution kal se.",
+          "say": "किसी को मत बताना, पर रेज़ोल्यूशन कल से।",
+          "beat": "button",
+          "punch": true
+        }
+      ]
+    }
+  ]
+}
