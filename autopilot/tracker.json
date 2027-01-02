@@ -29091,6 +29091,154 @@
       "yt_privacy": "private",
       "permalink": "https://www.instagram.com/reel/Dhr5iSjN-Ri/",
       "media_id": "18160177564532452"
+    },
+    {
+      "id": "KG-2027-01-02-b",
+      "created": "2027-01-02",
+      "title": "Episode 2: Tina ke paas recording!",
+      "format": "Microdrama: Episode 2 of the kitty soap (follows KG-2026-12-28-a). Tina comes to the Lohri kitty in the same saree, Shruti and Ruhi overpraise, Tina plays the voice note her phone recorded on the sofa in Episode 1, then corrects the price herself",
+      "hook": "Episode 2: Tina wapas aayi",
+      "cast": [
+        "Ruhi",
+        "Tina",
+        "Shruti"
+      ],
+      "caption": "Gossip karne se pehle sofe pe dekh lena, kiska phone pada hai. Episode 3 chahiye? Comment karo, aur tag karo apni gossip partner ko!",
+      "status": "queued",
+      "idea": "Episode 2. At the Lohri kitty Tina walks in wearing the Rs 400 saree that Shruti and Ruhi gossiped about in Episode 1. They go stiff and praise it too loudly, deny everything, and Shruti even offers to pay Tina's contribution. Tina turns her phone round: the phone she left on the sofa last kitty recorded everything, 14:02. It plays Shruti's line. Tina's only complaint: it was Rs 350, on sale. Ruhi immediately asks where the sale is.",
+      "beats": "hook: Episode 2, Tina at the door in the same saree / setup: Shruti and Ruhi overpraise / esc 1: 'limited edition' praise / esc 2: 'humne kuch bola hi nahi' denial / esc 3 (absurd): Shruti offers to pay / turn: phone screen RECORDING 14:02 plays 'chaar sau ki' / twist: Tina only corrects the price, 350 on sale / button: GOSSIP OFF flips to ON, Ruhi asks where the sale is, Episode 3 chip",
+      "experiment": {
+        "type": "microdrama",
+        "hook": "Hook banner 'Episode 2: Tina wapas aayi' at the front door, Tina in the doorway in the same saree saying 'Wahi saree, yaad hai?' with chip GOSSIP: OFF",
+        "variable": "a direct Episode 2 of our only microdrama (12-28-a: 1446 views, 3 saves, skip 46.2%, watched 21%), with a see-it phone screen twist (RECORDING 14:02) and a kind self-own button where the 'victim' wins and joins the gossip, 81 words, 9 shots",
+        "hypothesis": "a sequel hook plus a visible recording twist should beat Episode 1: skip under 42%, watched over 30% at about 42 s, 2+ shares and 3+ comments asking for Episode 3"
+      },
+      "script": [
+        {
+          "shot": 1,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Lohri di vadhaiyan! Wahi saree, yaad hai?",
+          "beat": "hook"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Haaye, kitni sundar!",
+          "beat": "setup"
+        },
+        {
+          "shot": 2,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Bilkul limited edition!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Achha? Maine toh kuch aur suna tha.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 3,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Humne toh kuch bola hi nahi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Tina, is baar tumhara contribution main dungi!",
+          "beat": "escalation"
+        },
+        {
+          "shot": 4,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Shruti paise de rahi hai? Ab pakka sunaungi.",
+          "beat": "escalation"
+        },
+        {
+          "shot": 5,
+          "kit": "phone",
+          "who": "Tina",
+          "line": "Pichhli kitty, sofe pe phone. Recording on thi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 6,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "'Gossip nahi, hisaab hai. Chaar sau ki.'",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Shruti",
+          "line": "Tina, woh toh hum bas...",
+          "beat": "turn"
+        },
+        {
+          "shot": 7,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Chaar sau nahi.",
+          "beat": "turn"
+        },
+        {
+          "shot": 8,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Saadhe teen sau. Sale thi. Hisaab theek karo.",
+          "beat": "turn"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Ruhi",
+          "line": "Sach? Sale kahan lagi hai?",
+          "beat": "button"
+        },
+        {
+          "shot": 9,
+          "kit": "scene",
+          "who": "Tina",
+          "line": "Baitho, batati hun.",
+          "beat": "button"
+        }
+      ],
+      "duration": 47.91,
+      "review": {
+        "clarity": 5,
+        "human": 4,
+        "hook": 4,
+        "relatable": 5,
+        "conflict": 4,
+        "escalation": 4,
+        "laughs": 4,
+        "twist": 5,
+        "ending": 5,
+        "tight": 4,
+        "character": 5,
+        "shareable": 4,
+        "total": 53,
+        "notes": "Type microdrama (last 4 reels were sitcom, sitcom, types-of, types-of). Lead is Tina, not Shruti (who led 01-02-a): Tina wants to make them squirm and has the recording. Idea 458 adapted for continuity: Episode 1 had Shruti and Ruhi gossiping and Tina coming back for her phone, so the phone sat on the sofa during the gossip; the recording plays Shruti's real Episode 1 line 'Gossip nahi, hisaab hai. Chaar sau ki.' Game: guilt makes them praise louder, played 3 times (praise, denial, Shruti the budget queen offering to pay, the absurd one). Twist is see-it (phone screen 14:02) and then flips again: Tina is not hurt, she only fixes the price, a kind self-own ('sale mein') and her 'hisaab theek karo' throws Shruti's word back. Endings tried: Tina sends the voice note to the group (mean), Tina makes Shruti pay double (money again, flat), Tina corrects the price and Ruhi asks where the sale is (kept: kind, in character, GOSSIP chip flips ON to mirror the OFF opening). The line with silenceBefore sits alone in its shot with no ellipsis; max 2 lines a shot; 81 words, 9 shots, about 42 s."
+      },
+      "qa": [],
+      "video_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2027-01-02-b.mp4",
+      "cover_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2027-01-02-b-cover.jpg",
+      "board_url": "https://kittyparty-themes.rahul-89e.workers.dev/reels/autopilot/KG-2027-01-02-b-board.jpg",
+      "queue_id": "c2d7afd1-e81c-4cfe-9b91-e405df0c278d",
+      "scheduled_ist": "2027-01-02 21:22",
+      "yt_id": "sk_kdcvjaWs",
+      "yt_url": "https://youtube.com/shorts/sk_kdcvjaWs",
+      "yt_privacy": "private"
     }
   ],
   "ideas": [
