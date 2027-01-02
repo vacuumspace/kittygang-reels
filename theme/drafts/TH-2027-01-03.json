@@ -1,0 +1,146 @@
+{
+ "title": "Rapid fire: shaadi ka khana!",
+ "format": "Kitty Gang rapid fire on the Shaadi Ka Khana game: Tanya fires five quick shaadi food questions, one friend per cut answers in one breath with a line only she would say, a clock ticks under every question and a RAPID FIRE n/5 chip moves each cut, two game cuts mark Gol Gappe and Gulab Jamun, and Aditi turns the last question on Tanya: dulhan ka naam? She only remembers the khana",
+ "experiment": {
+  "format": "rapid-fire",
+  "hook": "Tanya with her phone on the Shaadi Ka Khana home art, tick plus heartbeat at 0 s, chip 'RAPID FIRE · 5 SAWAAL' pinned from the first frame, she says 'Rapid fire! Shaadi ka khana.' and Megha answers 'Shuru karo, bhookh lagi hai.'",
+  "variable": "speed: a question and a one-breath answer per cut (about 2.5 s a cut, a clock tick under every question) so the viewer answers each one in her head before the friend does, instead of a ranked list held to #1 (top-4-ranking), a real time stamp chip (clock-jumps), a banned word (taboo-word) or a door rule (door-arrivals)",
+  "hypothesis": "a quiz the viewer answers for herself without being dared (unlike guess-the-call, 79.1% skip) and cuts faster than any theme reel so far should lift the middle: watched % above 30 (best theme 26, one-reveal-per-cut reels stuck at 16) and skip under 45% at about 20 s, with at least 3 comments from 'aapke 5 jawab comment karo'; if watched % stays near 16, speed alone does not fix the middle"
+ },
+ "idea": "Rapid fire on shaadi food: Megha claims salad first but has six tikke, Shruti gives shagun by the plate, Tina takes both desserts in silver, Myra names the line she gets sent to, and Aditi asks Tanya the bride's name; Tanya only remembers the khana.",
+ "beats": "hook: rapid fire, bhookh lagi hai / 1/5 Megha: pehla stall? salad, plate mein chhe tikke? / 2/5 Shruti: shagun kitna? plate ke hisaab se / game: Gol Gappe 1 baaki / 3/5 Tina: gol gappe ya gulab jamun? dono, silver plate mein / 4/5 Myra: sabse lambi line? jismein mujhe bheja / game: Gulab Jamun complete, burst / turn 5/5: Aditi, aakhri sawaal Tanya se / button: dulhan ka naam? ... khana accha tha",
+ "logline": "At the Shaadi Ka Khana Housie kitty, Tanya plays rapid fire on shaadi food with her friends, and when Aditi asks her the last question, the bride's name, Tanya can only say the food was good.",
+ "game": "every rapid fire question gets a one-breath answer that gives the friend away, and the chip ticks to the next question",
+ "mute": [
+  "Tanya with her phone, chip says Rapid Fire, 5 questions, a clock ticks",
+  "chip 1/5, Megha says salad first, Tanya points out her six tikke",
+  "chip 2/5, Shruti with her calculator says shagun by the plate",
+  "the Shaadi Ka Khana game calls a number, chip says Gol Gappe 1 left",
+  "chip 3/5, Tina picks both desserts on a silver plate",
+  "chip 4/5, Myra says the longest line is the one she is sent to",
+  "the ticket marks, chip says Gulab Jamun done, reactions fly",
+  "chip 5/5, Aditi asks Tanya the bride's name, Tanya blanks and says the food was good"
+ ],
+ "caption": "Rapid fire: shaadi ka khana! Aapke 5 jawab comment karo. Aaj ki {theme} Housie mein milte hain.",
+ "hashtags": ["#kittyparty", "#housie", "#tambola", "#kittygang", "#shaadikakhana", "#weddingfood", "#rapidfire", "#kittypartygames"],
+ "ambience": { "name": "crowd", "vol": 0.08 },
+ "pace": 22,
+ "shots": [
+  {
+   "kit": "thome",
+   "chip": "RAPID FIRE · 5 SAWAAL",
+   "chipY": 1560,
+   "camera": "punch",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+    { "name": "Megha", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "bottle", "turn": -0.5, "eyes": "open", "mouth": "smile", "hop": true }
+   ],
+   "sfx": [
+    { "at": 0.0, "name": "tick", "vol": 0.6 },
+    { "at": 0.1, "name": "heartbeat", "vol": 0.7 }
+   ],
+   "lines": [
+    { "who": "Tanya", "text": "Rapid fire! Shaadi ka khana.", "say": "रैपिड फ़ायर! शादी का खाना।", "beat": "hook", "gap": 0.05 },
+    { "who": "Megha", "text": "Shuru karo, bhookh lagi hai.", "say": "शुरू करो, भूख लगी है।", "beat": "setup" }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "RAPID FIRE 1/5",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+    { "name": "Megha", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "bottle", "turn": -0.5, "eyes": "open", "mouth": "smile" }
+   ],
+   "props": [ { "name": "Paneer tikka", "x": 860, "y": 1500, "s": 1.2, "at": 1.6 } ],
+   "sfx": [ { "at": 0.0, "name": "tick", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Pehla stall?", "say": "पहला स्टॉल?", "beat": "escalation", "gap": 0.05 },
+    { "who": "Megha", "text": "Salad!", "say": "सलाद!", "beat": "escalation", "gap": 0.2 },
+    { "who": "Tanya", "text": "Aur plate mein chhe tikke?", "say": "और प्लेट में छह टिक्के?", "beat": "escalation", "punch": true }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "RAPID FIRE 2/5",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+    { "name": "Shruti", "x": 760, "y": 1780, "s": 2.0, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+   ],
+   "sfx": [ { "at": 0.0, "name": "tick", "vol": 0.5 }, { "at": 1.0, "name": "calc", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Shagun kitna?", "say": "शगुन कितना?", "beat": "escalation", "gap": 0.05 },
+    { "who": "Shruti", "text": "Plate ke hisaab se.", "say": "प्लेट के हिसाब से।", "beat": "escalation", "gap": 0.2, "punch": true }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 27,
+   "marked": 9,
+   "dab": true,
+   "dur": 1.6,
+   "chip": "GOL GAPPE: 1 BAAKI",
+   "chipY": 600,
+   "sfx": [ { "at": 0.0, "name": "cage", "vol": 0.4 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "RAPID FIRE 3/5",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+    { "name": "Tina", "x": 760, "y": 1780, "s": 2.0, "pose": "hips", "turn": -0.5, "eyes": "open", "mouth": "smirk" }
+   ],
+   "sfx": [ { "at": 0.0, "name": "tick", "vol": 0.5 }, { "at": 2.2, "name": "sparkle", "vol": 0.4 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Gol Gappe ya Gulab Jamun?", "say": "गोल गप्पे या गुलाब जामुन?", "beat": "escalation", "gap": 0.05 },
+    { "who": "Tina", "text": "Dono, darling. Silver plate mein.", "say": "दोनों, डार्लिंग। सिल्वर प्लेट में।", "beat": "escalation", "gap": 0.2 }
+   ]
+  },
+  {
+   "kit": "thome",
+   "chip": "RAPID FIRE 4/5",
+   "chipY": 1560,
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "talkR", "turn": 0.5, "eyes": "open", "mouth": "smile" },
+    { "name": "Myra", "x": 760, "y": 1780, "s": 1.9, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+   ],
+   "stickers": [ { "kind": "sweat", "x": 840, "y": 940, "at": 1.2, "s": 1 } ],
+   "sfx": [ { "at": 0.0, "name": "tick", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Tanya", "text": "Sabse lambi line?", "say": "सबसे लंबी लाइन?", "beat": "escalation", "gap": 0.05 },
+    { "who": "Myra", "text": "Jismein mujhe bheja jaata hai.", "say": "जिसमें मुझे भेजा जाता है।", "beat": "escalation", "gap": 0.25, "punch": true }
+   ]
+  },
+  {
+   "kit": "tgame",
+   "view": "ticket",
+   "call": 52,
+   "marked": 12,
+   "dab": true,
+   "reacts": true,
+   "burst": 0.8,
+   "dur": 1.8,
+   "chip": "GULAB JAMUN: COMPLETE!",
+   "chipY": 600,
+   "sfx": [ { "at": 0.1, "name": "ding", "vol": 0.6 }, { "at": 0.9, "name": "waah", "vol": 0.5 } ]
+  },
+  {
+   "kit": "thome",
+   "chip": "RAPID FIRE 5/5 · TANYA SE",
+   "chipY": 1560,
+   "camera": "still",
+   "chars": [
+    { "name": "Tanya", "x": 330, "y": 1780, "s": 2.1, "pose": "hold", "prop": "phone", "turn": 0.5, "eyes": "open", "mouth": "o" },
+    { "name": "Aditi", "x": 760, "y": 1780, "s": 2.0, "pose": "cup", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+   ],
+   "sfx": [ { "at": 0.0, "name": "tick", "vol": 0.6 }, { "at": 3.6, "name": "laughv", "vol": 0.5 } ],
+   "lines": [
+    { "who": "Aditi", "text": "Aakhri sawaal tumse. Dulhan ka naam?", "say": "आख़िरी सवाल तुमसे। दुल्हन का नाम?", "beat": "turn", "gap": 0.4 },
+    { "who": "Tanya", "text": "Khana... bahut accha tha.", "say": "खाना... बहुत अच्छा था।", "silenceBefore": true, "punch": true, "beat": "button" }
+   ]
+  }
+ ]
+}
