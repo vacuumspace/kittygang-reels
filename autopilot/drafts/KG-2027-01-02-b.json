@@ -1,0 +1,186 @@
+{
+  "id": "KG-2027-01-02-b",
+  "title": "Episode 2: Tina ke paas recording!",
+  "format": "Microdrama: Episode 2 of the kitty soap (follows KG-2026-12-28-a). Tina comes to the Lohri kitty in the same saree, Shruti and Ruhi overpraise, Tina plays the voice note her phone recorded on the sofa in Episode 1, then corrects the price herself",
+  "idea": "Episode 2. At the Lohri kitty Tina walks in wearing the Rs 400 saree that Shruti and Ruhi gossiped about in Episode 1. They go stiff and praise it too loudly, deny everything, and Shruti even offers to pay Tina's contribution. Tina turns her phone round: the phone she left on the sofa last kitty recorded everything, 14:02. It plays Shruti's line. Tina's only complaint: it was Rs 350, on sale. Ruhi immediately asks where the sale is.",
+  "logline": "Tina wears the saree the gang gossiped about last kitty, they overpraise it, and she plays them the recording her phone made on the sofa, only to correct the price.",
+  "game": "the guiltier they feel, the louder they praise Tina",
+  "experiment": {
+    "type": "microdrama",
+    "hook": "Hook banner 'Episode 2: Tina wapas aayi' at the front door, Tina in the doorway in the same saree saying 'Wahi saree, yaad hai?' with chip GOSSIP: OFF",
+    "variable": "a direct Episode 2 of our only microdrama (12-28-a: 1446 views, 3 saves, skip 46.2%, watched 21%), with a see-it phone screen twist (RECORDING 14:02) and a kind self-own button where the 'victim' wins and joins the gossip, 81 words, 9 shots",
+    "hypothesis": "a sequel hook plus a visible recording twist should beat Episode 1: skip under 42%, watched over 30% at about 42 s, 2+ shares and 3+ comments asking for Episode 3"
+  },
+  "mute": [
+    "Front door, banner Episode 2, Tina in the doorway in the same saree from Episode 1, chip GOSSIP: OFF, host Ruhi frozen",
+    "Living room with a Lohri banner, Shruti and Ruhi both praising Tina with big fake smiles, chip GOSSIP: OFF",
+    "Tina calmly scrolling her phone says she heard something else last time; Shruti, sweating, says they never said anything",
+    "Shruti with her calculator offers to pay Tina's contribution; Tina is surprised that Shruti is paying",
+    "Phone screen: a voice recording 14:02 from the last kitty, chip RECORDING: 14:02",
+    "Music stops, the recording plays Shruti's line 'chaar sau ki', Shruti and Ruhi sweat",
+    "Shruti tries to explain, Tina holds up a hand: not 400",
+    "Tina corrects it: 350, it was on sale, fix the hisaab; Shruti gapes",
+    "All three on the sofa, Ruhi leaning in asking where the sale is, chip GOSSIP: ON, then EPISODE 3"
+  ],
+  "beats": "hook: Episode 2, Tina at the door in the same saree / setup: Shruti and Ruhi overpraise / esc 1: 'limited edition' praise / esc 2: 'humne kuch bola hi nahi' denial / esc 3 (absurd): Shruti offers to pay / turn: phone screen RECORDING 14:02 plays 'chaar sau ki' / twist: Tina only corrects the price, 350 on sale / button: GOSSIP OFF flips to ON, Ruhi asks where the sale is, Episode 3 chip",
+  "review": {
+    "clarity": 5,
+    "human": 4,
+    "hook": 4,
+    "relatable": 5,
+    "conflict": 4,
+    "escalation": 4,
+    "laughs": 4,
+    "twist": 5,
+    "ending": 5,
+    "tight": 4,
+    "character": 5,
+    "shareable": 4,
+    "total": 53,
+    "notes": "Type microdrama (last 4 reels were sitcom, sitcom, types-of, types-of). Lead is Tina, not Shruti (who led 01-02-a): Tina wants to make them squirm and has the recording. Idea 458 adapted for continuity: Episode 1 had Shruti and Ruhi gossiping and Tina coming back for her phone, so the phone sat on the sofa during the gossip; the recording plays Shruti's real Episode 1 line 'Gossip nahi, hisaab hai. Chaar sau ki.' Game: guilt makes them praise louder, played 3 times (praise, denial, Shruti the budget queen offering to pay, the absurd one). Twist is see-it (phone screen 14:02) and then flips again: Tina is not hurt, she only fixes the price, a kind self-own ('sale mein') and her 'hisaab theek karo' throws Shruti's word back. Endings tried: Tina sends the voice note to the group (mean), Tina makes Shruti pay double (money again, flat), Tina corrects the price and Ruhi asks where the sale is (kept: kind, in character, GOSSIP chip flips ON to mirror the OFF opening). The line with silenceBefore sits alone in its shot with no ellipsis; max 2 lines a shot; 81 words, 9 shots, about 42 s."
+  },
+  "cover": {
+    "shot": 4,
+    "at": 1.0,
+    "title": ["Episode 2:", "Tina ke paas recording!"]
+  },
+  "caption": "Gossip karne se pehle sofe pe dekh lena, kiska phone pada hai. Episode 3 chahiye? Comment karo, aur tag karo apni gossip partner ko!",
+  "hashtags": ["#kittyparty", "#kittygang", "#ladieskitty", "#kittydrama", "#gossip", "#saheliyan", "#lohri"],
+  "ambience": { "name": "crowd", "vol": 0.08 },
+  "shots": [
+    {
+      "kit": "scene", "set": "entrance", "chip": "GOSSIP: OFF", "chipY": 600, "camera": "push",
+      "hook": ["Episode 2:", "Tina wapas aayi"],
+      "clock": { "h": 5, "m": 0 },
+      "chars": [
+        { "name": "Ruhi", "x": 290, "y": 1800, "s": 2.0, "pose": "relaxed", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Tina", "x": 790, "y": 1460, "s": 2.15, "pose": "hips", "turn": -0.5, "eyes": "half", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Shoe rack", "x": 960, "y": 1830, "s": 1.4 },
+        { "name": "Door mat", "x": 700, "y": 1560, "s": 1.1 },
+        { "name": "Handbag", "x": 120, "y": 1840, "s": 0.9 }
+      ],
+      "sfx": [{ "at": 0.0, "name": "doorbell", "vol": 0.5 }, { "at": 0.3, "name": "creak", "vol": 0.4 }],
+      "lines": [
+        { "who": "Tina", "text": "Lohri di vadhaiyan! Wahi saree, yaad hai?", "say": "लोहड़ी दी वधाइयाँ! वही साड़ी, याद है?", "beat": "hook" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "LOHRI KITTY", "front": true, "chip": "GOSSIP: OFF", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "clapR", "turn": 0.6, "eyes": "laugh", "mouth": "laugh" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "clapL", "turn": -0.5, "eyes": "laugh", "mouth": "laugh" }
+      ],
+      "props": [
+        { "name": "Mithai box", "x": 560, "y": 1840, "s": 1 },
+        { "name": "Cutting chai", "x": 930, "y": 1840, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Haaye, kitni sundar!", "say": "हाय, कितनी सुंदर!", "beat": "setup", "gap": 0.05 },
+        { "who": "Ruhi", "text": "Bilkul limited edition!", "say": "बिल्कुल लिमिटेड एडिशन!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "LOHRI KITTY", "chip": "GOSSIP: OFF", "chipY": 600,
+      "chars": [
+        { "name": "Tina", "x": 300, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": 0.6, "eyes": "half", "mouth": "smirk" },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2.05, "pose": "talkL", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Chai kettle", "x": 560, "y": 1840, "s": 1 },
+        { "name": "Indoor plant", "x": 980, "y": 1500, "s": 1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 880, "y": 1060, "at": 1.6, "s": 1 }],
+      "lines": [
+        { "who": "Tina", "text": "Achha? Maine toh kuch aur suna tha.", "say": "अच्छा? मैंने तो कुछ और सुना था।", "beat": "escalation", "gap": 0.25 },
+        { "who": "Shruti", "text": "Humne toh kuch bola hi nahi!", "say": "हमने तो कुछ बोला ही नहीं!", "beat": "escalation" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "LOHRI KITTY", "front": true, "chip": "GOSSIP: OFF", "chipY": 600, "camera": "push",
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "hold", "prop": "calc", "turn": 0.6, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Tina", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "phone", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Kitty pot", "x": 560, "y": 1840, "s": 1.1 },
+        { "name": "Pakora plate", "x": 930, "y": 1840, "s": 1 }
+      ],
+      "sfx": [{ "at": 0.4, "name": "calc", "vol": 0.35 }],
+      "lines": [
+        { "who": "Shruti", "text": "Tina, is baar tumhara contribution main dungi!", "say": "टीना, इस बार तुम्हारा कॉन्ट्रिब्यूशन मैं दूँगी!", "beat": "escalation", "gap": 0.12 },
+        { "who": "Tina", "text": "Shruti paise de rahi hai? Ab pakka sunaungi.", "say": "श्रुति पैसे दे रही है? अब पक्का सुनाऊँगी।", "beat": "escalation", "punch": true }
+      ]
+    },
+    {
+      "kit": "phone", "set": "living", "title": "Voice Recorder", "camera": "still", "chip": "RECORDING: 14:02", "chipY": 200,
+      "chat": [["Tina", "Recording 14:02 · Pichhli kitty, 5:10 PM", 1, "5:10 PM", 0.2]],
+      "sfx": [{ "at": 0.2, "name": "ding", "vol": 0.4 }],
+      "lines": [
+        { "who": "Tina", "text": "Pichhli kitty, sofe pe phone. Recording on thi.", "say": "पिछली किटी, सोफ़े पे फ़ोन। रिकॉर्डिंग ऑन थी।", "beat": "turn", "silenceBefore": true }
+      ],
+      "hold": 0.8
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "LOHRI KITTY", "chip": "RECORDING: 14:02", "chipY": 600, "camera": "still", "music": false,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Ruhi", "x": 790, "y": 1740, "s": 2.05, "pose": "relaxed", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Phone + notification", "x": 560, "y": 1840, "s": 1 }
+      ],
+      "stickers": [{ "kind": "sweat", "x": 390, "y": 1060, "at": 0.3, "s": 1 }, { "kind": "sweat", "x": 880, "y": 1060, "at": 0.6, "s": 1 }],
+      "sfx": [{ "at": 0.1, "name": "heartbeat", "vol": 0.4 }],
+      "lines": [
+        { "who": "Shruti", "text": "'Gossip nahi, hisaab hai. Chaar sau ki.'", "say": "गॉसिप नहीं, हिसाब है। चार सौ की।", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "LOHRI KITTY", "chip": "RECORDING: 14:02", "chipY": 600,
+      "chars": [
+        { "name": "Shruti", "x": 300, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.6, "eyes": "open", "mouth": "o" },
+        { "name": "Tina", "x": 790, "y": 1740, "s": 2.05, "pose": "hips", "turn": -0.5, "eyes": "half", "mouth": "flat" }
+      ],
+      "props": [
+        { "name": "Cushions", "x": 980, "y": 1500, "s": 0.8 }
+      ],
+      "lines": [
+        { "who": "Shruti", "text": "Tina, woh toh hum bas...", "say": "टीना, वो तो हम बस...", "beat": "turn", "gap": 0.4 },
+        { "who": "Tina", "text": "Chaar sau nahi.", "say": "चार सौ नहीं।", "beat": "turn" }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "LOHRI KITTY", "chip": "SAREE: Rs 350", "chipY": 600, "camera": "punch",
+      "chars": [
+        { "name": "Tina", "x": 330, "y": 1740, "s": 2.05, "pose": "talkR", "turn": 0.5, "eyes": "half", "mouth": "smirk", "twirl": true },
+        { "name": "Shruti", "x": 790, "y": 1740, "s": 2.05, "pose": "hold", "prop": "calc", "turn": -0.5, "eyes": "open", "mouth": "o" }
+      ],
+      "props": [
+        { "name": "Sunglasses", "x": 560, "y": 1840, "s": 1 }
+      ],
+      "sfx": [{ "at": 2.8, "name": "laughv", "vol": 0.35 }],
+      "lines": [
+        { "who": "Tina", "text": "Saadhe teen sau. Sale thi. Hisaab theek karo.", "say": "साढ़े तीन सौ। सेल थी। हिसाब ठीक करो।", "beat": "turn", "punch": true }
+      ]
+    },
+    {
+      "kit": "scene", "set": "living", "banner": "LOHRI KITTY", "front": true, "chip": "GOSSIP: ON · EPISODE 3?", "chipY": 600, "camera": "still",
+      "chars": [
+        { "name": "Shruti", "x": 230, "y": 1330, "s": 1.25, "pose": "cup", "turn": 0.5, "eyes": "half", "mouth": "flat" },
+        { "name": "Tina", "x": 540, "y": 1330, "s": 1.25, "pose": "relaxed", "turn": 0.5, "eyes": "laugh", "mouth": "smile" },
+        { "name": "Ruhi", "x": 850, "y": 1330, "s": 1.25, "pose": "talkL", "turn": -0.6, "eyes": "side", "mouth": "smirk" }
+      ],
+      "props": [
+        { "name": "Mithai box", "x": 540, "y": 1840, "s": 1 },
+        { "name": "Cutting chai", "x": 850, "y": 1840, "s": 1 }
+      ],
+      "lines": [
+        { "who": "Ruhi", "text": "Sach? Sale kahan lagi hai?", "say": "सच? सेल कहाँ लगी है?", "beat": "button", "gap": 0.05 },
+        { "who": "Tina", "text": "Baitho, batati hun.", "say": "बैठो, बताती हूँ।", "beat": "button" }
+      ],
+      "hold": 1.2
+    }
+  ]
+}
